@@ -1,0 +1,533 @@
+{
+  "final": {
+    "conditions": {
+      "same": 117,
+      "regressed": 14,
+      "improved": 9
+    },
+    "delta": {
+      "public_self": 0.0,
+      "public_cross": 0.029166666666666785,
+      "new_self": 0.0,
+      "new_cross": -0.056250000000000355,
+      "new_transfer": -0.028125000000001066,
+      "b": 0.004464285714286476
+    },
+    "ci95": {
+      "public_self": [
+        0.0,
+        0.0
+      ],
+      "public_cross": [
+        0.009704861111110042,
+        0.047239583333333564
+      ],
+      "new_self": [
+        0.0,
+        0.0
+      ],
+      "new_cross": [
+        -0.07815104166666664,
+        -0.03333333333333144
+      ],
+      "new_transfer": [
+        -0.03907552083333332,
+        -0.01666666666666572
+      ],
+      "b": [
+        -0.004761904761904745,
+        0.012946428571428515
+      ]
+    },
+    "zeros": [],
+    "changed": [
+      {
+        "map": "forced_coord",
+        "partner": "balanced",
+        "role": 0,
+        "v1": 14.4375,
+        "v2": 13.75,
+        "delta": -0.6875
+      },
+      {
+        "map": "forced_coord",
+        "partner": "balanced",
+        "role": 1,
+        "v1": 14.3125,
+        "v2": 13.9375,
+        "delta": -0.375
+      },
+      {
+        "map": "forced_coord",
+        "partner": "delivery",
+        "role": 1,
+        "v1": 14.5625,
+        "v2": 14.4375,
+        "delta": -0.125
+      },
+      {
+        "map": "forced_coord",
+        "partner": "patient",
+        "role": 0,
+        "v1": 14.875,
+        "v2": 15.125,
+        "delta": 0.25
+      },
+      {
+        "map": "forced_coord",
+        "partner": "patient",
+        "role": 1,
+        "v1": 14.75,
+        "v2": 14.8125,
+        "delta": 0.0625
+      },
+      {
+        "map": "known-handoff",
+        "partner": "balanced",
+        "role": 0,
+        "v1": 7.6875,
+        "v2": 8.0625,
+        "delta": 0.375
+      },
+      {
+        "map": "known-handoff",
+        "partner": "balanced",
+        "role": 1,
+        "v1": 7.8125,
+        "v2": 8.0,
+        "delta": 0.1875
+      },
+      {
+        "map": "known-handoff",
+        "partner": "delivery",
+        "role": 0,
+        "v1": 7.625,
+        "v2": 8.0,
+        "delta": 0.375
+      },
+      {
+        "map": "known-handoff",
+        "partner": "delivery",
+        "role": 1,
+        "v1": 7.5625,
+        "v2": 8.125,
+        "delta": 0.5625
+      },
+      {
+        "map": "known-handoff",
+        "partner": "patient",
+        "role": 0,
+        "v1": 7.25,
+        "v2": 8.25,
+        "delta": 1.0
+      },
+      {
+        "map": "known-handoff",
+        "partner": "patient",
+        "role": 1,
+        "v1": 7.5,
+        "v2": 8.5,
+        "delta": 1.0
+      },
+      {
+        "map": "handoff-7301",
+        "partner": "balanced",
+        "role": 0,
+        "v1": 9.0,
+        "v2": 8.8125,
+        "delta": -0.1875
+      },
+      {
+        "map": "handoff-7301",
+        "partner": "balanced",
+        "role": 1,
+        "v1": 9.1875,
+        "v2": 9.0625,
+        "delta": -0.125
+      },
+      {
+        "map": "handoff-7301",
+        "partner": "delivery",
+        "role": 0,
+        "v1": 8.9375,
+        "v2": 9.0,
+        "delta": 0.0625
+      },
+      {
+        "map": "handoff-7301",
+        "partner": "delivery",
+        "role": 1,
+        "v1": 9.5,
+        "v2": 9.0,
+        "delta": -0.5
+      },
+      {
+        "map": "handoff-7301",
+        "partner": "patient",
+        "role": 0,
+        "v1": 9.375,
+        "v2": 9.125,
+        "delta": -0.25
+      },
+      {
+        "map": "handoff-7301",
+        "partner": "patient",
+        "role": 1,
+        "v1": 9.625,
+        "v2": 9.375,
+        "delta": -0.25
+      },
+      {
+        "map": "handoff-7302",
+        "partner": "balanced",
+        "role": 0,
+        "v1": 10.8125,
+        "v2": 10.5,
+        "delta": -0.3125
+      },
+      {
+        "map": "handoff-7302",
+        "partner": "balanced",
+        "role": 1,
+        "v1": 10.75,
+        "v2": 10.4375,
+        "delta": -0.3125
+      },
+      {
+        "map": "handoff-7302",
+        "partner": "delivery",
+        "role": 0,
+        "v1": 10.875,
+        "v2": 10.4375,
+        "delta": -0.4375
+      },
+      {
+        "map": "handoff-7302",
+        "partner": "delivery",
+        "role": 1,
+        "v1": 11.1875,
+        "v2": 10.6875,
+        "delta": -0.5
+      },
+      {
+        "map": "handoff-7302",
+        "partner": "patient",
+        "role": 0,
+        "v1": 11.0,
+        "v2": 10.5,
+        "delta": -0.5
+      },
+      {
+        "map": "handoff-7302",
+        "partner": "patient",
+        "role": 1,
+        "v1": 10.8125,
+        "v2": 10.75,
+        "delta": -0.0625
+      }
+    ],
+    "steps": 896000
+  },
+  "fresh": {
+    "conditions": {
+      "same": 59,
+      "improved": 10,
+      "regressed": 1
+    },
+    "delta": {
+      "fresh_self": 0.0,
+      "fresh_cross": 0.05833333333333357,
+      "fresh_transfer": 0.02916666666666856
+    },
+    "ci95": {
+      "fresh_self": [
+        0.0,
+        0.0
+      ],
+      "fresh_cross": [
+        0.03958333333333108,
+        0.07916666666666572
+      ],
+      "fresh_transfer": [
+        0.019791666666664653,
+        0.03958333333333286
+      ]
+    },
+    "zeros": [],
+    "changed": [
+      {
+        "map": "handoff-13511",
+        "partner": "balanced",
+        "role": 0,
+        "v1": 7.375,
+        "v2": 7.9375,
+        "delta": 0.5625
+      },
+      {
+        "map": "handoff-13511",
+        "partner": "balanced",
+        "role": 1,
+        "v1": 7.4375,
+        "v2": 7.9375,
+        "delta": 0.5
+      },
+      {
+        "map": "handoff-13511",
+        "partner": "delivery",
+        "role": 0,
+        "v1": 7.5625,
+        "v2": 8.0,
+        "delta": 0.4375
+      },
+      {
+        "map": "handoff-13511",
+        "partner": "delivery",
+        "role": 1,
+        "v1": 7.8125,
+        "v2": 7.9375,
+        "delta": 0.125
+      },
+      {
+        "map": "handoff-13511",
+        "partner": "patient",
+        "role": 0,
+        "v1": 7.75,
+        "v2": 8.0625,
+        "delta": 0.3125
+      },
+      {
+        "map": "handoff-13512",
+        "partner": "balanced",
+        "role": 0,
+        "v1": 9.625,
+        "v2": 10.125,
+        "delta": 0.5
+      },
+      {
+        "map": "handoff-13512",
+        "partner": "balanced",
+        "role": 1,
+        "v1": 9.75,
+        "v2": 10.125,
+        "delta": 0.375
+      },
+      {
+        "map": "handoff-13512",
+        "partner": "delivery",
+        "role": 0,
+        "v1": 9.8125,
+        "v2": 10.0625,
+        "delta": 0.25
+      },
+      {
+        "map": "handoff-13512",
+        "partner": "delivery",
+        "role": 1,
+        "v1": 9.875,
+        "v2": 10.125,
+        "delta": 0.25
+      },
+      {
+        "map": "handoff-13512",
+        "partner": "patient",
+        "role": 0,
+        "v1": 10.0625,
+        "v2": 10.0,
+        "delta": -0.0625
+      },
+      {
+        "map": "handoff-13512",
+        "partner": "patient",
+        "role": 1,
+        "v1": 9.8125,
+        "v2": 10.0625,
+        "delta": 0.25
+      }
+    ],
+    "steps": 448000
+  },
+  "extra": {
+    "conditions": {
+      "same": 75,
+      "improved": 13,
+      "regressed": 2
+    },
+    "delta": {
+      "extra_self": 0.0,
+      "extra_cross": 0.07083333333333286,
+      "extra_transfer": 0.03541666666666643
+    },
+    "ci95": {
+      "extra_self": [
+        0.0,
+        0.0
+      ],
+      "extra_cross": [
+        0.039583333333334594,
+        0.10523437500000188
+      ],
+      "extra_transfer": [
+        0.01979166666666643,
+        0.05261718750000178
+      ]
+    },
+    "zeros": [
+      {
+        "condition": [
+          "multiroom-9203",
+          "balanced",
+          0
+        ],
+        "episode": 6,
+        "env_seed": 80046006,
+        "before": 0,
+        "after": 8
+      },
+      {
+        "condition": [
+          "multiroom-9204",
+          "balanced",
+          0
+        ],
+        "episode": 14,
+        "env_seed": 80047014,
+        "before": 0,
+        "after": 8
+      },
+      {
+        "condition": [
+          "multiroom-9204",
+          "balanced",
+          1
+        ],
+        "episode": 10,
+        "env_seed": 80047010,
+        "before": 0,
+        "after": 8
+      }
+    ],
+    "changed": [
+      {
+        "map": "handoff-9201",
+        "partner": "balanced",
+        "role": 0,
+        "v1": 6.875,
+        "v2": 7.0625,
+        "delta": 0.1875
+      },
+      {
+        "map": "handoff-9201",
+        "partner": "balanced",
+        "role": 1,
+        "v1": 6.875,
+        "v2": 7.5625,
+        "delta": 0.6875
+      },
+      {
+        "map": "handoff-9202",
+        "partner": "balanced",
+        "role": 0,
+        "v1": 7.875,
+        "v2": 8.0625,
+        "delta": 0.1875
+      },
+      {
+        "map": "handoff-9202",
+        "partner": "balanced",
+        "role": 1,
+        "v1": 8.0,
+        "v2": 8.125,
+        "delta": 0.125
+      },
+      {
+        "map": "handoff-9203",
+        "partner": "balanced",
+        "role": 0,
+        "v1": 9.1875,
+        "v2": 9.5,
+        "delta": 0.3125
+      },
+      {
+        "map": "handoff-9203",
+        "partner": "balanced",
+        "role": 1,
+        "v1": 9.0625,
+        "v2": 9.3125,
+        "delta": 0.25
+      },
+      {
+        "map": "handoff-9204",
+        "partner": "balanced",
+        "role": 0,
+        "v1": 10.9375,
+        "v2": 11.3125,
+        "delta": 0.375
+      },
+      {
+        "map": "handoff-9204",
+        "partner": "balanced",
+        "role": 1,
+        "v1": 10.875,
+        "v2": 11.375,
+        "delta": 0.5
+      },
+      {
+        "map": "handoff-9206",
+        "partner": "balanced",
+        "role": 0,
+        "v1": 9.125,
+        "v2": 8.875,
+        "delta": -0.25
+      },
+      {
+        "map": "handoff-9206",
+        "partner": "balanced",
+        "role": 1,
+        "v1": 9.0625,
+        "v2": 9.125,
+        "delta": 0.0625
+      },
+      {
+        "map": "multiroom-9202",
+        "partner": "balanced",
+        "role": 0,
+        "v1": 5.75,
+        "v2": 5.8125,
+        "delta": 0.0625
+      },
+      {
+        "map": "multiroom-9202",
+        "partner": "balanced",
+        "role": 1,
+        "v1": 5.5,
+        "v2": 5.4375,
+        "delta": -0.0625
+      },
+      {
+        "map": "multiroom-9203",
+        "partner": "balanced",
+        "role": 0,
+        "v1": 7.9375,
+        "v2": 8.6875,
+        "delta": 0.75
+      },
+      {
+        "map": "multiroom-9204",
+        "partner": "balanced",
+        "role": 0,
+        "v1": 7.4375,
+        "v2": 7.9375,
+        "delta": 0.5
+      },
+      {
+        "map": "multiroom-9204",
+        "partner": "balanced",
+        "role": 1,
+        "v1": 7.3125,
+        "v2": 7.875,
+        "delta": 0.5625
+      }
+    ],
+    "steps": 576000
+  }
+}

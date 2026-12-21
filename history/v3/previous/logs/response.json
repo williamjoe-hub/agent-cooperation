@@ -1,0 +1,73 @@
+{
+  "seconds": 128.59503440000117,
+  "sha256": {
+    "learn.py": "cf76708e0e08e2cc0922d5a712249d3ccb0232828eeb7407dc5414afbf2ad5e1",
+    "cross.py": "298e7e2ae0059ae40331e508c83715da1d1559bfdd2ec6bfebef80a27a545953",
+    "skills.npz": "12ba686d919ff8d00233de562a0b14b712c579c62fd98b3000c1864ba1ae5413",
+    "coord.py": "8fd0b8bbf85f905b67e593f577c4502732852f07761cb0f0914fdff3c476edb2",
+    "dynamics.py": "93ef4764d51860aea8842c24f8187b52a4ad64a1a0eac8770fba2e727a8ca76e",
+    "core.py": "7f551d1ec5a7f6ba29269e825787528137261bf7a7c675ec81228af19875c930",
+    "policy_lib.py": "4e4a6c447f7821bd7d6c43f557dbb567e299126aadf35362695c8c046de93185"
+  },
+  "workers": 12,
+  "seeds": [
+    17,
+    43,
+    89
+  ],
+  "rounds": 18,
+  "games": 2,
+  "options": [
+    [
+      70,
+      11,
+      0.032,
+      0.002,
+      0.8,
+      true
+    ],
+    [
+      91,
+      22,
+      0.033,
+      0.002,
+      0.82,
+      true
+    ],
+    [
+      77,
+      21,
+      0.03,
+      0.005,
+      0.84,
+      false
+    ],
+    [
+      102,
+      14,
+      0.025,
+      0.003,
+      0.76,
+      false
+    ],
+    [
+      97,
+      16,
+      0.036,
+      0.005,
+      0.78,
+      true
+    ],
+    [
+      72,
+      14,
+      0.022,
+      0.004,
+      0.85,
+      true
+    ]
+  ],
+  "episodes": 2160,
+  "joint_steps": 864000,
+  "ucb": 1.45
+}

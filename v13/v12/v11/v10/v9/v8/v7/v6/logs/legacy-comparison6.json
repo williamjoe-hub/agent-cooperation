@@ -1,0 +1,1457 @@
+{
+  "heldout-current": {
+    "v5": 9.317708333333334,
+    "v6": 9.303125,
+    "delta": -0.01458333333333428,
+    "delta_ci95": [
+      -0.07291666666666434,
+      0.03750000000000142
+    ],
+    "episodes": 320,
+    "wins": 21,
+    "ties": 274,
+    "losses": 25,
+    "zero_v5": 0,
+    "zero_v6": 0,
+    "resolved": 0,
+    "introduced": 0,
+    "cross": {
+      "v5": 9.317708333333334,
+      "v6": 9.303125,
+      "delta": -0.01458333333333428,
+      "delta_ci95": [
+        -0.07291666666666434,
+        0.03750000000000142
+      ],
+      "episodes": 320,
+      "wins": 21,
+      "ties": 274,
+      "losses": 25,
+      "zero_v5": 0,
+      "zero_v6": 0,
+      "resolved": 0,
+      "introduced": 0
+    },
+    "partners": {
+      "neural": {
+        "v5": 9.317708333333334,
+        "v6": 9.303125,
+        "delta": -0.01458333333333428,
+        "delta_ci95": [
+          -0.07291666666666434,
+          0.03750000000000142
+        ],
+        "episodes": 320,
+        "wins": 21,
+        "ties": 274,
+        "losses": 25,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      }
+    },
+    "by_map": {
+      "asymm_advantages": {
+        "v5": 18.53125,
+        "v6": 18.53125,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "episodes": 32,
+        "wins": 0,
+        "ties": 32,
+        "losses": 0,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "coord_ring": {
+        "v5": 12.0,
+        "v6": 12.0,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "episodes": 32,
+        "wins": 0,
+        "ties": 32,
+        "losses": 0,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "counter_circuit": {
+        "v5": 7.4375,
+        "v6": 7.3125,
+        "delta": -0.125,
+        "delta_ci95": [
+          -0.65625,
+          0.40625
+        ],
+        "episodes": 32,
+        "wins": 10,
+        "ties": 11,
+        "losses": 11,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "cramped_room": {
+        "v5": 10.96875,
+        "v6": 10.96875,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "episodes": 32,
+        "wins": 0,
+        "ties": 32,
+        "losses": 0,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "forced_coord": {
+        "v5": 13.125,
+        "v6": 13.125,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "episodes": 32,
+        "wins": 0,
+        "ties": 32,
+        "losses": 0,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "known-bottleneck": {
+        "v5": 9.90625,
+        "v6": 9.90625,
+        "delta": 0.0,
+        "delta_ci95": [
+          -0.15625,
+          0.15625
+        ],
+        "episodes": 32,
+        "wins": 3,
+        "ties": 26,
+        "losses": 3,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "known-handoff": {
+        "v5": 6.8125,
+        "v6": 6.8125,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "episodes": 32,
+        "wins": 0,
+        "ties": 32,
+        "losses": 0,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "known-multiroom": {
+        "v5": 4.53125,
+        "v6": 4.53125,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "episodes": 32,
+        "wins": 0,
+        "ties": 32,
+        "losses": 0,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "known-open": {
+        "v5": 8.5,
+        "v6": 8.5,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "episodes": 32,
+        "wins": 0,
+        "ties": 32,
+        "losses": 0,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "known-ring": {
+        "v5": 9.34375,
+        "v6": 9.25,
+        "delta": -0.09375,
+        "delta_ci95": [
+          -0.5625,
+          0.375
+        ],
+        "episodes": 32,
+        "wins": 8,
+        "ties": 13,
+        "losses": 11,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      }
+    },
+    "by_family": {
+      "open": {
+        "v5": 9.734375,
+        "v6": 9.734375,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "episodes": 64,
+        "wins": 0,
+        "ties": 64,
+        "losses": 0,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "ring": {
+        "v5": 9.593750000000002,
+        "v6": 9.520833333333336,
+        "delta": -0.07291666666666607,
+        "delta_ci95": [
+          -0.3125000000000018,
+          0.15625
+        ],
+        "episodes": 96,
+        "wins": 18,
+        "ties": 56,
+        "losses": 22,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "bottleneck": {
+        "v5": 9.90625,
+        "v6": 9.90625,
+        "delta": 0.0,
+        "delta_ci95": [
+          -0.15625,
+          0.15625
+        ],
+        "episodes": 32,
+        "wins": 3,
+        "ties": 26,
+        "losses": 3,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "handoff": {
+        "v5": 12.822916666666666,
+        "v6": 12.822916666666666,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "episodes": 96,
+        "wins": 0,
+        "ties": 96,
+        "losses": 0,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "multiroom": {
+        "v5": 4.53125,
+        "v6": 4.53125,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "episodes": 32,
+        "wins": 0,
+        "ties": 32,
+        "losses": 0,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      }
+    }
+  },
+  "blind": {
+    "v5": 10.9453125,
+    "v6": 10.940625,
+    "delta": -0.0046874999999992895,
+    "delta_ci95": [
+      -0.03125,
+      0.01953125
+    ],
+    "episodes": 800,
+    "wins": 48,
+    "ties": 714,
+    "losses": 38,
+    "zero_v5": 4,
+    "zero_v6": 4,
+    "resolved": 0,
+    "introduced": 0,
+    "cross": {
+      "v5": 8.515625,
+      "v6": 8.50625,
+      "delta": -0.009375000000000355,
+      "delta_ci95": [
+        -0.0625,
+        0.0390625
+      ],
+      "episodes": 640,
+      "wins": 48,
+      "ties": 554,
+      "losses": 38,
+      "zero_v5": 4,
+      "zero_v6": 4,
+      "resolved": 0,
+      "introduced": 0
+    },
+    "self": {
+      "v5": 13.375,
+      "v6": 13.375,
+      "delta": 0.0,
+      "delta_ci95": [
+        0.0,
+        0.0
+      ],
+      "episodes": 160,
+      "wins": 0,
+      "ties": 160,
+      "losses": 0,
+      "zero_v5": 0,
+      "zero_v6": 0,
+      "resolved": 0,
+      "introduced": 0
+    },
+    "partners": {
+      "self": {
+        "v5": 13.375,
+        "v6": 13.375,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "episodes": 160,
+        "wins": 0,
+        "ties": 160,
+        "losses": 0,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "balanced": {
+        "v5": 11.21875,
+        "v6": 11.21875,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "episodes": 320,
+        "wins": 0,
+        "ties": 320,
+        "losses": 0,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "neural": {
+        "v5": 5.8125,
+        "v6": 5.79375,
+        "delta": -0.018749999999999822,
+        "delta_ci95": [
+          -0.125,
+          0.078125
+        ],
+        "episodes": 320,
+        "wins": 48,
+        "ties": 234,
+        "losses": 38,
+        "zero_v5": 4,
+        "zero_v6": 4,
+        "resolved": 0,
+        "introduced": 0
+      }
+    },
+    "by_map": {
+      "bottleneck-38201": {
+        "v5": 13.15625,
+        "v6": 12.953125,
+        "delta": -0.203125,
+        "delta_ci95": [
+          -0.3828125,
+          -0.03125
+        ],
+        "episodes": 80,
+        "wins": 8,
+        "ties": 55,
+        "losses": 17,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "bottleneck-38202": {
+        "v5": 11.046875,
+        "v6": 11.1015625,
+        "delta": 0.0546875,
+        "delta_ci95": [
+          -0.078125,
+          0.1796875
+        ],
+        "episodes": 80,
+        "wins": 13,
+        "ties": 60,
+        "losses": 7,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "handoff-38201": {
+        "v5": 11.6640625,
+        "v6": 11.6640625,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "episodes": 80,
+        "wins": 0,
+        "ties": 80,
+        "losses": 0,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "handoff-38202": {
+        "v5": 8.3046875,
+        "v6": 8.3046875,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "episodes": 80,
+        "wins": 0,
+        "ties": 80,
+        "losses": 0,
+        "zero_v5": 2,
+        "zero_v6": 2,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "multiroom-38201": {
+        "v5": 11.09375,
+        "v6": 11.09375,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "episodes": 80,
+        "wins": 0,
+        "ties": 80,
+        "losses": 0,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "multiroom-38202": {
+        "v5": 9.5546875,
+        "v6": 9.5546875,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "episodes": 80,
+        "wins": 0,
+        "ties": 80,
+        "losses": 0,
+        "zero_v5": 1,
+        "zero_v6": 1,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "open-38201": {
+        "v5": 12.765625,
+        "v6": 12.765625,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "episodes": 80,
+        "wins": 0,
+        "ties": 80,
+        "losses": 0,
+        "zero_v5": 1,
+        "zero_v6": 1,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "open-38202": {
+        "v5": 14.2109375,
+        "v6": 14.2109375,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "episodes": 80,
+        "wins": 0,
+        "ties": 80,
+        "losses": 0,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "ring-38201": {
+        "v5": 7.3359375,
+        "v6": 7.3046875,
+        "delta": -0.03125,
+        "delta_ci95": [
+          -0.1328125,
+          0.0625
+        ],
+        "episodes": 80,
+        "wins": 10,
+        "ties": 62,
+        "losses": 8,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "ring-38202": {
+        "v5": 10.3203125,
+        "v6": 10.453125,
+        "delta": 0.1328125,
+        "delta_ci95": [
+          0.0546875,
+          0.203125
+        ],
+        "episodes": 80,
+        "wins": 17,
+        "ties": 57,
+        "losses": 6,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      }
+    },
+    "by_family": {
+      "open": {
+        "v5": 13.48828125,
+        "v6": 13.48828125,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "episodes": 160,
+        "wins": 0,
+        "ties": 160,
+        "losses": 0,
+        "zero_v5": 1,
+        "zero_v6": 1,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "ring": {
+        "v5": 8.828125,
+        "v6": 8.87890625,
+        "delta": 0.05078125,
+        "delta_ci95": [
+          -0.01171875,
+          0.109375
+        ],
+        "episodes": 160,
+        "wins": 27,
+        "ties": 119,
+        "losses": 14,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "bottleneck": {
+        "v5": 12.1015625,
+        "v6": 12.02734375,
+        "delta": -0.07421875,
+        "delta_ci95": [
+          -0.19140625,
+          0.02734375
+        ],
+        "episodes": 160,
+        "wins": 21,
+        "ties": 115,
+        "losses": 24,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "handoff": {
+        "v5": 9.984375,
+        "v6": 9.984375,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "episodes": 160,
+        "wins": 0,
+        "ties": 160,
+        "losses": 0,
+        "zero_v5": 2,
+        "zero_v6": 2,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "multiroom": {
+        "v5": 10.32421875,
+        "v6": 10.32421875,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "episodes": 160,
+        "wins": 0,
+        "ties": 160,
+        "losses": 0,
+        "zero_v5": 1,
+        "zero_v6": 1,
+        "resolved": 0,
+        "introduced": 0
+      }
+    }
+  },
+  "independent": {
+    "v5": 11.12265625,
+    "v6": 11.11796875,
+    "delta": -0.004687500000001066,
+    "delta_ci95": [
+      -0.032031250000001066,
+      0.02189453125000125
+    ],
+    "episodes": 800,
+    "wins": 43,
+    "ties": 710,
+    "losses": 47,
+    "zero_v5": 26,
+    "zero_v6": 26,
+    "resolved": 0,
+    "introduced": 0,
+    "cross": {
+      "v5": 8.6390625,
+      "v6": 8.6296875,
+      "delta": -0.009375000000000355,
+      "delta_ci95": [
+        -0.06406250000000036,
+        0.043789062500000815
+      ],
+      "episodes": 640,
+      "wins": 43,
+      "ties": 550,
+      "losses": 47,
+      "zero_v5": 26,
+      "zero_v6": 26,
+      "resolved": 0,
+      "introduced": 0
+    },
+    "self": {
+      "v5": 13.60625,
+      "v6": 13.60625,
+      "delta": 0.0,
+      "delta_ci95": [
+        0.0,
+        0.0
+      ],
+      "episodes": 160,
+      "wins": 0,
+      "ties": 160,
+      "losses": 0,
+      "zero_v5": 0,
+      "zero_v6": 0,
+      "resolved": 0,
+      "introduced": 0
+    },
+    "partners": {
+      "self": {
+        "v5": 13.60625,
+        "v6": 13.60625,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "episodes": 160,
+        "wins": 0,
+        "ties": 160,
+        "losses": 0,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "balanced": {
+        "v5": 11.0875,
+        "v6": 11.0875,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "episodes": 320,
+        "wins": 0,
+        "ties": 320,
+        "losses": 0,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "neural": {
+        "v5": 6.190625,
+        "v6": 6.171875,
+        "delta": -0.018749999999999822,
+        "delta_ci95": [
+          -0.1281250000000007,
+          0.08757812499999992
+        ],
+        "episodes": 320,
+        "wins": 43,
+        "ties": 230,
+        "losses": 47,
+        "zero_v5": 26,
+        "zero_v6": 26,
+        "resolved": 0,
+        "introduced": 0
+      }
+    },
+    "by_map": {
+      "bottleneck-44001": {
+        "v5": 12.3828125,
+        "v6": 12.3828125,
+        "delta": 0.0,
+        "delta_ci95": [
+          -0.1328125,
+          0.1640625
+        ],
+        "episodes": 80,
+        "wins": 7,
+        "ties": 65,
+        "losses": 8,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "bottleneck-44002": {
+        "v5": 13.109375,
+        "v6": 13.0703125,
+        "delta": -0.0390625,
+        "delta_ci95": [
+          -0.15625,
+          0.07050781249999893
+        ],
+        "episodes": 80,
+        "wins": 11,
+        "ties": 57,
+        "losses": 12,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "handoff-44001": {
+        "v5": 10.0625,
+        "v6": 10.0625,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "episodes": 80,
+        "wins": 0,
+        "ties": 80,
+        "losses": 0,
+        "zero_v5": 10,
+        "zero_v6": 10,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "handoff-44002": {
+        "v5": 7.6875,
+        "v6": 7.6875,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "episodes": 80,
+        "wins": 0,
+        "ties": 80,
+        "losses": 0,
+        "zero_v5": 11,
+        "zero_v6": 11,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "multiroom-44001": {
+        "v5": 10.6796875,
+        "v6": 10.6796875,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "episodes": 80,
+        "wins": 0,
+        "ties": 80,
+        "losses": 0,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "multiroom-44002": {
+        "v5": 5.203125,
+        "v6": 5.203125,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "episodes": 80,
+        "wins": 0,
+        "ties": 80,
+        "losses": 0,
+        "zero_v5": 5,
+        "zero_v6": 5,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "open-44001": {
+        "v5": 13.015625,
+        "v6": 13.015625,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "episodes": 80,
+        "wins": 0,
+        "ties": 80,
+        "losses": 0,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "open-44002": {
+        "v5": 13.2265625,
+        "v6": 13.2265625,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "episodes": 80,
+        "wins": 0,
+        "ties": 80,
+        "losses": 0,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "ring-44001": {
+        "v5": 16.2578125,
+        "v6": 16.3671875,
+        "delta": 0.109375,
+        "delta_ci95": [
+          -0.0703125,
+          0.28125
+        ],
+        "episodes": 80,
+        "wins": 16,
+        "ties": 56,
+        "losses": 8,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "ring-44002": {
+        "v5": 9.6015625,
+        "v6": 9.484375,
+        "delta": -0.1171875,
+        "delta_ci95": [
+          -0.2265625,
+          -0.015625
+        ],
+        "episodes": 80,
+        "wins": 9,
+        "ties": 52,
+        "losses": 19,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      }
+    },
+    "by_family": {
+      "open": {
+        "v5": 13.12109375,
+        "v6": 13.12109375,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "episodes": 160,
+        "wins": 0,
+        "ties": 160,
+        "losses": 0,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "ring": {
+        "v5": 12.9296875,
+        "v6": 12.92578125,
+        "delta": -0.00390625,
+        "delta_ci95": [
+          -0.10546875,
+          0.09765625
+        ],
+        "episodes": 160,
+        "wins": 25,
+        "ties": 108,
+        "losses": 27,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "bottleneck": {
+        "v5": 12.74609375,
+        "v6": 12.7265625,
+        "delta": -0.01953125,
+        "delta_ci95": [
+          -0.109375,
+          0.078125
+        ],
+        "episodes": 160,
+        "wins": 18,
+        "ties": 122,
+        "losses": 20,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "handoff": {
+        "v5": 8.875,
+        "v6": 8.875,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "episodes": 160,
+        "wins": 0,
+        "ties": 160,
+        "losses": 0,
+        "zero_v5": 21,
+        "zero_v6": 21,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "multiroom": {
+        "v5": 7.94140625,
+        "v6": 7.94140625,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "episodes": 160,
+        "wins": 0,
+        "ties": 160,
+        "losses": 0,
+        "zero_v5": 5,
+        "zero_v6": 5,
+        "resolved": 0,
+        "introduced": 0
+      }
+    }
+  },
+  "known_mix": {
+    "v5": 12.67354166666667,
+    "v6": 12.679791666666672,
+    "delta": 0.006250000000001421,
+    "delta_ci95": [
+      -0.006249999999999689,
+      0.017916666666668135
+    ],
+    "episodes": 1120,
+    "wins": 48,
+    "ties": 1039,
+    "losses": 33,
+    "zero_v5": 0,
+    "zero_v6": 0,
+    "resolved": 0,
+    "introduced": 0,
+    "cross": {
+      "v5": 11.267013888888885,
+      "v6": 11.27743055555555,
+      "delta": 0.010416666666666075,
+      "delta_ci95": [
+        -0.01041666666666612,
+        0.02986111111111356
+      ],
+      "episodes": 960,
+      "wins": 48,
+      "ties": 879,
+      "losses": 33,
+      "zero_v5": 0,
+      "zero_v6": 0,
+      "resolved": 0,
+      "introduced": 0
+    },
+    "self": {
+      "v5": 14.783333333333331,
+      "v6": 14.783333333333331,
+      "delta": 0.0,
+      "delta_ci95": [
+        0.0,
+        0.0
+      ],
+      "episodes": 160,
+      "wins": 0,
+      "ties": 160,
+      "losses": 0,
+      "zero_v5": 0,
+      "zero_v6": 0,
+      "resolved": 0,
+      "introduced": 0
+    },
+    "partners": {
+      "self": {
+        "v5": 14.783333333333331,
+        "v6": 14.783333333333331,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "episodes": 160,
+        "wins": 0,
+        "ties": 160,
+        "losses": 0,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "neural": {
+        "v5": 9.317708333333334,
+        "v6": 9.303125,
+        "delta": -0.01458333333333428,
+        "delta_ci95": [
+          -0.07291666666666434,
+          0.04166666666666785
+        ],
+        "episodes": 320,
+        "wins": 21,
+        "ties": 274,
+        "losses": 25,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "balanced": {
+        "v5": 12.310416666666669,
+        "v6": 12.31666666666667,
+        "delta": 0.006250000000001421,
+        "delta_ci95": [
+          -0.006249999999999645,
+          0.01875000000000071
+        ],
+        "episodes": 320,
+        "wins": 5,
+        "ties": 312,
+        "losses": 3,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "delivery": {
+        "v5": 12.17291666666667,
+        "v6": 12.212500000000002,
+        "delta": 0.03958333333333286,
+        "delta_ci95": [
+          0.022916666666665364,
+          0.0562500000000004
+        ],
+        "episodes": 320,
+        "wins": 22,
+        "ties": 293,
+        "losses": 5,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      }
+    },
+    "by_map": {
+      "asymm_advantages": {
+        "v5": 22.84375,
+        "v6": 22.84375,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "episodes": 112,
+        "wins": 0,
+        "ties": 112,
+        "losses": 0,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "coord_ring": {
+        "v5": 15.475000000000001,
+        "v6": 15.475000000000001,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "episodes": 112,
+        "wins": 0,
+        "ties": 112,
+        "losses": 0,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "counter_circuit": {
+        "v5": 12.73125,
+        "v6": 12.84375,
+        "delta": 0.11250000000000071,
+        "delta_ci95": [
+          0.0,
+          0.21875000000000006
+        ],
+        "episodes": 112,
+        "wins": 30,
+        "ties": 71,
+        "losses": 11,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "cramped_room": {
+        "v5": 12.59375,
+        "v6": 12.59375,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "episodes": 112,
+        "wins": 0,
+        "ties": 112,
+        "losses": 0,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "forced_coord": {
+        "v5": 15.868749999999999,
+        "v6": 15.868749999999999,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "episodes": 112,
+        "wins": 0,
+        "ties": 112,
+        "losses": 0,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "known-bottleneck": {
+        "v5": 12.06875,
+        "v6": 12.068750000000001,
+        "delta": 1.7763568394002505e-15,
+        "delta_ci95": [
+          -0.03125,
+          0.03125
+        ],
+        "episodes": 112,
+        "wins": 3,
+        "ties": 106,
+        "losses": 3,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "known-handoff": {
+        "v5": 9.3375,
+        "v6": 9.3375,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "episodes": 112,
+        "wins": 0,
+        "ties": 112,
+        "losses": 0,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "known-multiroom": {
+        "v5": 9.83125,
+        "v6": 9.83125,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "episodes": 112,
+        "wins": 0,
+        "ties": 112,
+        "losses": 0,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "known-open": {
+        "v5": 10.712499999999999,
+        "v6": 10.712499999999999,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "episodes": 112,
+        "wins": 0,
+        "ties": 112,
+        "losses": 0,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "known-ring": {
+        "v5": 13.1875,
+        "v6": 13.16875,
+        "delta": -0.01875000000000071,
+        "delta_ci95": [
+          -0.13124999999999964,
+          0.08750000000000036
+        ],
+        "episodes": 112,
+        "wins": 15,
+        "ties": 78,
+        "losses": 19,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      }
+    },
+    "by_family": {
+      "open": {
+        "v5": 11.653125,
+        "v6": 11.653125,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "episodes": 224,
+        "wins": 0,
+        "ties": 224,
+        "losses": 0,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "ring": {
+        "v5": 13.797916666666664,
+        "v6": 13.829166666666666,
+        "delta": 0.031250000000001776,
+        "delta_ci95": [
+          -0.02291666666666714,
+          0.08333333333333393
+        ],
+        "episodes": 336,
+        "wins": 45,
+        "ties": 261,
+        "losses": 30,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "bottleneck": {
+        "v5": 12.06875,
+        "v6": 12.068750000000001,
+        "delta": 1.7763568394002505e-15,
+        "delta_ci95": [
+          -0.03125,
+          0.03125
+        ],
+        "episodes": 112,
+        "wins": 3,
+        "ties": 106,
+        "losses": 3,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "handoff": {
+        "v5": 16.016666666666666,
+        "v6": 16.016666666666666,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "episodes": 336,
+        "wins": 0,
+        "ties": 336,
+        "losses": 0,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      },
+      "multiroom": {
+        "v5": 9.83125,
+        "v6": 9.83125,
+        "delta": 0.0,
+        "delta_ci95": [
+          0.0,
+          0.0
+        ],
+        "episodes": 112,
+        "wins": 0,
+        "ties": 112,
+        "losses": 0,
+        "zero_v5": 0,
+        "zero_v6": 0,
+        "resolved": 0,
+        "introduced": 0
+      }
+    }
+  },
+  "mixed120": {
+    "v5": 12.179761904761904,
+    "v6": 12.182886904761903,
+    "delta": 0.003124999999998934,
+    "delta_ci95": [
+      -0.008333333333334636,
+      0.013841145833332636
+    ],
+    "episodes": 1920,
+    "wins": 96,
+    "ties": 1753,
+    "losses": 71,
+    "zero_v5": 4,
+    "zero_v6": 4,
+    "resolved": 0,
+    "introduced": 0
+  },
+  "learned_all": {
+    "episodes": 960,
+    "v5": 7.372916666666667,
+    "v6": 7.353125,
+    "wins": 112,
+    "ties": 738,
+    "losses": 110,
+    "zero_v5": 30,
+    "zero_v6": 30
+  },
+  "runtime_max": {
+    "init_seconds": 0.7035788000212051,
+    "max_batch_seconds": 3.0740075999638066,
+    "act_seconds": 52.69803639926249
+  },
+  "sources": {
+    "legacy6.json": "de3267d3e05006b352bc5f4314818753131dea714811d35c763bf1a7741dd7ef",
+    "results-final.json": "ed95848a275d885a083bb9ba6cf76c455f968d8b7a0f6b8f7ca50ba9e34bd85a",
+    "final.json": "36dca60baba06246e8345848f9f19dea4901f29c3f6d57e357a83583ac0814f6"
+  }
+}

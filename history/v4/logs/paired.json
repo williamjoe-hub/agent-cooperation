@@ -1,0 +1,2534 @@
+{
+  "final": {
+    "public": {
+      "maps": 10,
+      "episodes": 1120,
+      "wins": 282,
+      "ties": 777,
+      "losses": 61,
+      "zero": {
+        "v3": 0,
+        "current": 0,
+        "delta": 0
+      },
+      "zero_resolved": 0,
+      "zero_introduced": 0,
+      "cross": {
+        "v3": 11.834722222222222,
+        "current": 12.163888888888888,
+        "delta": 0.3291666666666657,
+        "episodes": 960,
+        "wins": 282,
+        "ties": 617,
+        "losses": 61,
+        "zero": {
+          "v3": 0,
+          "current": 0,
+          "delta": 0
+        },
+        "zero_resolved": 0,
+        "zero_introduced": 0
+      },
+      "self": {
+        "v3": 14.720833333333331,
+        "current": 14.720833333333331,
+        "delta": 0.0,
+        "episodes": 160,
+        "wins": 0,
+        "ties": 160,
+        "losses": 0,
+        "zero": {
+          "v3": 0,
+          "current": 0,
+          "delta": 0
+        },
+        "zero_resolved": 0,
+        "zero_introduced": 0
+      },
+      "delta_ci95": {
+        "cross": [
+          0.29097222222222224,
+          0.37086805555555546
+        ],
+        "self": [
+          0.0,
+          0.0
+        ]
+      },
+      "families": {
+        "handoff": {
+          "cross": {
+            "v3": 14.479166666666666,
+            "current": 15.059027777777779,
+            "delta": 0.5798611111111125,
+            "episodes": 288,
+            "wins": 81,
+            "ties": 194,
+            "losses": 13,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          },
+          "self": {
+            "v3": 18.333333333333332,
+            "current": 18.333333333333332,
+            "delta": 0.0,
+            "episodes": 48,
+            "wins": 0,
+            "ties": 48,
+            "losses": 0,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          }
+        },
+        "ring": {
+          "cross": {
+            "v3": 12.819444444444445,
+            "current": 13.416666666666666,
+            "delta": 0.5972222222222214,
+            "episodes": 288,
+            "wins": 152,
+            "ties": 93,
+            "losses": 43,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          },
+          "self": {
+            "v3": 16.333333333333332,
+            "current": 16.333333333333332,
+            "delta": 0.0,
+            "episodes": 48,
+            "wins": 0,
+            "ties": 48,
+            "losses": 0,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          }
+        },
+        "open": {
+          "cross": {
+            "v3": 11.34375,
+            "current": 11.34375,
+            "delta": 0.0,
+            "episodes": 192,
+            "wins": 0,
+            "ties": 192,
+            "losses": 0,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          },
+          "self": {
+            "v3": 13.0,
+            "current": 13.0,
+            "delta": 0.0,
+            "episodes": 32,
+            "wins": 0,
+            "ties": 32,
+            "losses": 0,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          }
+        },
+        "bottleneck": {
+          "cross": {
+            "v3": 11.625,
+            "current": 11.625,
+            "delta": 0.0,
+            "episodes": 96,
+            "wins": 0,
+            "ties": 96,
+            "losses": 0,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          },
+          "self": {
+            "v3": 13.4375,
+            "current": 13.4375,
+            "delta": 0.0,
+            "episodes": 16,
+            "wins": 0,
+            "ties": 16,
+            "losses": 0,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          }
+        },
+        "multiroom": {
+          "cross": {
+            "v3": 8.90625,
+            "current": 9.375,
+            "delta": 0.46875,
+            "episodes": 96,
+            "wins": 49,
+            "ties": 42,
+            "losses": 5,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          },
+          "self": {
+            "v3": 12.5,
+            "current": 12.5,
+            "delta": 0.0,
+            "episodes": 16,
+            "wins": 0,
+            "ties": 16,
+            "losses": 0,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          }
+        }
+      },
+      "roles": {
+        "0": {
+          "v3": 11.854861111111111,
+          "current": 12.182638888888889,
+          "delta": 0.3277777777777775,
+          "episodes": 480,
+          "wins": 140,
+          "ties": 312,
+          "losses": 28,
+          "zero": {
+            "v3": 0,
+            "current": 0,
+            "delta": 0
+          },
+          "zero_resolved": 0,
+          "zero_introduced": 0
+        },
+        "1": {
+          "v3": 11.814583333333333,
+          "current": 12.145138888888889,
+          "delta": 0.3305555555555557,
+          "episodes": 480,
+          "wins": 142,
+          "ties": 305,
+          "losses": 33,
+          "zero": {
+            "v3": 0,
+            "current": 0,
+            "delta": 0
+          },
+          "zero_resolved": 0,
+          "zero_introduced": 0
+        }
+      },
+      "partners": {
+        "balanced": {
+          "v3": 11.71875,
+          "current": 12.1,
+          "delta": 0.38124999999999964,
+          "episodes": 320,
+          "wins": 101,
+          "ties": 205,
+          "losses": 14,
+          "zero": {
+            "v3": 0,
+            "current": 0,
+            "delta": 0
+          },
+          "zero_resolved": 0,
+          "zero_introduced": 0,
+          "roles": {
+            "0": {
+              "v3": 11.741666666666665,
+              "current": 12.158333333333333,
+              "delta": 0.41666666666666785,
+              "episodes": 160,
+              "wins": 52,
+              "ties": 104,
+              "losses": 4,
+              "zero": {
+                "v3": 0,
+                "current": 0,
+                "delta": 0
+              },
+              "zero_resolved": 0,
+              "zero_introduced": 0
+            },
+            "1": {
+              "v3": 11.695833333333335,
+              "current": 12.041666666666668,
+              "delta": 0.3458333333333332,
+              "episodes": 160,
+              "wins": 49,
+              "ties": 101,
+              "losses": 10,
+              "zero": {
+                "v3": 0,
+                "current": 0,
+                "delta": 0
+              },
+              "zero_resolved": 0,
+              "zero_introduced": 0
+            }
+          }
+        },
+        "delivery": {
+          "v3": 11.739583333333332,
+          "current": 12.025,
+          "delta": 0.2854166666666682,
+          "episodes": 320,
+          "wins": 81,
+          "ties": 211,
+          "losses": 28,
+          "zero": {
+            "v3": 0,
+            "current": 0,
+            "delta": 0
+          },
+          "zero_resolved": 0,
+          "zero_introduced": 0,
+          "roles": {
+            "0": {
+              "v3": 11.760416666666666,
+              "current": 12.014583333333334,
+              "delta": 0.2541666666666682,
+              "episodes": 160,
+              "wins": 37,
+              "ties": 106,
+              "losses": 17,
+              "zero": {
+                "v3": 0,
+                "current": 0,
+                "delta": 0
+              },
+              "zero_resolved": 0,
+              "zero_introduced": 0
+            },
+            "1": {
+              "v3": 11.71875,
+              "current": 12.035416666666666,
+              "delta": 0.31666666666666643,
+              "episodes": 160,
+              "wins": 44,
+              "ties": 105,
+              "losses": 11,
+              "zero": {
+                "v3": 0,
+                "current": 0,
+                "delta": 0
+              },
+              "zero_resolved": 0,
+              "zero_introduced": 0
+            }
+          }
+        },
+        "patient": {
+          "v3": 12.045833333333333,
+          "current": 12.366666666666667,
+          "delta": 0.32083333333333464,
+          "episodes": 320,
+          "wins": 100,
+          "ties": 201,
+          "losses": 19,
+          "zero": {
+            "v3": 0,
+            "current": 0,
+            "delta": 0
+          },
+          "zero_resolved": 0,
+          "zero_introduced": 0,
+          "roles": {
+            "0": {
+              "v3": 12.0625,
+              "current": 12.375,
+              "delta": 0.3125,
+              "episodes": 160,
+              "wins": 51,
+              "ties": 102,
+              "losses": 7,
+              "zero": {
+                "v3": 0,
+                "current": 0,
+                "delta": 0
+              },
+              "zero_resolved": 0,
+              "zero_introduced": 0
+            },
+            "1": {
+              "v3": 12.029166666666667,
+              "current": 12.358333333333333,
+              "delta": 0.3291666666666657,
+              "episodes": 160,
+              "wins": 49,
+              "ties": 99,
+              "losses": 12,
+              "zero": {
+                "v3": 0,
+                "current": 0,
+                "delta": 0
+              },
+              "zero_resolved": 0,
+              "zero_introduced": 0
+            }
+          }
+        }
+      }
+    },
+    "new": {
+      "maps": 10,
+      "episodes": 1120,
+      "wins": 51,
+      "ties": 1049,
+      "losses": 20,
+      "zero": {
+        "v3": 0,
+        "current": 0,
+        "delta": 0
+      },
+      "zero_resolved": 0,
+      "zero_introduced": 0,
+      "cross": {
+        "v3": 12.771875,
+        "current": 12.786458333333334,
+        "delta": 0.01458333333333428,
+        "episodes": 960,
+        "wins": 34,
+        "ties": 906,
+        "losses": 20,
+        "zero": {
+          "v3": 0,
+          "current": 0,
+          "delta": 0
+        },
+        "zero_resolved": 0,
+        "zero_introduced": 0
+      },
+      "self": {
+        "v3": 14.9875,
+        "current": 15.125,
+        "delta": 0.1374999999999993,
+        "episodes": 160,
+        "wins": 17,
+        "ties": 143,
+        "losses": 0,
+        "zero": {
+          "v3": 0,
+          "current": 0,
+          "delta": 0
+        },
+        "zero_resolved": 0,
+        "zero_introduced": 0
+      },
+      "transfer": {
+        "v3": 13.8796875,
+        "current": 13.955729166666668,
+        "delta": 0.07604166666666856
+      },
+      "delta_ci95": {
+        "cross": [
+          0.0010156250000000007,
+          0.028125
+        ],
+        "self": [
+          0.1125,
+          0.1625
+        ],
+        "transfer": [
+          0.062486979166666665,
+          0.09114583333333333
+        ]
+      },
+      "families": {
+        "bottleneck": {
+          "cross": {
+            "v3": 15.1875,
+            "current": 15.192708333333332,
+            "delta": 0.005208333333332149,
+            "episodes": 192,
+            "wins": 6,
+            "ties": 181,
+            "losses": 5,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          },
+          "self": {
+            "v3": 17.5,
+            "current": 17.5,
+            "delta": 0.0,
+            "episodes": 32,
+            "wins": 0,
+            "ties": 32,
+            "losses": 0,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          },
+          "transfer": {
+            "v3": 16.34375,
+            "current": 16.346354166666664,
+            "delta": 0.002604166666664298
+          }
+        },
+        "handoff": {
+          "cross": {
+            "v3": 9.807291666666668,
+            "current": 9.854166666666668,
+            "delta": 0.046875,
+            "episodes": 192,
+            "wins": 23,
+            "ties": 155,
+            "losses": 14,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          },
+          "self": {
+            "v3": 12.5,
+            "current": 13.15625,
+            "delta": 0.65625,
+            "episodes": 32,
+            "wins": 16,
+            "ties": 16,
+            "losses": 0,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          },
+          "transfer": {
+            "v3": 11.153645833333334,
+            "current": 11.505208333333334,
+            "delta": 0.3515625
+          }
+        },
+        "multiroom": {
+          "cross": {
+            "v3": 12.890625,
+            "current": 12.901041666666668,
+            "delta": 0.010416666666667851,
+            "episodes": 192,
+            "wins": 2,
+            "ties": 190,
+            "losses": 0,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          },
+          "self": {
+            "v3": 14.53125,
+            "current": 14.53125,
+            "delta": 0.0,
+            "episodes": 32,
+            "wins": 0,
+            "ties": 32,
+            "losses": 0,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          },
+          "transfer": {
+            "v3": 13.7109375,
+            "current": 13.716145833333334,
+            "delta": 0.0052083333333339255
+          }
+        },
+        "open": {
+          "cross": {
+            "v3": 14.895833333333334,
+            "current": 14.895833333333334,
+            "delta": 0.0,
+            "episodes": 192,
+            "wins": 0,
+            "ties": 192,
+            "losses": 0,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          },
+          "self": {
+            "v3": 17.4375,
+            "current": 17.4375,
+            "delta": 0.0,
+            "episodes": 32,
+            "wins": 0,
+            "ties": 32,
+            "losses": 0,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          },
+          "transfer": {
+            "v3": 16.166666666666668,
+            "current": 16.166666666666668,
+            "delta": 0.0
+          }
+        },
+        "ring": {
+          "cross": {
+            "v3": 11.078125,
+            "current": 11.088541666666668,
+            "delta": 0.010416666666667851,
+            "episodes": 192,
+            "wins": 3,
+            "ties": 188,
+            "losses": 1,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          },
+          "self": {
+            "v3": 12.96875,
+            "current": 13.0,
+            "delta": 0.03125,
+            "episodes": 32,
+            "wins": 1,
+            "ties": 31,
+            "losses": 0,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          },
+          "transfer": {
+            "v3": 12.0234375,
+            "current": 12.044270833333334,
+            "delta": 0.020833333333333925
+          }
+        }
+      },
+      "roles": {
+        "0": {
+          "v3": 12.75625,
+          "current": 12.78125,
+          "delta": 0.025000000000000355,
+          "episodes": 480,
+          "wins": 21,
+          "ties": 449,
+          "losses": 10,
+          "zero": {
+            "v3": 0,
+            "current": 0,
+            "delta": 0
+          },
+          "zero_resolved": 0,
+          "zero_introduced": 0
+        },
+        "1": {
+          "v3": 12.7875,
+          "current": 12.791666666666668,
+          "delta": 0.004166666666668206,
+          "episodes": 480,
+          "wins": 13,
+          "ties": 457,
+          "losses": 10,
+          "zero": {
+            "v3": 0,
+            "current": 0,
+            "delta": 0
+          },
+          "zero_resolved": 0,
+          "zero_introduced": 0
+        }
+      },
+      "partners": {
+        "balanced": {
+          "v3": 12.7375,
+          "current": 12.75,
+          "delta": 0.01249999999999929,
+          "episodes": 320,
+          "wins": 12,
+          "ties": 301,
+          "losses": 7,
+          "zero": {
+            "v3": 0,
+            "current": 0,
+            "delta": 0
+          },
+          "zero_resolved": 0,
+          "zero_introduced": 0,
+          "roles": {
+            "0": {
+              "v3": 12.71875,
+              "current": 12.725,
+              "delta": 0.006249999999999645,
+              "episodes": 160,
+              "wins": 6,
+              "ties": 149,
+              "losses": 5,
+              "zero": {
+                "v3": 0,
+                "current": 0,
+                "delta": 0
+              },
+              "zero_resolved": 0,
+              "zero_introduced": 0
+            },
+            "1": {
+              "v3": 12.75625,
+              "current": 12.775,
+              "delta": 0.01875000000000071,
+              "episodes": 160,
+              "wins": 6,
+              "ties": 152,
+              "losses": 2,
+              "zero": {
+                "v3": 0,
+                "current": 0,
+                "delta": 0
+              },
+              "zero_resolved": 0,
+              "zero_introduced": 0
+            }
+          }
+        },
+        "delivery": {
+          "v3": 12.65625,
+          "current": 12.665625,
+          "delta": 0.009375000000000355,
+          "episodes": 320,
+          "wins": 9,
+          "ties": 305,
+          "losses": 6,
+          "zero": {
+            "v3": 0,
+            "current": 0,
+            "delta": 0
+          },
+          "zero_resolved": 0,
+          "zero_introduced": 0,
+          "roles": {
+            "0": {
+              "v3": 12.64375,
+              "current": 12.65,
+              "delta": 0.006249999999999645,
+              "episodes": 160,
+              "wins": 4,
+              "ties": 153,
+              "losses": 3,
+              "zero": {
+                "v3": 0,
+                "current": 0,
+                "delta": 0
+              },
+              "zero_resolved": 0,
+              "zero_introduced": 0
+            },
+            "1": {
+              "v3": 12.66875,
+              "current": 12.68125,
+              "delta": 0.012500000000001066,
+              "episodes": 160,
+              "wins": 5,
+              "ties": 152,
+              "losses": 3,
+              "zero": {
+                "v3": 0,
+                "current": 0,
+                "delta": 0
+              },
+              "zero_resolved": 0,
+              "zero_introduced": 0
+            }
+          }
+        },
+        "patient": {
+          "v3": 12.921875,
+          "current": 12.94375,
+          "delta": 0.021874999999999645,
+          "episodes": 320,
+          "wins": 13,
+          "ties": 300,
+          "losses": 7,
+          "zero": {
+            "v3": 0,
+            "current": 0,
+            "delta": 0
+          },
+          "zero_resolved": 0,
+          "zero_introduced": 0,
+          "roles": {
+            "0": {
+              "v3": 12.90625,
+              "current": 12.96875,
+              "delta": 0.0625,
+              "episodes": 160,
+              "wins": 11,
+              "ties": 147,
+              "losses": 2,
+              "zero": {
+                "v3": 0,
+                "current": 0,
+                "delta": 0
+              },
+              "zero_resolved": 0,
+              "zero_introduced": 0
+            },
+            "1": {
+              "v3": 12.9375,
+              "current": 12.91875,
+              "delta": -0.01875000000000071,
+              "episodes": 160,
+              "wins": 2,
+              "ties": 153,
+              "losses": 5,
+              "zero": {
+                "v3": 0,
+                "current": 0,
+                "delta": 0
+              },
+              "zero_resolved": 0,
+              "zero_introduced": 0
+            }
+          }
+        }
+      }
+    },
+    "b": {
+      "v3": 13.24360119047619,
+      "current": 13.406398809523807,
+      "delta": 0.16279761904761791
+    }
+  },
+  "fresh": {
+    "fresh": {
+      "maps": 10,
+      "episodes": 1120,
+      "wins": 51,
+      "ties": 1047,
+      "losses": 22,
+      "zero": {
+        "v3": 0,
+        "current": 0,
+        "delta": 0
+      },
+      "zero_resolved": 0,
+      "zero_introduced": 0,
+      "cross": {
+        "v3": 12.036458333333332,
+        "current": 12.026041666666666,
+        "delta": -0.010416666666666075,
+        "episodes": 960,
+        "wins": 12,
+        "ties": 926,
+        "losses": 22,
+        "zero": {
+          "v3": 0,
+          "current": 0,
+          "delta": 0
+        },
+        "zero_resolved": 0,
+        "zero_introduced": 0
+      },
+      "self": {
+        "v3": 13.74375,
+        "current": 14.0875,
+        "delta": 0.34375,
+        "episodes": 160,
+        "wins": 39,
+        "ties": 121,
+        "losses": 0,
+        "zero": {
+          "v3": 0,
+          "current": 0,
+          "delta": 0
+        },
+        "zero_resolved": 0,
+        "zero_introduced": 0
+      },
+      "transfer": {
+        "v3": 12.890104166666667,
+        "current": 13.056770833333333,
+        "delta": 0.16666666666666607
+      },
+      "delta_ci95": {
+        "cross": [
+          -0.023958333333333328,
+          0.004166666666666666
+        ],
+        "self": [
+          0.31859375,
+          0.375
+        ],
+        "transfer": [
+          0.153125,
+          0.18177083333333333
+        ]
+      },
+      "families": {
+        "bottleneck": {
+          "cross": {
+            "v3": 17.192708333333336,
+            "current": 17.197916666666664,
+            "delta": 0.005208333333328596,
+            "episodes": 192,
+            "wins": 2,
+            "ties": 189,
+            "losses": 1,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          },
+          "self": {
+            "v3": 19.28125,
+            "current": 19.28125,
+            "delta": 0.0,
+            "episodes": 32,
+            "wins": 0,
+            "ties": 32,
+            "losses": 0,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          },
+          "transfer": {
+            "v3": 18.236979166666668,
+            "current": 18.239583333333332,
+            "delta": 0.002604166666664298
+          }
+        },
+        "handoff": {
+          "cross": {
+            "v3": 9.03125,
+            "current": 9.020833333333334,
+            "delta": -0.010416666666666075,
+            "episodes": 192,
+            "wins": 8,
+            "ties": 172,
+            "losses": 12,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          },
+          "self": {
+            "v3": 10.0,
+            "current": 11.5,
+            "delta": 1.5,
+            "episodes": 32,
+            "wins": 32,
+            "ties": 0,
+            "losses": 0,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          },
+          "transfer": {
+            "v3": 9.515625,
+            "current": 10.260416666666668,
+            "delta": 0.7447916666666679
+          }
+        },
+        "multiroom": {
+          "cross": {
+            "v3": 13.166666666666666,
+            "current": 13.140625,
+            "delta": -0.026041666666666075,
+            "episodes": 192,
+            "wins": 2,
+            "ties": 184,
+            "losses": 6,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          },
+          "self": {
+            "v3": 14.90625,
+            "current": 15.0,
+            "delta": 0.09375,
+            "episodes": 32,
+            "wins": 3,
+            "ties": 29,
+            "losses": 0,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          },
+          "transfer": {
+            "v3": 14.036458333333332,
+            "current": 14.0703125,
+            "delta": 0.03385416666666785
+          }
+        },
+        "open": {
+          "cross": {
+            "v3": 11.270833333333332,
+            "current": 11.260416666666668,
+            "delta": -0.010416666666664298,
+            "episodes": 192,
+            "wins": 0,
+            "ties": 190,
+            "losses": 2,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          },
+          "self": {
+            "v3": 13.0,
+            "current": 13.125,
+            "delta": 0.125,
+            "episodes": 32,
+            "wins": 4,
+            "ties": 28,
+            "losses": 0,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          },
+          "transfer": {
+            "v3": 12.135416666666666,
+            "current": 12.192708333333334,
+            "delta": 0.05729166666666785
+          }
+        },
+        "ring": {
+          "cross": {
+            "v3": 9.520833333333332,
+            "current": 9.510416666666666,
+            "delta": -0.010416666666666075,
+            "episodes": 192,
+            "wins": 0,
+            "ties": 191,
+            "losses": 1,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          },
+          "self": {
+            "v3": 11.53125,
+            "current": 11.53125,
+            "delta": 0.0,
+            "episodes": 32,
+            "wins": 0,
+            "ties": 32,
+            "losses": 0,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          },
+          "transfer": {
+            "v3": 10.526041666666666,
+            "current": 10.520833333333332,
+            "delta": -0.0052083333333339255
+          }
+        }
+      },
+      "roles": {
+        "0": {
+          "v3": 12.08125,
+          "current": 12.075,
+          "delta": -0.006250000000001421,
+          "episodes": 480,
+          "wins": 7,
+          "ties": 464,
+          "losses": 9,
+          "zero": {
+            "v3": 0,
+            "current": 0,
+            "delta": 0
+          },
+          "zero_resolved": 0,
+          "zero_introduced": 0
+        },
+        "1": {
+          "v3": 11.991666666666667,
+          "current": 11.977083333333335,
+          "delta": -0.014583333333332504,
+          "episodes": 480,
+          "wins": 5,
+          "ties": 462,
+          "losses": 13,
+          "zero": {
+            "v3": 0,
+            "current": 0,
+            "delta": 0
+          },
+          "zero_resolved": 0,
+          "zero_introduced": 0
+        }
+      },
+      "partners": {
+        "balanced": {
+          "v3": 11.965625,
+          "current": 11.940625,
+          "delta": -0.02499999999999858,
+          "episodes": 320,
+          "wins": 5,
+          "ties": 303,
+          "losses": 12,
+          "zero": {
+            "v3": 0,
+            "current": 0,
+            "delta": 0
+          },
+          "zero_resolved": 0,
+          "zero_introduced": 0,
+          "roles": {
+            "0": {
+              "v3": 11.99375,
+              "current": 11.96875,
+              "delta": -0.025000000000000355,
+              "episodes": 160,
+              "wins": 2,
+              "ties": 153,
+              "losses": 5,
+              "zero": {
+                "v3": 0,
+                "current": 0,
+                "delta": 0
+              },
+              "zero_resolved": 0,
+              "zero_introduced": 0
+            },
+            "1": {
+              "v3": 11.9375,
+              "current": 11.9125,
+              "delta": -0.025000000000000355,
+              "episodes": 160,
+              "wins": 3,
+              "ties": 150,
+              "losses": 7,
+              "zero": {
+                "v3": 0,
+                "current": 0,
+                "delta": 0
+              },
+              "zero_resolved": 0,
+              "zero_introduced": 0
+            }
+          }
+        },
+        "delivery": {
+          "v3": 12.03125,
+          "current": 12.025,
+          "delta": -0.006249999999999645,
+          "episodes": 320,
+          "wins": 4,
+          "ties": 310,
+          "losses": 6,
+          "zero": {
+            "v3": 0,
+            "current": 0,
+            "delta": 0
+          },
+          "zero_resolved": 0,
+          "zero_introduced": 0,
+          "roles": {
+            "0": {
+              "v3": 12.10625,
+              "current": 12.10625,
+              "delta": 0.0,
+              "episodes": 160,
+              "wins": 3,
+              "ties": 154,
+              "losses": 3,
+              "zero": {
+                "v3": 0,
+                "current": 0,
+                "delta": 0
+              },
+              "zero_resolved": 0,
+              "zero_introduced": 0
+            },
+            "1": {
+              "v3": 11.95625,
+              "current": 11.94375,
+              "delta": -0.012500000000001066,
+              "episodes": 160,
+              "wins": 1,
+              "ties": 156,
+              "losses": 3,
+              "zero": {
+                "v3": 0,
+                "current": 0,
+                "delta": 0
+              },
+              "zero_resolved": 0,
+              "zero_introduced": 0
+            }
+          }
+        },
+        "patient": {
+          "v3": 12.1125,
+          "current": 12.1125,
+          "delta": 0.0,
+          "episodes": 320,
+          "wins": 3,
+          "ties": 313,
+          "losses": 4,
+          "zero": {
+            "v3": 0,
+            "current": 0,
+            "delta": 0
+          },
+          "zero_resolved": 0,
+          "zero_introduced": 0,
+          "roles": {
+            "0": {
+              "v3": 12.14375,
+              "current": 12.15,
+              "delta": 0.006249999999999645,
+              "episodes": 160,
+              "wins": 2,
+              "ties": 157,
+              "losses": 1,
+              "zero": {
+                "v3": 0,
+                "current": 0,
+                "delta": 0
+              },
+              "zero_resolved": 0,
+              "zero_introduced": 0
+            },
+            "1": {
+              "v3": 12.08125,
+              "current": 12.075,
+              "delta": -0.006250000000001421,
+              "episodes": 160,
+              "wins": 1,
+              "ties": 156,
+              "losses": 3,
+              "zero": {
+                "v3": 0,
+                "current": 0,
+                "delta": 0
+              },
+              "zero_resolved": 0,
+              "zero_introduced": 0
+            }
+          }
+        }
+      }
+    }
+  },
+  "extra": {
+    "extra": {
+      "maps": 30,
+      "episodes": 1440,
+      "wins": 167,
+      "ties": 1259,
+      "losses": 14,
+      "zero": {
+        "v3": 0,
+        "current": 0,
+        "delta": 0
+      },
+      "zero_resolved": 0,
+      "zero_introduced": 0,
+      "cross": {
+        "v3": 9.970833333333333,
+        "current": 9.986458333333333,
+        "delta": 0.015625,
+        "episodes": 960,
+        "wins": 30,
+        "ties": 916,
+        "losses": 14,
+        "zero": {
+          "v3": 0,
+          "current": 0,
+          "delta": 0
+        },
+        "zero_resolved": 0,
+        "zero_introduced": 0
+      },
+      "self": {
+        "v3": 11.716666666666665,
+        "current": 12.06875,
+        "delta": 0.35208333333333464,
+        "episodes": 480,
+        "wins": 137,
+        "ties": 343,
+        "losses": 0,
+        "zero": {
+          "v3": 0,
+          "current": 0,
+          "delta": 0
+        },
+        "zero_resolved": 0,
+        "zero_introduced": 0
+      },
+      "transfer": {
+        "v3": 10.84375,
+        "current": 11.027604166666666,
+        "delta": 0.18385416666666643
+      },
+      "delta_ci95": {
+        "cross": [
+          6.765421556309558e-19,
+          0.03020833333333333
+        ],
+        "self": [
+          0.3395833333333334,
+          0.36458333333333337
+        ],
+        "transfer": [
+          0.17343750000000002,
+          0.1932291666666667
+        ]
+      },
+      "families": {
+        "bottleneck": {
+          "cross": {
+            "v3": 13.125,
+            "current": 13.119791666666666,
+            "delta": -0.0052083333333339255,
+            "episodes": 192,
+            "wins": 1,
+            "ties": 189,
+            "losses": 2,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          },
+          "self": {
+            "v3": 15.072916666666666,
+            "current": 15.239583333333334,
+            "delta": 0.16666666666666785,
+            "episodes": 96,
+            "wins": 16,
+            "ties": 80,
+            "losses": 0,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          },
+          "transfer": {
+            "v3": 14.098958333333332,
+            "current": 14.1796875,
+            "delta": 0.08072916666666785
+          }
+        },
+        "handoff": {
+          "cross": {
+            "v3": 8.760416666666666,
+            "current": 8.796875,
+            "delta": 0.036458333333333925,
+            "episodes": 192,
+            "wins": 16,
+            "ties": 168,
+            "losses": 8,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          },
+          "self": {
+            "v3": 9.885416666666666,
+            "current": 11.145833333333334,
+            "delta": 1.2604166666666679,
+            "episodes": 96,
+            "wins": 89,
+            "ties": 7,
+            "losses": 0,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          },
+          "transfer": {
+            "v3": 9.322916666666666,
+            "current": 9.971354166666668,
+            "delta": 0.6484375000000018
+          }
+        },
+        "multiroom": {
+          "cross": {
+            "v3": 8.359375,
+            "current": 8.375,
+            "delta": 0.015625,
+            "episodes": 192,
+            "wins": 5,
+            "ties": 185,
+            "losses": 2,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          },
+          "self": {
+            "v3": 10.229166666666666,
+            "current": 10.395833333333334,
+            "delta": 0.16666666666666785,
+            "episodes": 96,
+            "wins": 16,
+            "ties": 80,
+            "losses": 0,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          },
+          "transfer": {
+            "v3": 9.294270833333332,
+            "current": 9.385416666666668,
+            "delta": 0.0911458333333357
+          }
+        },
+        "open": {
+          "cross": {
+            "v3": 11.229166666666666,
+            "current": 11.239583333333334,
+            "delta": 0.010416666666667851,
+            "episodes": 192,
+            "wins": 2,
+            "ties": 190,
+            "losses": 0,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          },
+          "self": {
+            "v3": 13.052083333333334,
+            "current": 13.052083333333334,
+            "delta": 0.0,
+            "episodes": 96,
+            "wins": 0,
+            "ties": 96,
+            "losses": 0,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          },
+          "transfer": {
+            "v3": 12.140625,
+            "current": 12.145833333333334,
+            "delta": 0.0052083333333339255
+          }
+        },
+        "ring": {
+          "cross": {
+            "v3": 8.380208333333334,
+            "current": 8.401041666666666,
+            "delta": 0.02083333333333215,
+            "episodes": 192,
+            "wins": 6,
+            "ties": 184,
+            "losses": 2,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          },
+          "self": {
+            "v3": 10.34375,
+            "current": 10.510416666666666,
+            "delta": 0.16666666666666607,
+            "episodes": 96,
+            "wins": 16,
+            "ties": 80,
+            "losses": 0,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          },
+          "transfer": {
+            "v3": 9.361979166666668,
+            "current": 9.455729166666666,
+            "delta": 0.09374999999999822
+          }
+        }
+      },
+      "roles": {
+        "0": {
+          "v3": 9.970833333333335,
+          "current": 9.983333333333334,
+          "delta": 0.01249999999999929,
+          "episodes": 480,
+          "wins": 12,
+          "ties": 463,
+          "losses": 5,
+          "zero": {
+            "v3": 0,
+            "current": 0,
+            "delta": 0
+          },
+          "zero_resolved": 0,
+          "zero_introduced": 0
+        },
+        "1": {
+          "v3": 9.970833333333333,
+          "current": 9.989583333333332,
+          "delta": 0.018749999999998934,
+          "episodes": 480,
+          "wins": 18,
+          "ties": 453,
+          "losses": 9,
+          "zero": {
+            "v3": 0,
+            "current": 0,
+            "delta": 0
+          },
+          "zero_resolved": 0,
+          "zero_introduced": 0
+        }
+      },
+      "partners": {
+        "balanced": {
+          "v3": 9.970833333333333,
+          "current": 9.986458333333333,
+          "delta": 0.015625,
+          "episodes": 960,
+          "wins": 30,
+          "ties": 916,
+          "losses": 14,
+          "zero": {
+            "v3": 0,
+            "current": 0,
+            "delta": 0
+          },
+          "zero_resolved": 0,
+          "zero_introduced": 0,
+          "roles": {
+            "0": {
+              "v3": 9.970833333333335,
+              "current": 9.983333333333334,
+              "delta": 0.01249999999999929,
+              "episodes": 480,
+              "wins": 12,
+              "ties": 463,
+              "losses": 5,
+              "zero": {
+                "v3": 0,
+                "current": 0,
+                "delta": 0
+              },
+              "zero_resolved": 0,
+              "zero_introduced": 0
+            },
+            "1": {
+              "v3": 9.970833333333333,
+              "current": 9.989583333333332,
+              "delta": 0.018749999999998934,
+              "episodes": 480,
+              "wins": 18,
+              "ties": 453,
+              "losses": 9,
+              "zero": {
+                "v3": 0,
+                "current": 0,
+                "delta": 0
+              },
+              "zero_resolved": 0,
+              "zero_introduced": 0
+            }
+          }
+        }
+      }
+    }
+  },
+  "strangers-jax": {
+    "public": {
+      "maps": 10,
+      "episodes": 640,
+      "wins": 379,
+      "ties": 201,
+      "losses": 60,
+      "zero": {
+        "v3": 0,
+        "current": 0,
+        "delta": 0
+      },
+      "zero_resolved": 0,
+      "zero_introduced": 0,
+      "cross": {
+        "v3": 10.780208333333334,
+        "current": 11.74375,
+        "delta": 0.9635416666666661,
+        "episodes": 640,
+        "wins": 379,
+        "ties": 201,
+        "losses": 60,
+        "zero": {
+          "v3": 0,
+          "current": 0,
+          "delta": 0
+        },
+        "zero_resolved": 0,
+        "zero_introduced": 0
+      },
+      "delta_ci95": {
+        "cross": [
+          0.8885416666666666,
+          1.0395833333333333
+        ]
+      },
+      "families": {
+        "handoff": {
+          "cross": {
+            "v3": 14.567708333333334,
+            "current": 14.96875,
+            "delta": 0.4010416666666661,
+            "episodes": 192,
+            "wins": 78,
+            "ties": 76,
+            "losses": 38,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          }
+        },
+        "ring": {
+          "cross": {
+            "v3": 9.598958333333334,
+            "current": 12.296875,
+            "delta": 2.697916666666666,
+            "episodes": 192,
+            "wins": 167,
+            "ties": 14,
+            "losses": 11,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          }
+        },
+        "open": {
+          "cross": {
+            "v3": 10.734375,
+            "current": 11.484375,
+            "delta": 0.75,
+            "episodes": 128,
+            "wins": 82,
+            "ties": 46,
+            "losses": 0,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          }
+        },
+        "bottleneck": {
+          "cross": {
+            "v3": 10.75,
+            "current": 11.46875,
+            "delta": 0.71875,
+            "episodes": 64,
+            "wins": 30,
+            "ties": 33,
+            "losses": 1,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          }
+        },
+        "multiroom": {
+          "cross": {
+            "v3": 8.25,
+            "current": 8.5,
+            "delta": 0.25,
+            "episodes": 64,
+            "wins": 22,
+            "ties": 32,
+            "losses": 10,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          }
+        }
+      },
+      "roles": {
+        "0": {
+          "v3": 10.633333333333333,
+          "current": 11.753125,
+          "delta": 1.1197916666666679,
+          "episodes": 320,
+          "wins": 210,
+          "ties": 85,
+          "losses": 25,
+          "zero": {
+            "v3": 0,
+            "current": 0,
+            "delta": 0
+          },
+          "zero_resolved": 0,
+          "zero_introduced": 0
+        },
+        "1": {
+          "v3": 10.927083333333332,
+          "current": 11.734375,
+          "delta": 0.8072916666666679,
+          "episodes": 320,
+          "wins": 169,
+          "ties": 116,
+          "losses": 35,
+          "zero": {
+            "v3": 0,
+            "current": 0,
+            "delta": 0
+          },
+          "zero_resolved": 0,
+          "zero_introduced": 0
+        }
+      },
+      "partners": {
+        "noisy_cook": {
+          "v3": 10.673958333333333,
+          "current": 11.39375,
+          "delta": 0.7197916666666675,
+          "episodes": 320,
+          "wins": 166,
+          "ties": 124,
+          "losses": 30,
+          "zero": {
+            "v3": 0,
+            "current": 0,
+            "delta": 0
+          },
+          "zero_resolved": 0,
+          "zero_introduced": 0,
+          "roles": {
+            "0": {
+              "v3": 10.59375,
+              "current": 11.375,
+              "delta": 0.78125,
+              "episodes": 160,
+              "wins": 90,
+              "ties": 55,
+              "losses": 15,
+              "zero": {
+                "v3": 0,
+                "current": 0,
+                "delta": 0
+              },
+              "zero_resolved": 0,
+              "zero_introduced": 0
+            },
+            "1": {
+              "v3": 10.754166666666666,
+              "current": 11.4125,
+              "delta": 0.6583333333333332,
+              "episodes": 160,
+              "wins": 76,
+              "ties": 69,
+              "losses": 15,
+              "zero": {
+                "v3": 0,
+                "current": 0,
+                "delta": 0
+              },
+              "zero_resolved": 0,
+              "zero_introduced": 0
+            }
+          }
+        },
+        "v1": {
+          "v3": 10.886458333333334,
+          "current": 12.09375,
+          "delta": 1.2072916666666664,
+          "episodes": 320,
+          "wins": 213,
+          "ties": 77,
+          "losses": 30,
+          "zero": {
+            "v3": 0,
+            "current": 0,
+            "delta": 0
+          },
+          "zero_resolved": 0,
+          "zero_introduced": 0,
+          "roles": {
+            "0": {
+              "v3": 10.672916666666667,
+              "current": 12.13125,
+              "delta": 1.4583333333333321,
+              "episodes": 160,
+              "wins": 120,
+              "ties": 30,
+              "losses": 10,
+              "zero": {
+                "v3": 0,
+                "current": 0,
+                "delta": 0
+              },
+              "zero_resolved": 0,
+              "zero_introduced": 0
+            },
+            "1": {
+              "v3": 11.1,
+              "current": 12.05625,
+              "delta": 0.9562500000000007,
+              "episodes": 160,
+              "wins": 93,
+              "ties": 47,
+              "losses": 20,
+              "zero": {
+                "v3": 0,
+                "current": 0,
+                "delta": 0
+              },
+              "zero_resolved": 0,
+              "zero_introduced": 0
+            }
+          }
+        }
+      }
+    }
+  },
+  "heldout": {
+    "public": {
+      "maps": 10,
+      "episodes": 320,
+      "wins": 150,
+      "ties": 94,
+      "losses": 76,
+      "zero": {
+        "v3": 0,
+        "current": 1,
+        "delta": 1
+      },
+      "zero_resolved": 0,
+      "zero_introduced": 1,
+      "cross": {
+        "v3": 8.740625,
+        "current": 9.213541666666668,
+        "delta": 0.4729166666666682,
+        "episodes": 320,
+        "wins": 150,
+        "ties": 94,
+        "losses": 76,
+        "zero": {
+          "v3": 0,
+          "current": 1,
+          "delta": 1
+        },
+        "zero_resolved": 0,
+        "zero_introduced": 1
+      },
+      "delta_ci95": {
+        "cross": [
+          0.25518229166666667,
+          0.6989583333333333
+        ]
+      },
+      "families": {
+        "handoff": {
+          "cross": {
+            "v3": 11.885416666666666,
+            "current": 12.6875,
+            "delta": 0.8020833333333339,
+            "episodes": 96,
+            "wins": 45,
+            "ties": 30,
+            "losses": 21,
+            "zero": {
+              "v3": 0,
+              "current": 1,
+              "delta": 1
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 1
+          }
+        },
+        "ring": {
+          "cross": {
+            "v3": 8.614583333333334,
+            "current": 9.614583333333334,
+            "delta": 1.0,
+            "episodes": 96,
+            "wins": 59,
+            "ties": 22,
+            "losses": 15,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          }
+        },
+        "open": {
+          "cross": {
+            "v3": 9.359375,
+            "current": 9.734375,
+            "delta": 0.375,
+            "episodes": 64,
+            "wins": 21,
+            "ties": 23,
+            "losses": 20,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          }
+        },
+        "bottleneck": {
+          "cross": {
+            "v3": 9.625,
+            "current": 9.53125,
+            "delta": -0.09375,
+            "episodes": 32,
+            "wins": 11,
+            "ties": 9,
+            "losses": 12,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          }
+        },
+        "multiroom": {
+          "cross": {
+            "v3": 4.21875,
+            "current": 4.5,
+            "delta": 0.28125,
+            "episodes": 32,
+            "wins": 14,
+            "ties": 10,
+            "losses": 8,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          }
+        }
+      },
+      "roles": {
+        "0": {
+          "v3": 8.65625,
+          "current": 9.122916666666665,
+          "delta": 0.466666666666665,
+          "episodes": 160,
+          "wins": 75,
+          "ties": 44,
+          "losses": 41,
+          "zero": {
+            "v3": 0,
+            "current": 0,
+            "delta": 0
+          },
+          "zero_resolved": 0,
+          "zero_introduced": 0
+        },
+        "1": {
+          "v3": 8.825,
+          "current": 9.304166666666667,
+          "delta": 0.47916666666666785,
+          "episodes": 160,
+          "wins": 75,
+          "ties": 50,
+          "losses": 35,
+          "zero": {
+            "v3": 0,
+            "current": 1,
+            "delta": 1
+          },
+          "zero_resolved": 0,
+          "zero_introduced": 1
+        }
+      },
+      "partners": {
+        "neural": {
+          "v3": 8.740625,
+          "current": 9.213541666666668,
+          "delta": 0.4729166666666682,
+          "episodes": 320,
+          "wins": 150,
+          "ties": 94,
+          "losses": 76,
+          "zero": {
+            "v3": 0,
+            "current": 1,
+            "delta": 1
+          },
+          "zero_resolved": 0,
+          "zero_introduced": 1,
+          "roles": {
+            "0": {
+              "v3": 8.65625,
+              "current": 9.122916666666665,
+              "delta": 0.466666666666665,
+              "episodes": 160,
+              "wins": 75,
+              "ties": 44,
+              "losses": 41,
+              "zero": {
+                "v3": 0,
+                "current": 0,
+                "delta": 0
+              },
+              "zero_resolved": 0,
+              "zero_introduced": 0
+            },
+            "1": {
+              "v3": 8.825,
+              "current": 9.304166666666667,
+              "delta": 0.47916666666666785,
+              "episodes": 160,
+              "wins": 75,
+              "ties": 50,
+              "losses": 35,
+              "zero": {
+                "v3": 0,
+                "current": 1,
+                "delta": 1
+              },
+              "zero_resolved": 0,
+              "zero_introduced": 1
+            }
+          }
+        }
+      }
+    }
+  },
+  "balanced50": {
+    "maps": 50,
+    "episodes": 2400,
+    "wins": 240,
+    "ties": 2127,
+    "losses": 33,
+    "zero": {
+      "v3": 0,
+      "current": 0,
+      "delta": 0
+    },
+    "zero_resolved": 0,
+    "zero_introduced": 0,
+    "cross": {
+      "v3": 10.923125,
+      "current": 10.93,
+      "delta": 0.006874999999999076,
+      "episodes": 1600,
+      "wins": 47,
+      "ties": 1520,
+      "losses": 33,
+      "zero": {
+        "v3": 0,
+        "current": 0,
+        "delta": 0
+      },
+      "zero_resolved": 0,
+      "zero_introduced": 0
+    },
+    "self": {
+      "v3": 12.77625,
+      "current": 13.08375,
+      "delta": 0.307500000000001,
+      "episodes": 800,
+      "wins": 193,
+      "ties": 607,
+      "losses": 0,
+      "zero": {
+        "v3": 0,
+        "current": 0,
+        "delta": 0
+      },
+      "zero_resolved": 0,
+      "zero_introduced": 0
+    },
+    "transfer": {
+      "v3": 11.8496875,
+      "current": 12.006875,
+      "delta": 0.15718750000000092
+    },
+    "delta_ci95": {
+      "cross": [
+        -0.004375,
+        0.017499999999999998
+      ],
+      "self": [
+        0.2975,
+        0.31875
+      ],
+      "transfer": [
+        0.14906250000000001,
+        0.165
+      ]
+    },
+    "families": {
+      "bottleneck": {
+        "cross": {
+          "v3": 14.303125,
+          "current": 14.296875,
+          "delta": -0.006249999999999645,
+          "episodes": 320,
+          "wins": 4,
+          "ties": 310,
+          "losses": 6,
+          "zero": {
+            "v3": 0,
+            "current": 0,
+            "delta": 0
+          },
+          "zero_resolved": 0,
+          "zero_introduced": 0
+        },
+        "self": {
+          "v3": 16.4,
+          "current": 16.5,
+          "delta": 0.10000000000000142,
+          "episodes": 160,
+          "wins": 16,
+          "ties": 144,
+          "losses": 0,
+          "zero": {
+            "v3": 0,
+            "current": 0,
+            "delta": 0
+          },
+          "zero_resolved": 0,
+          "zero_introduced": 0
+        },
+        "transfer": {
+          "v3": 15.3515625,
+          "current": 15.3984375,
+          "delta": 0.046875
+        }
+      },
+      "handoff": {
+        "cross": {
+          "v3": 9.003125,
+          "current": 9.025,
+          "delta": 0.021874999999999645,
+          "episodes": 320,
+          "wins": 26,
+          "ties": 277,
+          "losses": 17,
+          "zero": {
+            "v3": 0,
+            "current": 0,
+            "delta": 0
+          },
+          "zero_resolved": 0,
+          "zero_introduced": 0
+        },
+        "self": {
+          "v3": 10.43125,
+          "current": 11.61875,
+          "delta": 1.1875,
+          "episodes": 160,
+          "wins": 137,
+          "ties": 23,
+          "losses": 0,
+          "zero": {
+            "v3": 0,
+            "current": 0,
+            "delta": 0
+          },
+          "zero_resolved": 0,
+          "zero_introduced": 0
+        },
+        "transfer": {
+          "v3": 9.717187500000001,
+          "current": 10.321875,
+          "delta": 0.6046874999999989
+        }
+      },
+      "multiroom": {
+        "cross": {
+          "v3": 10.20625,
+          "current": 10.20625,
+          "delta": 0.0,
+          "episodes": 320,
+          "wins": 6,
+          "ties": 308,
+          "losses": 6,
+          "zero": {
+            "v3": 0,
+            "current": 0,
+            "delta": 0
+          },
+          "zero_resolved": 0,
+          "zero_introduced": 0
+        },
+        "self": {
+          "v3": 12.025,
+          "current": 12.14375,
+          "delta": 0.11875000000000036,
+          "episodes": 160,
+          "wins": 19,
+          "ties": 141,
+          "losses": 0,
+          "zero": {
+            "v3": 0,
+            "current": 0,
+            "delta": 0
+          },
+          "zero_resolved": 0,
+          "zero_introduced": 0
+        },
+        "transfer": {
+          "v3": 11.115625000000001,
+          "current": 11.175,
+          "delta": 0.05937499999999929
+        }
+      },
+      "open": {
+        "cross": {
+          "v3": 11.99375,
+          "current": 12.0,
+          "delta": 0.006249999999999645,
+          "episodes": 320,
+          "wins": 2,
+          "ties": 318,
+          "losses": 0,
+          "zero": {
+            "v3": 0,
+            "current": 0,
+            "delta": 0
+          },
+          "zero_resolved": 0,
+          "zero_introduced": 0
+        },
+        "self": {
+          "v3": 13.91875,
+          "current": 13.94375,
+          "delta": 0.025000000000000355,
+          "episodes": 160,
+          "wins": 4,
+          "ties": 156,
+          "losses": 0,
+          "zero": {
+            "v3": 0,
+            "current": 0,
+            "delta": 0
+          },
+          "zero_resolved": 0,
+          "zero_introduced": 0
+        },
+        "transfer": {
+          "v3": 12.95625,
+          "current": 12.971875,
+          "delta": 0.015625
+        }
+      },
+      "ring": {
+        "cross": {
+          "v3": 9.109375,
+          "current": 9.121875,
+          "delta": 0.01249999999999929,
+          "episodes": 320,
+          "wins": 9,
+          "ties": 307,
+          "losses": 4,
+          "zero": {
+            "v3": 0,
+            "current": 0,
+            "delta": 0
+          },
+          "zero_resolved": 0,
+          "zero_introduced": 0
+        },
+        "self": {
+          "v3": 11.10625,
+          "current": 11.2125,
+          "delta": 0.10625000000000107,
+          "episodes": 160,
+          "wins": 17,
+          "ties": 143,
+          "losses": 0,
+          "zero": {
+            "v3": 0,
+            "current": 0,
+            "delta": 0
+          },
+          "zero_resolved": 0,
+          "zero_introduced": 0
+        },
+        "transfer": {
+          "v3": 10.1078125,
+          "current": 10.1671875,
+          "delta": 0.059375000000001066
+        }
+      }
+    },
+    "roles": {
+      "0": {
+        "v3": 10.925,
+        "current": 10.928749999999999,
+        "delta": 0.0037499999999983658,
+        "episodes": 800,
+        "wins": 20,
+        "ties": 765,
+        "losses": 15,
+        "zero": {
+          "v3": 0,
+          "current": 0,
+          "delta": 0
+        },
+        "zero_resolved": 0,
+        "zero_introduced": 0
+      },
+      "1": {
+        "v3": 10.921249999999999,
+        "current": 10.93125,
+        "delta": 0.010000000000001563,
+        "episodes": 800,
+        "wins": 27,
+        "ties": 755,
+        "losses": 18,
+        "zero": {
+          "v3": 0,
+          "current": 0,
+          "delta": 0
+        },
+        "zero_resolved": 0,
+        "zero_introduced": 0
+      }
+    },
+    "partners": {
+      "balanced": {
+        "v3": 10.923125,
+        "current": 10.93,
+        "delta": 0.006874999999999076,
+        "episodes": 1600,
+        "wins": 47,
+        "ties": 1520,
+        "losses": 33,
+        "zero": {
+          "v3": 0,
+          "current": 0,
+          "delta": 0
+        },
+        "zero_resolved": 0,
+        "zero_introduced": 0,
+        "roles": {
+          "0": {
+            "v3": 10.925,
+            "current": 10.928749999999999,
+            "delta": 0.0037499999999983658,
+            "episodes": 800,
+            "wins": 20,
+            "ties": 765,
+            "losses": 15,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          },
+          "1": {
+            "v3": 10.921249999999999,
+            "current": 10.93125,
+            "delta": 0.010000000000001563,
+            "episodes": 800,
+            "wins": 27,
+            "ties": 755,
+            "losses": 18,
+            "zero": {
+              "v3": 0,
+              "current": 0,
+              "delta": 0
+            },
+            "zero_resolved": 0,
+            "zero_introduced": 0
+          }
+        }
+      }
+    }
+  },
+  "all_unique_trials": {
+    "episodes": 5760,
+    "wins": 1080,
+    "ties": 4427,
+    "losses": 253,
+    "zero": {
+      "v3": 0,
+      "current": 1,
+      "delta": 1
+    },
+    "zero_resolved": 0,
+    "zero_introduced": 1
+  },
+  "source_sha256": {
+    "public-maps.json": "53a320ab4be8f7ed860d15731a47451da02b4b7a6cdc52eb26037106f3046de3",
+    "reference/logs/final.json": "778cd740c892f1f40a6cb6b69bcc5376ee5e8d32698bdeff97d198e5058fd7b5",
+    "logs/final.json": "0f7ccd67fc8d43ca397c3a2028cdee897778432980de4cb3fae7e63ac33ab2a6",
+    "reference/logs/fresh.json": "bf2c74f4b80191df562da860ccfcdb1958bd89c5b2a0fd50f11f351cba5f27bd",
+    "logs/fresh.json": "1b7c6b264057125750642b52a4e1d4cb2938855f4503c88f011132d652b215f2",
+    "reference/logs/extra.json": "2c2b7d9610f1cc76f257f69b7dfed97a6d2524c2298ca4b45b7789b7c108039f",
+    "logs/extra.json": "5553b9a8f7830c9c541e5a11d35b5fc904a7528e6ec93f3d71cb36458a162a6a",
+    "reference/logs/strangers-jax.json": "1ca57e6a3e2eea338ce73b7e682cd3924d47734818213bfabf3e079edb9f2034",
+    "logs/strangers-jax.json": "ff081f1d503e03224558be50b9ceaf77b6181dbd6ea969bd367d84556b5b9e6b",
+    "logs/heldout-v3.json": "5250256127229846e160b0053c2b536d30b9e25116f76a13af64ff6bc70e7737",
+    "logs/heldout-current.json": "deb6884b073acd88df18286a4dd5c006bde190557d95129b85452836fb1158ca"
+  },
+  "notes": [
+    "current minus v3. Scores average roles, then partners, maps and families equally.",
+    "Transfer weights self and cross equally. Raw counts are unweighted.",
+    "balanced50 reuses new maps from final, fresh and extra. It adds no trials.",
+    "Only final uses B. All measurements are local.",
+    "delta_ci95 uses 1000 paired bootstrap draws, seed 2026, conditional on fixed layouts and teammates."
+  ]
+}

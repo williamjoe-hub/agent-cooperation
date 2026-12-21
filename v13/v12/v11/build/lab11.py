@@ -1,0 +1,147 @@
+"""Fourth frozen test panel, following lab9.train with independent demonstrations."""
+from pathlib import Path
+import sys
+
+D=Path(__file__).resolve().parent
+R=D.parent
+P10=R/'v10' if (R/'v10').exists() else R.parent/'lab4-v10'
+Q=P10/'v9' if (P10/'v9').exists() else R.parent/'lab4-v9'
+sys.path.insert(0,str(Q/'build'))
+from lab9 import *
+
+D=Path(__file__).resolve().parent
+R=D.parent
+for arg in (str(R/'src'),str(D)):sys.path.insert(0,arg)
+def public():return [dict(m,split='public') for m in read(R/'public-maps.json')]
+def panel(name):
+    if name in ('cargo','coop','drift'):
+        from lab9 import peer as previous
+        return previous(name)
+    if name in ('porter','spark','weave'):
+        sys.path.insert(0,str(Q/'build/extra9'))
+        from labextra import peer as latest
+        return latest(name)
+    if name in ('balanced','delivery','patient'):
+        from policy_lib import greedy
+        class Greedy:
+            def reset(self,seeds,i):
+                self.rng=[np.random.default_rng(s) for s in seeds];self.i=i
+            def act_batch(self,obs):return [greedy(o,self.i,r,name) for o,r in zip(obs,self.rng)]
+        return Greedy()
+    return devpeer(name)
+NAMES = ('cedar', 'birch', 'oak')
+TRAIN = (6378129, 6378130)
+TEST = (7703540, 7703541)
+OPTIONS = (3, 4, 3, 1, 4, 0, 2, 3, 5, 2)
+
+
+def layouts():
+    return public() + [dict(generate(f, s), split='new') for f in FAMILIES for s in TEST]
+
+
+def training_maps():
+    return public() + [generate(f, s) for s in TRAIN for f in FAMILIES]
+
+
+def peer(name):
+    if name not in NAMES:
+        return panel(name)
+    if name != 'oak':
+        return frozen(name, D)
+    from neural_partner import Neural
+    p = D / 'oak.npz'
+    meta = read(D / 'oak.json')
+    assert sha(p) == meta['weights']
+    cfg = meta['config']
+    return Neural(p, cfg['temperature'], cfg['noise'])
+
+
+def config(n):
+    return dict(teacher=NAMES[n], seed=5211933 + n * 21233,
+                width=[[88, 48], [96, 64], [80, 48]][n],
+                epochs=[21, 18, 22][n], nav=['distance', 'pose', 'direct'][n],
+                noise=[.029, .037, .058][n], temperature=[.92, .93, .98][n],
+                joint_demos=[2, 8, 7][n], exploration=[.088, .117, .097][n],
+                options=OPTIONS, map_seeds=TRAIN)
+
+
+def train(n):
+    # Same data collection and optimizers as lab9.train. Change the frozen
+    # network configurations, teacher mix and demonstration random streams.
+    import train6
+    from core import kitchen, Controller
+    from cross import predict
+    from dynamics import initial, encode, decode, step
+    from neural_partner import feature, fit
+    begin = time.perf_counter()
+    cfg = config(n)
+    name, seed = cfg['teacher'], cfg['seed']
+    maps = training_maps()
+    samples = len(maps) * 10 * 800
+    X = np.zeros((samples, 151 if n == 2 else 118), 'f')
+    M = np.zeros((samples, 22), 'i1')
+    y = np.zeros(samples, 'i')
+    j = 0
+    rec = []
+    for idx, m in enumerate(maps):
+        for e in range(10):
+            s = seed + idx * 500 + e
+            rng = np.random.default_rng(s)
+            o = initial(m, s)
+            if e % 2:
+                o['players'].reverse()
+            k = kitchen(o)
+            z = encode(k, o)
+            ctrl = Controller(OPTIONS[e], True, n != 2 or e % 5 != 0, s)
+            target = e < cfg['joint_demos']
+            orders = 0
+            for t in range(400):
+                pref = ctrl.pair(decode(k, z, t))
+                alt = [predict(k, z, i, (e + 1) % 3) for i in (0, 1)]
+                label = pref if target else alt
+                acts = label.copy()
+                for i in (0, 1):
+                    if n == 2:
+                        X[j] = feature(k, z, i, t)
+                    else:
+                        X[j], M[j] = train6.encode_menu(k, z, i, t, cfg['nav'])
+                    y[j] = label[i]
+                    j += 1
+                    if e % 4 == i:
+                        acts[i] = (alt if target else pref)[i]
+                    if rng.random() < cfg['exploration']:
+                        acts[i] = int(rng.integers(6))
+                z, r = step(k, z, *acts)
+                orders += r
+            rec.append((m['id'], s, orders))
+    assert j == samples == 160000
+    if n == 2:
+        w, trace = fit(X, y, seed, cfg['epochs'])
+    else:
+        w, trace = train6.train(X, M, y, cfg)
+    assert all(np.isfinite(a).all() for a in w)
+    assert [a.shape[1] for a in w[::2]] == cfg['width'] + [6 if n == 2 else 22]
+    path = D / (name + '.npz')
+    np.savez(path, **{f'w{i}': a for i, a in enumerate(w)})
+    save(D / (name + '.json'), dict(name=name, config=cfg, weights=sha(path), samples=samples,
+         trace=trace, episodes=rec, seconds=time.perf_counter()-begin,
+         dataset=hashlib.sha256(X.tobytes() + M.tobytes() + y.tobytes()).hexdigest()))
+    return name, sha(path)
+
+
+if __name__ == '__main__':
+    assert __debug__
+    maps = layouts()
+    assert len({tuple(m['grid']) for m in training_maps() + maps[10:]}) == 30
+    base = freeze(R / 'base')
+    with ProcessPoolExecutor(3) as pool:
+        partners = dict(pool.map(train, range(3)))
+    for name, digest in partners.items():
+        assert digest == sha(D / (name + '.npz'))
+        assert peer(name) is not None
+    save(D / 'design.json', dict(training=sha(Path(__file__)), maps=maps,
+         partners=partners, base=base, origins=TRAIN, evaluation=TEST,
+         metadata={n: sha(D / (n + '.json')) for n in NAMES},
+         public_peers=NAMES, new_peers=NAMES[1:], evaluation_seed=356207))
+    print(partners, flush=True)
+

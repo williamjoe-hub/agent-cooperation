@@ -1,0 +1,718 @@
+{
+ "config": {
+  "name": "combined2",
+  "base": "second",
+  "time": 7,
+  "modes": [
+   0
+  ],
+  "cap": 16300,
+  "workers": 4
+ },
+ "rows": [
+  {
+   "mapseed": 8767500,
+   "family": "open",
+   "results": [
+    {
+     "mode": 0,
+     "wins": [
+      -16,
+      -16,
+      -16,
+      -16,
+      -16
+     ],
+     "added": 0,
+     "stats": [],
+     "elapsed": 0.00030499999411404133
+    }
+   ]
+  },
+  {
+   "mapseed": 8767501,
+   "family": "ring",
+   "results": [
+    {
+     "mode": 0,
+     "wins": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "added": 0,
+     "stats": [
+      16300,
+      54493,
+      13
+     ],
+     "elapsed": 1.3025645000161603
+    }
+   ]
+  },
+  {
+   "mapseed": 8767502,
+   "family": "bottleneck",
+   "results": [
+    {
+     "mode": 0,
+     "wins": [
+      -1,
+      0,
+      -2,
+      -1,
+      -2
+     ],
+     "added": 0,
+     "stats": [
+      16300,
+      64044,
+      15
+     ],
+     "elapsed": 1.6437944000354037
+    }
+   ]
+  },
+  {
+   "mapseed": 8767504,
+   "family": "multiroom",
+   "results": [
+    {
+     "mode": 0,
+     "wins": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+     ],
+     "added": 0,
+     "stats": [
+      16300,
+      61107,
+      15
+     ],
+     "elapsed": 1.4300885999691673
+    }
+   ]
+  },
+  {
+   "mapseed": 8767505,
+   "family": "open",
+   "results": [
+    {
+     "mode": 0,
+     "wins": [
+      -14,
+      -14,
+      -14,
+      -14,
+      -14
+     ],
+     "added": 0,
+     "stats": [],
+     "elapsed": 0.0004023000365123153
+    }
+   ]
+  },
+  {
+   "mapseed": 8767506,
+   "family": "ring",
+   "results": [
+    {
+     "mode": 0,
+     "wins": [
+      -2,
+      -2,
+      -2,
+      -2,
+      -2
+     ],
+     "added": 0,
+     "stats": [
+      16300,
+      62767,
+      13
+     ],
+     "elapsed": 1.4052757000317797
+    }
+   ]
+  },
+  {
+   "mapseed": 8767507,
+   "family": "bottleneck",
+   "results": [
+    {
+     "mode": 0,
+     "wins": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+     ],
+     "added": 0,
+     "stats": [
+      16300,
+      53013,
+      15
+     ],
+     "elapsed": 1.5360457999631763
+    }
+   ]
+  },
+  {
+   "mapseed": 8767509,
+   "family": "multiroom",
+   "results": [
+    {
+     "mode": 0,
+     "wins": [
+      -1,
+      -1,
+      -4,
+      0,
+      -1
+     ],
+     "added": 0,
+     "stats": [
+      16300,
+      60874,
+      14
+     ],
+     "elapsed": 1.9013927999767475
+    }
+   ]
+  },
+  {
+   "mapseed": 8767510,
+   "family": "open",
+   "results": [
+    {
+     "mode": 0,
+     "wins": [
+      -15,
+      -14,
+      -14,
+      -14,
+      -15
+     ],
+     "added": 0,
+     "stats": [],
+     "elapsed": 0.0003712000325322151
+    }
+   ]
+  },
+  {
+   "mapseed": 8767511,
+   "family": "ring",
+   "results": [
+    {
+     "mode": 0,
+     "wins": [
+      -2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "added": 0,
+     "stats": [
+      16300,
+      60151,
+      14
+     ],
+     "elapsed": 1.549967499973718
+    }
+   ]
+  },
+  {
+   "mapseed": 8767512,
+   "family": "bottleneck",
+   "results": [
+    {
+     "mode": 0,
+     "wins": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+     ],
+     "added": 0,
+     "stats": [
+      16300,
+      51142,
+      14
+     ],
+     "elapsed": 1.6883614000398666
+    }
+   ]
+  },
+  {
+   "mapseed": 8767514,
+   "family": "multiroom",
+   "results": [
+    {
+     "mode": 0,
+     "wins": [
+      -1,
+      -2,
+      -1,
+      -2,
+      -1
+     ],
+     "added": 0,
+     "stats": [
+      16300,
+      49518,
+      12
+     ],
+     "elapsed": 1.3807814000174403
+    }
+   ]
+  },
+  {
+   "mapseed": 8767515,
+   "family": "open",
+   "results": [
+    {
+     "mode": 0,
+     "wins": [
+      -10,
+      -10,
+      -10,
+      -10,
+      -10
+     ],
+     "added": 0,
+     "stats": [],
+     "elapsed": 0.00018510001245886087
+    }
+   ]
+  },
+  {
+   "mapseed": 8767516,
+   "family": "ring",
+   "results": [
+    {
+     "mode": 0,
+     "wins": [
+      -2,
+      -2,
+      -2,
+      -2,
+      -2
+     ],
+     "added": 0,
+     "stats": [
+      16300,
+      56565,
+      13
+     ],
+     "elapsed": 1.6852838000049815
+    }
+   ]
+  },
+  {
+   "mapseed": 8767517,
+   "family": "bottleneck",
+   "results": [
+    {
+     "mode": 0,
+     "wins": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+     ],
+     "added": 0,
+     "stats": [
+      16300,
+      53447,
+      14
+     ],
+     "elapsed": 1.538055400014855
+    }
+   ]
+  },
+  {
+   "mapseed": 8767519,
+   "family": "multiroom",
+   "results": [
+    {
+     "mode": 0,
+     "wins": [
+      -6,
+      -6,
+      -5,
+      -5,
+      -5
+     ],
+     "added": 0,
+     "stats": [
+      16300,
+      63719,
+      2
+     ],
+     "elapsed": 1.668620300013572
+    }
+   ]
+  },
+  {
+   "mapseed": 8767520,
+   "family": "open",
+   "results": [
+    {
+     "mode": 0,
+     "wins": [
+      -16,
+      -17,
+      -16,
+      -16,
+      -16
+     ],
+     "added": 0,
+     "stats": [],
+     "elapsed": 0.0002525000018067658
+    }
+   ]
+  },
+  {
+   "mapseed": 8767521,
+   "family": "ring",
+   "results": [
+    {
+     "mode": 0,
+     "wins": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+     ],
+     "added": 0,
+     "stats": [
+      16300,
+      59301,
+      14
+     ],
+     "elapsed": 1.8636440999689512
+    }
+   ]
+  },
+  {
+   "mapseed": 8767522,
+   "family": "bottleneck",
+   "results": [
+    {
+     "mode": 0,
+     "wins": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+     ],
+     "added": 0,
+     "stats": [
+      16300,
+      63066,
+      15
+     ],
+     "elapsed": 1.9782956999843009
+    }
+   ]
+  },
+  {
+   "mapseed": 8767524,
+   "family": "multiroom",
+   "results": [
+    {
+     "mode": 0,
+     "wins": [
+      -1,
+      -1,
+      -1,
+      -7,
+      -1
+     ],
+     "added": 0,
+     "stats": [
+      16300,
+      62952,
+      18
+     ],
+     "elapsed": 2.04518780001672
+    }
+   ]
+  },
+  {
+   "mapseed": 8767525,
+   "family": "open",
+   "results": [
+    {
+     "mode": 0,
+     "wins": [
+      -10,
+      -10,
+      -10,
+      -10,
+      -10
+     ],
+     "added": 0,
+     "stats": [],
+     "elapsed": 0.0002272999845445156
+    }
+   ]
+  },
+  {
+   "mapseed": 8767526,
+   "family": "ring",
+   "results": [
+    {
+     "mode": 0,
+     "wins": [
+      0,
+      -1,
+      -1,
+      -1,
+      -1
+     ],
+     "added": 0,
+     "stats": [
+      16300,
+      55004,
+      11
+     ],
+     "elapsed": 1.659002700005658
+    }
+   ]
+  },
+  {
+   "mapseed": 8767527,
+   "family": "bottleneck",
+   "results": [
+    {
+     "mode": 0,
+     "wins": [
+      1,
+      1,
+      0,
+      1,
+      1
+     ],
+     "added": 4,
+     "stats": [
+      16300,
+      68539,
+      19
+     ],
+     "elapsed": 2.2494045999483205
+    }
+   ]
+  },
+  {
+   "mapseed": 8767529,
+   "family": "multiroom",
+   "results": [
+    {
+     "mode": 0,
+     "wins": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "added": 0,
+     "stats": [
+      16300,
+      45234,
+      10
+     ],
+     "elapsed": 1.7136276999954134
+    }
+   ]
+  },
+  {
+   "mapseed": 8767530,
+   "family": "open",
+   "results": [
+    {
+     "mode": 0,
+     "wins": [
+      -17,
+      -17,
+      -17,
+      -17,
+      -17
+     ],
+     "added": 0,
+     "stats": [],
+     "elapsed": 0.0002645000349730253
+    }
+   ]
+  },
+  {
+   "mapseed": 8767531,
+   "family": "ring",
+   "results": [
+    {
+     "mode": 0,
+     "wins": [
+      -3,
+      -3,
+      -3,
+      -3,
+      -3
+     ],
+     "added": 0,
+     "stats": [
+      16300,
+      56143,
+      12
+     ],
+     "elapsed": 1.706069000007119
+    }
+   ]
+  },
+  {
+   "mapseed": 8767532,
+   "family": "bottleneck",
+   "results": [
+    {
+     "mode": 0,
+     "wins": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+     ],
+     "added": 0,
+     "stats": [
+      16300,
+      67321,
+      18
+     ],
+     "elapsed": 2.1298509999760427
+    }
+   ]
+  },
+  {
+   "mapseed": 8767534,
+   "family": "multiroom",
+   "results": [
+    {
+     "mode": 0,
+     "wins": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "added": 1,
+     "stats": [
+      16300,
+      49636,
+      12
+     ],
+     "elapsed": 1.7017383999773301
+    }
+   ]
+  },
+  {
+   "mapseed": 8767535,
+   "family": "open",
+   "results": [
+    {
+     "mode": 0,
+     "wins": [
+      -14,
+      -14,
+      -14,
+      -14,
+      -14
+     ],
+     "added": 0,
+     "stats": [],
+     "elapsed": 0.00016240001423284411
+    }
+   ]
+  },
+  {
+   "mapseed": 8767536,
+   "family": "ring",
+   "results": [
+    {
+     "mode": 0,
+     "wins": [
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "added": 1,
+     "stats": [
+      16300,
+      56108,
+      16
+     ],
+     "elapsed": 1.9535412999684922
+    }
+   ]
+  },
+  {
+   "mapseed": 8767537,
+   "family": "bottleneck",
+   "results": [
+    {
+     "mode": 0,
+     "wins": [
+      -14,
+      -15,
+      -11,
+      -11,
+      -12
+     ],
+     "added": 0,
+     "stats": [
+      16300,
+      50828,
+      18
+     ],
+     "elapsed": 1.8898497000336647
+    }
+   ]
+  },
+  {
+   "mapseed": 8767539,
+   "family": "multiroom",
+   "results": [
+    {
+     "mode": 0,
+     "wins": [
+      0,
+      0,
+      0,
+      -11,
+      0
+     ],
+     "added": 0,
+     "stats": [
+      16300,
+      58555,
+      13
+     ],
+     "elapsed": 2.1488035999936983
+    }
+   ]
+  }
+ ]
+}

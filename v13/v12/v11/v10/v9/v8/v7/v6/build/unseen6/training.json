@@ -1,0 +1,1361 @@
+{
+  "seed": 526290,
+  "epochs": 14,
+  "examples": 128000,
+  "episodes": [
+    {
+      "map": "cramped_room",
+      "seed": 526290,
+      "option": 2,
+      "swapped": 0,
+      "orders": 12,
+      "steps": 400
+    },
+    {
+      "map": "cramped_room",
+      "seed": 526291,
+      "option": 3,
+      "swapped": 1,
+      "orders": 11,
+      "steps": 400
+    },
+    {
+      "map": "cramped_room",
+      "seed": 526292,
+      "option": 4,
+      "swapped": 0,
+      "orders": 11,
+      "steps": 400
+    },
+    {
+      "map": "cramped_room",
+      "seed": 526293,
+      "option": 5,
+      "swapped": 1,
+      "orders": 12,
+      "steps": 400
+    },
+    {
+      "map": "cramped_room",
+      "seed": 526294,
+      "option": 0,
+      "swapped": 0,
+      "orders": 11,
+      "steps": 400
+    },
+    {
+      "map": "cramped_room",
+      "seed": 526295,
+      "option": 2,
+      "swapped": 1,
+      "orders": 11,
+      "steps": 400
+    },
+    {
+      "map": "cramped_room",
+      "seed": 526296,
+      "option": 3,
+      "swapped": 0,
+      "orders": 12,
+      "steps": 400
+    },
+    {
+      "map": "cramped_room",
+      "seed": 526297,
+      "option": 5,
+      "swapped": 1,
+      "orders": 11,
+      "steps": 400
+    },
+    {
+      "map": "cramped_room",
+      "seed": 526298,
+      "option": 2,
+      "swapped": 0,
+      "orders": 11,
+      "steps": 400
+    },
+    {
+      "map": "cramped_room",
+      "seed": 526299,
+      "option": 3,
+      "swapped": 1,
+      "orders": 12,
+      "steps": 400
+    },
+    {
+      "map": "cramped_room",
+      "seed": 526300,
+      "option": 4,
+      "swapped": 0,
+      "orders": 12,
+      "steps": 400
+    },
+    {
+      "map": "cramped_room",
+      "seed": 526301,
+      "option": 5,
+      "swapped": 1,
+      "orders": 12,
+      "steps": 400
+    },
+    {
+      "map": "cramped_room",
+      "seed": 526302,
+      "option": 0,
+      "swapped": 0,
+      "orders": 11,
+      "steps": 400
+    },
+    {
+      "map": "cramped_room",
+      "seed": 526303,
+      "option": 2,
+      "swapped": 1,
+      "orders": 11,
+      "steps": 400
+    },
+    {
+      "map": "cramped_room",
+      "seed": 526304,
+      "option": 3,
+      "swapped": 0,
+      "orders": 11,
+      "steps": 400
+    },
+    {
+      "map": "cramped_room",
+      "seed": 526305,
+      "option": 5,
+      "swapped": 1,
+      "orders": 11,
+      "steps": 400
+    },
+    {
+      "map": "coord_ring",
+      "seed": 527290,
+      "option": 2,
+      "swapped": 0,
+      "orders": 11,
+      "steps": 400
+    },
+    {
+      "map": "coord_ring",
+      "seed": 527291,
+      "option": 3,
+      "swapped": 1,
+      "orders": 10,
+      "steps": 400
+    },
+    {
+      "map": "coord_ring",
+      "seed": 527292,
+      "option": 4,
+      "swapped": 0,
+      "orders": 10,
+      "steps": 400
+    },
+    {
+      "map": "coord_ring",
+      "seed": 527293,
+      "option": 5,
+      "swapped": 1,
+      "orders": 13,
+      "steps": 400
+    },
+    {
+      "map": "coord_ring",
+      "seed": 527294,
+      "option": 0,
+      "swapped": 0,
+      "orders": 10,
+      "steps": 400
+    },
+    {
+      "map": "coord_ring",
+      "seed": 527295,
+      "option": 2,
+      "swapped": 1,
+      "orders": 12,
+      "steps": 400
+    },
+    {
+      "map": "coord_ring",
+      "seed": 527296,
+      "option": 3,
+      "swapped": 0,
+      "orders": 10,
+      "steps": 400
+    },
+    {
+      "map": "coord_ring",
+      "seed": 527297,
+      "option": 5,
+      "swapped": 1,
+      "orders": 13,
+      "steps": 400
+    },
+    {
+      "map": "coord_ring",
+      "seed": 527298,
+      "option": 2,
+      "swapped": 0,
+      "orders": 12,
+      "steps": 400
+    },
+    {
+      "map": "coord_ring",
+      "seed": 527299,
+      "option": 3,
+      "swapped": 1,
+      "orders": 11,
+      "steps": 400
+    },
+    {
+      "map": "coord_ring",
+      "seed": 527300,
+      "option": 4,
+      "swapped": 0,
+      "orders": 10,
+      "steps": 400
+    },
+    {
+      "map": "coord_ring",
+      "seed": 527301,
+      "option": 5,
+      "swapped": 1,
+      "orders": 11,
+      "steps": 400
+    },
+    {
+      "map": "coord_ring",
+      "seed": 527302,
+      "option": 0,
+      "swapped": 0,
+      "orders": 10,
+      "steps": 400
+    },
+    {
+      "map": "coord_ring",
+      "seed": 527303,
+      "option": 2,
+      "swapped": 1,
+      "orders": 12,
+      "steps": 400
+    },
+    {
+      "map": "coord_ring",
+      "seed": 527304,
+      "option": 3,
+      "swapped": 0,
+      "orders": 11,
+      "steps": 400
+    },
+    {
+      "map": "coord_ring",
+      "seed": 527305,
+      "option": 5,
+      "swapped": 1,
+      "orders": 13,
+      "steps": 400
+    },
+    {
+      "map": "forced_coord",
+      "seed": 528290,
+      "option": 2,
+      "swapped": 0,
+      "orders": 12,
+      "steps": 400
+    },
+    {
+      "map": "forced_coord",
+      "seed": 528291,
+      "option": 3,
+      "swapped": 1,
+      "orders": 10,
+      "steps": 400
+    },
+    {
+      "map": "forced_coord",
+      "seed": 528292,
+      "option": 4,
+      "swapped": 0,
+      "orders": 10,
+      "steps": 400
+    },
+    {
+      "map": "forced_coord",
+      "seed": 528293,
+      "option": 5,
+      "swapped": 1,
+      "orders": 13,
+      "steps": 400
+    },
+    {
+      "map": "forced_coord",
+      "seed": 528294,
+      "option": 0,
+      "swapped": 0,
+      "orders": 9,
+      "steps": 400
+    },
+    {
+      "map": "forced_coord",
+      "seed": 528295,
+      "option": 2,
+      "swapped": 1,
+      "orders": 11,
+      "steps": 400
+    },
+    {
+      "map": "forced_coord",
+      "seed": 528296,
+      "option": 3,
+      "swapped": 0,
+      "orders": 11,
+      "steps": 400
+    },
+    {
+      "map": "forced_coord",
+      "seed": 528297,
+      "option": 5,
+      "swapped": 1,
+      "orders": 12,
+      "steps": 400
+    },
+    {
+      "map": "forced_coord",
+      "seed": 528298,
+      "option": 2,
+      "swapped": 0,
+      "orders": 11,
+      "steps": 400
+    },
+    {
+      "map": "forced_coord",
+      "seed": 528299,
+      "option": 3,
+      "swapped": 1,
+      "orders": 10,
+      "steps": 400
+    },
+    {
+      "map": "forced_coord",
+      "seed": 528300,
+      "option": 4,
+      "swapped": 0,
+      "orders": 11,
+      "steps": 400
+    },
+    {
+      "map": "forced_coord",
+      "seed": 528301,
+      "option": 5,
+      "swapped": 1,
+      "orders": 12,
+      "steps": 400
+    },
+    {
+      "map": "forced_coord",
+      "seed": 528302,
+      "option": 0,
+      "swapped": 0,
+      "orders": 10,
+      "steps": 400
+    },
+    {
+      "map": "forced_coord",
+      "seed": 528303,
+      "option": 2,
+      "swapped": 1,
+      "orders": 12,
+      "steps": 400
+    },
+    {
+      "map": "forced_coord",
+      "seed": 528304,
+      "option": 3,
+      "swapped": 0,
+      "orders": 11,
+      "steps": 400
+    },
+    {
+      "map": "forced_coord",
+      "seed": 528305,
+      "option": 5,
+      "swapped": 1,
+      "orders": 11,
+      "steps": 400
+    },
+    {
+      "map": "asymm_advantages",
+      "seed": 529290,
+      "option": 2,
+      "swapped": 0,
+      "orders": 18,
+      "steps": 400
+    },
+    {
+      "map": "asymm_advantages",
+      "seed": 529291,
+      "option": 3,
+      "swapped": 1,
+      "orders": 15,
+      "steps": 400
+    },
+    {
+      "map": "asymm_advantages",
+      "seed": 529292,
+      "option": 4,
+      "swapped": 0,
+      "orders": 15,
+      "steps": 400
+    },
+    {
+      "map": "asymm_advantages",
+      "seed": 529293,
+      "option": 5,
+      "swapped": 1,
+      "orders": 18,
+      "steps": 400
+    },
+    {
+      "map": "asymm_advantages",
+      "seed": 529294,
+      "option": 0,
+      "swapped": 0,
+      "orders": 14,
+      "steps": 400
+    },
+    {
+      "map": "asymm_advantages",
+      "seed": 529295,
+      "option": 2,
+      "swapped": 1,
+      "orders": 18,
+      "steps": 400
+    },
+    {
+      "map": "asymm_advantages",
+      "seed": 529296,
+      "option": 3,
+      "swapped": 0,
+      "orders": 15,
+      "steps": 400
+    },
+    {
+      "map": "asymm_advantages",
+      "seed": 529297,
+      "option": 5,
+      "swapped": 1,
+      "orders": 18,
+      "steps": 400
+    },
+    {
+      "map": "asymm_advantages",
+      "seed": 529298,
+      "option": 2,
+      "swapped": 0,
+      "orders": 17,
+      "steps": 400
+    },
+    {
+      "map": "asymm_advantages",
+      "seed": 529299,
+      "option": 3,
+      "swapped": 1,
+      "orders": 15,
+      "steps": 400
+    },
+    {
+      "map": "asymm_advantages",
+      "seed": 529300,
+      "option": 4,
+      "swapped": 0,
+      "orders": 15,
+      "steps": 400
+    },
+    {
+      "map": "asymm_advantages",
+      "seed": 529301,
+      "option": 5,
+      "swapped": 1,
+      "orders": 18,
+      "steps": 400
+    },
+    {
+      "map": "asymm_advantages",
+      "seed": 529302,
+      "option": 0,
+      "swapped": 0,
+      "orders": 15,
+      "steps": 400
+    },
+    {
+      "map": "asymm_advantages",
+      "seed": 529303,
+      "option": 2,
+      "swapped": 1,
+      "orders": 17,
+      "steps": 400
+    },
+    {
+      "map": "asymm_advantages",
+      "seed": 529304,
+      "option": 3,
+      "swapped": 0,
+      "orders": 16,
+      "steps": 400
+    },
+    {
+      "map": "asymm_advantages",
+      "seed": 529305,
+      "option": 5,
+      "swapped": 1,
+      "orders": 18,
+      "steps": 400
+    },
+    {
+      "map": "counter_circuit",
+      "seed": 530290,
+      "option": 2,
+      "swapped": 0,
+      "orders": 8,
+      "steps": 400
+    },
+    {
+      "map": "counter_circuit",
+      "seed": 530291,
+      "option": 3,
+      "swapped": 1,
+      "orders": 7,
+      "steps": 400
+    },
+    {
+      "map": "counter_circuit",
+      "seed": 530292,
+      "option": 4,
+      "swapped": 0,
+      "orders": 7,
+      "steps": 400
+    },
+    {
+      "map": "counter_circuit",
+      "seed": 530293,
+      "option": 5,
+      "swapped": 1,
+      "orders": 7,
+      "steps": 400
+    },
+    {
+      "map": "counter_circuit",
+      "seed": 530294,
+      "option": 0,
+      "swapped": 0,
+      "orders": 8,
+      "steps": 400
+    },
+    {
+      "map": "counter_circuit",
+      "seed": 530295,
+      "option": 2,
+      "swapped": 1,
+      "orders": 7,
+      "steps": 400
+    },
+    {
+      "map": "counter_circuit",
+      "seed": 530296,
+      "option": 3,
+      "swapped": 0,
+      "orders": 8,
+      "steps": 400
+    },
+    {
+      "map": "counter_circuit",
+      "seed": 530297,
+      "option": 5,
+      "swapped": 1,
+      "orders": 7,
+      "steps": 400
+    },
+    {
+      "map": "counter_circuit",
+      "seed": 530298,
+      "option": 2,
+      "swapped": 0,
+      "orders": 7,
+      "steps": 400
+    },
+    {
+      "map": "counter_circuit",
+      "seed": 530299,
+      "option": 3,
+      "swapped": 1,
+      "orders": 7,
+      "steps": 400
+    },
+    {
+      "map": "counter_circuit",
+      "seed": 530300,
+      "option": 4,
+      "swapped": 0,
+      "orders": 8,
+      "steps": 400
+    },
+    {
+      "map": "counter_circuit",
+      "seed": 530301,
+      "option": 5,
+      "swapped": 1,
+      "orders": 8,
+      "steps": 400
+    },
+    {
+      "map": "counter_circuit",
+      "seed": 530302,
+      "option": 0,
+      "swapped": 0,
+      "orders": 8,
+      "steps": 400
+    },
+    {
+      "map": "counter_circuit",
+      "seed": 530303,
+      "option": 2,
+      "swapped": 1,
+      "orders": 7,
+      "steps": 400
+    },
+    {
+      "map": "counter_circuit",
+      "seed": 530304,
+      "option": 3,
+      "swapped": 0,
+      "orders": 7,
+      "steps": 400
+    },
+    {
+      "map": "counter_circuit",
+      "seed": 530305,
+      "option": 5,
+      "swapped": 1,
+      "orders": 8,
+      "steps": 400
+    },
+    {
+      "map": "known-open",
+      "seed": 531290,
+      "option": 2,
+      "swapped": 0,
+      "orders": 9,
+      "steps": 400
+    },
+    {
+      "map": "known-open",
+      "seed": 531291,
+      "option": 3,
+      "swapped": 1,
+      "orders": 9,
+      "steps": 400
+    },
+    {
+      "map": "known-open",
+      "seed": 531292,
+      "option": 4,
+      "swapped": 0,
+      "orders": 9,
+      "steps": 400
+    },
+    {
+      "map": "known-open",
+      "seed": 531293,
+      "option": 5,
+      "swapped": 1,
+      "orders": 9,
+      "steps": 400
+    },
+    {
+      "map": "known-open",
+      "seed": 531294,
+      "option": 0,
+      "swapped": 0,
+      "orders": 10,
+      "steps": 400
+    },
+    {
+      "map": "known-open",
+      "seed": 531295,
+      "option": 2,
+      "swapped": 1,
+      "orders": 9,
+      "steps": 400
+    },
+    {
+      "map": "known-open",
+      "seed": 531296,
+      "option": 3,
+      "swapped": 0,
+      "orders": 9,
+      "steps": 400
+    },
+    {
+      "map": "known-open",
+      "seed": 531297,
+      "option": 5,
+      "swapped": 1,
+      "orders": 9,
+      "steps": 400
+    },
+    {
+      "map": "known-open",
+      "seed": 531298,
+      "option": 2,
+      "swapped": 0,
+      "orders": 9,
+      "steps": 400
+    },
+    {
+      "map": "known-open",
+      "seed": 531299,
+      "option": 3,
+      "swapped": 1,
+      "orders": 9,
+      "steps": 400
+    },
+    {
+      "map": "known-open",
+      "seed": 531300,
+      "option": 4,
+      "swapped": 0,
+      "orders": 9,
+      "steps": 400
+    },
+    {
+      "map": "known-open",
+      "seed": 531301,
+      "option": 5,
+      "swapped": 1,
+      "orders": 10,
+      "steps": 400
+    },
+    {
+      "map": "known-open",
+      "seed": 531302,
+      "option": 0,
+      "swapped": 0,
+      "orders": 9,
+      "steps": 400
+    },
+    {
+      "map": "known-open",
+      "seed": 531303,
+      "option": 2,
+      "swapped": 1,
+      "orders": 8,
+      "steps": 400
+    },
+    {
+      "map": "known-open",
+      "seed": 531304,
+      "option": 3,
+      "swapped": 0,
+      "orders": 9,
+      "steps": 400
+    },
+    {
+      "map": "known-open",
+      "seed": 531305,
+      "option": 5,
+      "swapped": 1,
+      "orders": 9,
+      "steps": 400
+    },
+    {
+      "map": "known-ring",
+      "seed": 532290,
+      "option": 2,
+      "swapped": 0,
+      "orders": 9,
+      "steps": 400
+    },
+    {
+      "map": "known-ring",
+      "seed": 532291,
+      "option": 3,
+      "swapped": 1,
+      "orders": 9,
+      "steps": 400
+    },
+    {
+      "map": "known-ring",
+      "seed": 532292,
+      "option": 4,
+      "swapped": 0,
+      "orders": 10,
+      "steps": 400
+    },
+    {
+      "map": "known-ring",
+      "seed": 532293,
+      "option": 5,
+      "swapped": 1,
+      "orders": 9,
+      "steps": 400
+    },
+    {
+      "map": "known-ring",
+      "seed": 532294,
+      "option": 0,
+      "swapped": 0,
+      "orders": 10,
+      "steps": 400
+    },
+    {
+      "map": "known-ring",
+      "seed": 532295,
+      "option": 2,
+      "swapped": 1,
+      "orders": 10,
+      "steps": 400
+    },
+    {
+      "map": "known-ring",
+      "seed": 532296,
+      "option": 3,
+      "swapped": 0,
+      "orders": 9,
+      "steps": 400
+    },
+    {
+      "map": "known-ring",
+      "seed": 532297,
+      "option": 5,
+      "swapped": 1,
+      "orders": 9,
+      "steps": 400
+    },
+    {
+      "map": "known-ring",
+      "seed": 532298,
+      "option": 2,
+      "swapped": 0,
+      "orders": 9,
+      "steps": 400
+    },
+    {
+      "map": "known-ring",
+      "seed": 532299,
+      "option": 3,
+      "swapped": 1,
+      "orders": 9,
+      "steps": 400
+    },
+    {
+      "map": "known-ring",
+      "seed": 532300,
+      "option": 4,
+      "swapped": 0,
+      "orders": 10,
+      "steps": 400
+    },
+    {
+      "map": "known-ring",
+      "seed": 532301,
+      "option": 5,
+      "swapped": 1,
+      "orders": 9,
+      "steps": 400
+    },
+    {
+      "map": "known-ring",
+      "seed": 532302,
+      "option": 0,
+      "swapped": 0,
+      "orders": 9,
+      "steps": 400
+    },
+    {
+      "map": "known-ring",
+      "seed": 532303,
+      "option": 2,
+      "swapped": 1,
+      "orders": 10,
+      "steps": 400
+    },
+    {
+      "map": "known-ring",
+      "seed": 532304,
+      "option": 3,
+      "swapped": 0,
+      "orders": 9,
+      "steps": 400
+    },
+    {
+      "map": "known-ring",
+      "seed": 532305,
+      "option": 5,
+      "swapped": 1,
+      "orders": 9,
+      "steps": 400
+    },
+    {
+      "map": "known-bottleneck",
+      "seed": 533290,
+      "option": 2,
+      "swapped": 0,
+      "orders": 10,
+      "steps": 400
+    },
+    {
+      "map": "known-bottleneck",
+      "seed": 533291,
+      "option": 3,
+      "swapped": 1,
+      "orders": 10,
+      "steps": 400
+    },
+    {
+      "map": "known-bottleneck",
+      "seed": 533292,
+      "option": 4,
+      "swapped": 0,
+      "orders": 10,
+      "steps": 400
+    },
+    {
+      "map": "known-bottleneck",
+      "seed": 533293,
+      "option": 5,
+      "swapped": 1,
+      "orders": 9,
+      "steps": 400
+    },
+    {
+      "map": "known-bottleneck",
+      "seed": 533294,
+      "option": 0,
+      "swapped": 0,
+      "orders": 10,
+      "steps": 400
+    },
+    {
+      "map": "known-bottleneck",
+      "seed": 533295,
+      "option": 2,
+      "swapped": 1,
+      "orders": 10,
+      "steps": 400
+    },
+    {
+      "map": "known-bottleneck",
+      "seed": 533296,
+      "option": 3,
+      "swapped": 0,
+      "orders": 10,
+      "steps": 400
+    },
+    {
+      "map": "known-bottleneck",
+      "seed": 533297,
+      "option": 5,
+      "swapped": 1,
+      "orders": 10,
+      "steps": 400
+    },
+    {
+      "map": "known-bottleneck",
+      "seed": 533298,
+      "option": 2,
+      "swapped": 0,
+      "orders": 10,
+      "steps": 400
+    },
+    {
+      "map": "known-bottleneck",
+      "seed": 533299,
+      "option": 3,
+      "swapped": 1,
+      "orders": 10,
+      "steps": 400
+    },
+    {
+      "map": "known-bottleneck",
+      "seed": 533300,
+      "option": 4,
+      "swapped": 0,
+      "orders": 10,
+      "steps": 400
+    },
+    {
+      "map": "known-bottleneck",
+      "seed": 533301,
+      "option": 5,
+      "swapped": 1,
+      "orders": 10,
+      "steps": 400
+    },
+    {
+      "map": "known-bottleneck",
+      "seed": 533302,
+      "option": 0,
+      "swapped": 0,
+      "orders": 10,
+      "steps": 400
+    },
+    {
+      "map": "known-bottleneck",
+      "seed": 533303,
+      "option": 2,
+      "swapped": 1,
+      "orders": 10,
+      "steps": 400
+    },
+    {
+      "map": "known-bottleneck",
+      "seed": 533304,
+      "option": 3,
+      "swapped": 0,
+      "orders": 10,
+      "steps": 400
+    },
+    {
+      "map": "known-bottleneck",
+      "seed": 533305,
+      "option": 5,
+      "swapped": 1,
+      "orders": 10,
+      "steps": 400
+    },
+    {
+      "map": "known-handoff",
+      "seed": 534290,
+      "option": 2,
+      "swapped": 0,
+      "orders": 6,
+      "steps": 400
+    },
+    {
+      "map": "known-handoff",
+      "seed": 534291,
+      "option": 3,
+      "swapped": 1,
+      "orders": 7,
+      "steps": 400
+    },
+    {
+      "map": "known-handoff",
+      "seed": 534292,
+      "option": 4,
+      "swapped": 0,
+      "orders": 6,
+      "steps": 400
+    },
+    {
+      "map": "known-handoff",
+      "seed": 534293,
+      "option": 5,
+      "swapped": 1,
+      "orders": 7,
+      "steps": 400
+    },
+    {
+      "map": "known-handoff",
+      "seed": 534294,
+      "option": 0,
+      "swapped": 0,
+      "orders": 6,
+      "steps": 400
+    },
+    {
+      "map": "known-handoff",
+      "seed": 534295,
+      "option": 2,
+      "swapped": 1,
+      "orders": 7,
+      "steps": 400
+    },
+    {
+      "map": "known-handoff",
+      "seed": 534296,
+      "option": 3,
+      "swapped": 0,
+      "orders": 6,
+      "steps": 400
+    },
+    {
+      "map": "known-handoff",
+      "seed": 534297,
+      "option": 5,
+      "swapped": 1,
+      "orders": 7,
+      "steps": 400
+    },
+    {
+      "map": "known-handoff",
+      "seed": 534298,
+      "option": 2,
+      "swapped": 0,
+      "orders": 6,
+      "steps": 400
+    },
+    {
+      "map": "known-handoff",
+      "seed": 534299,
+      "option": 3,
+      "swapped": 1,
+      "orders": 6,
+      "steps": 400
+    },
+    {
+      "map": "known-handoff",
+      "seed": 534300,
+      "option": 4,
+      "swapped": 0,
+      "orders": 6,
+      "steps": 400
+    },
+    {
+      "map": "known-handoff",
+      "seed": 534301,
+      "option": 5,
+      "swapped": 1,
+      "orders": 7,
+      "steps": 400
+    },
+    {
+      "map": "known-handoff",
+      "seed": 534302,
+      "option": 0,
+      "swapped": 0,
+      "orders": 7,
+      "steps": 400
+    },
+    {
+      "map": "known-handoff",
+      "seed": 534303,
+      "option": 2,
+      "swapped": 1,
+      "orders": 6,
+      "steps": 400
+    },
+    {
+      "map": "known-handoff",
+      "seed": 534304,
+      "option": 3,
+      "swapped": 0,
+      "orders": 7,
+      "steps": 400
+    },
+    {
+      "map": "known-handoff",
+      "seed": 534305,
+      "option": 5,
+      "swapped": 1,
+      "orders": 7,
+      "steps": 400
+    },
+    {
+      "map": "known-multiroom",
+      "seed": 535290,
+      "option": 2,
+      "swapped": 0,
+      "orders": 6,
+      "steps": 400
+    },
+    {
+      "map": "known-multiroom",
+      "seed": 535291,
+      "option": 3,
+      "swapped": 1,
+      "orders": 6,
+      "steps": 400
+    },
+    {
+      "map": "known-multiroom",
+      "seed": 535292,
+      "option": 4,
+      "swapped": 0,
+      "orders": 6,
+      "steps": 400
+    },
+    {
+      "map": "known-multiroom",
+      "seed": 535293,
+      "option": 5,
+      "swapped": 1,
+      "orders": 6,
+      "steps": 400
+    },
+    {
+      "map": "known-multiroom",
+      "seed": 535294,
+      "option": 0,
+      "swapped": 0,
+      "orders": 6,
+      "steps": 400
+    },
+    {
+      "map": "known-multiroom",
+      "seed": 535295,
+      "option": 2,
+      "swapped": 1,
+      "orders": 6,
+      "steps": 400
+    },
+    {
+      "map": "known-multiroom",
+      "seed": 535296,
+      "option": 3,
+      "swapped": 0,
+      "orders": 6,
+      "steps": 400
+    },
+    {
+      "map": "known-multiroom",
+      "seed": 535297,
+      "option": 5,
+      "swapped": 1,
+      "orders": 6,
+      "steps": 400
+    },
+    {
+      "map": "known-multiroom",
+      "seed": 535298,
+      "option": 2,
+      "swapped": 0,
+      "orders": 6,
+      "steps": 400
+    },
+    {
+      "map": "known-multiroom",
+      "seed": 535299,
+      "option": 3,
+      "swapped": 1,
+      "orders": 6,
+      "steps": 400
+    },
+    {
+      "map": "known-multiroom",
+      "seed": 535300,
+      "option": 4,
+      "swapped": 0,
+      "orders": 6,
+      "steps": 400
+    },
+    {
+      "map": "known-multiroom",
+      "seed": 535301,
+      "option": 5,
+      "swapped": 1,
+      "orders": 6,
+      "steps": 400
+    },
+    {
+      "map": "known-multiroom",
+      "seed": 535302,
+      "option": 0,
+      "swapped": 0,
+      "orders": 6,
+      "steps": 400
+    },
+    {
+      "map": "known-multiroom",
+      "seed": 535303,
+      "option": 2,
+      "swapped": 1,
+      "orders": 6,
+      "steps": 400
+    },
+    {
+      "map": "known-multiroom",
+      "seed": 535304,
+      "option": 3,
+      "swapped": 0,
+      "orders": 6,
+      "steps": 400
+    },
+    {
+      "map": "known-multiroom",
+      "seed": 535305,
+      "option": 5,
+      "swapped": 1,
+      "orders": 6,
+      "steps": 400
+    }
+  ],
+  "seconds": 4.987808499950916,
+  "trace": [
+    {
+      "epoch": 1,
+      "train_accuracy": 0.7797890625,
+      "train_cross_entropy": 0.634540014564991
+    },
+    {
+      "epoch": 2,
+      "train_accuracy": 0.927296875,
+      "train_cross_entropy": 0.22776098561286925
+    },
+    {
+      "epoch": 3,
+      "train_accuracy": 0.94134375,
+      "train_cross_entropy": 0.18393540635704994
+    },
+    {
+      "epoch": 4,
+      "train_accuracy": 0.9469375,
+      "train_cross_entropy": 0.16439501816034316
+    },
+    {
+      "epoch": 5,
+      "train_accuracy": 0.9509296875,
+      "train_cross_entropy": 0.15084044408798217
+    },
+    {
+      "epoch": 6,
+      "train_accuracy": 0.9534140625,
+      "train_cross_entropy": 0.14314442199468613
+    },
+    {
+      "epoch": 7,
+      "train_accuracy": 0.9554375,
+      "train_cross_entropy": 0.13582009556889535
+    },
+    {
+      "epoch": 8,
+      "train_accuracy": 0.956875,
+      "train_cross_entropy": 0.1303218939602375
+    },
+    {
+      "epoch": 9,
+      "train_accuracy": 0.9581875,
+      "train_cross_entropy": 0.12636592200398444
+    },
+    {
+      "epoch": 10,
+      "train_accuracy": 0.959578125,
+      "train_cross_entropy": 0.12184231224656104
+    },
+    {
+      "epoch": 11,
+      "train_accuracy": 0.9607109375,
+      "train_cross_entropy": 0.11815490931272507
+    },
+    {
+      "epoch": 12,
+      "train_accuracy": 0.9618125,
+      "train_cross_entropy": 0.11530020086467266
+    },
+    {
+      "epoch": 13,
+      "train_accuracy": 0.962890625,
+      "train_cross_entropy": 0.1117151730954647
+    },
+    {
+      "epoch": 14,
+      "train_accuracy": 0.96371875,
+      "train_cross_entropy": 0.10953480952978134
+    }
+  ],
+  "sha": "3d7582e1811fac82f28afb55444626321c855fc9e563394202d73536aa9f880b"
+}

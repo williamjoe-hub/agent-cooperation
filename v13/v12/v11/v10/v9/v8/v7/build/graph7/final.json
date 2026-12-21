@@ -1,0 +1,49 @@
+{
+  "selected": [
+    9,
+    7,
+    2
+  ],
+  "deltas": {
+    "9": {
+      "balanced": 0,
+      "delivery": 0.375,
+      "patient": 0,
+      "rush": 0.375,
+      "team": -0.0625,
+      "neural": 0.25
+    },
+    "7": {
+      "balanced": 0.1875,
+      "delivery": 0,
+      "patient": 0.125,
+      "rush": 0.0625,
+      "team": 0,
+      "neural": 0.1875
+    },
+    "4": {
+      "balanced": 0.125,
+      "delivery": 0.0625,
+      "patient": 0.25,
+      "rush": -0.3125,
+      "team": -0.4375,
+      "neural": -0.3125
+    },
+    "2": {
+      "balanced": 0,
+      "delivery": 0.0625,
+      "patient": 0,
+      "rush": 0.0625,
+      "team": 0.0625,
+      "neural": 1.8125
+    },
+    "6": {
+      "balanced": 0.125,
+      "delivery": 0.0625,
+      "patient": 0.0625,
+      "rush": -0.0625,
+      "team": -0.3125,
+      "neural": 0.5
+    }
+  }
+}

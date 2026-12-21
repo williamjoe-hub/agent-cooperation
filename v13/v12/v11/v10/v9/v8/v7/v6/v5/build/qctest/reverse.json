@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ring-9204",
+    "paired_steps": 6400,
+    "hash": "f6badb6b9e16e33310ac6d09b983445d5a9ec55cfa4c789cc9ac35f41840c483"
+  },
+  {
+    "id": "multiroom-9203",
+    "paired_steps": 6400,
+    "hash": "3331ba77e29a101bd99f8ec6ce80c0e495439e49318b1d6688150a99adb8c189"
+  },
+  {
+    "id": "bottleneck-13512",
+    "paired_steps": 6400,
+    "hash": "44b072d44957e7bb3f0d8e3e8d37ecb47462b4f97d32ed18989e46a7318b66e3"
+  },
+  {
+    "id": "open-1000007",
+    "paired_steps": 6400,
+    "hash": "c8d5bfb61ece0246e077edf855713c949eca4726d9649f180dc1a644e94aeeb3"
+  },
+  {
+    "id": "handoff-1000007",
+    "paired_steps": 6400,
+    "hash": "4839b029b0df5736857c539545137c9fd83d8c556a14b03857d613393347000f"
+  },
+  {
+    "id": "multiroom-2147483593",
+    "paired_steps": 6400,
+    "hash": "62d0e8636e2c7ae1f06f29bb0ed2f30dfd920cf53618c44db5f0e00cd4d3f8b5"
+  }
+]

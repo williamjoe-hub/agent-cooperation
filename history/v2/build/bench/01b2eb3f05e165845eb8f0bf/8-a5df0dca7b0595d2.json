@@ -1,0 +1,310 @@
+{
+  "signature": "01b2eb3f05e165845eb8f0bf09f516f3cb5875a6d26fe6b3a625c34ec81ae5a6",
+  "checksum": "b34d344c08b601527a96c9fb06dc4904e53b1eed698facbea646cb5ac9733cc0",
+  "record": {
+    "rows": [
+      {
+        "map": "known-handoff",
+        "family": "handoff",
+        "split": "public",
+        "policy": "final",
+        "partner": "self",
+        "role": -1,
+        "option": null,
+        "flags": null,
+        "reused_from": null,
+        "env_seeds": [
+          80008000,
+          80008001,
+          80008002,
+          80008003
+        ],
+        "seeds0": [
+          80008100,
+          80008101,
+          80008102,
+          80008103
+        ],
+        "seeds1": [
+          80008200,
+          80008201,
+          80008202,
+          80008203
+        ],
+        "random_spawn": true,
+        "swap_starts": true,
+        "init_seconds": 0.11625359999015927,
+        "orders": [
+          11,
+          11,
+          11,
+          11
+        ],
+        "mean": 11.0,
+        "std": 0.0,
+        "zero_rate": 0.0,
+        "act_seconds": 0.031924899318255484,
+        "max_batch_seconds": 0.005073000036645681
+      },
+      {
+        "map": "known-handoff",
+        "family": "handoff",
+        "split": "public",
+        "policy": "final",
+        "partner": "balanced",
+        "role": 0,
+        "option": null,
+        "flags": null,
+        "reused_from": null,
+        "env_seeds": [
+          80008000,
+          80008001,
+          80008002,
+          80008003
+        ],
+        "seeds0": [
+          80008100,
+          80008101,
+          80008102,
+          80008103
+        ],
+        "seeds1": [
+          80008200,
+          80008201,
+          80008202,
+          80008203
+        ],
+        "random_spawn": true,
+        "swap_starts": true,
+        "init_seconds": 0.058700199995655566,
+        "orders": [
+          7,
+          7,
+          8,
+          7
+        ],
+        "mean": 7.25,
+        "std": 0.4330127018922193,
+        "zero_rate": 0.0,
+        "act_seconds": 0.6319382005603984,
+        "max_batch_seconds": 0.014375400030985475
+      },
+      {
+        "map": "known-handoff",
+        "family": "handoff",
+        "split": "public",
+        "policy": "final",
+        "partner": "balanced",
+        "role": 1,
+        "option": null,
+        "flags": null,
+        "reused_from": null,
+        "env_seeds": [
+          80008000,
+          80008001,
+          80008002,
+          80008003
+        ],
+        "seeds0": [
+          80008100,
+          80008101,
+          80008102,
+          80008103
+        ],
+        "seeds1": [
+          80008200,
+          80008201,
+          80008202,
+          80008203
+        ],
+        "random_spawn": true,
+        "swap_starts": true,
+        "init_seconds": 0.05236999999033287,
+        "orders": [
+          7,
+          7,
+          8,
+          8
+        ],
+        "mean": 7.5,
+        "std": 0.5,
+        "zero_rate": 0.0,
+        "act_seconds": 0.33598899946082383,
+        "max_batch_seconds": 0.012134099961258471
+      },
+      {
+        "map": "known-handoff",
+        "family": "handoff",
+        "split": "public",
+        "policy": "final",
+        "partner": "delivery",
+        "role": 0,
+        "option": null,
+        "flags": null,
+        "reused_from": null,
+        "env_seeds": [
+          80008000,
+          80008001,
+          80008002,
+          80008003
+        ],
+        "seeds0": [
+          80008100,
+          80008101,
+          80008102,
+          80008103
+        ],
+        "seeds1": [
+          80008200,
+          80008201,
+          80008202,
+          80008203
+        ],
+        "random_spawn": true,
+        "swap_starts": true,
+        "init_seconds": 0.047487500007264316,
+        "orders": [
+          8,
+          8,
+          7,
+          7
+        ],
+        "mean": 7.5,
+        "std": 0.5,
+        "zero_rate": 0.0,
+        "act_seconds": 0.6421328001888469,
+        "max_batch_seconds": 0.10308549995534122
+      },
+      {
+        "map": "known-handoff",
+        "family": "handoff",
+        "split": "public",
+        "policy": "final",
+        "partner": "delivery",
+        "role": 1,
+        "option": null,
+        "flags": null,
+        "reused_from": null,
+        "env_seeds": [
+          80008000,
+          80008001,
+          80008002,
+          80008003
+        ],
+        "seeds0": [
+          80008100,
+          80008101,
+          80008102,
+          80008103
+        ],
+        "seeds1": [
+          80008200,
+          80008201,
+          80008202,
+          80008203
+        ],
+        "random_spawn": true,
+        "swap_starts": true,
+        "init_seconds": 0.05183830001624301,
+        "orders": [
+          8,
+          7,
+          8,
+          7
+        ],
+        "mean": 7.5,
+        "std": 0.5,
+        "zero_rate": 0.0,
+        "act_seconds": 0.37742410064674914,
+        "max_batch_seconds": 0.12538809998659417
+      },
+      {
+        "map": "known-handoff",
+        "family": "handoff",
+        "split": "public",
+        "policy": "final",
+        "partner": "patient",
+        "role": 0,
+        "option": null,
+        "flags": null,
+        "reused_from": null,
+        "env_seeds": [
+          80008000,
+          80008001,
+          80008002,
+          80008003
+        ],
+        "seeds0": [
+          80008100,
+          80008101,
+          80008102,
+          80008103
+        ],
+        "seeds1": [
+          80008200,
+          80008201,
+          80008202,
+          80008203
+        ],
+        "random_spawn": true,
+        "swap_starts": true,
+        "init_seconds": 0.07231519999913871,
+        "orders": [
+          7,
+          8,
+          7,
+          7
+        ],
+        "mean": 7.25,
+        "std": 0.4330127018922193,
+        "zero_rate": 0.0,
+        "act_seconds": 0.4536487006698735,
+        "max_batch_seconds": 0.01583249995019287
+      },
+      {
+        "map": "known-handoff",
+        "family": "handoff",
+        "split": "public",
+        "policy": "final",
+        "partner": "patient",
+        "role": 1,
+        "option": null,
+        "flags": null,
+        "reused_from": null,
+        "env_seeds": [
+          80008000,
+          80008001,
+          80008002,
+          80008003
+        ],
+        "seeds0": [
+          80008100,
+          80008101,
+          80008102,
+          80008103
+        ],
+        "seeds1": [
+          80008200,
+          80008201,
+          80008202,
+          80008203
+        ],
+        "random_spawn": true,
+        "swap_starts": true,
+        "init_seconds": 0.05714950000401586,
+        "orders": [
+          8,
+          7,
+          8,
+          7
+        ],
+        "mean": 7.5,
+        "std": 0.5,
+        "zero_rate": 0.0,
+        "act_seconds": 0.25258529908023775,
+        "max_batch_seconds": 0.009333900001365691
+      }
+    ],
+    "worker_seconds": 12.003484900051262
+  }
+}

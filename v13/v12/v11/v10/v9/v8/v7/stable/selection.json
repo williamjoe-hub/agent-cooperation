@@ -1,0 +1,81 @@
+{
+  "source": "011e67d4dec81551bd1a57470dcd35a9d027eecf1aa75ea04851251acaca41e0",
+  "archive": "636e2b4291de1396425d5dd9145e827be8df0dabb9489b4b19c1ab8916b11406",
+  "support": {
+    "9": {
+      "net": 15,
+      "two": 4
+    },
+    "7": {
+      "net": 9,
+      "two": 3
+    },
+    "2": {
+      "net": 32,
+      "two": 25
+    }
+  },
+  "active": [
+    9,
+    7
+  ],
+  "alignment": [
+    "board0",
+    "board5"
+  ],
+  "affected": [
+    2,
+    9
+  ],
+  "hashes": {
+    "agent": {
+      "alignment.npz": "5ae768b9c31af82720bb73552584d6a4fa1a88c133c3162b667abcbdc5488d66",
+      "context_policy.py": "a01215eb0b8820ece3c0990b2d401c4b4514e4615c666cf5576a1a6f68f881ab",
+      "coord.py": "8fd0b8bbf85f905b67e593f577c4502732852f07761cb0f0914fdff3c476edb2",
+      "core.py": "7f551d1ec5a7f6ba29269e825787528137261bf7a7c675ec81228af19875c930",
+      "cross.py": "4105e0df7febf168c48b233357a74fce9c47b813aca5f1508b038046c4b33a0f",
+      "dynamics.py": "93ef4764d51860aea8842c24f8187b52a4ad64a1a0eac8770fba2e727a8ca76e",
+      "exact.py": "06fc015a66ebcb10c62de77ecd599d74b93949fd2acb27327c949a0d5deac290",
+      "gate.npz": "0deba73da2fe1173309992327ac1cb5ff70bcc79c12f8eff29041ad28046610e",
+      "hatch.py": "9cce57d8f0bdd512334afc8211fdb324adff82deb7fdb33bca359f2efa3d6985",
+      "mixture.py": "de6408f73fcac7fb7b257dfb75a96d357d5b1cc0608db37f47ff5a89219d38c2",
+      "model.npz": "a799bd8222adc9b7e6921fe4b61be3b5771a1eccce06bea929dd27c96ce1c761",
+      "reconnect.py": "edd76275b27bceaeb6cf5bfba41a042b1516fcb80e26da299abbc1d44743518a",
+      "responder.py": "18a820ec9be37a1f4c7c576bb889a55b9ac5ea08db98b5ba1206fd03a30d9655",
+      "response.npz": "13ca39a0c5505bc81e0fbd21ab627596f5a3f609e72b15499442ae9441e71cc7",
+      "robust.py": "1a106f582d964a2e10c5ce662e4c79ee5d7d8a58cbb02979c178bcc7affbd37a",
+      "skills.npz": "08959c62048a23b9d2cf7f216e2eb13c2b71ad1aca23a9326346641f05716b16",
+      "special6.npz": "cb6f8d982baef6f4bc1c6cc44b1f5eac58c260938a64815ede942e1a73a9ee2a",
+      "submission.py": "e71ddba02cf7c50b75c7aded933afaf2c94b5788bdb74bfd43b03567b558a730",
+      "swarmteam.py": "4a9748b56a0e47a5c3cbf83fd423190d13542c0a5d0cef5e0bbbde3d7fffe303",
+      "team.py": "2e48e512c0fdbd92ef305104dbd55bb40db6f02cef69dada178099d92b303d10",
+      "values.npz": "8c31b0fc0f795dc8f0ed652dbfb980d7aac0f77883a12df13bdb476ca2051e5d"
+    },
+    "neural": {
+      "src/neural_partner.py": "fbe3f987baf320a9dbac62d06766ae48ce04a7f9350d2109a88a464040dc6da4",
+      "src/dynamics.py": "93ef4764d51860aea8842c24f8187b52a4ad64a1a0eac8770fba2e727a8ca76e",
+      "src/core.py": "7f551d1ec5a7f6ba29269e825787528137261bf7a7c675ec81228af19875c930",
+      "public-maps.json": "53a320ab4be8f7ed860d15731a47451da02b4b7a6cdc52eb26037106f3046de3",
+      "logs/neural_partner.npz": "b10ebfec3115cc547f4faa73d6dc6171706119cc353432af4256a358ed6d9a24"
+    },
+    "evaluation": {
+      "heldout.py": "54985e478242dbefaf378d143a086930a0ca97db69ebb760b1f147148c751cc2",
+      "evaluate.py": "377a64cc4f837d9f68ce56d34d0cf383d9b29de146e5e3bfb67b33d1c89525a7",
+      "arena/engine.py": "eb24bcc3517469cef7574f6683031571ce2a77c8b1c56e497cd99ae0af954398",
+      "arena/maps.py": "23fb9f37a1331b313b9220ff00a0ec8cb2bb90ef6fb1938de77ffb7625ce5101",
+      "arena/common.py": "fc0f77418d601771f354b1ecdb75f5cbea053bb857de91637d83c4907bf1a957",
+      "policy_lib.py": "4e4a6c447f7821bd7d6c43f557dbb567e299126aadf35362695c8c046de93185"
+    },
+    "external": {
+      "build/zoo6/team.npz": "3c162a210f094350b66f3b52f0b3f37540a4a8b53f00abfef4daf8fa8b4457f9",
+      "build/zoo6/rush.npz": "61c36722540b1fa43a9288f6590efe4365028af5a92557ee83258682eaeef54b",
+      "build/zoo6/hold.npz": "4660e246f7826ec77901d7aa800fe4573146a67a1f33cf4a0ce76587030107c5",
+      "build/zoo6/partner6.py": "7b9b0cea2a3c89ade7d810f2d194901cb655fe1fcfdf8dad6a1a8ef291752e37",
+      "src/neural_partner.py": "fbe3f987baf320a9dbac62d06766ae48ce04a7f9350d2109a88a464040dc6da4",
+      "src/zoo_eval.py": "382bd953b9bf7cb61a7751ae00b2f313450b4ccea04480c0fcbac60b5f4c457f",
+      "v5/src/core.py": "7f551d1ec5a7f6ba29269e825787528137261bf7a7c675ec81228af19875c930",
+      "v5/src/cross.py": "4105e0df7febf168c48b233357a74fce9c47b813aca5f1508b038046c4b33a0f",
+      "v5/src/dynamics.py": "93ef4764d51860aea8842c24f8187b52a4ad64a1a0eac8770fba2e727a8ca76e"
+    }
+  }
+}

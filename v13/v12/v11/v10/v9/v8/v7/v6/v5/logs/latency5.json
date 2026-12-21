@@ -1,0 +1,495 @@
+{
+  "archive_sha256": "3f8a8cf1dc275d02efa7582e29e64c78eb5e737ef80e51ada147c67d664ee3d0",
+  "policy_sha256": {
+    "submission.py": "46cf5cec2b038684923e54f6b7ddb8c4ce5dc1f885c9afefccdeaffce90338d8",
+    "core.py": "7f551d1ec5a7f6ba29269e825787528137261bf7a7c675ec81228af19875c930",
+    "dynamics.py": "93ef4764d51860aea8842c24f8187b52a4ad64a1a0eac8770fba2e727a8ca76e",
+    "team.py": "2e48e512c0fdbd92ef305104dbd55bb40db6f02cef69dada178099d92b303d10",
+    "cross.py": "4105e0df7febf168c48b233357a74fce9c47b813aca5f1508b038046c4b33a0f",
+    "coord.py": "8fd0b8bbf85f905b67e593f577c4502732852f07761cb0f0914fdff3c476edb2",
+    "skills.npz": "6f11347b9140012026cdd6979e41d2c4aee4c889dba554059f8d3f6be9f04e43",
+    "model.npz": "a799bd8222adc9b7e6921fe4b61be3b5771a1eccce06bea929dd27c96ce1c761",
+    "response.npz": "13ca39a0c5505bc81e0fbd21ab627596f5a3f609e72b15499442ae9441e71cc7",
+    "responder.py": "d20d6ec621346dc09aa2003b0854a4941ced0a70fa344d8c34b7fde4de713a3c",
+    "reconnect.py": "edd76275b27bceaeb6cf5bfba41a042b1516fcb80e26da299abbc1d44743518a",
+    "robust.py": "1a106f582d964a2e10c5ce662e4c79ee5d7d8a58cbb02979c178bcc7affbd37a",
+    "swarmteam.py": "4a9748b56a0e47a5c3cbf83fd423190d13542c0a5d0cef5e0bbbde3d7fffe303",
+    "values.npz": "56759e4b6411f427fdcf5f9e0f0eecce63168a94ba57f98a0c60ce338ad9b104",
+    "gate.npz": "24cf67a914692edaf57ee3f3430a8aadfa65d967e76c35f6ef4298f1f7545202",
+    "exact.py": "06fc015a66ebcb10c62de77ecd599d74b93949fd2acb27327c949a0d5deac290",
+    "hatch.py": "9cce57d8f0bdd512334afc8211fdb324adff82deb7fdb33bca359f2efa3d6985"
+  },
+  "logs_sha256": {
+    "verify.json": "460da65b09c4920dfe7c23faf4c27eefe9144040390db92271d8614af5c0899b",
+    "final.json": "d3d8cd53b130d372de01bc72c5eeb43dc18da1a5cd80b6d5844c97a1a834e598",
+    "fresh.json": "ae55dc05e748c1670b207b5a7bd2730f375e99f04dee0aebceefdc2a959fac34",
+    "extra.json": "b6e4775760b3d3e3d1b8daf0673ae958aaf6f4da37ba3bed3edc9586632470bd",
+    "heldout-current.json": "df4f151a65892d43815ff20b3d8d1e173567dd80c836b04e11f651d14e9ad3e3",
+    "blind.json": "97dca52a0c81dff56cdff43f1d196b4b7e5da3db86c643d1d645d21b022c08fb",
+    "independent.json": "1edcd9d3df92698a48f0e53e510a21d0846ea4d342f229829f0036833243cb5f",
+    "cold.json": "57e1f664c27719743773d14083074710f655b4961427ab8ecef1c4ee30b750e5"
+  },
+  "limits_seconds": {
+    "init_seconds": 30,
+    "max_batch_seconds": 5,
+    "act_seconds": 120
+  },
+  "suites": {
+    "final": {
+      "conditions": 140,
+      "episodes": 2240,
+      "maps": 20,
+      "metrics": {
+        "init_seconds": {
+          "p50": 0.12204400001792237,
+          "p95": 0.2485834500315832,
+          "max": 0.402342600049451,
+          "slowest": {
+            "source": "final",
+            "map": "forced_coord",
+            "family": "handoff",
+            "partner": "self",
+            "role": -1
+          },
+          "over_limit": 0
+        },
+        "max_batch_seconds": {
+          "p50": 0.32682524996926077,
+          "p95": 1.2340588100079912,
+          "max": 1.8585179999936372,
+          "slowest": {
+            "source": "final",
+            "map": "multiroom-7302",
+            "family": "multiroom",
+            "partner": "self",
+            "role": -1
+          },
+          "over_limit": 0
+        },
+        "act_seconds": {
+          "p50": 5.82645434938604,
+          "p95": 17.187074743807898,
+          "max": 22.187922201119363,
+          "slowest": {
+            "source": "final",
+            "map": "cramped_room",
+            "family": "open",
+            "partner": "balanced",
+            "role": 1
+          },
+          "over_limit": 0
+        }
+      },
+      "alerts": [],
+      "sum_act_seconds": 932.255281291611,
+      "sum_recorded_init_seconds": 19.366523799893912
+    },
+    "fresh": {
+      "conditions": 70,
+      "episodes": 1120,
+      "maps": 10,
+      "metrics": {
+        "init_seconds": {
+          "p50": 0.11654865002492443,
+          "p95": 0.24685308497573716,
+          "max": 0.32267060002777725,
+          "slowest": {
+            "source": "fresh",
+            "map": "bottleneck-13511",
+            "family": "bottleneck",
+            "partner": "self",
+            "role": -1
+          },
+          "over_limit": 0
+        },
+        "max_batch_seconds": {
+          "p50": 0.43732484997599386,
+          "p95": 1.6207589150115367,
+          "max": 3.2249403000460006,
+          "slowest": {
+            "source": "fresh",
+            "map": "bottleneck-13512",
+            "family": "bottleneck",
+            "partner": "self",
+            "role": -1
+          },
+          "over_limit": 0
+        },
+        "act_seconds": {
+          "p50": 11.222716199816205,
+          "p95": 21.34507061423792,
+          "max": 30.543826399662066,
+          "slowest": {
+            "source": "fresh",
+            "map": "open-13511",
+            "family": "open",
+            "partner": "balanced",
+            "role": 0
+          },
+          "over_limit": 0
+        }
+      },
+      "alerts": [],
+      "sum_act_seconds": 810.6869528984535,
+      "sum_recorded_init_seconds": 9.76491570007056
+    },
+    "extra": {
+      "conditions": 90,
+      "episodes": 1440,
+      "maps": 30,
+      "metrics": {
+        "init_seconds": {
+          "p50": 0.11643944997922517,
+          "p95": 0.3111929650156525,
+          "max": 0.3597209000145085,
+          "slowest": {
+            "source": "extra",
+            "map": "open-9201",
+            "family": "open",
+            "partner": "self",
+            "role": -1
+          },
+          "over_limit": 0
+        },
+        "max_batch_seconds": {
+          "p50": 0.42873765001422726,
+          "p95": 1.986895850012661,
+          "max": 2.305754800036084,
+          "slowest": {
+            "source": "extra",
+            "map": "ring-9205",
+            "family": "ring",
+            "partner": "self",
+            "role": -1
+          },
+          "over_limit": 0
+        },
+        "act_seconds": {
+          "p50": 10.59919095018995,
+          "p95": 25.042947070006626,
+          "max": 33.09035470080562,
+          "slowest": {
+            "source": "extra",
+            "map": "multiroom-9203",
+            "family": "multiroom",
+            "partner": "balanced",
+            "role": 1
+          },
+          "over_limit": 0
+        }
+      },
+      "alerts": [],
+      "sum_act_seconds": 982.5010189944878,
+      "sum_recorded_init_seconds": 13.97720300022047
+    },
+    "heldout-current": {
+      "conditions": 20,
+      "episodes": 320,
+      "maps": 10,
+      "metrics": {
+        "init_seconds": {
+          "p50": 0.16874215001007542,
+          "p95": 0.23999272500514052,
+          "max": 0.2411275000195019,
+          "slowest": {
+            "source": "heldout-current",
+            "map": "known-multiroom",
+            "family": "multiroom",
+            "partner": "neural",
+            "role": 0
+          },
+          "over_limit": 0
+        },
+        "max_batch_seconds": {
+          "p50": 0.2997598499932792,
+          "p95": 0.4564303600287531,
+          "max": 0.5190060999593697,
+          "slowest": {
+            "source": "heldout-current",
+            "map": "counter_circuit",
+            "family": "ring",
+            "partner": "neural",
+            "role": 1
+          },
+          "over_limit": 0
+        },
+        "act_seconds": {
+          "p50": 9.135470549575984,
+          "p95": 14.531597130317824,
+          "max": 14.890321499085985,
+          "slowest": {
+            "source": "heldout-current",
+            "map": "counter_circuit",
+            "family": "ring",
+            "partner": "neural",
+            "role": 1
+          },
+          "over_limit": 0
+        }
+      },
+      "alerts": [],
+      "sum_act_seconds": 188.47599989635637,
+      "sum_recorded_init_seconds": 3.4062677001347765
+    },
+    "blind": {
+      "conditions": 50,
+      "episodes": 800,
+      "maps": 10,
+      "metrics": {
+        "init_seconds": {
+          "p50": 0.1184376000019256,
+          "p95": 0.2741940399893792,
+          "max": 0.3033724000561051,
+          "slowest": {
+            "source": "blind",
+            "map": "open-38201",
+            "family": "open",
+            "partner": "self",
+            "role": -1
+          },
+          "over_limit": 0
+        },
+        "max_batch_seconds": {
+          "p50": 0.38695644997642376,
+          "p95": 1.583661740014212,
+          "max": 2.078869500022847,
+          "slowest": {
+            "source": "blind",
+            "map": "bottleneck-38202",
+            "family": "bottleneck",
+            "partner": "self",
+            "role": -1
+          },
+          "over_limit": 0
+        },
+        "act_seconds": {
+          "p50": 8.029090849828208,
+          "p95": 22.51298365488474,
+          "max": 28.546159200544935,
+          "slowest": {
+            "source": "blind",
+            "map": "ring-38201",
+            "family": "ring",
+            "partner": "balanced",
+            "role": 0
+          },
+          "over_limit": 0
+        }
+      },
+      "alerts": [],
+      "sum_act_seconds": 478.07293220062274,
+      "sum_recorded_init_seconds": 8.04520970012527
+    },
+    "independent": {
+      "conditions": 50,
+      "episodes": 800,
+      "maps": 10,
+      "metrics": {
+        "init_seconds": {
+          "p50": 0.1280929000058677,
+          "p95": 0.27904261998482977,
+          "max": 0.2903063999838196,
+          "slowest": {
+            "source": "independent",
+            "map": "handoff-44001",
+            "family": "handoff",
+            "partner": "self",
+            "role": -1
+          },
+          "over_limit": 0
+        },
+        "max_batch_seconds": {
+          "p50": 0.4240715499909129,
+          "p95": 1.5065375399979526,
+          "max": 2.2280731999780983,
+          "slowest": {
+            "source": "independent",
+            "map": "multiroom-44002",
+            "family": "multiroom",
+            "partner": "self",
+            "role": -1
+          },
+          "over_limit": 0
+        },
+        "act_seconds": {
+          "p50": 9.432430499640759,
+          "p95": 32.85413957039709,
+          "max": 73.11777349939803,
+          "slowest": {
+            "source": "independent",
+            "map": "multiroom-44002",
+            "family": "multiroom",
+            "partner": "balanced",
+            "role": 1
+          },
+          "over_limit": 0
+        }
+      },
+      "alerts": [],
+      "sum_act_seconds": 668.7234433038975,
+      "sum_recorded_init_seconds": 8.741970799746923
+    },
+    "mixed120": {
+      "conditions": 120,
+      "episodes": 1920,
+      "maps": 20,
+      "metrics": {
+        "init_seconds": {
+          "p50": 0.1243110500217881,
+          "p95": 0.27443687000486533,
+          "max": 0.402342600049451,
+          "slowest": {
+            "source": "final",
+            "map": "forced_coord",
+            "family": "handoff",
+            "partner": "self",
+            "role": -1
+          },
+          "over_limit": 0
+        },
+        "max_batch_seconds": {
+          "p50": 0.31589639998856,
+          "p95": 1.220211095016566,
+          "max": 2.078869500022847,
+          "slowest": {
+            "source": "blind",
+            "map": "bottleneck-38202",
+            "family": "bottleneck",
+            "partner": "self",
+            "role": -1
+          },
+          "over_limit": 0
+        },
+        "act_seconds": {
+          "p50": 6.157709300139686,
+          "p95": 20.57441983518365,
+          "max": 28.546159200544935,
+          "slowest": {
+            "source": "blind",
+            "map": "ring-38201",
+            "family": "ring",
+            "partner": "balanced",
+            "role": 0
+          },
+          "over_limit": 0
+        }
+      },
+      "alerts": [],
+      "sum_act_seconds": 869.9673978959327,
+      "sum_recorded_init_seconds": 19.103593700157944,
+      "local_act_sum_above_1800s": false,
+      "by_source_act_seconds": {
+        "final_public_subset": 203.41846579895355,
+        "heldout-current": 188.47599989635637,
+        "blind": 478.07293220062274
+      }
+    }
+  },
+  "cold": {
+    "wall": {
+      "conditions": 6,
+      "episodes": 96,
+      "maps": 6,
+      "metrics": {
+        "init_seconds": {
+          "p50": 0.579431599995587,
+          "p95": 0.818286400026409,
+          "max": 0.8482557000243105,
+          "slowest": {
+            "source": "cold",
+            "map": "multiroom-20264",
+            "family": "multiroom",
+            "partner": "balanced",
+            "role": 1
+          },
+          "over_limit": 0
+        },
+        "max_batch_seconds": {
+          "p50": 0.7076303999929223,
+          "p95": 2.4394501250208123,
+          "max": 2.8942668000236154,
+          "slowest": {
+            "source": "cold",
+            "map": "multiroom-20264",
+            "family": "multiroom",
+            "partner": "balanced",
+            "role": 1
+          },
+          "over_limit": 0
+        },
+        "act_seconds": {
+          "p50": 11.715484000596916,
+          "p95": 22.427423350483878,
+          "max": 23.36128500063205,
+          "slowest": {
+            "source": "cold",
+            "map": "multiroom-20264",
+            "family": "multiroom",
+            "partner": "balanced",
+            "role": 1
+          },
+          "over_limit": 0
+        }
+      },
+      "alerts": [],
+      "sum_act_seconds": 70.40799360099481,
+      "sum_recorded_init_seconds": 3.643984900030773
+    },
+    "cpu": {
+      "conditions": 6,
+      "episodes": 96,
+      "maps": 6,
+      "metrics": {
+        "init_seconds": {
+          "p50": 0.4140625,
+          "p95": 0.48046875,
+          "max": 0.5,
+          "slowest": {
+            "source": "cold",
+            "map": "multiroom-20264",
+            "family": "multiroom",
+            "partner": "balanced",
+            "role": 1
+          },
+          "over_limit": 0
+        },
+        "max_batch_seconds": {
+          "p50": 0.6875,
+          "p95": 1.93359375,
+          "max": 2.21875,
+          "slowest": {
+            "source": "cold",
+            "map": "multiroom-20264",
+            "family": "multiroom",
+            "partner": "balanced",
+            "role": 1
+          },
+          "over_limit": 0
+        },
+        "act_seconds": {
+          "p50": 11.2421875,
+          "p95": 21.4375,
+          "max": 22.203125,
+          "slowest": {
+            "source": "cold",
+            "map": "multiroom-20264",
+            "family": "multiroom",
+            "partner": "balanced",
+            "role": 1
+          },
+          "over_limit": 0
+        }
+      },
+      "alerts": [],
+      "sum_act_seconds": 67.53125,
+      "sum_recorded_init_seconds": 2.5625
+    }
+  },
+  "notes": [
+    "Seconds, with linear quantiles over conditions. max_batch_seconds is each condition's maximum call time, not the distribution of all calls.",
+    "All ordinary suites use elapsed wall time. Cold starts include import and initialization. CPU times are reported separately.",
+    "Self-play uses role -1. For self-play the logs sum act calls from both controlled roles and record the larger initialization time.",
+    "mixed120 reuses 50 public main cells, 20 public neural cells and 50 blind cells. No other suite contributes.",
+    "The 1800-second flag compares a sum of timed policy calls to the course end-to-end limit for local reference only. It excludes simulator, other teammates, startup and scheduling. These measurements cannot certify OJ runtime."
+  ]
+}

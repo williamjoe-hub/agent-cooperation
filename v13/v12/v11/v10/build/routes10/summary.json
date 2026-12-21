@@ -1,0 +1,21 @@
+{
+  "map": "known-multiroom",
+  "source": "08959c62048a23b9d2cf7f216e2eb13c2b71ad1aca23a9326346641f05716b16",
+  "table": "63cc8d8a4de1f492358d97075b3c4298136620026f47257dd4a7321e88c504a7",
+  "jobs": [
+    "try1"
+  ],
+  "cutoff": 390,
+  "n": 2,
+  "quota": 13,
+  "existing": [
+    9472,
+    11232
+  ],
+  "expanded": [
+    9952,
+    11232
+  ],
+  "forecast": 0.042735042735042736,
+  "weighted": 0.002442002442002442
+}

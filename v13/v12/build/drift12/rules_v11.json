@@ -1,0 +1,1353 @@
+{
+ "archive": "8ba95d441f6aa816ea17c5156e933ee6701c548a15105ce315de7d7aaa55976d",
+ "script": "7026bc9ed0be0f87132993d7baa299f73294736d128fe161197df8716a322d11",
+ "config": {
+  "tag": "rules",
+  "maps": [
+   3,
+   7,
+   9,
+   1,
+   4,
+   5,
+   6
+  ],
+  "versions": [
+   9,
+   11
+  ],
+  "names": [
+   "balanced",
+   "delivery",
+   "patient"
+  ],
+  "n": 4,
+  "seed": 6540380,
+  "workers": 4
+ },
+ "data": [
+  {
+   "v": 11,
+   "idx": 3,
+   "peer": "balanced",
+   "seed": 6540380,
+   "n": 4,
+   "rows": [
+    {
+     "role": 0,
+     "orders": [
+      17,
+      24,
+      19,
+      24
+     ],
+     "exact_repeats": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "no_peer_change": [
+      76,
+      205,
+      80,
+      206
+     ],
+     "peer_deliveries": [
+      9,
+      24,
+      10,
+      24
+     ]
+    },
+    {
+     "role": 1,
+     "orders": [
+      24,
+      18,
+      24,
+      19
+     ],
+     "exact_repeats": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "no_peer_change": [
+      192,
+      74,
+      205,
+      82
+     ],
+     "peer_deliveries": [
+      24,
+      9,
+      24,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "v": 11,
+   "idx": 3,
+   "peer": "delivery",
+   "seed": 6540380,
+   "n": 4,
+   "rows": [
+    {
+     "role": 0,
+     "orders": [
+      18,
+      25,
+      19,
+      24
+     ],
+     "exact_repeats": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "no_peer_change": [
+      76,
+      215,
+      55,
+      207
+     ],
+     "peer_deliveries": [
+      9,
+      25,
+      10,
+      24
+     ]
+    },
+    {
+     "role": 1,
+     "orders": [
+      25,
+      18,
+      25,
+      19
+     ],
+     "exact_repeats": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "no_peer_change": [
+      201,
+      78,
+      215,
+      55
+     ],
+     "peer_deliveries": [
+      25,
+      10,
+      25,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "v": 11,
+   "idx": 3,
+   "peer": "patient",
+   "seed": 6540380,
+   "n": 4,
+   "rows": [
+    {
+     "role": 0,
+     "orders": [
+      18,
+      25,
+      18,
+      24
+     ],
+     "exact_repeats": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "no_peer_change": [
+      84,
+      219,
+      75,
+      218
+     ],
+     "peer_deliveries": [
+      9,
+      25,
+      10,
+      24
+     ]
+    },
+    {
+     "role": 1,
+     "orders": [
+      25,
+      18,
+      25,
+      19
+     ],
+     "exact_repeats": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "no_peer_change": [
+      207,
+      71,
+      219,
+      68
+     ],
+     "peer_deliveries": [
+      25,
+      10,
+      25,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "v": 11,
+   "idx": 7,
+   "peer": "balanced",
+   "seed": 6540380,
+   "n": 4,
+   "rows": [
+    {
+     "role": 0,
+     "orders": [
+      11,
+      12,
+      12,
+      12
+     ],
+     "exact_repeats": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "no_peer_change": [
+      53,
+      28,
+      35,
+      34
+     ],
+     "peer_deliveries": [
+      10,
+      10,
+      11,
+      9
+     ]
+    },
+    {
+     "role": 1,
+     "orders": [
+      11,
+      12,
+      12,
+      12
+     ],
+     "exact_repeats": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "no_peer_change": [
+      36,
+      45,
+      47,
+      25
+     ],
+     "peer_deliveries": [
+      10,
+      12,
+      10,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "v": 11,
+   "idx": 7,
+   "peer": "delivery",
+   "seed": 6540380,
+   "n": 4,
+   "rows": [
+    {
+     "role": 0,
+     "orders": [
+      12,
+      12,
+      12,
+      12
+     ],
+     "exact_repeats": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "no_peer_change": [
+      38,
+      30,
+      50,
+      33
+     ],
+     "peer_deliveries": [
+      10,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "role": 1,
+     "orders": [
+      12,
+      12,
+      12,
+      12
+     ],
+     "exact_repeats": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "no_peer_change": [
+      26,
+      56,
+      26,
+      51
+     ],
+     "peer_deliveries": [
+      9,
+      12,
+      9,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "v": 11,
+   "idx": 7,
+   "peer": "patient",
+   "seed": 6540380,
+   "n": 4,
+   "rows": [
+    {
+     "role": 0,
+     "orders": [
+      11,
+      12,
+      12,
+      12
+     ],
+     "exact_repeats": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "no_peer_change": [
+      45,
+      18,
+      70,
+      43
+     ],
+     "peer_deliveries": [
+      9,
+      8,
+      12,
+      12
+     ]
+    },
+    {
+     "role": 1,
+     "orders": [
+      11,
+      12,
+      12,
+      12
+     ],
+     "exact_repeats": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "no_peer_change": [
+      30,
+      42,
+      45,
+      39
+     ],
+     "peer_deliveries": [
+      8,
+      10,
+      10,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "v": 11,
+   "idx": 9,
+   "peer": "balanced",
+   "seed": 6540380,
+   "n": 4,
+   "rows": [
+    {
+     "role": 0,
+     "orders": [
+      10,
+      9,
+      10,
+      10
+     ],
+     "exact_repeats": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "no_peer_change": [
+      47,
+      30,
+      45,
+      31
+     ],
+     "peer_deliveries": [
+      9,
+      9,
+      8,
+      10
+     ]
+    },
+    {
+     "role": 1,
+     "orders": [
+      10,
+      10,
+      10,
+      10
+     ],
+     "exact_repeats": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "no_peer_change": [
+      27,
+      28,
+      24,
+      33
+     ],
+     "peer_deliveries": [
+      9,
+      9,
+      10,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "v": 11,
+   "idx": 9,
+   "peer": "delivery",
+   "seed": 6540380,
+   "n": 4,
+   "rows": [
+    {
+     "role": 0,
+     "orders": [
+      10,
+      10,
+      10,
+      9
+     ],
+     "exact_repeats": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "no_peer_change": [
+      96,
+      96,
+      93,
+      95
+     ],
+     "peer_deliveries": [
+      10,
+      10,
+      10,
+      9
+     ]
+    },
+    {
+     "role": 1,
+     "orders": [
+      10,
+      10,
+      9,
+      9
+     ],
+     "exact_repeats": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "no_peer_change": [
+      95,
+      91,
+      85,
+      64
+     ],
+     "peer_deliveries": [
+      10,
+      9,
+      9,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "v": 11,
+   "idx": 9,
+   "peer": "patient",
+   "seed": 6540380,
+   "n": 4,
+   "rows": [
+    {
+     "role": 0,
+     "orders": [
+      11,
+      10,
+      10,
+      10
+     ],
+     "exact_repeats": [
+      0,
+      7,
+      0,
+      0
+     ],
+     "no_peer_change": [
+      24,
+      29,
+      45,
+      39
+     ],
+     "peer_deliveries": [
+      10,
+      10,
+      8,
+      9
+     ]
+    },
+    {
+     "role": 1,
+     "orders": [
+      10,
+      10,
+      11,
+      10
+     ],
+     "exact_repeats": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "no_peer_change": [
+      30,
+      46,
+      21,
+      35
+     ],
+     "peer_deliveries": [
+      10,
+      9,
+      10,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "v": 11,
+   "idx": 1,
+   "peer": "balanced",
+   "seed": 6540380,
+   "n": 4,
+   "rows": [
+    {
+     "role": 0,
+     "orders": [
+      14,
+      16,
+      14,
+      15
+     ],
+     "exact_repeats": [
+      2,
+      0,
+      2,
+      1
+     ],
+     "no_peer_change": [
+      44,
+      42,
+      45,
+      41
+     ],
+     "peer_deliveries": [
+      10,
+      11,
+      10,
+      12
+     ]
+    },
+    {
+     "role": 1,
+     "orders": [
+      15,
+      14,
+      16,
+      14
+     ],
+     "exact_repeats": [
+      0,
+      2,
+      0,
+      2
+     ],
+     "no_peer_change": [
+      41,
+      44,
+      42,
+      45
+     ],
+     "peer_deliveries": [
+      11,
+      10,
+      11,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "v": 11,
+   "idx": 1,
+   "peer": "delivery",
+   "seed": 6540380,
+   "n": 4,
+   "rows": [
+    {
+     "role": 0,
+     "orders": [
+      14,
+      15,
+      15,
+      14
+     ],
+     "exact_repeats": [
+      2,
+      0,
+      2,
+      0
+     ],
+     "no_peer_change": [
+      54,
+      43,
+      41,
+      52
+     ],
+     "peer_deliveries": [
+      12,
+      11,
+      11,
+      10
+     ]
+    },
+    {
+     "role": 1,
+     "orders": [
+      15,
+      14,
+      15,
+      15
+     ],
+     "exact_repeats": [
+      0,
+      2,
+      0,
+      2
+     ],
+     "no_peer_change": [
+      49,
+      59,
+      34,
+      41
+     ],
+     "peer_deliveries": [
+      12,
+      11,
+      12,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "v": 11,
+   "idx": 1,
+   "peer": "patient",
+   "seed": 6540380,
+   "n": 4,
+   "rows": [
+    {
+     "role": 0,
+     "orders": [
+      15,
+      15,
+      15,
+      15
+     ],
+     "exact_repeats": [
+      2,
+      0,
+      2,
+      0
+     ],
+     "no_peer_change": [
+      60,
+      48,
+      53,
+      54
+     ],
+     "peer_deliveries": [
+      13,
+      10,
+      13,
+      11
+     ]
+    },
+    {
+     "role": 1,
+     "orders": [
+      15,
+      14,
+      15,
+      15
+     ],
+     "exact_repeats": [
+      0,
+      2,
+      0,
+      2
+     ],
+     "no_peer_change": [
+      54,
+      45,
+      48,
+      53
+     ],
+     "peer_deliveries": [
+      10,
+      13,
+      10,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "v": 11,
+   "idx": 4,
+   "peer": "balanced",
+   "seed": 6540380,
+   "n": 4,
+   "rows": [
+    {
+     "role": 0,
+     "orders": [
+      12,
+      13,
+      13,
+      12
+     ],
+     "exact_repeats": [
+      8,
+      0,
+      0,
+      0
+     ],
+     "no_peer_change": [
+      20,
+      13,
+      19,
+      21
+     ],
+     "peer_deliveries": [
+      12,
+      13,
+      13,
+      12
+     ]
+    },
+    {
+     "role": 1,
+     "orders": [
+      12,
+      12,
+      13,
+      13
+     ],
+     "exact_repeats": [
+      0,
+      8,
+      0,
+      0
+     ],
+     "no_peer_change": [
+      34,
+      20,
+      13,
+      19
+     ],
+     "peer_deliveries": [
+      10,
+      12,
+      13,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "v": 11,
+   "idx": 4,
+   "peer": "delivery",
+   "seed": 6540380,
+   "n": 4,
+   "rows": [
+    {
+     "role": 0,
+     "orders": [
+      11,
+      12,
+      12,
+      13
+     ],
+     "exact_repeats": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "no_peer_change": [
+      41,
+      47,
+      32,
+      37
+     ],
+     "peer_deliveries": [
+      10,
+      11,
+      12,
+      11
+     ]
+    },
+    {
+     "role": 1,
+     "orders": [
+      12,
+      11,
+      12,
+      12
+     ],
+     "exact_repeats": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "no_peer_change": [
+      45,
+      41,
+      47,
+      32
+     ],
+     "peer_deliveries": [
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "v": 11,
+   "idx": 4,
+   "peer": "patient",
+   "seed": 6540380,
+   "n": 4,
+   "rows": [
+    {
+     "role": 0,
+     "orders": [
+      13,
+      13,
+      12,
+      13
+     ],
+     "exact_repeats": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "no_peer_change": [
+      8,
+      25,
+      37,
+      10
+     ],
+     "peer_deliveries": [
+      13,
+      13,
+      12,
+      13
+     ]
+    },
+    {
+     "role": 1,
+     "orders": [
+      12,
+      13,
+      13,
+      12
+     ],
+     "exact_repeats": [
+      0,
+      2,
+      0,
+      0
+     ],
+     "no_peer_change": [
+      43,
+      9,
+      25,
+      36
+     ],
+     "peer_deliveries": [
+      12,
+      13,
+      13,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "v": 11,
+   "idx": 5,
+   "peer": "balanced",
+   "seed": 6540380,
+   "n": 4,
+   "rows": [
+    {
+     "role": 0,
+     "orders": [
+      10,
+      11,
+      11,
+      10
+     ],
+     "exact_repeats": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "no_peer_change": [
+      27,
+      53,
+      24,
+      37
+     ],
+     "peer_deliveries": [
+      5,
+      5,
+      5,
+      6
+     ]
+    },
+    {
+     "role": 1,
+     "orders": [
+      11,
+      10,
+      11,
+      10
+     ],
+     "exact_repeats": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "no_peer_change": [
+      5,
+      58,
+      30,
+      70
+     ],
+     "peer_deliveries": [
+      5,
+      6,
+      6,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "v": 11,
+   "idx": 5,
+   "peer": "delivery",
+   "seed": 6540380,
+   "n": 4,
+   "rows": [
+    {
+     "role": 0,
+     "orders": [
+      10,
+      10,
+      10,
+      10
+     ],
+     "exact_repeats": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "no_peer_change": [
+      35,
+      33,
+      13,
+      33
+     ],
+     "peer_deliveries": [
+      8,
+      7,
+      8,
+      6
+     ]
+    },
+    {
+     "role": 1,
+     "orders": [
+      11,
+      10,
+      10,
+      10
+     ],
+     "exact_repeats": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "no_peer_change": [
+      6,
+      38,
+      15,
+      43
+     ],
+     "peer_deliveries": [
+      9,
+      6,
+      8,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "v": 11,
+   "idx": 5,
+   "peer": "patient",
+   "seed": 6540380,
+   "n": 4,
+   "rows": [
+    {
+     "role": 0,
+     "orders": [
+      11,
+      11,
+      11,
+      11
+     ],
+     "exact_repeats": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "no_peer_change": [
+      17,
+      47,
+      29,
+      20
+     ],
+     "peer_deliveries": [
+      5,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "role": 1,
+     "orders": [
+      11,
+      11,
+      11,
+      11
+     ],
+     "exact_repeats": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "no_peer_change": [
+      6,
+      28,
+      5,
+      34
+     ],
+     "peer_deliveries": [
+      5,
+      4,
+      6,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "v": 11,
+   "idx": 6,
+   "peer": "balanced",
+   "seed": 6540380,
+   "n": 4,
+   "rows": [
+    {
+     "role": 0,
+     "orders": [
+      13,
+      13,
+      13,
+      13
+     ],
+     "exact_repeats": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "no_peer_change": [
+      37,
+      35,
+      33,
+      56
+     ],
+     "peer_deliveries": [
+      13,
+      13,
+      13,
+      10
+     ]
+    },
+    {
+     "role": 1,
+     "orders": [
+      13,
+      14,
+      13,
+      14
+     ],
+     "exact_repeats": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "no_peer_change": [
+      55,
+      38,
+      48,
+      36
+     ],
+     "peer_deliveries": [
+      11,
+      13,
+      13,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "v": 11,
+   "idx": 6,
+   "peer": "delivery",
+   "seed": 6540380,
+   "n": 4,
+   "rows": [
+    {
+     "role": 0,
+     "orders": [
+      13,
+      13,
+      13,
+      13
+     ],
+     "exact_repeats": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "no_peer_change": [
+      37,
+      40,
+      39,
+      32
+     ],
+     "peer_deliveries": [
+      13,
+      13,
+      13,
+      12
+     ]
+    },
+    {
+     "role": 1,
+     "orders": [
+      13,
+      14,
+      13,
+      13
+     ],
+     "exact_repeats": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "no_peer_change": [
+      61,
+      39,
+      59,
+      51
+     ],
+     "peer_deliveries": [
+      11,
+      13,
+      12,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "v": 11,
+   "idx": 6,
+   "peer": "patient",
+   "seed": 6540380,
+   "n": 4,
+   "rows": [
+    {
+     "role": 0,
+     "orders": [
+      13,
+      14,
+      13,
+      13
+     ],
+     "exact_repeats": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "no_peer_change": [
+      43,
+      38,
+      37,
+      34
+     ],
+     "peer_deliveries": [
+      13,
+      13,
+      12,
+      12
+     ]
+    },
+    {
+     "role": 1,
+     "orders": [
+      14,
+      13,
+      13,
+      14
+     ],
+     "exact_repeats": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "no_peer_change": [
+      39,
+      45,
+      65,
+      39
+     ],
+     "peer_deliveries": [
+      13,
+      13,
+      12,
+      13
+     ]
+    }
+   ]
+  }
+ ]
+}

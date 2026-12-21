@@ -1,0 +1,469 @@
+{
+  "archive": "011e67d4dec81551bd1a57470dcd35a9d027eecf1aa75ea04851251acaca41e0",
+  "model": "3d7582e1811fac82f28afb55444626321c855fc9e563394202d73536aa9f880b",
+  "rows": [
+    {
+      "map": "known-multiroom",
+      "family": "multiroom",
+      "split": "public",
+      "role": 0,
+      "seeds": [
+        9119000,
+        9119001,
+        9119002,
+        9119003,
+        9119004,
+        9119005
+      ],
+      "orders": [
+        6,
+        5,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "map": "known-multiroom",
+      "family": "multiroom",
+      "split": "public",
+      "role": 1,
+      "seeds": [
+        9119000,
+        9119001,
+        9119002,
+        9119003,
+        9119004,
+        9119005
+      ],
+      "orders": [
+        3,
+        6,
+        4,
+        6,
+        5,
+        6
+      ]
+    },
+    {
+      "map": "known-handoff",
+      "family": "handoff",
+      "split": "public",
+      "role": 0,
+      "seeds": [
+        9118000,
+        9118001,
+        9118002,
+        9118003,
+        9118004,
+        9118005
+      ],
+      "orders": [
+        4,
+        7,
+        6,
+        3,
+        7,
+        3
+      ]
+    },
+    {
+      "map": "known-handoff",
+      "family": "handoff",
+      "split": "public",
+      "role": 1,
+      "seeds": [
+        9118000,
+        9118001,
+        9118002,
+        9118003,
+        9118004,
+        9118005
+      ],
+      "orders": [
+        4,
+        6,
+        5,
+        7,
+        5,
+        7
+      ]
+    },
+    {
+      "map": "known-bottleneck",
+      "family": "bottleneck",
+      "split": "public",
+      "role": 0,
+      "seeds": [
+        9117000,
+        9117001,
+        9117002,
+        9117003,
+        9117004,
+        9117005
+      ],
+      "orders": [
+        9,
+        10,
+        11,
+        10,
+        9,
+        10
+      ]
+    },
+    {
+      "map": "known-bottleneck",
+      "family": "bottleneck",
+      "split": "public",
+      "role": 1,
+      "seeds": [
+        9117000,
+        9117001,
+        9117002,
+        9117003,
+        9117004,
+        9117005
+      ],
+      "orders": [
+        9,
+        10,
+        9,
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "map": "known-ring",
+      "family": "ring",
+      "split": "public",
+      "role": 0,
+      "seeds": [
+        9116000,
+        9116001,
+        9116002,
+        9116003,
+        9116004,
+        9116005
+      ],
+      "orders": [
+        11,
+        10,
+        11,
+        8,
+        11,
+        10
+      ]
+    },
+    {
+      "map": "known-ring",
+      "family": "ring",
+      "split": "public",
+      "role": 1,
+      "seeds": [
+        9116000,
+        9116001,
+        9116002,
+        9116003,
+        9116004,
+        9116005
+      ],
+      "orders": [
+        9,
+        9,
+        9,
+        12,
+        10,
+        10
+      ]
+    },
+    {
+      "map": "known-open",
+      "family": "open",
+      "split": "public",
+      "role": 0,
+      "seeds": [
+        9115000,
+        9115001,
+        9115002,
+        9115003,
+        9115004,
+        9115005
+      ],
+      "orders": [
+        10,
+        10,
+        9,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "map": "known-open",
+      "family": "open",
+      "split": "public",
+      "role": 1,
+      "seeds": [
+        9115000,
+        9115001,
+        9115002,
+        9115003,
+        9115004,
+        9115005
+      ],
+      "orders": [
+        10,
+        9,
+        10,
+        9,
+        10,
+        10
+      ]
+    },
+    {
+      "map": "counter_circuit",
+      "family": "ring",
+      "split": "public",
+      "role": 0,
+      "seeds": [
+        9114000,
+        9114001,
+        9114002,
+        9114003,
+        9114004,
+        9114005
+      ],
+      "orders": [
+        8,
+        7,
+        7,
+        8,
+        7,
+        9
+      ]
+    },
+    {
+      "map": "counter_circuit",
+      "family": "ring",
+      "split": "public",
+      "role": 1,
+      "seeds": [
+        9114000,
+        9114001,
+        9114002,
+        9114003,
+        9114004,
+        9114005
+      ],
+      "orders": [
+        8,
+        7,
+        7,
+        7,
+        7,
+        8
+      ]
+    },
+    {
+      "map": "asymm_advantages",
+      "family": "handoff",
+      "split": "public",
+      "role": 0,
+      "seeds": [
+        9113000,
+        9113001,
+        9113002,
+        9113003,
+        9113004,
+        9113005
+      ],
+      "orders": [
+        17,
+        18,
+        18,
+        18,
+        16,
+        20
+      ]
+    },
+    {
+      "map": "asymm_advantages",
+      "family": "handoff",
+      "split": "public",
+      "role": 1,
+      "seeds": [
+        9113000,
+        9113001,
+        9113002,
+        9113003,
+        9113004,
+        9113005
+      ],
+      "orders": [
+        20,
+        17,
+        22,
+        17,
+        22,
+        17
+      ]
+    },
+    {
+      "map": "forced_coord",
+      "family": "handoff",
+      "split": "public",
+      "role": 0,
+      "seeds": [
+        9112000,
+        9112001,
+        9112002,
+        9112003,
+        9112004,
+        9112005
+      ],
+      "orders": [
+        7,
+        13,
+        3,
+        14,
+        8,
+        13
+      ]
+    },
+    {
+      "map": "forced_coord",
+      "family": "handoff",
+      "split": "public",
+      "role": 1,
+      "seeds": [
+        9112000,
+        9112001,
+        9112002,
+        9112003,
+        9112004,
+        9112005
+      ],
+      "orders": [
+        13,
+        13,
+        13,
+        13,
+        14,
+        5
+      ]
+    },
+    {
+      "map": "coord_ring",
+      "family": "ring",
+      "split": "public",
+      "role": 0,
+      "seeds": [
+        9111000,
+        9111001,
+        9111002,
+        9111003,
+        9111004,
+        9111005
+      ],
+      "orders": [
+        14,
+        13,
+        13,
+        12,
+        13,
+        12
+      ]
+    },
+    {
+      "map": "coord_ring",
+      "family": "ring",
+      "split": "public",
+      "role": 1,
+      "seeds": [
+        9111000,
+        9111001,
+        9111002,
+        9111003,
+        9111004,
+        9111005
+      ],
+      "orders": [
+        12,
+        13,
+        13,
+        13,
+        12,
+        13
+      ]
+    },
+    {
+      "map": "cramped_room",
+      "family": "open",
+      "split": "public",
+      "role": 0,
+      "seeds": [
+        9110000,
+        9110001,
+        9110002,
+        9110003,
+        9110004,
+        9110005
+      ],
+      "orders": [
+        12,
+        11,
+        9,
+        11,
+        11,
+        12
+      ]
+    },
+    {
+      "map": "cramped_room",
+      "family": "open",
+      "split": "public",
+      "role": 1,
+      "seeds": [
+        9110000,
+        9110001,
+        9110002,
+        9110003,
+        9110004,
+        9110005
+      ],
+      "orders": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        11
+      ]
+    }
+  ],
+  "seconds": 19.663983699982055,
+  "v5": {
+    "before": 9.95,
+    "v7": 10.091666666666667,
+    "net": 17,
+    "wins": 32,
+    "losses": 16,
+    "zeros": [
+      0,
+      0
+    ]
+  },
+  "v6": {
+    "before": 9.958333333333334,
+    "v7": 10.091666666666667,
+    "net": 16,
+    "wins": 24,
+    "losses": 8,
+    "zeros": [
+      0,
+      0
+    ]
+  }
+}

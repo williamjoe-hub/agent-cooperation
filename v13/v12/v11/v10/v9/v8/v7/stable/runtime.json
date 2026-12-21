@@ -1,0 +1,279 @@
+{
+  "archive_sha256": "636e2b4291de1396425d5dd9145e827be8df0dabb9489b4b19c1ab8916b11406",
+  "sources": {
+    "zoo7": "81417c6671fb4189f8a5f53bc76eec96de73266edf7c5bc110ea3cb899021479",
+    "neural7": "1f0ab16ac326e05ab7f8d740ef08b3b5e29416a32783ef410cf690f4aa944465",
+    "rules7": "96402c137216c31b5a73d9d7862f9437204b65423b8f05f8b054075077570b0f",
+    "tests.json": "143853383a2b23a0abfcfe4e041078dff5c077c8b1f4fa5eaa906a5b5b8e2c88",
+    "verify.json": "49c4283bfa03641b3fe4a47ac6222afba9d4b934109525fd5087eaf6f82625a0"
+  },
+  "limits": {
+    "load": 30.0,
+    "batch": 5.0,
+    "condition": 120.0
+  },
+  "rows": [
+    {
+      "logical_cpu": 31,
+      "peak_working_set_mib": 142.96875,
+      "peak_pagefile_mib": 134.45703125,
+      "calls": 400,
+      "wall": {
+        "load": 0.321180600032676,
+        "batch": 0.12042140000266954,
+        "step": 332,
+        "role": 1,
+        "condition": 6.848163899267092
+      },
+      "cpu": {
+        "load": 0.25,
+        "batch": 0.109375,
+        "step": 238,
+        "role": 1,
+        "condition": 6.453125
+      },
+      "suite": "zoo",
+      "source_sha256": "143853383a2b23a0abfcfe4e041078dff5c077c8b1f4fa5eaa906a5b5b8e2c88",
+      "keys": [
+        "max_batch_seconds"
+      ],
+      "map": "known-multiroom",
+      "role": 1,
+      "partner": "hold",
+      "steps": 400,
+      "orders": [
+        8,
+        9,
+        7,
+        9,
+        8,
+        8,
+        7,
+        8,
+        8,
+        8,
+        8,
+        10,
+        8,
+        7,
+        7,
+        9
+      ],
+      "orders_verified": true,
+      "original_seconds": {
+        "max_batch_seconds": 0.39465390000259504
+      },
+      "alerts": []
+    },
+    {
+      "logical_cpu": 31,
+      "peak_working_set_mib": 156.54296875,
+      "peak_pagefile_mib": 148.234375,
+      "calls": 400,
+      "wall": {
+        "load": 0.26585560000967234,
+        "batch": 0.12122610001824796,
+        "step": 326,
+        "role": 0,
+        "condition": 10.776053199486341
+      },
+      "cpu": {
+        "load": 0.21875,
+        "batch": 0.125,
+        "step": 326,
+        "role": 0,
+        "condition": 10.234375
+      },
+      "suite": "zoo",
+      "source_sha256": "143853383a2b23a0abfcfe4e041078dff5c077c8b1f4fa5eaa906a5b5b8e2c88",
+      "keys": [
+        "act_seconds"
+      ],
+      "map": "known-multiroom",
+      "role": 0,
+      "partner": "team",
+      "steps": 400,
+      "orders": [
+        7,
+        7,
+        8,
+        6,
+        7,
+        7,
+        6,
+        7,
+        7,
+        8,
+        7,
+        7,
+        8,
+        5,
+        6,
+        8
+      ],
+      "orders_verified": true,
+      "original_seconds": {
+        "act_seconds": 21.99533819919452
+      },
+      "alerts": []
+    },
+    {
+      "logical_cpu": 31,
+      "peak_working_set_mib": 157.203125,
+      "peak_pagefile_mib": 148.484375,
+      "calls": 800,
+      "wall": {
+        "load": 0.3151788000250235,
+        "batch": 0.5230829999782145,
+        "step": 0,
+        "role": 0,
+        "condition": 0.5922535003046505
+      },
+      "cpu": {
+        "load": 0.265625,
+        "batch": 0.53125,
+        "step": 0,
+        "role": 0,
+        "condition": 0.53125
+      },
+      "suite": "zoo7",
+      "source_sha256": "81417c6671fb4189f8a5f53bc76eec96de73266edf7c5bc110ea3cb899021479",
+      "keys": [
+        "max_batch_seconds"
+      ],
+      "map": "ring-64402",
+      "role": -1,
+      "partner": "self",
+      "steps": 400,
+      "orders": [
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13
+      ],
+      "orders_verified": true,
+      "original_seconds": {
+        "max_batch_seconds": 5.7483075999771245
+      },
+      "alerts": []
+    },
+    {
+      "logical_cpu": 31,
+      "peak_working_set_mib": 139.22265625,
+      "peak_pagefile_mib": 129.9140625,
+      "calls": 400,
+      "wall": {
+        "load": 0.24931530002504587,
+        "batch": 0.4125690000364557,
+        "step": 0,
+        "role": 1,
+        "condition": 8.785972000448965
+      },
+      "cpu": {
+        "load": 0.234375,
+        "batch": 0.421875,
+        "step": 0,
+        "role": 1,
+        "condition": 8.484375
+      },
+      "suite": "zoo7",
+      "source_sha256": "81417c6671fb4189f8a5f53bc76eec96de73266edf7c5bc110ea3cb899021479",
+      "keys": [
+        "act_seconds"
+      ],
+      "map": "bottleneck-64401",
+      "role": 1,
+      "partner": "hold",
+      "steps": 400,
+      "orders": [
+        11,
+        7,
+        12,
+        10,
+        11,
+        12,
+        11,
+        10,
+        11,
+        11,
+        10,
+        11,
+        12,
+        11,
+        10,
+        12
+      ],
+      "orders_verified": true,
+      "original_seconds": {
+        "act_seconds": 82.50408609968144
+      },
+      "alerts": []
+    },
+    {
+      "logical_cpu": 31,
+      "peak_working_set_mib": 107.21875,
+      "peak_pagefile_mib": 98.19140625,
+      "calls": 400,
+      "wall": {
+        "load": 0.2602259999839589,
+        "batch": 0.08186279999790713,
+        "step": 28,
+        "role": 1,
+        "condition": 8.269443600613158
+      },
+      "cpu": {
+        "load": 0.234375,
+        "batch": 0.078125,
+        "step": 28,
+        "role": 1,
+        "condition": 7.96875
+      },
+      "suite": "verify",
+      "source_sha256": "49c4283bfa03641b3fe4a47ac6222afba9d4b934109525fd5087eaf6f82625a0",
+      "keys": [
+        "act_seconds",
+        "max_batch_seconds"
+      ],
+      "map": "cramped_room",
+      "role": 1,
+      "partner": "balanced",
+      "steps": 400,
+      "orders": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "orders_verified": true,
+      "original_seconds": {
+        "act_seconds": 16.760915299411863,
+        "max_batch_seconds": 0.26514590001897886
+      },
+      "alerts": []
+    }
+  ]
+}

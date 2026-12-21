@@ -1,0 +1,6 @@
+(8, 432, 'patient', (np.float64(7.875), np.float64(8.375), np.float64(8.125)), (np.float64(7.0), np.float64(0.0), np.float64(3.5)), (np.float64(163.125), np.float64(82.625), np.float64(122.875)), 3.57)
+(8, 432, 'balanced', (np.float64(8.125), np.float64(8.25), np.float64(8.188)), (np.float64(14.5), np.float64(0.0), np.float64(7.25)), (np.float64(117.375), np.float64(84.375), np.float64(100.875)), 4.09)
+(8, 432, 'delivery', (np.float64(7.875), np.float64(8.25), np.float64(8.062)), (np.float64(27.0), np.float64(0.0), np.float64(13.5)), (np.float64(93.625), np.float64(75.25), np.float64(84.438)), 4.23)
+(2, 432, 'patient', (np.float64(15.25), np.float64(14.25), np.float64(14.75)), (np.float64(21.625), np.float64(0.0), np.float64(10.812)), (np.float64(46.25), np.float64(31.375), np.float64(38.812)), 4.45)
+(2, 432, 'balanced', (np.float64(14.625), np.float64(14.0), np.float64(14.312)), (np.float64(23.625), np.float64(0.0), np.float64(11.812)), (np.float64(73.25), np.float64(42.75), np.float64(58.0)), 5.2)
+(2, 432, 'delivery', (np.float64(14.75), np.float64(14.0), np.float64(14.375)), (np.float64(25.375), np.float64(0.0), np.float64(12.688)), (np.float64(59.25), np.float64(30.125), np.float64(44.688)), 4.56)

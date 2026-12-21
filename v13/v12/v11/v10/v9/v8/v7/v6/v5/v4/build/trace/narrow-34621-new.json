@@ -1,0 +1,281 @@
+{
+  "index": 34621,
+  "group": "new",
+  "stats": [
+    {
+      "limit": -1,
+      "n": 8,
+      "mean": 2.75,
+      "zero": 2,
+      "wins": 0,
+      "losses": 0,
+      "hi": 0,
+      "hi_losses": 0,
+      "changed": 0
+    },
+    {
+      "limit": 0,
+      "n": 8,
+      "mean": 3.0,
+      "zero": 2,
+      "wins": 1,
+      "losses": 1,
+      "hi": 0,
+      "hi_losses": 0,
+      "changed": 2
+    },
+    {
+      "limit": 1,
+      "n": 8,
+      "mean": 2.75,
+      "zero": 2,
+      "wins": 0,
+      "losses": 0,
+      "hi": 0,
+      "hi_losses": 0,
+      "changed": 0
+    }
+  ],
+  "rows": [
+    {
+      "map": "handoff-34621",
+      "group": "new",
+      "idx": 0,
+      "role": 0,
+      "env": 132621000,
+      "initial": [
+        174,
+        48,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        6,
+        6,
+        6
+      ],
+      "triggers": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "map": "handoff-34621",
+      "group": "new",
+      "idx": 1,
+      "role": 1,
+      "env": 132621001,
+      "initial": [
+        45,
+        62,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        4,
+        4,
+        4
+      ],
+      "triggers": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "map": "handoff-34621",
+      "group": "new",
+      "idx": 2,
+      "role": 0,
+      "env": 132621002,
+      "initial": [
+        95,
+        105,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        1,
+        1,
+        1
+      ],
+      "triggers": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "map": "handoff-34621",
+      "group": "new",
+      "idx": 3,
+      "role": 1,
+      "env": 132621003,
+      "initial": [
+        101,
+        150,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        4,
+        3,
+        4
+      ],
+      "triggers": [
+        [],
+        [
+          259,
+          261,
+          262,
+          263
+        ],
+        []
+      ]
+    },
+    {
+      "map": "handoff-34621",
+      "group": "new",
+      "idx": 4,
+      "role": 0,
+      "env": 132621004,
+      "initial": [
+        150,
+        78,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        2,
+        5,
+        2
+      ],
+      "triggers": [
+        [],
+        [
+          90,
+          270
+        ],
+        []
+      ]
+    },
+    {
+      "map": "handoff-34621",
+      "group": "new",
+      "idx": 5,
+      "role": 1,
+      "env": 132621005,
+      "initial": [
+        213,
+        175,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        0,
+        0,
+        0
+      ],
+      "triggers": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "map": "handoff-34621",
+      "group": "new",
+      "idx": 6,
+      "role": 0,
+      "env": 132621006,
+      "initial": [
+        38,
+        135,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        5,
+        5,
+        5
+      ],
+      "triggers": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "map": "handoff-34621",
+      "group": "new",
+      "idx": 7,
+      "role": 1,
+      "env": 132621007,
+      "initial": [
+        186,
+        200,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        0,
+        0,
+        0
+      ],
+      "triggers": [
+        [],
+        [],
+        []
+      ]
+    }
+  ]
+}

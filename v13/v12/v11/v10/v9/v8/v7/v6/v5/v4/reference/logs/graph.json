@@ -1,0 +1,95 @@
+{
+  "time": 3.4972997999866493,
+  "stats": {
+    "cramped_room": {
+      "states": 38198,
+      "edges": 219832,
+      "candidates": 32,
+      "visits": 160,
+      "best_before": 14,
+      "best_after": 14,
+      "seconds": 1.6401680000126362
+    },
+    "coord_ring": {
+      "states": 6304,
+      "edges": 15918,
+      "candidates": 4,
+      "visits": 160,
+      "best_before": 18,
+      "best_after": 18,
+      "seconds": 0.27462039998499677
+    },
+    "forced_coord": {
+      "states": 7862,
+      "edges": 19014,
+      "candidates": 30,
+      "visits": 159,
+      "best_before": 18,
+      "best_after": 18,
+      "seconds": 0.3425779999815859
+    },
+    "asymm_advantages": {
+      "states": 22560,
+      "edges": 94759,
+      "candidates": 4,
+      "visits": 160,
+      "best_before": 26,
+      "best_after": 26,
+      "seconds": 0.9007311000023037
+    },
+    "counter_circuit": {
+      "states": 32258,
+      "edges": 79121,
+      "candidates": 6,
+      "visits": 160,
+      "best_before": 16,
+      "best_after": 16,
+      "seconds": 1.0883182000252418
+    },
+    "known-open": {
+      "states": 35916,
+      "edges": 116626,
+      "candidates": 354,
+      "visits": 154,
+      "best_before": 12,
+      "best_after": 12,
+      "seconds": 1.356241300003603
+    },
+    "known-ring": {
+      "states": 15750,
+      "edges": 41714,
+      "candidates": 118,
+      "visits": 160,
+      "best_before": 15,
+      "best_after": 15,
+      "seconds": 0.5791564999963157
+    },
+    "known-bottleneck": {
+      "states": 55580,
+      "edges": 178839,
+      "candidates": 172,
+      "visits": 305,
+      "best_before": 13,
+      "best_after": 14,
+      "seconds": 2.307232799998019
+    },
+    "known-handoff": {
+      "states": 72790,
+      "edges": 192249,
+      "candidates": 272,
+      "visits": 172,
+      "best_before": 11,
+      "best_after": 11,
+      "seconds": 2.3577958999667317
+    },
+    "known-multiroom": {
+      "states": 82304,
+      "edges": 247679,
+      "candidates": 222,
+      "visits": 279,
+      "best_before": 13,
+      "best_after": 13,
+      "seconds": 2.769696599978488
+    }
+  }
+}

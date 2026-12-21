@@ -1,0 +1,93 @@
+{
+  "cross": {
+    "pairs": 280,
+    "orders": [
+      2620,
+      2627
+    ],
+    "gain": 7,
+    "mean": 0.025,
+    "exploratory_ci": [
+      -0.05,
+      0.1
+    ],
+    "won": 24,
+    "tied": 233,
+    "lost": 23,
+    "net_by_peer": {
+      "cargo": 8,
+      "coop": -2,
+      "direct": -4,
+      "drift": -3,
+      "early": 1,
+      "flex": 0,
+      "neural": 0,
+      "plain": -1,
+      "shared": 0,
+      "team": 8
+    },
+    "net_by_layout": {
+      "4": 8,
+      "6": -1
+    }
+  },
+  "confirm": {
+    "pairs": 140,
+    "orders": [
+      1305,
+      1309
+    ],
+    "gain": 4,
+    "mean": 0.02857142857142857,
+    "exploratory_ci": [
+      -0.1286,
+      0.2143
+    ],
+    "won": 9,
+    "tied": 122,
+    "lost": 9,
+    "net_by_peer": {
+      "cargo": 14,
+      "coop": -1,
+      "direct": -7,
+      "drift": -1,
+      "team": -1
+    },
+    "net_by_layout": {
+      "4": 19,
+      "6": -15
+    }
+  },
+  "joint": {
+    "pairs": 420,
+    "orders": [
+      3925,
+      3936
+    ],
+    "gain": 11,
+    "mean": 0.02619047619047619,
+    "exploratory_ci": [
+      -0.0452,
+      0.1048
+    ],
+    "won": 33,
+    "tied": 355,
+    "lost": 32,
+    "net_by_peer": {
+      "cargo": 22,
+      "coop": -3,
+      "direct": -11,
+      "drift": -4,
+      "early": 1,
+      "flex": 0,
+      "neural": 0,
+      "plain": -1,
+      "shared": 0,
+      "team": 7
+    },
+    "net_by_layout": {
+      "4": 27,
+      "6": -16
+    }
+  }
+}

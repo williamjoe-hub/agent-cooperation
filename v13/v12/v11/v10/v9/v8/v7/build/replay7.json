@@ -1,0 +1,501 @@
+{
+  "spec": {
+    "id": "known-bottleneck",
+    "family": "bottleneck",
+    "grid": [
+      "WWWWWWWPW",
+      "W   P   W",
+      "O       W",
+      "W   W   W",
+      "W   W   W",
+      "B   W   W",
+      "WWWWWXWWW"
+    ],
+    "starts": [
+      [
+        3,
+        1
+      ],
+      [
+        5,
+        5
+      ]
+    ],
+    "source": "generated",
+    "map_hash": "0f5e0f05cc4838a75b8b7abb8531fcffe42ede7090bf54e21c77cfbab29b918a"
+  },
+  "compact_reset_seeds": [
+    971120,
+    971122
+  ],
+  "swapped": false,
+  "policy_seed_offsets": [
+    100,
+    200
+  ],
+  "horizon": 400,
+  "source": "src/dynamics.py compact",
+  "script_sha": "c5e3d493f5938b5845b5eeca1d604edf864476e4a272dfdecc603cac11826b78",
+  "cases": [
+    [
+      {
+        "name": "known-bottleneck",
+        "pots": [
+          [
+            7,
+            0
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "seed": 971120,
+        "total": 13,
+        "deliveries": [
+          41,
+          74,
+          111,
+          117,
+          156,
+          189,
+          226,
+          232,
+          271,
+          304,
+          338,
+          351,
+          384
+        ],
+        "transfers": [
+          {
+            "cell": [
+              4,
+              3
+            ],
+            "item": 3,
+            "drop": 55,
+            "take": 66,
+            "giver": 0,
+            "receiver": 1
+          },
+          {
+            "cell": [
+              4,
+              3
+            ],
+            "item": 3,
+            "drop": 99,
+            "take": 116,
+            "giver": 1,
+            "receiver": 0
+          },
+          {
+            "cell": [
+              4,
+              3
+            ],
+            "item": 3,
+            "drop": 170,
+            "take": 181,
+            "giver": 1,
+            "receiver": 0
+          },
+          {
+            "cell": [
+              4,
+              3
+            ],
+            "item": 3,
+            "drop": 214,
+            "take": 231,
+            "giver": 0,
+            "receiver": 1
+          },
+          {
+            "cell": [
+              4,
+              3
+            ],
+            "item": 3,
+            "drop": 285,
+            "take": 296,
+            "giver": 0,
+            "receiver": 1
+          },
+          {
+            "cell": [
+              4,
+              3
+            ],
+            "item": 3,
+            "drop": 366,
+            "take": 377,
+            "giver": 1,
+            "receiver": 0
+          }
+        ],
+        "archive": "85ed34f95f25d6bde785833c5c1c0447def0ffe24c80bf3c73bbb5d0686458c2",
+        "first_frame": {
+          "p": [
+            {
+              "x": 1,
+              "y": 2,
+              "dir": 1,
+              "item": 1,
+              "a": 3,
+              "block": false
+            },
+            {
+              "x": 7,
+              "y": 5,
+              "dir": 1,
+              "item": 1,
+              "a": 0,
+              "block": false
+            }
+          ],
+          "pots": [
+            23,
+            23
+          ],
+          "loose": [],
+          "orders": 0,
+          "gain": 0
+        },
+        "timeline_sha": "386c25c7628ea6f85c959003996c6badc3748f6e7fcf12d79ee15d9274bb102d"
+      },
+      {
+        "name": "known-bottleneck",
+        "pots": [
+          [
+            7,
+            0
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "seed": 971120,
+        "total": 14,
+        "deliveries": [
+          45,
+          87,
+          103,
+          127,
+          165,
+          200,
+          216,
+          237,
+          285,
+          301,
+          324,
+          361,
+          394,
+          398
+        ],
+        "transfers": [
+          {
+            "cell": [
+              4,
+              3
+            ],
+            "item": 3,
+            "drop": 108,
+            "take": 171,
+            "giver": 0,
+            "receiver": 1
+          },
+          {
+            "cell": [
+              4,
+              5
+            ],
+            "item": 5,
+            "drop": 149,
+            "take": 202,
+            "giver": 1,
+            "receiver": 0
+          },
+          {
+            "cell": [
+              4,
+              3
+            ],
+            "item": 3,
+            "drop": 180,
+            "take": 209,
+            "giver": 0,
+            "receiver": 1
+          },
+          {
+            "cell": [
+              4,
+              5
+            ],
+            "item": 5,
+            "drop": 308,
+            "take": 350,
+            "giver": 1,
+            "receiver": 0
+          },
+          {
+            "cell": [
+              4,
+              3
+            ],
+            "item": 3,
+            "drop": 219,
+            "take": 367,
+            "giver": 1,
+            "receiver": 0
+          }
+        ],
+        "archive": "011e67d4dec81551bd1a57470dcd35a9d027eecf1aa75ea04851251acaca41e0",
+        "first_frame": {
+          "p": [
+            {
+              "x": 1,
+              "y": 2,
+              "dir": 1,
+              "item": 1,
+              "a": 0,
+              "block": false
+            },
+            {
+              "x": 7,
+              "y": 5,
+              "dir": 1,
+              "item": 1,
+              "a": 0,
+              "block": false
+            }
+          ],
+          "pots": [
+            23,
+            23
+          ],
+          "loose": [],
+          "orders": 0,
+          "gain": 0
+        },
+        "timeline_sha": "8fe5fb866690626d37d890918b0ef2d91f7998b31e6aa8a9c96ab7c7ea0847ba"
+      }
+    ],
+    [
+      {
+        "name": "known-bottleneck",
+        "pots": [
+          [
+            7,
+            0
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "seed": 971122,
+        "total": 14,
+        "deliveries": [
+          40,
+          74,
+          107,
+          136,
+          145,
+          183,
+          217,
+          251,
+          281,
+          287,
+          325,
+          359,
+          397,
+          399
+        ],
+        "transfers": [
+          {
+            "cell": [
+              4,
+              3
+            ],
+            "item": 3,
+            "drop": 87,
+            "take": 99,
+            "giver": 0,
+            "receiver": 1
+          },
+          {
+            "cell": [
+              4,
+              3
+            ],
+            "item": 3,
+            "drop": 127,
+            "take": 140,
+            "giver": 1,
+            "receiver": 0
+          },
+          {
+            "cell": [
+              4,
+              3
+            ],
+            "item": 3,
+            "drop": 267,
+            "take": 285,
+            "giver": 1,
+            "receiver": 0
+          }
+        ],
+        "archive": "85ed34f95f25d6bde785833c5c1c0447def0ffe24c80bf3c73bbb5d0686458c2",
+        "first_frame": {
+          "p": [
+            {
+              "x": 4,
+              "y": 2,
+              "dir": 3,
+              "item": 1,
+              "a": 3,
+              "block": false
+            },
+            {
+              "x": 2,
+              "y": 3,
+              "dir": 2,
+              "item": 1,
+              "a": 0,
+              "block": false
+            }
+          ],
+          "pots": [
+            23,
+            23
+          ],
+          "loose": [],
+          "orders": 0,
+          "gain": 0
+        },
+        "timeline_sha": "dc5af8369ae4cc82e49247520870e620cde3e56196d7e645035ec06741452c50"
+      },
+      {
+        "name": "known-bottleneck",
+        "pots": [
+          [
+            7,
+            0
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "seed": 971122,
+        "total": 14,
+        "deliveries": [
+          40,
+          82,
+          98,
+          122,
+          160,
+          195,
+          211,
+          232,
+          280,
+          296,
+          319,
+          356,
+          389,
+          393
+        ],
+        "transfers": [
+          {
+            "cell": [
+              4,
+              3
+            ],
+            "item": 3,
+            "drop": 103,
+            "take": 166,
+            "giver": 1,
+            "receiver": 0
+          },
+          {
+            "cell": [
+              4,
+              5
+            ],
+            "item": 5,
+            "drop": 144,
+            "take": 197,
+            "giver": 0,
+            "receiver": 1
+          },
+          {
+            "cell": [
+              4,
+              3
+            ],
+            "item": 3,
+            "drop": 175,
+            "take": 204,
+            "giver": 1,
+            "receiver": 0
+          },
+          {
+            "cell": [
+              4,
+              5
+            ],
+            "item": 5,
+            "drop": 303,
+            "take": 345,
+            "giver": 0,
+            "receiver": 1
+          },
+          {
+            "cell": [
+              4,
+              3
+            ],
+            "item": 3,
+            "drop": 214,
+            "take": 362,
+            "giver": 0,
+            "receiver": 1
+          }
+        ],
+        "archive": "011e67d4dec81551bd1a57470dcd35a9d027eecf1aa75ea04851251acaca41e0",
+        "first_frame": {
+          "p": [
+            {
+              "x": 4,
+              "y": 2,
+              "dir": 3,
+              "item": 1,
+              "a": 3,
+              "block": false
+            },
+            {
+              "x": 2,
+              "y": 3,
+              "dir": 2,
+              "item": 1,
+              "a": 0,
+              "block": false
+            }
+          ],
+          "pots": [
+            23,
+            23
+          ],
+          "loose": [],
+          "orders": 0,
+          "gain": 0
+        },
+        "timeline_sha": "4a7fce736e3f99c9b989a7ba9c7742bd3cc7d6480f201e5a3960e7aba8aa13d1"
+      }
+    ]
+  ]
+}

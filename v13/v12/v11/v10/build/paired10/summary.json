@@ -1,0 +1,22 @@
+{
+  "pairs": 64,
+  "reference": 433,
+  "candidate": 429,
+  "wins": 2,
+  "losses": 5,
+  "ties": 57,
+  "changed": 18,
+  "actions": 105,
+  "boards": [
+    "b1027015",
+    "b1027023",
+    "b1027026",
+    "b1027032",
+    "m1027005",
+    "m1027010",
+    "m1027013",
+    "m1027023"
+  ],
+  "archive": "d5bcfc181de4c1616f8074260eec0b088ad43a620e91621b7763aa779e696a3b",
+  "module": "b4e16b90d25950eda5182dd12b24ad103b4b53c224cb62a7c8085e9d0490f87e"
+}

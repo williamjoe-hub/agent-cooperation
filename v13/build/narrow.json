@@ -1,0 +1,180 @@
+{
+ "config": {
+  "tag": "narrow",
+  "maps": [
+   "1"
+  ],
+  "names": [
+   "updated"
+  ],
+  "n": 5,
+  "seed": 709992,
+  "workers": 5,
+  "roles": [
+   0,
+   1
+  ],
+  "modes": [
+   71
+  ],
+  "trace": true,
+  "stats": false
+ },
+ "files": {
+  "probe13.py": "f681eec9ae6e595ae5cc5bf3e8d84ae46e53a3c64b0016694ab4c38d9308e0a1",
+  "trial13.py": "fbafbc3163c814f9da5235091d7ef62b71f9419ea8f8c8f8c8d96fa77cf6bbce",
+  "work13.py": "80ddcac7e844226700935843e0bc959d2c1b8f44cce7a9dfdc176728f168d396",
+  "work_flow.py": "7e7ec3af2c0308d595e1cff9625cee0b2a000dfe439eacde6be68a9bcfd9e084",
+  "work_invite.py": "fd42e78cc3a200bd5756c11f6c14959b6e7345bbf8acf216a402d757b2014cf3",
+  "work_last.py": "0bf233b86e05afeb9829b98f99ceefb9100fde17b3994538b25f1fd6c583684d",
+  "work_plan.py": "ad16b575e9a6d7cfc9897463496dc8de1e574d0f3e159a36ed892eca6bbac06a",
+  "work_rescue.py": "db08ce3117c4f05516e4b3dc9ede72cda23c4aeae6b21621dc50312cca023657",
+  "work_safe.py": "80c1c69b61cb594ce43705e096281fd83131a41ba60dfe2226c6c37cc0df564e",
+  "work_self.py": "a99e30126939231dbea78059ad312f79cfc7bce60d45e407d72167efd80524be",
+  "work_split.py": "32f21d555c3470b5af0e056cdb839720d031b38d75e1440e0bcd7bdc0fc613d1",
+  "work_supply.py": "851efb34256a5418329d54a5d5797c4af5a019836bbf69511c42ecd7fa667f5a",
+  "work_tunnel.py": "ba9b6d39aa3f11373d71a9917121e33e5b232d4a539ad8749f8c32aba859be47"
+ },
+ "base": "5e65a6b4b18184f613209547089312330ad51d4132dacad0a6879367360d64df",
+ "rows": [
+  {
+   "m": "1",
+   "p": "updated",
+   "a": [
+    [
+     [
+      0,
+      160,
+      359,
+      168,
+      3,
+      0,
+      0,
+      0,
+      354,
+      7,
+      305
+     ],
+     [
+      3,
+      81,
+      136,
+      105,
+      5,
+      1,
+      1,
+      10,
+      63,
+      16,
+      202
+     ],
+     [
+      9,
+      25,
+      165,
+      36,
+      16,
+      3,
+      3,
+      42,
+      104,
+      44,
+      22
+     ],
+     [
+      4,
+      91,
+      287,
+      109,
+      7,
+      1,
+      1,
+      16,
+      232,
+      22,
+      163
+     ],
+     [
+      0,
+      159,
+      359,
+      161,
+      3,
+      0,
+      0,
+      0,
+      349,
+      7,
+      308
+     ],
+     [
+      2,
+      132,
+      308,
+      142,
+      4,
+      2,
+      2,
+      0,
+      285,
+      17,
+      240
+     ],
+     [
+      0,
+      160,
+      359,
+      169,
+      3,
+      0,
+      0,
+      0,
+      354,
+      7,
+      305
+     ],
+     [
+      10,
+      13,
+      164,
+      43,
+      15,
+      4,
+      4,
+      47,
+      50,
+      57,
+      21
+     ],
+     [
+      11,
+      39,
+      151,
+      44,
+      18,
+      4,
+      4,
+      44,
+      84,
+      52,
+      45
+     ],
+     [
+      3,
+      113,
+      279,
+      125,
+      7,
+      1,
+      1,
+      14,
+      260,
+      18,
+      205
+     ]
+    ]
+   ],
+   "sec": 1.6758020999841392
+  }
+ ]
+}

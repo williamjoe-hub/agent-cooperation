@@ -1,0 +1,903 @@
+{
+  "models": {
+    "random": {
+      "self": 0.0,
+      "self_zero": 1.0,
+      "self_sd": 0.0,
+      "self_family": {
+        "open": 0.0,
+        "ring": 0.0,
+        "handoff": 0.0,
+        "bottleneck": 0.0,
+        "multiroom": 0.0
+      },
+      "cross": 4.26875,
+      "cross_zero": 0.125,
+      "cross_sd": 0.48541257721628883,
+      "cross_family": {
+        "open": 5.59375,
+        "ring": 4.15625,
+        "handoff": 2.84375,
+        "bottleneck": 5.78125,
+        "multiroom": 2.96875
+      },
+      "dev": 2.56125
+    },
+    "greedy": {
+      "self": 4.85625,
+      "self_zero": 0.05625,
+      "self_sd": 0.9026915519737144,
+      "self_family": {
+        "open": 4.28125,
+        "ring": 1.6041666666666667,
+        "handoff": 10.958333333333334,
+        "bottleneck": 4.875,
+        "multiroom": 2.5625
+      },
+      "cross": 4.85625,
+      "cross_zero": 0.05625,
+      "cross_sd": 0.9026915519737144,
+      "cross_family": {
+        "open": 4.28125,
+        "ring": 1.6041666666666667,
+        "handoff": 10.958333333333334,
+        "bottleneck": 4.875,
+        "multiroom": 2.5625
+      },
+      "dev": 4.85625
+    },
+    "AB_0_fixed": {
+      "self": 10.275,
+      "self_zero": 0.0,
+      "self_sd": 0.09682458365518543,
+      "self_family": {
+        "open": 11.0,
+        "ring": 11.0,
+        "handoff": 11.0,
+        "bottleneck": 12.0,
+        "multiroom": 6.375
+      },
+      "cross": 8.876041666666667,
+      "cross_zero": 0.0,
+      "cross_sd": 0.626062583140985,
+      "cross_family": {
+        "open": 9.359375,
+        "ring": 8.96875,
+        "handoff": 11.208333333333334,
+        "bottleneck": 9.40625,
+        "multiroom": 5.4375
+      },
+      "dev": 9.435625000000002
+    },
+    "AB_1_fixed": {
+      "self": 10.920833333333334,
+      "self_zero": 0.0,
+      "self_sd": 0.420070059717084,
+      "self_family": {
+        "open": 11.5,
+        "ring": 10.895833333333334,
+        "handoff": 14.270833333333334,
+        "bottleneck": 10.9375,
+        "multiroom": 7.0
+      },
+      "cross": 9.044791666666667,
+      "cross_zero": 0.0,
+      "cross_sd": 0.7295934715147553,
+      "cross_family": {
+        "open": 9.140625,
+        "ring": 8.770833333333334,
+        "handoff": 11.875,
+        "bottleneck": 9.625,
+        "multiroom": 5.8125
+      },
+      "dev": 9.795208333333335
+    },
+    "AB_2_fixed": {
+      "self": 10.935416666666667,
+      "self_zero": 0.0,
+      "self_sd": 0.2379854697098862,
+      "self_family": {
+        "open": 11.09375,
+        "ring": 11.75,
+        "handoff": 12.833333333333334,
+        "bottleneck": 12.0,
+        "multiroom": 7.0
+      },
+      "cross": 8.986458333333335,
+      "cross_zero": 0.0,
+      "cross_sd": 0.7152988694764769,
+      "cross_family": {
+        "open": 9.328125,
+        "ring": 8.895833333333334,
+        "handoff": 11.802083333333334,
+        "bottleneck": 9.46875,
+        "multiroom": 5.4375
+      },
+      "dev": 9.766041666666666
+    },
+    "AB_3_fixed": {
+      "self": 10.4125,
+      "self_zero": 0.0,
+      "self_sd": 0.19921567416492217,
+      "self_family": {
+        "open": 11.25,
+        "ring": 10.583333333333334,
+        "handoff": 11.666666666666666,
+        "bottleneck": 12.0,
+        "multiroom": 6.5625
+      },
+      "cross": 9.039583333333333,
+      "cross_zero": 0.0,
+      "cross_sd": 0.7121266611392467,
+      "cross_family": {
+        "open": 9.46875,
+        "ring": 9.0,
+        "handoff": 11.760416666666666,
+        "bottleneck": 9.40625,
+        "multiroom": 5.5625
+      },
+      "dev": 9.58875
+    },
+    "AB_4_fixed": {
+      "self": 10.314583333333335,
+      "self_zero": 0.0,
+      "self_sd": 0.16675664817474067,
+      "self_family": {
+        "open": 11.09375,
+        "ring": 10.770833333333334,
+        "handoff": 11.333333333333334,
+        "bottleneck": 12.0,
+        "multiroom": 6.375
+      },
+      "cross": 8.889583333333333,
+      "cross_zero": 0.0,
+      "cross_sd": 0.60243287464057,
+      "cross_family": {
+        "open": 9.4375,
+        "ring": 8.96875,
+        "handoff": 11.229166666666666,
+        "bottleneck": 9.375,
+        "multiroom": 5.4375
+      },
+      "dev": 9.459583333333335
+    },
+    "AB_5_fixed": {
+      "self": 11.0875,
+      "self_zero": 0.0,
+      "self_sd": 0.0642341603628986,
+      "self_family": {
+        "open": 11.5,
+        "ring": 11.770833333333334,
+        "handoff": 14.166666666666666,
+        "bottleneck": 11.0,
+        "multiroom": 7.0
+      },
+      "cross": 8.910416666666666,
+      "cross_zero": 0.0,
+      "cross_sd": 0.7020760701649295,
+      "cross_family": {
+        "open": 9.03125,
+        "ring": 8.708333333333334,
+        "handoff": 11.78125,
+        "bottleneck": 9.8125,
+        "multiroom": 5.21875
+      },
+      "dev": 9.78125
+    },
+    "base_17": {
+      "self": 8.666666666666666,
+      "self_zero": 0.0,
+      "self_sd": 0.720584523829905,
+      "self_family": {
+        "open": 9.25,
+        "ring": 7.458333333333333,
+        "handoff": 13.0,
+        "bottleneck": 8.625,
+        "multiroom": 5.0
+      },
+      "cross": 8.295833333333333,
+      "cross_zero": 0.0,
+      "cross_sd": 0.8318991453087884,
+      "cross_family": {
+        "open": 9.03125,
+        "ring": 6.40625,
+        "handoff": 12.104166666666666,
+        "bottleneck": 8.8125,
+        "multiroom": 5.125
+      },
+      "dev": 8.444166666666666
+    },
+    "base_43": {
+      "self": 8.55,
+      "self_zero": 0.0,
+      "self_sd": 0.7876872311223052,
+      "self_family": {
+        "open": 9.3125,
+        "ring": 6.8125,
+        "handoff": 13.0,
+        "bottleneck": 8.625,
+        "multiroom": 5.0
+      },
+      "cross": 8.352083333333333,
+      "cross_zero": 0.0,
+      "cross_sd": 0.753031090924219,
+      "cross_family": {
+        "open": 9.0,
+        "ring": 6.6875,
+        "handoff": 12.135416666666666,
+        "bottleneck": 8.8125,
+        "multiroom": 5.125
+      },
+      "dev": 8.43125
+    },
+    "base_89": {
+      "self": 8.633333333333335,
+      "self_zero": 0.0,
+      "self_sd": 0.74331877858538,
+      "self_family": {
+        "open": 9.3125,
+        "ring": 7.229166666666667,
+        "handoff": 13.0,
+        "bottleneck": 8.625,
+        "multiroom": 5.0
+      },
+      "cross": 8.3375,
+      "cross_zero": 0.0,
+      "cross_sd": 0.8460151653859148,
+      "cross_family": {
+        "open": 9.0,
+        "ring": 6.666666666666667,
+        "handoff": 12.083333333333334,
+        "bottleneck": 8.8125,
+        "multiroom": 5.125
+      },
+      "dev": 8.455833333333334
+    },
+    "A_17": {
+      "self": 11.141666666666667,
+      "self_zero": 0.0,
+      "self_sd": 0.18281044944328143,
+      "self_family": {
+        "open": 11.25,
+        "ring": 12.333333333333334,
+        "handoff": 13.0,
+        "bottleneck": 12.0,
+        "multiroom": 7.125
+      },
+      "cross": 9.204166666666666,
+      "cross_zero": 0.0,
+      "cross_sd": 0.6369378386762548,
+      "cross_family": {
+        "open": 9.6875,
+        "ring": 9.041666666666666,
+        "handoff": 12.104166666666666,
+        "bottleneck": 9.40625,
+        "multiroom": 5.78125
+      },
+      "dev": 9.979166666666666
+    },
+    "A_43": {
+      "self": 11.125,
+      "self_zero": 0.0,
+      "self_sd": 0.3150980149965109,
+      "self_family": {
+        "open": 11.25,
+        "ring": 12.25,
+        "handoff": 13.0,
+        "bottleneck": 12.0,
+        "multiroom": 7.125
+      },
+      "cross": 9.19375,
+      "cross_zero": 0.0,
+      "cross_sd": 0.6631498248555531,
+      "cross_family": {
+        "open": 9.6875,
+        "ring": 8.958333333333334,
+        "handoff": 12.135416666666666,
+        "bottleneck": 9.40625,
+        "multiroom": 5.78125
+      },
+      "dev": 9.966249999999999
+    },
+    "A_89": {
+      "self": 10.916666666666668,
+      "self_zero": 0.0,
+      "self_sd": 0.11666666666666665,
+      "self_family": {
+        "open": 11.25,
+        "ring": 12.333333333333334,
+        "handoff": 13.0,
+        "bottleneck": 11.0,
+        "multiroom": 7.0
+      },
+      "cross": 9.225,
+      "cross_zero": 0.0,
+      "cross_sd": 0.6514882140573277,
+      "cross_family": {
+        "open": 9.6875,
+        "ring": 9.104166666666666,
+        "handoff": 12.083333333333334,
+        "bottleneck": 9.8125,
+        "multiroom": 5.4375
+      },
+      "dev": 9.901666666666667
+    },
+    "B_17": {
+      "self": 8.68125,
+      "self_zero": 0.0,
+      "self_sd": 0.7784896473290303,
+      "self_family": {
+        "open": 9.40625,
+        "ring": 7.479166666666667,
+        "handoff": 14.270833333333334,
+        "bottleneck": 8.625,
+        "multiroom": 3.625
+      },
+      "cross": 8.352083333333335,
+      "cross_zero": 0.0,
+      "cross_sd": 0.7781683976486065,
+      "cross_family": {
+        "open": 9.15625,
+        "ring": 6.510416666666667,
+        "handoff": 11.875,
+        "bottleneck": 8.8125,
+        "multiroom": 5.40625
+      },
+      "dev": 8.48375
+    },
+    "B_43": {
+      "self": 8.989583333333334,
+      "self_zero": 0.0,
+      "self_sd": 0.7492667274607705,
+      "self_family": {
+        "open": 9.46875,
+        "ring": 7.479166666666667,
+        "handoff": 14.375,
+        "bottleneck": 8.625,
+        "multiroom": 5.0
+      },
+      "cross": 8.295833333333334,
+      "cross_zero": 0.0,
+      "cross_sd": 0.803714695103641,
+      "cross_family": {
+        "open": 9.125,
+        "ring": 6.510416666666667,
+        "handoff": 11.90625,
+        "bottleneck": 8.8125,
+        "multiroom": 5.125
+      },
+      "dev": 8.573333333333334
+    },
+    "B_89": {
+      "self": 8.752083333333333,
+      "self_zero": 0.0,
+      "self_sd": 0.8357991019534105,
+      "self_family": {
+        "open": 9.46875,
+        "ring": 6.395833333333333,
+        "handoff": 14.270833333333334,
+        "bottleneck": 8.625,
+        "multiroom": 5.0
+      },
+      "cross": 8.341666666666665,
+      "cross_zero": 0.0,
+      "cross_sd": 0.8560901395711783,
+      "cross_family": {
+        "open": 9.125,
+        "ring": 6.770833333333333,
+        "handoff": 11.875,
+        "bottleneck": 8.8125,
+        "multiroom": 5.125
+      },
+      "dev": 8.505833333333332
+    },
+    "AB_17": {
+      "self": 11.370833333333334,
+      "self_zero": 0.0,
+      "self_sd": 0.21317568824796043,
+      "self_family": {
+        "open": 11.25,
+        "ring": 12.333333333333334,
+        "handoff": 14.270833333333334,
+        "bottleneck": 12.0,
+        "multiroom": 7.0
+      },
+      "cross": 9.139583333333333,
+      "cross_zero": 0.0,
+      "cross_sd": 0.7253477949202625,
+      "cross_family": {
+        "open": 9.46875,
+        "ring": 9.135416666666666,
+        "handoff": 11.875,
+        "bottleneck": 9.40625,
+        "multiroom": 5.8125
+      },
+      "dev": 10.032083333333333
+    },
+    "AB_43": {
+      "self": 11.391666666666667,
+      "self_zero": 0.0,
+      "self_sd": 0.18227486121839515,
+      "self_family": {
+        "open": 11.25,
+        "ring": 12.333333333333334,
+        "handoff": 14.375,
+        "bottleneck": 12.0,
+        "multiroom": 7.0
+      },
+      "cross": 9.164583333333333,
+      "cross_zero": 0.0,
+      "cross_sd": 0.7405609277500647,
+      "cross_family": {
+        "open": 9.46875,
+        "ring": 9.166666666666666,
+        "handoff": 11.90625,
+        "bottleneck": 9.46875,
+        "multiroom": 5.8125
+      },
+      "dev": 10.055416666666666
+    },
+    "AB_89": {
+      "self": 11.370833333333334,
+      "self_zero": 0.0,
+      "self_sd": 0.21317568824796043,
+      "self_family": {
+        "open": 11.25,
+        "ring": 12.333333333333334,
+        "handoff": 14.270833333333334,
+        "bottleneck": 12.0,
+        "multiroom": 7.0
+      },
+      "cross": 9.0625,
+      "cross_zero": 0.0,
+      "cross_sd": 0.7185577013289175,
+      "cross_family": {
+        "open": 9.46875,
+        "ring": 9.15625,
+        "handoff": 11.875,
+        "bottleneck": 9.375,
+        "multiroom": 5.4375
+      },
+      "dev": 9.985833333333334
+    },
+    "AB": {
+      "self": 11.391666666666667,
+      "self_zero": 0.0,
+      "self_sd": 0.18227486121839515,
+      "self_family": {
+        "open": 11.25,
+        "ring": 12.333333333333334,
+        "handoff": 14.375,
+        "bottleneck": 12.0,
+        "multiroom": 7.0
+      },
+      "cross": 9.15,
+      "cross_zero": 0.0,
+      "cross_sd": 0.7276397723266038,
+      "cross_family": {
+        "open": 9.46875,
+        "ring": 9.15625,
+        "handoff": 11.90625,
+        "bottleneck": 9.40625,
+        "multiroom": 5.8125
+      },
+      "dev": 10.046666666666667
+    }
+  },
+  "variants": {
+    "base": {
+      "self": [
+        8.616666666666667,
+        0.0600925212577327
+      ],
+      "cross": [
+        8.328472222222222,
+        0.029191457718033248
+      ],
+      "dev": [
+        8.44375,
+        0.012296962136145097
+      ],
+      "self_zero": [
+        0.0,
+        0.0
+      ],
+      "cross_zero": [
+        0.0,
+        0.0
+      ],
+      "self_sd": [
+        0.7505301778458634,
+        0.03412765068039346
+      ],
+      "cross_sd": [
+        0.810315133872974,
+        0.05010899807540126
+      ]
+    },
+    "A": {
+      "self": [
+        11.061111111111112,
+        0.12536982329329688
+      ],
+      "cross": [
+        9.207638888888889,
+        0.015911721163041175
+      ],
+      "dev": [
+        9.949027777777777,
+        0.04152127410982995
+      ],
+      "self_zero": [
+        0.0,
+        0.0
+      ],
+      "cross_zero": [
+        0.0,
+        0.0
+      ],
+      "self_sd": [
+        0.20485837703548634,
+        0.10103629710818449
+      ],
+      "cross_sd": [
+        0.6505252925297118,
+        0.013132496650187696
+      ]
+    },
+    "B": {
+      "self": [
+        8.807638888888889,
+        0.1614997706683387
+      ],
+      "cross": [
+        8.32986111111111,
+        0.029925640870020788
+      ],
+      "dev": [
+        8.520972222222222,
+        0.04667100674262789
+      ],
+      "self_zero": [
+        0.0,
+        0.0
+      ],
+      "cross_zero": [
+        0.0,
+        0.0
+      ],
+      "self_sd": [
+        0.7878518255810704,
+        0.04401932240563059
+      ],
+      "cross_sd": [
+        0.8126577441078086,
+        0.03972320556274606
+      ]
+    },
+    "AB": {
+      "self": [
+        11.37777777777778,
+        0.012028130608117546
+      ],
+      "cross": [
+        9.122222222222222,
+        0.05321003542914002
+      ],
+      "dev": [
+        10.024444444444443,
+        0.03541503264204331
+      ],
+      "self_zero": [
+        0.0,
+        0.0
+      ],
+      "cross_zero": [
+        0.0,
+        0.0
+      ],
+      "self_sd": [
+        0.20287541257143868,
+        0.017840600803701583
+      ],
+      "cross_sd": [
+        0.7281554746664148,
+        0.011267111093922122
+      ]
+    }
+  },
+  "final": {
+    "public": {
+      "self": 11.391666666666667,
+      "self_zero": 0.0,
+      "self_sd": 0.18227486121839515,
+      "self_family": {
+        "open": 11.25,
+        "ring": 12.333333333333334,
+        "handoff": 14.375,
+        "bottleneck": 12.0,
+        "multiroom": 7.0
+      },
+      "cross": 9.112152777777778,
+      "cross_zero": 0.0,
+      "cross_sd": 0.7502971602837419,
+      "cross_family": {
+        "open": 9.463541666666668,
+        "ring": 9.128472222222223,
+        "handoff": 11.895833333333334,
+        "bottleneck": 9.3125,
+        "multiroom": 5.760416666666667
+      },
+      "dev": 10.023958333333335
+    },
+    "new": {
+      "self": 12.08125,
+      "self_zero": 0.0,
+      "self_sd": 0.10057930749132567,
+      "self_family": {
+        "open": 13.5,
+        "ring": 11.0,
+        "bottleneck": 15.34375,
+        "handoff": 10.0,
+        "multiroom": 10.5625
+      },
+      "cross": 9.901041666666668,
+      "cross_zero": 0.0,
+      "cross_sd": 0.8440451787741722,
+      "cross_family": {
+        "open": 11.588541666666666,
+        "ring": 8.333333333333332,
+        "bottleneck": 12.192708333333334,
+        "handoff": 9.239583333333332,
+        "multiroom": 8.151041666666668
+      },
+      "dev": 10.773125
+    },
+    "transfer": 10.991145833333334,
+    "b": 10.30029761904762
+  },
+  "b_ci": [
+    10.27529761904762,
+    10.326499255952383
+  ],
+  "public_matrix": {
+    "self": {
+      "-1": 11.391666666666667
+    },
+    "balanced": {
+      "0": 9.191666666666666,
+      "1": 9.108333333333333
+    },
+    "delivery": {
+      "0": 8.989583333333332,
+      "1": 9.060416666666667
+    },
+    "patient": {
+      "0": 9.247916666666667,
+      "1": 9.075
+    }
+  },
+  "new_matrix": {
+    "self": {
+      "-1": 12.08125
+    },
+    "balanced": {
+      "0": 10.13125,
+      "1": 9.83125
+    },
+    "delivery": {
+      "0": 9.86875,
+      "1": 9.8375
+    },
+    "patient": {
+      "0": 9.9875,
+      "1": 9.75
+    }
+  },
+  "holdout": {
+    "final": {
+      "self": 9.841666666666667,
+      "self_zero": 0.0,
+      "self_sd": 0.2146618035023209,
+      "self_family": {
+        "open": 11.270833333333334,
+        "ring": 8.25,
+        "bottleneck": 12.916666666666666,
+        "handoff": 8.40625,
+        "multiroom": 8.364583333333334
+      },
+      "cross": 7.653125,
+      "cross_zero": 0.010416666666666668,
+      "cross_sd": 0.6983928490420092,
+      "cross_family": {
+        "open": 8.854166666666666,
+        "ring": 6.557291666666667,
+        "bottleneck": 10.119791666666666,
+        "handoff": 7.760416666666667,
+        "multiroom": 4.973958333333333
+      },
+      "dev": 8.528541666666667
+    },
+    "AB_1_fixed": {
+      "self": 9.76875,
+      "self_zero": 0.0,
+      "self_sd": 0.2261352080588824,
+      "self_family": {
+        "open": 11.239583333333334,
+        "ring": 7.895833333333333,
+        "bottleneck": 13.072916666666666,
+        "handoff": 8.583333333333334,
+        "multiroom": 8.052083333333334
+      },
+      "cross": 7.69375,
+      "cross_zero": 0.008333333333333333,
+      "cross_sd": 0.7200807386592082,
+      "cross_family": {
+        "open": 9.328125,
+        "ring": 6.588541666666667,
+        "bottleneck": 9.984375,
+        "handoff": 7.885416666666667,
+        "multiroom": 4.682291666666667
+      },
+      "dev": 8.52375
+    },
+    "greedy": {
+      "self": 4.433333333333333,
+      "self_zero": 0.1875,
+      "self_sd": 0.8397328663724755,
+      "self_family": {
+        "open": 6.09375,
+        "ring": 0.8125,
+        "bottleneck": 5.75,
+        "handoff": 7.645833333333333,
+        "multiroom": 1.8645833333333333
+      },
+      "cross": 4.433333333333333,
+      "cross_zero": 0.1875,
+      "cross_sd": 0.8397328663724755,
+      "cross_family": {
+        "open": 6.09375,
+        "ring": 0.8125,
+        "bottleneck": 5.75,
+        "handoff": 7.645833333333333,
+        "multiroom": 1.8645833333333333
+      },
+      "dev": 4.433333333333333
+    }
+  },
+  "lead_time": {
+    "-1": {
+      "self": 7.0,
+      "self_zero": 0.0,
+      "self_sd": 0.0,
+      "self_family": {
+        "multiroom": 7.0
+      },
+      "cross": 5.760416666666667,
+      "cross_zero": 0.0,
+      "cross_sd": 0.562886343106697,
+      "cross_family": {
+        "multiroom": 5.760416666666667
+      },
+      "dev": 6.2562500000000005
+    },
+    "0": {
+      "self": 7.0,
+      "self_zero": 0.0,
+      "self_sd": 0.0,
+      "self_family": {
+        "multiroom": 7.0
+      },
+      "cross": 5.520833333333333,
+      "cross_zero": 0.0,
+      "cross_sd": 0.4762491936945121,
+      "cross_family": {
+        "multiroom": 5.520833333333333
+      },
+      "dev": 6.1125
+    },
+    "3": {
+      "self": 6.875,
+      "self_zero": 0.0,
+      "self_sd": 0.33071891388307384,
+      "self_family": {
+        "multiroom": 6.875
+      },
+      "cross": 5.4375,
+      "cross_zero": 0.0,
+      "cross_sd": 0.46211786139569977,
+      "cross_family": {
+        "multiroom": 5.4375
+      },
+      "dev": 6.012499999999999
+    },
+    "9": {
+      "self": 7.0,
+      "self_zero": 0.0,
+      "self_sd": 0.0,
+      "self_family": {
+        "multiroom": 7.0
+      },
+      "cross": 5.604166666666667,
+      "cross_zero": 0.0,
+      "cross_sd": 0.4905334526657461,
+      "cross_family": {
+        "multiroom": 5.604166666666667
+      },
+      "dev": 6.1625000000000005
+    },
+    "20": {
+      "self": 7.0,
+      "self_zero": 0.0,
+      "self_sd": 0.0,
+      "self_family": {
+        "multiroom": 7.0
+      },
+      "cross": 5.59375,
+      "cross_zero": 0.0,
+      "cross_sd": 0.5005697567369665,
+      "cross_family": {
+        "multiroom": 5.59375
+      },
+      "dev": 6.15625
+    }
+  },
+  "traffic": {
+    "-1": {
+      "public": {
+        "cross": 5.760416666666667,
+        "zero_count": 0
+      },
+      "new": {
+        "cross": 8.151041666666666,
+        "zero_count": 0
+      },
+      "extra": {
+        "cross": 4.973958333333333,
+        "zero_count": 10
+      }
+    },
+    "0": {
+      "public": {
+        "cross": 4.75,
+        "zero_count": 0
+      },
+      "new": {
+        "cross": 7.536458333333333,
+        "zero_count": 0
+      },
+      "extra": {
+        "cross": 5.135416666666667,
+        "zero_count": 3
+      }
+    },
+    "9": {
+      "public": {
+        "cross": 5.208333333333333,
+        "zero_count": 0
+      },
+      "new": {
+        "cross": 7.609375,
+        "zero_count": 0
+      },
+      "extra": {
+        "cross": 5.302083333333333,
+        "zero_count": 6
+      }
+    },
+    "20": {
+      "public": {
+        "cross": 5.458333333333333,
+        "zero_count": 0
+      },
+      "new": {
+        "cross": 8.151041666666666,
+        "zero_count": 0
+      },
+      "extra": {
+        "cross": 5.104166666666667,
+        "zero_count": 9
+      }
+    }
+  }
+}

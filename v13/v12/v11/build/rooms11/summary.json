@@ -1,0 +1,197 @@
+{
+  "archive": "b4af13dce37b56876a0415da940ff0538038358c34cf38d1c6743f39a3e05590",
+  "module": "50ac1b06aad99a0877912650b175ac09ae119c558d6e6461745560c1db890208",
+  "public": {
+    "n": 136,
+    "orders": [
+      908,
+      938
+    ],
+    "net": 30,
+    "gain": 0.2206,
+    "interval": [
+      0.0515,
+      0.4119
+    ],
+    "won": 27,
+    "lost": 12,
+    "unchanged": 97,
+    "peer": {
+      "cargo": 12,
+      "coop": 3,
+      "delivery": 0,
+      "direct": 0,
+      "drift": 3,
+      "helper": 2,
+      "neural": 7,
+      "patient": 0,
+      "porter": 0,
+      "rider": -1,
+      "shared": 2,
+      "spark": 5,
+      "steps": -3,
+      "team": 0,
+      "weave": 0
+    }
+  },
+  "generated": {
+    "n": 64,
+    "orders": [
+      436,
+      437
+    ],
+    "net": 1,
+    "gain": 0.0156,
+    "interval": [
+      -0.125,
+      0.1406
+    ],
+    "won": 5,
+    "lost": 3,
+    "unchanged": 56,
+    "peer": {
+      "coop": -3,
+      "delivery": 0,
+      "drift": -1,
+      "patient": 0,
+      "porter": 1,
+      "spark": 3,
+      "steps": 0,
+      "weave": 1
+    }
+  },
+  "recheck": {
+    "n": 168,
+    "orders": [
+      1138,
+      1154
+    ],
+    "net": 16,
+    "gain": 0.0952,
+    "interval": [
+      -0.0238,
+      0.2321
+    ],
+    "won": 24,
+    "lost": 12,
+    "unchanged": 132,
+    "peer": {
+      "cargo": 7,
+      "coop": -1,
+      "delivery": 0,
+      "direct": 0,
+      "drift": -2,
+      "helper": 2,
+      "neural": 1,
+      "patient": 0,
+      "porter": 1,
+      "rider": -1,
+      "shared": 2,
+      "spark": 8,
+      "steps": -3,
+      "team": 1,
+      "weave": 1
+    }
+  },
+  "by_run": {
+    "escape": {
+      "n": 32,
+      "orders": [
+        206,
+        221
+      ],
+      "net": 15,
+      "gain": 0.4688,
+      "interval": [
+        0.0625,
+        0.9062
+      ],
+      "won": 8,
+      "lost": 3,
+      "unchanged": 21,
+      "peer": {
+        "cargo": 5,
+        "coop": 1,
+        "delivery": 0,
+        "direct": 0,
+        "drift": 4,
+        "neural": 6,
+        "shared": 0,
+        "team": -1
+      }
+    },
+    "wide": {
+      "n": 88,
+      "orders": [
+        588,
+        597
+      ],
+      "net": 9,
+      "gain": 0.1023,
+      "interval": [
+        -0.0795,
+        0.3295
+      ],
+      "won": 15,
+      "lost": 8,
+      "unchanged": 65,
+      "peer": {
+        "cargo": 7,
+        "coop": 2,
+        "delivery": 0,
+        "direct": 0,
+        "drift": -2,
+        "helper": 2,
+        "neural": 1,
+        "rider": -1,
+        "shared": 2,
+        "steps": -3,
+        "team": 1
+      }
+    },
+    "bays": {
+      "n": 40,
+      "orders": [
+        221,
+        231
+      ],
+      "net": 10,
+      "gain": 0.25,
+      "interval": [
+        0.025,
+        0.55
+      ],
+      "won": 7,
+      "lost": 1,
+      "unchanged": 32,
+      "peer": {
+        "patient": 0,
+        "porter": 1,
+        "spark": 8,
+        "weave": 1
+      }
+    },
+    "final": {
+      "n": 40,
+      "orders": [
+        329,
+        326
+      ],
+      "net": -3,
+      "gain": -0.075,
+      "interval": [
+        -0.25,
+        0.05
+      ],
+      "won": 2,
+      "lost": 3,
+      "unchanged": 35,
+      "peer": {
+        "coop": -3,
+        "delivery": 0,
+        "drift": 0,
+        "steps": 0
+      }
+    }
+  }
+}

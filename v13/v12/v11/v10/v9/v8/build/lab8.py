@@ -1,0 +1,91 @@
+"""Independent evaluation pool and baseline. No local test partner ships in the OJ ZIP."""
+import sys,os,time,hashlib,json,zipfile
+from pathlib import Path
+from concurrent.futures import ProcessPoolExecutor
+for key in ("OPENBLAS_NUM_THREADS","OMP_NUM_THREADS","MKL_NUM_THREADS","NUMEXPR_NUM_THREADS"):os.environ[key]="1"
+D=Path(__file__).resolve().parent
+R=D.parent
+V=(R/'v7' if (R/'v7').is_dir() else R.parent/'lab4-v7')/'v6'
+Z=V/'build/zoo6'
+sys.path.extend(map(str,[R/'src',Z,V/'src']))
+from arena.maps import generate,FAMILIES
+import numpy as np
+def read(p):return json.loads(p.read_bytes())
+def save(p,x):p.write_text(json.dumps(x,ensure_ascii=False,indent=1),encoding="utf8")
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def public():return [dict(m,split="public") for m in read(R/'public-maps.json')]
+def layouts():return public()+[dict(generate(f,s),split='new') for f in FAMILIES for s in (697119,697120)]
+def train(n):
+    import train6
+    from core import kitchen,Controller
+    from cross import predict
+    from dynamics import initial,encode,decode,step
+    from neural_partner import feature,fit
+    begin=time.perf_counter()
+    seed=713593+n*859
+    name=['early','flex','plain'][n]
+    maps=public()+[generate(f,s) for s in (683551,683552) for f in FAMILIES]
+    assert not {tuple(m['grid']) for m in maps}.intersection(tuple(m['grid']) for m in layouts()[10:])
+    samples=len(maps)*10*800
+    X=np.zeros((samples,151 if n==2 else 118),'f')
+    M=np.zeros((samples,22),'i1')
+    y=np.zeros(samples,'i')
+    j=0
+    rec=[]
+    cfg=dict(teacher=name,seed=seed,width=[[72,44],[88,52],[80,48]][n],epochs=[15,15,16][n],nav='distance' if n==0 else 'pose',noise=[.052,.032,.028][n],temperature=[.97,.83,.87][n])
+    for idx,m in enumerate(maps):
+        for e in range(10):
+            s=seed+idx*500+e
+            rng=np.random.default_rng(s)
+            o=initial(m,s)
+            if e%2:o['players'].reverse()
+            k=kitchen(o);z=encode(k,o)
+            option=[0,1,3,4,2,3,5,2,2,4][e]
+            ctrl=Controller(option,True,n!=2 or e%3!=0,s)
+            target= (e<2 if n==0 else (e<8 if n==1 else True))
+            orders=0
+            for t in range(400):
+                pref=ctrl.pair(decode(k,z,t))
+                alt=[predict(k,z,i,(e+1)%3) for i in (0,1)]
+                label=pref if target else alt
+                acts=label.copy()
+                for i in (0,1):
+                    if n==2:X[j]=feature(k,z,i,t)
+                    else:X[j],M[j]=train6.encode_menu(k,z,i,t,cfg['nav'])
+                    y[j]=label[i]
+                    j+=1
+                    if e%4==i:acts[i]=(alt if target else pref)[i]
+                    if rng.random()<.13:acts[i]=int(rng.integers(6))
+                z,r=step(k,z,*acts)
+                orders+=r
+            rec.append((m['id'],s,orders))
+    assert j==samples
+    if n==2:w,trace=fit(X,y,seed,cfg['epochs'])
+    else:w,trace=train6.train(X,M,y,cfg)
+    path=D/(name+'.npz')
+    np.savez(path,**{f'w{i}':a for i,a in enumerate(w)})
+    save(D/(name+'.json'),dict(name=name,config=cfg,weights=sha(path),samples=samples,trace=trace,episodes=rec,seconds=time.perf_counter()-begin))
+    return name,sha(path)
+def peer(name):
+    from partner6 import Partner
+    from neural_partner import Neural
+    if name in ('rush','hold','team'):return Partner(name)
+    if name=='neural':return Neural(V)
+    p=D/(name+'.npz')
+    meta=read(D/(name+'.json'))
+    assert sha(p)==meta['weights']
+    cfg=meta['config']
+    if name=='plain':return Neural(p,cfg['temperature'],cfg['noise'])
+    b=Partner.__new__(Partner)
+    b.name=name;b.cfg=cfg
+    with np.load(p,allow_pickle=False) as a:b.w=[a[f'w{i}'] for i in range(6)]
+    return b
+def freeze(src):
+    archive=src/'oj.zip' if src.name=='base' else R/'oj.zip'
+    with zipfile.ZipFile(archive) as z:assert all((src/n).read_bytes()==z.read(n) for n in z.namelist())
+    return sha(archive)
+if __name__=='__main__':
+    assert len({tuple(m['grid']) for m in layouts()})==20
+    with ProcessPoolExecutor(3) as pool:
+        for v in pool.map(train,range(3)):print(v,flush=True)
+    save(D/'design.json',dict(training=sha(Path(__file__)),maps=layouts(),partners={k:sha(D/(k+'.npz')) for k in ['early','flex','plain']},base=freeze(R/'base')))

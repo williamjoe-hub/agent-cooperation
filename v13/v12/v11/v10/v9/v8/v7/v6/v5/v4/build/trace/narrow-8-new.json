@@ -1,0 +1,1107 @@
+{
+  "index": 8,
+  "group": "new",
+  "stats": [
+    {
+      "limit": -1,
+      "n": 32,
+      "mean": 6.03125,
+      "zero": 1,
+      "wins": 0,
+      "losses": 0,
+      "hi": 19,
+      "hi_losses": 0,
+      "changed": 0
+    },
+    {
+      "limit": 0,
+      "n": 32,
+      "mean": 6.28125,
+      "zero": 1,
+      "wins": 9,
+      "losses": 6,
+      "hi": 19,
+      "hi_losses": 5,
+      "changed": 21
+    },
+    {
+      "limit": 1,
+      "n": 32,
+      "mean": 5.9375,
+      "zero": 1,
+      "wins": 1,
+      "losses": 3,
+      "hi": 19,
+      "hi_losses": 2,
+      "changed": 5
+    }
+  ],
+  "rows": [
+    {
+      "map": "known-handoff",
+      "group": "new",
+      "idx": 0,
+      "role": 0,
+      "env": 98008000,
+      "initial": [
+        148,
+        240,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        6,
+        6,
+        6
+      ],
+      "triggers": [
+        [],
+        [
+          259,
+          291,
+          292,
+          293,
+          294
+        ],
+        []
+      ]
+    },
+    {
+      "map": "known-handoff",
+      "group": "new",
+      "idx": 1,
+      "role": 1,
+      "env": 98008001,
+      "initial": [
+        243,
+        116,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        8,
+        7,
+        8
+      ],
+      "triggers": [
+        [],
+        [
+          127,
+          128,
+          129,
+          183,
+          262,
+          263,
+          264,
+          265,
+          266,
+          267
+        ],
+        []
+      ]
+    },
+    {
+      "map": "known-handoff",
+      "group": "new",
+      "idx": 2,
+      "role": 0,
+      "env": 98008002,
+      "initial": [
+        229,
+        282,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        2,
+        2,
+        2
+      ],
+      "triggers": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "map": "known-handoff",
+      "group": "new",
+      "idx": 3,
+      "role": 1,
+      "env": 98008003,
+      "initial": [
+        95,
+        191,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        4,
+        8,
+        4
+      ],
+      "triggers": [
+        [],
+        [
+          87,
+          88,
+          89,
+          366,
+          367
+        ],
+        []
+      ]
+    },
+    {
+      "map": "known-handoff",
+      "group": "new",
+      "idx": 4,
+      "role": 0,
+      "env": 98008004,
+      "initial": [
+        188,
+        57,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        7,
+        8,
+        5
+      ],
+      "triggers": [
+        [],
+        [
+          50,
+          150
+        ],
+        [
+          50
+        ]
+      ]
+    },
+    {
+      "map": "known-handoff",
+      "group": "new",
+      "idx": 5,
+      "role": 1,
+      "env": 98008005,
+      "initial": [
+        64,
+        259,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        7,
+        9,
+        7
+      ],
+      "triggers": [
+        [],
+        [
+          220,
+          221,
+          222,
+          342,
+          343,
+          344
+        ],
+        []
+      ]
+    },
+    {
+      "map": "known-handoff",
+      "group": "new",
+      "idx": 6,
+      "role": 0,
+      "env": 98008006,
+      "initial": [
+        46,
+        205,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        8,
+        8,
+        8
+      ],
+      "triggers": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "map": "known-handoff",
+      "group": "new",
+      "idx": 7,
+      "role": 1,
+      "env": 98008007,
+      "initial": [
+        136,
+        228,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        8,
+        8,
+        8
+      ],
+      "triggers": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "map": "known-handoff",
+      "group": "new",
+      "idx": 8,
+      "role": 0,
+      "env": 98008008,
+      "initial": [
+        116,
+        272,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        6,
+        6,
+        6
+      ],
+      "triggers": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "map": "known-handoff",
+      "group": "new",
+      "idx": 9,
+      "role": 1,
+      "env": 98008009,
+      "initial": [
+        168,
+        78,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        6,
+        8,
+        5
+      ],
+      "triggers": [
+        [],
+        [
+          93,
+          126,
+          127,
+          128
+        ],
+        [
+          129
+        ]
+      ]
+    },
+    {
+      "map": "known-handoff",
+      "group": "new",
+      "idx": 10,
+      "role": 0,
+      "env": 98008010,
+      "initial": [
+        121,
+        130,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        8,
+        7,
+        8
+      ],
+      "triggers": [
+        [],
+        [
+          93
+        ],
+        []
+      ]
+    },
+    {
+      "map": "known-handoff",
+      "group": "new",
+      "idx": 11,
+      "role": 1,
+      "env": 98008011,
+      "initial": [
+        272,
+        42,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        7,
+        7,
+        7
+      ],
+      "triggers": [
+        [],
+        [
+          133,
+          175,
+          176,
+          177,
+          178,
+          280,
+          281,
+          282
+        ],
+        [
+          241
+        ]
+      ]
+    },
+    {
+      "map": "known-handoff",
+      "group": "new",
+      "idx": 12,
+      "role": 0,
+      "env": 98008012,
+      "initial": [
+        185,
+        201,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        8,
+        8,
+        8
+      ],
+      "triggers": [
+        [],
+        [
+          89
+        ],
+        []
+      ]
+    },
+    {
+      "map": "known-handoff",
+      "group": "new",
+      "idx": 13,
+      "role": 1,
+      "env": 98008013,
+      "initial": [
+        98,
+        43,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        2,
+        2,
+        2
+      ],
+      "triggers": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "map": "known-handoff",
+      "group": "new",
+      "idx": 14,
+      "role": 0,
+      "env": 98008014,
+      "initial": [
+        81,
+        168,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        7,
+        8,
+        7
+      ],
+      "triggers": [
+        [],
+        [
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          231,
+          232,
+          233,
+          319,
+          320,
+          321,
+          365,
+          366,
+          367,
+          368
+        ],
+        []
+      ]
+    },
+    {
+      "map": "known-handoff",
+      "group": "new",
+      "idx": 15,
+      "role": 1,
+      "env": 98008015,
+      "initial": [
+        275,
+        189,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        7,
+        8,
+        7
+      ],
+      "triggers": [
+        [],
+        [
+          92
+        ],
+        []
+      ]
+    },
+    {
+      "map": "known-handoff",
+      "group": "new",
+      "idx": 16,
+      "role": 0,
+      "env": 98008016,
+      "initial": [
+        258,
+        56,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        7,
+        7,
+        7
+      ],
+      "triggers": [
+        [],
+        [
+          264,
+          265,
+          266,
+          267
+        ],
+        []
+      ]
+    },
+    {
+      "map": "known-handoff",
+      "group": "new",
+      "idx": 17,
+      "role": 1,
+      "env": 98008017,
+      "initial": [
+        94,
+        118,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        6,
+        3,
+        6
+      ],
+      "triggers": [
+        [],
+        [
+          91,
+          92,
+          93
+        ],
+        []
+      ]
+    },
+    {
+      "map": "known-handoff",
+      "group": "new",
+      "idx": 18,
+      "role": 0,
+      "env": 98008018,
+      "initial": [
+        150,
+        283,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        7,
+        6,
+        6
+      ],
+      "triggers": [
+        [],
+        [
+          49,
+          50
+        ],
+        [
+          49,
+          50
+        ]
+      ]
+    },
+    {
+      "map": "known-handoff",
+      "group": "new",
+      "idx": 19,
+      "role": 1,
+      "env": 98008019,
+      "initial": [
+        174,
+        76,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        4,
+        7,
+        4
+      ],
+      "triggers": [
+        [],
+        [
+          91,
+          92,
+          93,
+          94,
+          95,
+          96
+        ],
+        []
+      ]
+    },
+    {
+      "map": "known-handoff",
+      "group": "new",
+      "idx": 20,
+      "role": 0,
+      "env": 98008020,
+      "initial": [
+        256,
+        242,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        2,
+        2,
+        2
+      ],
+      "triggers": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "map": "known-handoff",
+      "group": "new",
+      "idx": 21,
+      "role": 1,
+      "env": 98008021,
+      "initial": [
+        65,
+        114,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        7,
+        7,
+        7
+      ],
+      "triggers": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "map": "known-handoff",
+      "group": "new",
+      "idx": 22,
+      "role": 0,
+      "env": 98008022,
+      "initial": [
+        257,
+        205,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        5,
+        5,
+        5
+      ],
+      "triggers": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "map": "known-handoff",
+      "group": "new",
+      "idx": 23,
+      "role": 1,
+      "env": 98008023,
+      "initial": [
+        95,
+        225,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        5,
+        8,
+        5
+      ],
+      "triggers": [
+        [],
+        [
+          137,
+          138,
+          139,
+          140,
+          180,
+          181,
+          266,
+          267,
+          268
+        ],
+        []
+      ]
+    },
+    {
+      "map": "known-handoff",
+      "group": "new",
+      "idx": 24,
+      "role": 0,
+      "env": 98008024,
+      "initial": [
+        156,
+        56,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        7,
+        8,
+        8
+      ],
+      "triggers": [
+        [],
+        [
+          171,
+          172
+        ],
+        [
+          171,
+          172
+        ]
+      ]
+    },
+    {
+      "map": "known-handoff",
+      "group": "new",
+      "idx": 25,
+      "role": 1,
+      "env": 98008025,
+      "initial": [
+        137,
+        117,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        8,
+        8,
+        8
+      ],
+      "triggers": [
+        [],
+        [
+          90,
+          91,
+          92
+        ],
+        []
+      ]
+    },
+    {
+      "map": "known-handoff",
+      "group": "new",
+      "idx": 26,
+      "role": 0,
+      "env": 98008026,
+      "initial": [
+        76,
+        211,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        8,
+        8,
+        8
+      ],
+      "triggers": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "map": "known-handoff",
+      "group": "new",
+      "idx": 27,
+      "role": 1,
+      "env": 98008027,
+      "initial": [
+        246,
+        76,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        4,
+        4,
+        4
+      ],
+      "triggers": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "map": "known-handoff",
+      "group": "new",
+      "idx": 28,
+      "role": 0,
+      "env": 98008028,
+      "initial": [
+        220,
+        243,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        0,
+        0,
+        0
+      ],
+      "triggers": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "map": "known-handoff",
+      "group": "new",
+      "idx": 29,
+      "role": 1,
+      "env": 98008029,
+      "initial": [
+        136,
+        83,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        8,
+        6,
+        8
+      ],
+      "triggers": [
+        [],
+        [
+          210,
+          211,
+          212
+        ],
+        []
+      ]
+    },
+    {
+      "map": "known-handoff",
+      "group": "new",
+      "idx": 30,
+      "role": 0,
+      "env": 98008030,
+      "initial": [
+        82,
+        129,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        7,
+        5,
+        7
+      ],
+      "triggers": [
+        [],
+        [
+          137,
+          138,
+          139,
+          140,
+          141,
+          142
+        ],
+        []
+      ]
+    },
+    {
+      "map": "known-handoff",
+      "group": "new",
+      "idx": 31,
+      "role": 1,
+      "env": 98008031,
+      "initial": [
+        206,
+        185,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        7,
+        7,
+        7
+      ],
+      "triggers": [
+        [],
+        [
+          130,
+          131,
+          266,
+          267,
+          268,
+          269,
+          270,
+          271
+        ],
+        []
+      ]
+    }
+  ]
+}

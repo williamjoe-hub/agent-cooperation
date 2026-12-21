@@ -1,0 +1,10903 @@
+{
+  "config": {
+    "workers": 12,
+    "n": 12,
+    "offset": 729530,
+    "rebuild": false
+  },
+  "seconds": 42.06715899996925,
+  "selected": [
+    [
+      4,
+      1,
+      0.375
+    ],
+    [
+      8,
+      2,
+      0.16666666666666666
+    ]
+  ],
+  "results": [
+    {
+      "index": 9,
+      "style": "delivery",
+      "n": 12,
+      "delta": 0.16666666666666666,
+      "rows": [
+        {
+          "mode": 0,
+          "seed": 738530,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 738531,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 738532,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 738533,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 738534,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 738535,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 738536,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 738537,
+          "role": 1,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 738538,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 738539,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 738540,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 738541,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738530,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            342,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738531,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            340,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738532,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            343,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738533,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            344,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738534,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            338,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738535,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            341,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738536,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            350,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738537,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            347,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738538,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            345,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738539,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            327,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738540,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            344,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738541,
+          "role": 1,
+          "orders": 10,
+          "uses": [
+            0,
+            344,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "style": "patient",
+      "n": 12,
+      "delta": 0,
+      "rows": [
+        {
+          "mode": 0,
+          "seed": 738530,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 738531,
+          "role": 1,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 738532,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 738533,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 738534,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 738535,
+          "role": 1,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 738536,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 738537,
+          "role": 1,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 738538,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 738539,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 738540,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 738541,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738530,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738531,
+          "role": 1,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738532,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738533,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738534,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738535,
+          "role": 1,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738536,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738537,
+          "role": 1,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738538,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738539,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738540,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738541,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "style": "rush",
+      "n": 12,
+      "delta": 0.08333333333333333,
+      "rows": [
+        {
+          "mode": 0,
+          "seed": 738530,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 738531,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 738532,
+          "role": 0,
+          "orders": 8,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 738533,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 738534,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 738535,
+          "role": 1,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 738536,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 738537,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 738538,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 738539,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 738540,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 738541,
+          "role": 1,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738530,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            340,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738531,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            339,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738532,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            354,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738533,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            343,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738534,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            336,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738535,
+          "role": 1,
+          "orders": 10,
+          "uses": [
+            0,
+            347,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738536,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            345,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738537,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            345,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738538,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            342,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738539,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            353,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738540,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            329,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738541,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            311,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "style": "balanced",
+      "n": 12,
+      "delta": 0,
+      "rows": [
+        {
+          "mode": 0,
+          "seed": 738530,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 738531,
+          "role": 1,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 738532,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 738533,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 738534,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 738535,
+          "role": 1,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 738536,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 738537,
+          "role": 1,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 738538,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 738539,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 738540,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 738541,
+          "role": 1,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738530,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738531,
+          "role": 1,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738532,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738533,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738534,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738535,
+          "role": 1,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738536,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738537,
+          "role": 1,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738538,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738539,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738540,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 738541,
+          "role": 1,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "style": "delivery",
+      "n": 12,
+      "delta": 0,
+      "rows": [
+        {
+          "mode": 0,
+          "seed": 736530,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 736531,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 736532,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 736533,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 736534,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 736535,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 736536,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 736537,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 736538,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 736539,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 736540,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 736541,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736530,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736531,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            141,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736532,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736533,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            192,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736534,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736535,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            51,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736536,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736537,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736538,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            54,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736539,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736540,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            54,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736541,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "style": "patient",
+      "n": 12,
+      "delta": 0,
+      "rows": [
+        {
+          "mode": 0,
+          "seed": 736530,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 736531,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 736532,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 736533,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 736534,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 736535,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 736536,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 736537,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 736538,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 736539,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 736540,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 736541,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736530,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736531,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736532,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736533,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736534,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736535,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736536,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736537,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736538,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736539,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736540,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736541,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "style": "rush",
+      "n": 12,
+      "delta": 0.08333333333333333,
+      "rows": [
+        {
+          "mode": 0,
+          "seed": 736530,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 736531,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 736532,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 736533,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 736534,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 736535,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 736536,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 736537,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 736538,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 736539,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 736540,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 736541,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736530,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736531,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            141,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736532,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            276,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736533,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            129,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736534,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736535,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736536,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            192,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736537,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736538,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736539,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            169,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736540,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736541,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "style": "balanced",
+      "n": 12,
+      "delta": 0,
+      "rows": [
+        {
+          "mode": 0,
+          "seed": 736530,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 736531,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 736532,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 736533,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 736534,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 736535,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 736536,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 736537,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 736538,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 736539,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 736540,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 736541,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736530,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736531,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736532,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736533,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736534,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736535,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736536,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736537,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736538,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736539,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736540,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 736541,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "style": "delivery",
+      "n": 12,
+      "delta": 0.16666666666666666,
+      "rows": [
+        {
+          "mode": 0,
+          "seed": 734530,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 734531,
+          "role": 1,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 734532,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 734533,
+          "role": 1,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 734534,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 734535,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 734536,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 734537,
+          "role": 1,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 734538,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 734539,
+          "role": 1,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 734540,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 734541,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734530,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            296,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734531,
+          "role": 1,
+          "orders": 10,
+          "uses": [
+            0,
+            327,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734532,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            247,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734533,
+          "role": 1,
+          "orders": 10,
+          "uses": [
+            0,
+            221,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734534,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            244,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734535,
+          "role": 1,
+          "orders": 10,
+          "uses": [
+            0,
+            250,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734536,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            256,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734537,
+          "role": 1,
+          "orders": 10,
+          "uses": [
+            0,
+            252,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734538,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            297,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734539,
+          "role": 1,
+          "orders": 10,
+          "uses": [
+            0,
+            275,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734540,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            306,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734541,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            325,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "style": "patient",
+      "n": 12,
+      "delta": 0,
+      "rows": [
+        {
+          "mode": 0,
+          "seed": 734530,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 734531,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 734532,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 734533,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 734534,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 734535,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 734536,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 734537,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 734538,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 734539,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 734540,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 734541,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734530,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734531,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734532,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734533,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734534,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734535,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734536,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734537,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734538,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734539,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734540,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734541,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "style": "rush",
+      "n": 12,
+      "delta": -0.08333333333333333,
+      "rows": [
+        {
+          "mode": 0,
+          "seed": 734530,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 734531,
+          "role": 1,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 734532,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 734533,
+          "role": 1,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 734534,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 734535,
+          "role": 1,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 734536,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 734537,
+          "role": 1,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 734538,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 734539,
+          "role": 1,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 734540,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 734541,
+          "role": 1,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734530,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            364,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734531,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            132,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734532,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            355,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734533,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            299,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734534,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            338,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734535,
+          "role": 1,
+          "orders": 10,
+          "uses": [
+            0,
+            311,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734536,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            253,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734537,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            290,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734538,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            343,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734539,
+          "role": 1,
+          "orders": 10,
+          "uses": [
+            0,
+            278,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734540,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            345,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734541,
+          "role": 1,
+          "orders": 10,
+          "uses": [
+            0,
+            340,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "style": "balanced",
+      "n": 12,
+      "delta": 0,
+      "rows": [
+        {
+          "mode": 0,
+          "seed": 734530,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 734531,
+          "role": 1,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 734532,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 734533,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 734534,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 734535,
+          "role": 1,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 734536,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 734537,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 734538,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 734539,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 734540,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 734541,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734530,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734531,
+          "role": 1,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734532,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734533,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734534,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734535,
+          "role": 1,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734536,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734537,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734538,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734539,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734540,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 734541,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "style": "delivery",
+      "n": 12,
+      "delta": 0.5833333333333334,
+      "rows": [
+        {
+          "mode": 0,
+          "seed": 733530,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 733531,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 733532,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 733533,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 733534,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 733535,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 733536,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 733537,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 733538,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 733539,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 733540,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 733541,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733530,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            338,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733531,
+          "role": 1,
+          "orders": 13,
+          "uses": [
+            0,
+            331,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733532,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            213,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733533,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            351,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733534,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            302,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733535,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            285,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733536,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            336,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733537,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            356,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733538,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            296,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733539,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            284,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733540,
+          "role": 0,
+          "orders": 13,
+          "uses": [
+            0,
+            327,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733541,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            302,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "style": "patient",
+      "n": 12,
+      "delta": 0,
+      "rows": [
+        {
+          "mode": 0,
+          "seed": 733530,
+          "role": 0,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 733531,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 733532,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 733533,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 733534,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 733535,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 733536,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 733537,
+          "role": 1,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 733538,
+          "role": 0,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 733539,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 733540,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 733541,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733530,
+          "role": 0,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            138
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733531,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733532,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733533,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733534,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733535,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733536,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733537,
+          "role": 1,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            142
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733538,
+          "role": 0,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            21
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733539,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733540,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            137
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733541,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "style": "rush",
+      "n": 12,
+      "delta": 0.16666666666666666,
+      "rows": [
+        {
+          "mode": 0,
+          "seed": 733530,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 733531,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 733532,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 733533,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 733534,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 733535,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 733536,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 733537,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 733538,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 733539,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 733540,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 733541,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733530,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            347,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733531,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            335,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733532,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            219,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733533,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            236,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733534,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            313,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733535,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            311,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733536,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            368,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733537,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            251,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733538,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            217,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733539,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            363,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733540,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            255,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733541,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            331,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "style": "balanced",
+      "n": 12,
+      "delta": 0.08333333333333333,
+      "rows": [
+        {
+          "mode": 0,
+          "seed": 733530,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 733531,
+          "role": 1,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 733532,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 733533,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 733534,
+          "role": 0,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 733535,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 733536,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 733537,
+          "role": 1,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 733538,
+          "role": 0,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 733539,
+          "role": 1,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 733540,
+          "role": 0,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 733541,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733530,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733531,
+          "role": 1,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733532,
+          "role": 0,
+          "orders": 13,
+          "uses": [
+            0,
+            54,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733533,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733534,
+          "role": 0,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733535,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733536,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733537,
+          "role": 1,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733538,
+          "role": 0,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733539,
+          "role": 1,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733540,
+          "role": 0,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 733541,
+          "role": 1,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "style": "delivery",
+      "n": 12,
+      "delta": 0,
+      "rows": [
+        {
+          "mode": 0,
+          "seed": 737530,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 737531,
+          "role": 1,
+          "orders": 8,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 737532,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 737533,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 737534,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 737535,
+          "role": 1,
+          "orders": 8,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 737536,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 737537,
+          "role": 1,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 737538,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 737539,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 737540,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 737541,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737530,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737531,
+          "role": 1,
+          "orders": 8,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737532,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737533,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737534,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737535,
+          "role": 1,
+          "orders": 8,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737536,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737537,
+          "role": 1,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737538,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737539,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737540,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737541,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "style": "patient",
+      "n": 12,
+      "delta": 0.16666666666666666,
+      "rows": [
+        {
+          "mode": 0,
+          "seed": 737530,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 737531,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 737532,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 737533,
+          "role": 1,
+          "orders": 8,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 737534,
+          "role": 0,
+          "orders": 8,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 737535,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 737536,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 737537,
+          "role": 1,
+          "orders": 8,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 737538,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 737539,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 737540,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 737541,
+          "role": 1,
+          "orders": 8,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737530,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            245
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737531,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737532,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737533,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            237
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737534,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            243
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737535,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737536,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737537,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            239
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737538,
+          "role": 0,
+          "orders": 8,
+          "uses": [
+            0,
+            0,
+            149
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737539,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737540,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737541,
+          "role": 1,
+          "orders": 8,
+          "uses": [
+            0,
+            0,
+            228
+          ]
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "style": "rush",
+      "n": 12,
+      "delta": 0,
+      "rows": [
+        {
+          "mode": 0,
+          "seed": 737530,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 737531,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 737532,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 737533,
+          "role": 1,
+          "orders": 8,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 737534,
+          "role": 0,
+          "orders": 6,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 737535,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 737536,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 737537,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 737538,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 737539,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 737540,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 737541,
+          "role": 1,
+          "orders": 8,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737530,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737531,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737532,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737533,
+          "role": 1,
+          "orders": 8,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737534,
+          "role": 0,
+          "orders": 6,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737535,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737536,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737537,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737538,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737539,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737540,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737541,
+          "role": 1,
+          "orders": 8,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "style": "balanced",
+      "n": 12,
+      "delta": 0,
+      "rows": [
+        {
+          "mode": 0,
+          "seed": 737530,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 737531,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 737532,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 737533,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 737534,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 737535,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 737536,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 737537,
+          "role": 1,
+          "orders": 8,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 737538,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 737539,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 737540,
+          "role": 0,
+          "orders": 8,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 737541,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737530,
+          "role": 0,
+          "orders": 10,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737531,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737532,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737533,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737534,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737535,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737536,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737537,
+          "role": 1,
+          "orders": 8,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737538,
+          "role": 0,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737539,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737540,
+          "role": 0,
+          "orders": 8,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 737541,
+          "role": 1,
+          "orders": 9,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "style": "delivery",
+      "n": 12,
+      "delta": 0,
+      "rows": [
+        {
+          "mode": 0,
+          "seed": 732530,
+          "role": 0,
+          "orders": 19,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 732531,
+          "role": 1,
+          "orders": 25,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 732532,
+          "role": 0,
+          "orders": 24,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 732533,
+          "role": 1,
+          "orders": 18,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 732534,
+          "role": 0,
+          "orders": 19,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 732535,
+          "role": 1,
+          "orders": 25,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 732536,
+          "role": 0,
+          "orders": 24,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 732537,
+          "role": 1,
+          "orders": 19,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 732538,
+          "role": 0,
+          "orders": 19,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 732539,
+          "role": 1,
+          "orders": 25,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 732540,
+          "role": 0,
+          "orders": 24,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 732541,
+          "role": 1,
+          "orders": 19,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732530,
+          "role": 0,
+          "orders": 19,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732531,
+          "role": 1,
+          "orders": 25,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732532,
+          "role": 0,
+          "orders": 24,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732533,
+          "role": 1,
+          "orders": 18,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732534,
+          "role": 0,
+          "orders": 19,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732535,
+          "role": 1,
+          "orders": 25,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732536,
+          "role": 0,
+          "orders": 24,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732537,
+          "role": 1,
+          "orders": 19,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732538,
+          "role": 0,
+          "orders": 19,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732539,
+          "role": 1,
+          "orders": 25,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732540,
+          "role": 0,
+          "orders": 24,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732541,
+          "role": 1,
+          "orders": 19,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "style": "patient",
+      "n": 12,
+      "delta": 0,
+      "rows": [
+        {
+          "mode": 0,
+          "seed": 732530,
+          "role": 0,
+          "orders": 19,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 732531,
+          "role": 1,
+          "orders": 25,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 732532,
+          "role": 0,
+          "orders": 25,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 732533,
+          "role": 1,
+          "orders": 19,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 732534,
+          "role": 0,
+          "orders": 19,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 732535,
+          "role": 1,
+          "orders": 25,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 732536,
+          "role": 0,
+          "orders": 25,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 732537,
+          "role": 1,
+          "orders": 19,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 732538,
+          "role": 0,
+          "orders": 19,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 732539,
+          "role": 1,
+          "orders": 25,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 732540,
+          "role": 0,
+          "orders": 24,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 732541,
+          "role": 1,
+          "orders": 20,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732530,
+          "role": 0,
+          "orders": 19,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732531,
+          "role": 1,
+          "orders": 25,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732532,
+          "role": 0,
+          "orders": 25,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732533,
+          "role": 1,
+          "orders": 19,
+          "uses": [
+            0,
+            0,
+            310
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732534,
+          "role": 0,
+          "orders": 19,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732535,
+          "role": 1,
+          "orders": 25,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732536,
+          "role": 0,
+          "orders": 25,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732537,
+          "role": 1,
+          "orders": 19,
+          "uses": [
+            0,
+            0,
+            309
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732538,
+          "role": 0,
+          "orders": 19,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732539,
+          "role": 1,
+          "orders": 25,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732540,
+          "role": 0,
+          "orders": 24,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732541,
+          "role": 1,
+          "orders": 20,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "style": "rush",
+      "n": 12,
+      "delta": 0,
+      "rows": [
+        {
+          "mode": 0,
+          "seed": 732530,
+          "role": 0,
+          "orders": 17,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 732531,
+          "role": 1,
+          "orders": 24,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 732532,
+          "role": 0,
+          "orders": 25,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 732533,
+          "role": 1,
+          "orders": 19,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 732534,
+          "role": 0,
+          "orders": 19,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 732535,
+          "role": 1,
+          "orders": 25,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 732536,
+          "role": 0,
+          "orders": 25,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 732537,
+          "role": 1,
+          "orders": 16,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 732538,
+          "role": 0,
+          "orders": 17,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 732539,
+          "role": 1,
+          "orders": 25,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 732540,
+          "role": 0,
+          "orders": 25,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 732541,
+          "role": 1,
+          "orders": 19,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732530,
+          "role": 0,
+          "orders": 17,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732531,
+          "role": 1,
+          "orders": 24,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732532,
+          "role": 0,
+          "orders": 25,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732533,
+          "role": 1,
+          "orders": 19,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732534,
+          "role": 0,
+          "orders": 19,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732535,
+          "role": 1,
+          "orders": 25,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732536,
+          "role": 0,
+          "orders": 25,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732537,
+          "role": 1,
+          "orders": 16,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732538,
+          "role": 0,
+          "orders": 17,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732539,
+          "role": 1,
+          "orders": 25,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732540,
+          "role": 0,
+          "orders": 25,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732541,
+          "role": 1,
+          "orders": 19,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "style": "balanced",
+      "n": 12,
+      "delta": 0,
+      "rows": [
+        {
+          "mode": 0,
+          "seed": 732530,
+          "role": 0,
+          "orders": 18,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 732531,
+          "role": 1,
+          "orders": 25,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 732532,
+          "role": 0,
+          "orders": 24,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 732533,
+          "role": 1,
+          "orders": 19,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 732534,
+          "role": 0,
+          "orders": 19,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 732535,
+          "role": 1,
+          "orders": 24,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 732536,
+          "role": 0,
+          "orders": 24,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 732537,
+          "role": 1,
+          "orders": 18,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 732538,
+          "role": 0,
+          "orders": 18,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 732539,
+          "role": 1,
+          "orders": 25,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 732540,
+          "role": 0,
+          "orders": 24,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 732541,
+          "role": 1,
+          "orders": 19,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732530,
+          "role": 0,
+          "orders": 18,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732531,
+          "role": 1,
+          "orders": 25,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732532,
+          "role": 0,
+          "orders": 24,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732533,
+          "role": 1,
+          "orders": 19,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732534,
+          "role": 0,
+          "orders": 19,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732535,
+          "role": 1,
+          "orders": 24,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732536,
+          "role": 0,
+          "orders": 24,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732537,
+          "role": 1,
+          "orders": 18,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732538,
+          "role": 0,
+          "orders": 18,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732539,
+          "role": 1,
+          "orders": 25,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732540,
+          "role": 0,
+          "orders": 24,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 732541,
+          "role": 1,
+          "orders": 19,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "style": "delivery",
+      "n": 12,
+      "delta": 0.16666666666666666,
+      "rows": [
+        {
+          "mode": 0,
+          "seed": 730530,
+          "role": 0,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 730531,
+          "role": 1,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 730532,
+          "role": 0,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 730533,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 730534,
+          "role": 0,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 730535,
+          "role": 1,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 730536,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 730537,
+          "role": 1,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 730538,
+          "role": 0,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 730539,
+          "role": 1,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 730540,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 730541,
+          "role": 1,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730530,
+          "role": 0,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730531,
+          "role": 1,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730532,
+          "role": 0,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730533,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            160,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730534,
+          "role": 0,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730535,
+          "role": 1,
+          "orders": 15,
+          "uses": [
+            0,
+            54,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730536,
+          "role": 0,
+          "orders": 15,
+          "uses": [
+            0,
+            54,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730537,
+          "role": 1,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730538,
+          "role": 0,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730539,
+          "role": 1,
+          "orders": 15,
+          "uses": [
+            0,
+            54,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730540,
+          "role": 0,
+          "orders": 15,
+          "uses": [
+            0,
+            155,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730541,
+          "role": 1,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "style": "patient",
+      "n": 12,
+      "delta": 0,
+      "rows": [
+        {
+          "mode": 0,
+          "seed": 730530,
+          "role": 0,
+          "orders": 16,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 730531,
+          "role": 1,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 730532,
+          "role": 0,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 730533,
+          "role": 1,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 730534,
+          "role": 0,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 730535,
+          "role": 1,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 730536,
+          "role": 0,
+          "orders": 16,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 730537,
+          "role": 1,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 730538,
+          "role": 0,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 730539,
+          "role": 1,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 730540,
+          "role": 0,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 730541,
+          "role": 1,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730530,
+          "role": 0,
+          "orders": 16,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730531,
+          "role": 1,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730532,
+          "role": 0,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730533,
+          "role": 1,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730534,
+          "role": 0,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730535,
+          "role": 1,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730536,
+          "role": 0,
+          "orders": 16,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730537,
+          "role": 1,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730538,
+          "role": 0,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730539,
+          "role": 1,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730540,
+          "role": 0,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730541,
+          "role": 1,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "style": "rush",
+      "n": 12,
+      "delta": 0,
+      "rows": [
+        {
+          "mode": 0,
+          "seed": 730530,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 730531,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 730532,
+          "role": 0,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 730533,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 730534,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 730535,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 730536,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 730537,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 730538,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 730539,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 730540,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 730541,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730530,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730531,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730532,
+          "role": 0,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730533,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730534,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730535,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730536,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730537,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730538,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730539,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730540,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730541,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "style": "balanced",
+      "n": 12,
+      "delta": 0,
+      "rows": [
+        {
+          "mode": 0,
+          "seed": 730530,
+          "role": 0,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 730531,
+          "role": 1,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 730532,
+          "role": 0,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 730533,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 730534,
+          "role": 0,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 730535,
+          "role": 1,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 730536,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 730537,
+          "role": 1,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 730538,
+          "role": 0,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 730539,
+          "role": 1,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 730540,
+          "role": 0,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 730541,
+          "role": 1,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730530,
+          "role": 0,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730531,
+          "role": 1,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730532,
+          "role": 0,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730533,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730534,
+          "role": 0,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730535,
+          "role": 1,
+          "orders": 15,
+          "uses": [
+            0,
+            54,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730536,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730537,
+          "role": 1,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730538,
+          "role": 0,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730539,
+          "role": 1,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730540,
+          "role": 0,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 730541,
+          "role": 1,
+          "orders": 15,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 0,
+      "style": "delivery",
+      "n": 12,
+      "delta": 0,
+      "rows": [
+        {
+          "mode": 0,
+          "seed": 729530,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 729531,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 729532,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 729533,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 729534,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 729535,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 729536,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 729537,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 729538,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 729539,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 729540,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 729541,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729530,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729531,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729532,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729533,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729534,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729535,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729536,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729537,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729538,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729539,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729540,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729541,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 0,
+      "style": "patient",
+      "n": 12,
+      "delta": 0,
+      "rows": [
+        {
+          "mode": 0,
+          "seed": 729530,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 729531,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 729532,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 729533,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 729534,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 729535,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 729536,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 729537,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 729538,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 729539,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 729540,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 729541,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729530,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729531,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729532,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729533,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729534,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729535,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729536,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729537,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729538,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729539,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729540,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729541,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 0,
+      "style": "rush",
+      "n": 12,
+      "delta": 0,
+      "rows": [
+        {
+          "mode": 0,
+          "seed": 729530,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 729531,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 729532,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 729533,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 729534,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 729535,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 729536,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 729537,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 729538,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 729539,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 729540,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 729541,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729530,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729531,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729532,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729533,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729534,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729535,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729536,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729537,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729538,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729539,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729540,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729541,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 0,
+      "style": "balanced",
+      "n": 12,
+      "delta": 0,
+      "rows": [
+        {
+          "mode": 0,
+          "seed": 729530,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 729531,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 729532,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 729533,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 729534,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 729535,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 729536,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 729537,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 729538,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 729539,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 729540,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 729541,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729530,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729531,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729532,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729533,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729534,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729535,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729536,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729537,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729538,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729539,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729540,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 729541,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "style": "delivery",
+      "n": 12,
+      "delta": 0,
+      "rows": [
+        {
+          "mode": 0,
+          "seed": 735530,
+          "role": 0,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 735531,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 735532,
+          "role": 0,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 735533,
+          "role": 1,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 735534,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 735535,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 735536,
+          "role": 0,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 735537,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 735538,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 735539,
+          "role": 1,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 735540,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 735541,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735530,
+          "role": 0,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735531,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735532,
+          "role": 0,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735533,
+          "role": 1,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735534,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735535,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735536,
+          "role": 0,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735537,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735538,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735539,
+          "role": 1,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735540,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735541,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "style": "patient",
+      "n": 12,
+      "delta": 0,
+      "rows": [
+        {
+          "mode": 0,
+          "seed": 735530,
+          "role": 0,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 735531,
+          "role": 1,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 735532,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 735533,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 735534,
+          "role": 0,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 735535,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 735536,
+          "role": 0,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 735537,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 735538,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 735539,
+          "role": 1,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 735540,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 735541,
+          "role": 1,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735530,
+          "role": 0,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735531,
+          "role": 1,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735532,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735533,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735534,
+          "role": 0,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735535,
+          "role": 1,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735536,
+          "role": 0,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735537,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735538,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735539,
+          "role": 1,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735540,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735541,
+          "role": 1,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "style": "rush",
+      "n": 12,
+      "delta": 0,
+      "rows": [
+        {
+          "mode": 0,
+          "seed": 735530,
+          "role": 0,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 735531,
+          "role": 1,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 735532,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 735533,
+          "role": 1,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 735534,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 735535,
+          "role": 1,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 735536,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 735537,
+          "role": 1,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 735538,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 735539,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 735540,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 735541,
+          "role": 1,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735530,
+          "role": 0,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735531,
+          "role": 1,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735532,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735533,
+          "role": 1,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735534,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735535,
+          "role": 1,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735536,
+          "role": 0,
+          "orders": 11,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735537,
+          "role": 1,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735538,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735539,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735540,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735541,
+          "role": 1,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "style": "balanced",
+      "n": 12,
+      "delta": 0,
+      "rows": [
+        {
+          "mode": 0,
+          "seed": 735530,
+          "role": 0,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 735531,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 735532,
+          "role": 0,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 735533,
+          "role": 1,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 735534,
+          "role": 0,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 735535,
+          "role": 1,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 735536,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 735537,
+          "role": 1,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 735538,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 735539,
+          "role": 1,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 735540,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 735541,
+          "role": 1,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735530,
+          "role": 0,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735531,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735532,
+          "role": 0,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735533,
+          "role": 1,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735534,
+          "role": 0,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735535,
+          "role": 1,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735536,
+          "role": 0,
+          "orders": 12,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735537,
+          "role": 1,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735538,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735539,
+          "role": 1,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735540,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 735541,
+          "role": 1,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "style": "delivery",
+      "n": 12,
+      "delta": 0,
+      "rows": [
+        {
+          "mode": 0,
+          "seed": 731530,
+          "role": 0,
+          "orders": 16,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 731531,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 731532,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 731533,
+          "role": 1,
+          "orders": 17,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 731534,
+          "role": 0,
+          "orders": 16,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 731535,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 731536,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 731537,
+          "role": 1,
+          "orders": 16,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 731538,
+          "role": 0,
+          "orders": 16,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 731539,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 731540,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 731541,
+          "role": 1,
+          "orders": 16,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731530,
+          "role": 0,
+          "orders": 16,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731531,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731532,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731533,
+          "role": 1,
+          "orders": 17,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731534,
+          "role": 0,
+          "orders": 16,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731535,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731536,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731537,
+          "role": 1,
+          "orders": 16,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731538,
+          "role": 0,
+          "orders": 16,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731539,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731540,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731541,
+          "role": 1,
+          "orders": 16,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "style": "patient",
+      "n": 12,
+      "delta": 0,
+      "rows": [
+        {
+          "mode": 0,
+          "seed": 731530,
+          "role": 0,
+          "orders": 16,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 731531,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 731532,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 731533,
+          "role": 1,
+          "orders": 17,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 731534,
+          "role": 0,
+          "orders": 16,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 731535,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 731536,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 731537,
+          "role": 1,
+          "orders": 16,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 731538,
+          "role": 0,
+          "orders": 16,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 731539,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 731540,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 731541,
+          "role": 1,
+          "orders": 17,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731530,
+          "role": 0,
+          "orders": 16,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731531,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731532,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731533,
+          "role": 1,
+          "orders": 17,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731534,
+          "role": 0,
+          "orders": 16,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731535,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731536,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731537,
+          "role": 1,
+          "orders": 16,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731538,
+          "role": 0,
+          "orders": 16,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731539,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731540,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731541,
+          "role": 1,
+          "orders": 17,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "style": "rush",
+      "n": 12,
+      "delta": 0,
+      "rows": [
+        {
+          "mode": 0,
+          "seed": 731530,
+          "role": 0,
+          "orders": 16,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 731531,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 731532,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 731533,
+          "role": 1,
+          "orders": 16,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 731534,
+          "role": 0,
+          "orders": 16,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 731535,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 731536,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 731537,
+          "role": 1,
+          "orders": 16,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 731538,
+          "role": 0,
+          "orders": 16,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 731539,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 731540,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 731541,
+          "role": 1,
+          "orders": 16,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731530,
+          "role": 0,
+          "orders": 16,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731531,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731532,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731533,
+          "role": 1,
+          "orders": 16,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731534,
+          "role": 0,
+          "orders": 16,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731535,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731536,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731537,
+          "role": 1,
+          "orders": 16,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731538,
+          "role": 0,
+          "orders": 16,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731539,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731540,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731541,
+          "role": 1,
+          "orders": 16,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "style": "balanced",
+      "n": 12,
+      "delta": 0,
+      "rows": [
+        {
+          "mode": 0,
+          "seed": 731530,
+          "role": 0,
+          "orders": 16,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 731531,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 731532,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 731533,
+          "role": 1,
+          "orders": 16,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 731534,
+          "role": 0,
+          "orders": 16,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 731535,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 731536,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 731537,
+          "role": 1,
+          "orders": 17,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 731538,
+          "role": 0,
+          "orders": 16,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 731539,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 731540,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 0,
+          "seed": 731541,
+          "role": 1,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731530,
+          "role": 0,
+          "orders": 16,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731531,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731532,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731533,
+          "role": 1,
+          "orders": 16,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731534,
+          "role": 0,
+          "orders": 16,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731535,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731536,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731537,
+          "role": 1,
+          "orders": 17,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731538,
+          "role": 0,
+          "orders": 16,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731539,
+          "role": 1,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731540,
+          "role": 0,
+          "orders": 14,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mode": 1,
+          "seed": 731541,
+          "role": 1,
+          "orders": 13,
+          "uses": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  ]
+}

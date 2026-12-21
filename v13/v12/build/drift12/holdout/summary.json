@@ -1,0 +1,157 @@
+{
+ "all": {
+  "n": 224,
+  "sums": [
+   1246,
+   1492
+  ],
+  "net": 246,
+  "wins": 112,
+  "ties": 73,
+  "losses": 39,
+  "exact_repeats": [
+   12313,
+   13513
+  ]
+ },
+ "coord_ring": {
+  "n": 32,
+  "sums": [
+   20,
+   20
+  ],
+  "net": 0,
+  "wins": 0,
+  "ties": 32,
+  "losses": 0,
+  "exact_repeats": [
+   1492,
+   1492
+  ]
+ },
+ "asymm_advantages": {
+  "n": 32,
+  "sums": [
+   569,
+   624
+  ],
+  "net": 55,
+  "wins": 23,
+  "ties": 3,
+  "losses": 6,
+  "exact_repeats": [
+   11,
+   566
+  ]
+ },
+ "counter_circuit": {
+  "n": 32,
+  "sums": [
+   131,
+   140
+  ],
+  "net": 9,
+  "wins": 14,
+  "ties": 10,
+  "losses": 8,
+  "exact_repeats": [
+   2499,
+   2798
+  ]
+ },
+ "known-open": {
+  "n": 32,
+  "sums": [
+   240,
+   265
+  ],
+  "net": 25,
+  "wins": 15,
+  "ties": 9,
+  "losses": 8,
+  "exact_repeats": [
+   905,
+   230
+  ]
+ },
+ "known-ring": {
+  "n": 32,
+  "sums": [
+   183,
+   190
+  ],
+  "net": 7,
+  "wins": 11,
+  "ties": 12,
+  "losses": 9,
+  "exact_repeats": [
+   1587,
+   1738
+  ]
+ },
+ "known-bottleneck": {
+  "n": 32,
+  "sums": [
+   83,
+   136
+  ],
+  "net": 53,
+  "wins": 19,
+  "ties": 6,
+  "losses": 7,
+  "exact_repeats": [
+   4792,
+   4483
+  ]
+ },
+ "known-multiroom": {
+  "n": 32,
+  "sums": [
+   20,
+   117
+  ],
+  "net": 97,
+  "wins": 30,
+  "ties": 1,
+  "losses": 1,
+  "exact_repeats": [
+   1027,
+   2206
+  ]
+ },
+ "role0": {
+  "n": 112,
+  "sums": [
+   631,
+   789
+  ],
+  "net": 158,
+  "wins": 58,
+  "ties": 35,
+  "losses": 19,
+  "exact_repeats": [
+   6458,
+   6026
+  ]
+ },
+ "role1": {
+  "n": 112,
+  "sums": [
+   615,
+   703
+  ],
+  "net": 88,
+  "wins": 54,
+  "ties": 38,
+  "losses": 20,
+  "exact_repeats": [
+   5855,
+   7487
+  ]
+ },
+ "per_game_diff": 1.0982142857142858,
+ "within_map_boot95": [
+  0.7857142857142857,
+  1.4107142857142858
+ ]
+}

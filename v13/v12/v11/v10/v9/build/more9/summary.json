@@ -1,0 +1,990 @@
+{
+  "dev": {
+    "quota": {
+      "total": {
+        "n": 48,
+        "base": 297,
+        "candidate": 271,
+        "wins": 11,
+        "losses": 18,
+        "delta": -26
+      },
+      "learned": {
+        "n": 48,
+        "base": 297,
+        "candidate": 271,
+        "wins": 11,
+        "losses": 18,
+        "delta": -26
+      },
+      "neural": {
+        "n": 8,
+        "base": 29,
+        "candidate": 17,
+        "wins": 1,
+        "losses": 6,
+        "delta": -12
+      },
+      "direct": {
+        "n": 8,
+        "base": 43,
+        "candidate": 27,
+        "wins": 0,
+        "losses": 6,
+        "delta": -16
+      },
+      "team": {
+        "n": 8,
+        "base": 54,
+        "candidate": 57,
+        "wins": 4,
+        "losses": 1,
+        "delta": 3
+      },
+      "rush": {
+        "n": 8,
+        "base": 76,
+        "candidate": 75,
+        "wins": 0,
+        "losses": 1,
+        "delta": -1
+      },
+      "plain": {
+        "n": 8,
+        "base": 47,
+        "candidate": 50,
+        "wins": 5,
+        "losses": 2,
+        "delta": 3
+      },
+      "shared": {
+        "n": 8,
+        "base": 48,
+        "candidate": 45,
+        "wins": 1,
+        "losses": 2,
+        "delta": -3
+      }
+    },
+    "push": {
+      "total": {
+        "n": 48,
+        "base": 297,
+        "candidate": 300,
+        "wins": 13,
+        "losses": 10,
+        "delta": 3
+      },
+      "learned": {
+        "n": 48,
+        "base": 297,
+        "candidate": 300,
+        "wins": 13,
+        "losses": 10,
+        "delta": 3
+      },
+      "neural": {
+        "n": 8,
+        "base": 29,
+        "candidate": 29,
+        "wins": 4,
+        "losses": 2,
+        "delta": 0
+      },
+      "team": {
+        "n": 8,
+        "base": 54,
+        "candidate": 57,
+        "wins": 3,
+        "losses": 1,
+        "delta": 3
+      },
+      "direct": {
+        "n": 8,
+        "base": 43,
+        "candidate": 40,
+        "wins": 2,
+        "losses": 4,
+        "delta": -3
+      },
+      "rush": {
+        "n": 8,
+        "base": 76,
+        "candidate": 75,
+        "wins": 0,
+        "losses": 1,
+        "delta": -1
+      },
+      "plain": {
+        "n": 8,
+        "base": 47,
+        "candidate": 49,
+        "wins": 2,
+        "losses": 2,
+        "delta": 2
+      },
+      "shared": {
+        "n": 8,
+        "base": 48,
+        "candidate": 50,
+        "wins": 2,
+        "losses": 0,
+        "delta": 2
+      }
+    },
+    "light": {
+      "total": {
+        "n": 48,
+        "base": 297,
+        "candidate": 287,
+        "wins": 13,
+        "losses": 19,
+        "delta": -10
+      },
+      "learned": {
+        "n": 48,
+        "base": 297,
+        "candidate": 287,
+        "wins": 13,
+        "losses": 19,
+        "delta": -10
+      },
+      "neural": {
+        "n": 8,
+        "base": 29,
+        "candidate": 30,
+        "wins": 2,
+        "losses": 2,
+        "delta": 1
+      },
+      "team": {
+        "n": 8,
+        "base": 54,
+        "candidate": 55,
+        "wins": 4,
+        "losses": 2,
+        "delta": 1
+      },
+      "direct": {
+        "n": 8,
+        "base": 43,
+        "candidate": 36,
+        "wins": 2,
+        "losses": 6,
+        "delta": -7
+      },
+      "rush": {
+        "n": 8,
+        "base": 76,
+        "candidate": 72,
+        "wins": 0,
+        "losses": 4,
+        "delta": -4
+      },
+      "plain": {
+        "n": 8,
+        "base": 47,
+        "candidate": 44,
+        "wins": 2,
+        "losses": 4,
+        "delta": -3
+      },
+      "shared": {
+        "n": 8,
+        "base": 48,
+        "candidate": 50,
+        "wins": 3,
+        "losses": 1,
+        "delta": 2
+      }
+    },
+    "central": {
+      "total": {
+        "n": 48,
+        "base": 297,
+        "candidate": 332,
+        "wins": 25,
+        "losses": 3,
+        "delta": 35
+      },
+      "learned": {
+        "n": 48,
+        "base": 297,
+        "candidate": 332,
+        "wins": 25,
+        "losses": 3,
+        "delta": 35
+      },
+      "neural": {
+        "n": 8,
+        "base": 29,
+        "candidate": 36,
+        "wins": 4,
+        "losses": 1,
+        "delta": 7
+      },
+      "team": {
+        "n": 8,
+        "base": 54,
+        "candidate": 59,
+        "wins": 4,
+        "losses": 1,
+        "delta": 5
+      },
+      "direct": {
+        "n": 8,
+        "base": 43,
+        "candidate": 47,
+        "wins": 3,
+        "losses": 0,
+        "delta": 4
+      },
+      "rush": {
+        "n": 8,
+        "base": 76,
+        "candidate": 75,
+        "wins": 0,
+        "losses": 1,
+        "delta": -1
+      },
+      "plain": {
+        "n": 8,
+        "base": 47,
+        "candidate": 56,
+        "wins": 7,
+        "losses": 0,
+        "delta": 9
+      },
+      "shared": {
+        "n": 8,
+        "base": 48,
+        "candidate": 59,
+        "wins": 7,
+        "losses": 0,
+        "delta": 11
+      }
+    },
+    "one": {
+      "total": {
+        "n": 48,
+        "base": 297,
+        "candidate": 326,
+        "wins": 22,
+        "losses": 7,
+        "delta": 29
+      },
+      "learned": {
+        "n": 48,
+        "base": 297,
+        "candidate": 326,
+        "wins": 22,
+        "losses": 7,
+        "delta": 29
+      },
+      "neural": {
+        "n": 8,
+        "base": 29,
+        "candidate": 37,
+        "wins": 5,
+        "losses": 2,
+        "delta": 8
+      },
+      "team": {
+        "n": 8,
+        "base": 54,
+        "candidate": 58,
+        "wins": 3,
+        "losses": 1,
+        "delta": 4
+      },
+      "direct": {
+        "n": 8,
+        "base": 43,
+        "candidate": 45,
+        "wins": 3,
+        "losses": 2,
+        "delta": 2
+      },
+      "rush": {
+        "n": 8,
+        "base": 76,
+        "candidate": 75,
+        "wins": 0,
+        "losses": 1,
+        "delta": -1
+      },
+      "plain": {
+        "n": 8,
+        "base": 47,
+        "candidate": 58,
+        "wins": 7,
+        "losses": 0,
+        "delta": 11
+      },
+      "shared": {
+        "n": 8,
+        "base": 48,
+        "candidate": 53,
+        "wins": 4,
+        "losses": 1,
+        "delta": 5
+      }
+    }
+  },
+  "hold": {
+    "central": {
+      "total": {
+        "n": 78,
+        "base": 599,
+        "candidate": 611,
+        "wins": 25,
+        "losses": 18,
+        "delta": 12
+      },
+      "learned": {
+        "n": 60,
+        "base": 416,
+        "candidate": 435,
+        "wins": 24,
+        "losses": 11,
+        "delta": 19
+      },
+      "neural": {
+        "n": 6,
+        "base": 28,
+        "candidate": 29,
+        "wins": 4,
+        "losses": 2,
+        "delta": 1
+      },
+      "direct": {
+        "n": 6,
+        "base": 30,
+        "candidate": 35,
+        "wins": 4,
+        "losses": 1,
+        "delta": 5
+      },
+      "greedy": {
+        "n": 18,
+        "base": 183,
+        "candidate": 176,
+        "wins": 1,
+        "losses": 7,
+        "delta": -7
+      },
+      "balanced": {
+        "n": 6,
+        "base": 62,
+        "candidate": 60,
+        "wins": 1,
+        "losses": 2,
+        "delta": -2
+      },
+      "plain": {
+        "n": 6,
+        "base": 35,
+        "candidate": 43,
+        "wins": 4,
+        "losses": 0,
+        "delta": 8
+      },
+      "patient": {
+        "n": 6,
+        "base": 64,
+        "candidate": 60,
+        "wins": 0,
+        "losses": 4,
+        "delta": -4
+      },
+      "rush": {
+        "n": 6,
+        "base": 58,
+        "candidate": 56,
+        "wins": 0,
+        "losses": 2,
+        "delta": -2
+      },
+      "delivery": {
+        "n": 6,
+        "base": 57,
+        "candidate": 56,
+        "wins": 0,
+        "losses": 1,
+        "delta": -1
+      },
+      "team": {
+        "n": 6,
+        "base": 41,
+        "candidate": 47,
+        "wins": 4,
+        "losses": 0,
+        "delta": 6
+      },
+      "shared": {
+        "n": 6,
+        "base": 40,
+        "candidate": 43,
+        "wins": 2,
+        "losses": 0,
+        "delta": 3
+      },
+      "hold": {
+        "n": 6,
+        "base": 52,
+        "candidate": 46,
+        "wins": 0,
+        "losses": 4,
+        "delta": -6
+      },
+      "early": {
+        "n": 6,
+        "base": 42,
+        "candidate": 44,
+        "wins": 3,
+        "losses": 1,
+        "delta": 2
+      },
+      "quick": {
+        "n": 6,
+        "base": 50,
+        "candidate": 49,
+        "wins": 0,
+        "losses": 1,
+        "delta": -1
+      },
+      "flex": {
+        "n": 6,
+        "base": 40,
+        "candidate": 43,
+        "wins": 3,
+        "losses": 0,
+        "delta": 3
+      }
+    },
+    "guard": {
+      "total": {
+        "n": 78,
+        "base": 599,
+        "candidate": 609,
+        "wins": 20,
+        "losses": 11,
+        "delta": 10
+      },
+      "learned": {
+        "n": 60,
+        "base": 416,
+        "candidate": 426,
+        "wins": 20,
+        "losses": 11,
+        "delta": 10
+      },
+      "neural": {
+        "n": 6,
+        "base": 28,
+        "candidate": 21,
+        "wins": 1,
+        "losses": 4,
+        "delta": -7
+      },
+      "direct": {
+        "n": 6,
+        "base": 30,
+        "candidate": 35,
+        "wins": 4,
+        "losses": 1,
+        "delta": 5
+      },
+      "greedy": {
+        "n": 18,
+        "base": 183,
+        "candidate": 183,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0
+      },
+      "balanced": {
+        "n": 6,
+        "base": 62,
+        "candidate": 62,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0
+      },
+      "plain": {
+        "n": 6,
+        "base": 35,
+        "candidate": 41,
+        "wins": 4,
+        "losses": 1,
+        "delta": 6
+      },
+      "patient": {
+        "n": 6,
+        "base": 64,
+        "candidate": 64,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0
+      },
+      "rush": {
+        "n": 6,
+        "base": 58,
+        "candidate": 58,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0
+      },
+      "delivery": {
+        "n": 6,
+        "base": 57,
+        "candidate": 57,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0
+      },
+      "team": {
+        "n": 6,
+        "base": 41,
+        "candidate": 43,
+        "wins": 3,
+        "losses": 1,
+        "delta": 2
+      },
+      "shared": {
+        "n": 6,
+        "base": 40,
+        "candidate": 43,
+        "wins": 3,
+        "losses": 1,
+        "delta": 3
+      },
+      "hold": {
+        "n": 6,
+        "base": 52,
+        "candidate": 50,
+        "wins": 0,
+        "losses": 1,
+        "delta": -2
+      },
+      "early": {
+        "n": 6,
+        "base": 42,
+        "candidate": 42,
+        "wins": 1,
+        "losses": 1,
+        "delta": 0
+      },
+      "quick": {
+        "n": 6,
+        "base": 50,
+        "candidate": 51,
+        "wins": 1,
+        "losses": 0,
+        "delta": 1
+      },
+      "flex": {
+        "n": 6,
+        "base": 40,
+        "candidate": 42,
+        "wins": 3,
+        "losses": 1,
+        "delta": 2
+      }
+    }
+  },
+  "verify": {
+    "safe": {
+      "total": {
+        "n": 52,
+        "base": 386,
+        "candidate": 401,
+        "wins": 18,
+        "losses": 4,
+        "delta": 15
+      },
+      "learned": {
+        "n": 40,
+        "base": 268,
+        "candidate": 283,
+        "wins": 18,
+        "losses": 4,
+        "delta": 15
+      },
+      "neural": {
+        "n": 4,
+        "base": 16,
+        "candidate": 16,
+        "wins": 2,
+        "losses": 2,
+        "delta": 0
+      },
+      "direct": {
+        "n": 4,
+        "base": 18,
+        "candidate": 21,
+        "wins": 2,
+        "losses": 0,
+        "delta": 3
+      },
+      "greedy": {
+        "n": 12,
+        "base": 118,
+        "candidate": 118,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0
+      },
+      "balanced": {
+        "n": 4,
+        "base": 40,
+        "candidate": 40,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0
+      },
+      "patient": {
+        "n": 4,
+        "base": 40,
+        "candidate": 40,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0
+      },
+      "rush": {
+        "n": 4,
+        "base": 39,
+        "candidate": 39,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0
+      },
+      "team": {
+        "n": 4,
+        "base": 27,
+        "candidate": 28,
+        "wins": 1,
+        "losses": 0,
+        "delta": 1
+      },
+      "delivery": {
+        "n": 4,
+        "base": 38,
+        "candidate": 38,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0
+      },
+      "plain": {
+        "n": 4,
+        "base": 25,
+        "candidate": 27,
+        "wins": 2,
+        "losses": 0,
+        "delta": 2
+      },
+      "shared": {
+        "n": 4,
+        "base": 23,
+        "candidate": 28,
+        "wins": 4,
+        "losses": 0,
+        "delta": 5
+      },
+      "hold": {
+        "n": 4,
+        "base": 34,
+        "candidate": 33,
+        "wins": 1,
+        "losses": 1,
+        "delta": -1
+      },
+      "early": {
+        "n": 4,
+        "base": 28,
+        "candidate": 30,
+        "wins": 2,
+        "losses": 0,
+        "delta": 2
+      },
+      "quick": {
+        "n": 4,
+        "base": 30,
+        "candidate": 32,
+        "wins": 2,
+        "losses": 0,
+        "delta": 2
+      },
+      "flex": {
+        "n": 4,
+        "base": 28,
+        "candidate": 29,
+        "wins": 2,
+        "losses": 1,
+        "delta": 1
+      }
+    },
+    "timid": {
+      "total": {
+        "n": 52,
+        "base": 386,
+        "candidate": 407,
+        "wins": 18,
+        "losses": 2,
+        "delta": 21
+      },
+      "learned": {
+        "n": 40,
+        "base": 268,
+        "candidate": 289,
+        "wins": 18,
+        "losses": 2,
+        "delta": 21
+      },
+      "neural": {
+        "n": 4,
+        "base": 16,
+        "candidate": 19,
+        "wins": 2,
+        "losses": 1,
+        "delta": 3
+      },
+      "direct": {
+        "n": 4,
+        "base": 18,
+        "candidate": 22,
+        "wins": 3,
+        "losses": 0,
+        "delta": 4
+      },
+      "greedy": {
+        "n": 12,
+        "base": 118,
+        "candidate": 118,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0
+      },
+      "balanced": {
+        "n": 4,
+        "base": 40,
+        "candidate": 40,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0
+      },
+      "patient": {
+        "n": 4,
+        "base": 40,
+        "candidate": 40,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0
+      },
+      "rush": {
+        "n": 4,
+        "base": 39,
+        "candidate": 39,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0
+      },
+      "team": {
+        "n": 4,
+        "base": 27,
+        "candidate": 28,
+        "wins": 1,
+        "losses": 0,
+        "delta": 1
+      },
+      "delivery": {
+        "n": 4,
+        "base": 38,
+        "candidate": 38,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0
+      },
+      "plain": {
+        "n": 4,
+        "base": 25,
+        "candidate": 28,
+        "wins": 2,
+        "losses": 0,
+        "delta": 3
+      },
+      "shared": {
+        "n": 4,
+        "base": 23,
+        "candidate": 27,
+        "wins": 3,
+        "losses": 0,
+        "delta": 4
+      },
+      "hold": {
+        "n": 4,
+        "base": 34,
+        "candidate": 32,
+        "wins": 0,
+        "losses": 1,
+        "delta": -2
+      },
+      "early": {
+        "n": 4,
+        "base": 28,
+        "candidate": 32,
+        "wins": 4,
+        "losses": 0,
+        "delta": 4
+      },
+      "quick": {
+        "n": 4,
+        "base": 30,
+        "candidate": 32,
+        "wins": 1,
+        "losses": 0,
+        "delta": 2
+      },
+      "flex": {
+        "n": 4,
+        "base": 28,
+        "candidate": 30,
+        "wins": 2,
+        "losses": 0,
+        "delta": 2
+      }
+    }
+  },
+  "production": {
+    "safe": {
+      "total": {
+        "n": 130,
+        "base": 985,
+        "candidate": 1010,
+        "wins": 38,
+        "losses": 15,
+        "delta": 25
+      },
+      "learned": {
+        "n": 100,
+        "base": 684,
+        "candidate": 709,
+        "wins": 38,
+        "losses": 15,
+        "delta": 25
+      },
+      "neural": {
+        "n": 10,
+        "base": 44,
+        "candidate": 37,
+        "wins": 3,
+        "losses": 6,
+        "delta": -7
+      },
+      "direct": {
+        "n": 10,
+        "base": 48,
+        "candidate": 56,
+        "wins": 6,
+        "losses": 1,
+        "delta": 8
+      },
+      "plain": {
+        "n": 10,
+        "base": 60,
+        "candidate": 68,
+        "wins": 6,
+        "losses": 1,
+        "delta": 8
+      },
+      "greedy": {
+        "n": 30,
+        "base": 301,
+        "candidate": 301,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0
+      },
+      "balanced": {
+        "n": 10,
+        "base": 102,
+        "candidate": 102,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0
+      },
+      "patient": {
+        "n": 10,
+        "base": 104,
+        "candidate": 104,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0
+      },
+      "rush": {
+        "n": 10,
+        "base": 97,
+        "candidate": 97,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0
+      },
+      "delivery": {
+        "n": 10,
+        "base": 95,
+        "candidate": 95,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0
+      },
+      "team": {
+        "n": 10,
+        "base": 68,
+        "candidate": 71,
+        "wins": 4,
+        "losses": 1,
+        "delta": 3
+      },
+      "shared": {
+        "n": 10,
+        "base": 63,
+        "candidate": 71,
+        "wins": 7,
+        "losses": 1,
+        "delta": 8
+      },
+      "early": {
+        "n": 10,
+        "base": 70,
+        "candidate": 72,
+        "wins": 3,
+        "losses": 1,
+        "delta": 2
+      },
+      "hold": {
+        "n": 10,
+        "base": 86,
+        "candidate": 83,
+        "wins": 1,
+        "losses": 2,
+        "delta": -3
+      },
+      "quick": {
+        "n": 10,
+        "base": 80,
+        "candidate": 83,
+        "wins": 3,
+        "losses": 0,
+        "delta": 3
+      },
+      "flex": {
+        "n": 10,
+        "base": 68,
+        "candidate": 71,
+        "wins": 5,
+        "losses": 2,
+        "delta": 3
+      }
+    }
+  }
+}

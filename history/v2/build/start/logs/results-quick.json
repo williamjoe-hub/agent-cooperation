@@ -1,0 +1,2651 @@
+{
+  "scores": {
+    "public_self": 14.333333333333332,
+    "public_cross": 11.36111111111111,
+    "new_self": 15.025,
+    "new_cross": 12.629166666666668,
+    "new_transfer": 13.827083333333334,
+    "b": 12.914880952380953
+  },
+  "splits": {
+    "public": {
+      "self": 14.333333333333332,
+      "cross": 11.36111111111111,
+      "balanced_0": 11.391666666666667,
+      "balanced_1": 11.366666666666665,
+      "delivery_0": 11.15,
+      "delivery_1": 11.208333333333334,
+      "patient_0": 11.525,
+      "patient_1": 11.525,
+      "self_std": 0.0,
+      "cross_std": 0.7256545226395466,
+      "self_zero": 0.0,
+      "cross_zero": 0.0
+    },
+    "new": {
+      "self": 15.025,
+      "cross": 12.629166666666668,
+      "balanced_0": 12.5,
+      "balanced_1": 12.7,
+      "delivery_0": 12.6,
+      "delivery_1": 12.675,
+      "patient_0": 12.675,
+      "patient_1": 12.625,
+      "self_std": 0.04330127018922193,
+      "cross_std": 0.37908654357573435,
+      "self_zero": 0.0,
+      "cross_zero": 0.0
+    }
+  },
+  "families": {
+    "public": {
+      "open": {
+        "self": 13.0,
+        "cross": 11.083333333333334,
+        "balanced_0": 11.125,
+        "balanced_1": 11.0,
+        "delivery_0": 10.75,
+        "delivery_1": 11.125,
+        "patient_0": 11.125,
+        "patient_1": 11.375,
+        "self_std": 0.0,
+        "cross_std": 0.37200846792814624,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "ring": {
+        "self": 16.333333333333332,
+        "cross": 12.319444444444445,
+        "balanced_0": 12.083333333333334,
+        "balanced_1": 12.416666666666666,
+        "delivery_0": 12.083333333333334,
+        "delivery_1": 12.333333333333334,
+        "patient_0": 12.333333333333334,
+        "patient_1": 12.666666666666666,
+        "self_std": 0.0,
+        "cross_std": 0.5897724802512633,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "bottleneck": {
+        "self": 13.0,
+        "cross": 11.083333333333334,
+        "balanced_0": 11.25,
+        "balanced_1": 11.0,
+        "delivery_0": 11.25,
+        "delivery_1": 11.0,
+        "patient_0": 11.25,
+        "patient_1": 10.75,
+        "self_std": 0.0,
+        "cross_std": 0.28867513459481287,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "handoff": {
+        "self": 18.333333333333332,
+        "cross": 14.152777777777779,
+        "balanced_0": 14.0,
+        "balanced_1": 14.166666666666666,
+        "delivery_0": 14.166666666666666,
+        "delivery_1": 14.083333333333334,
+        "patient_0": 14.166666666666666,
+        "patient_1": 14.333333333333334,
+        "self_std": 0.0,
+        "cross_std": 1.773117479879259,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "multiroom": {
+        "self": 11.0,
+        "cross": 8.166666666666666,
+        "balanced_0": 8.5,
+        "balanced_1": 8.25,
+        "delivery_0": 7.5,
+        "delivery_1": 7.5,
+        "patient_0": 8.75,
+        "patient_1": 8.5,
+        "self_std": 0.0,
+        "cross_std": 0.6046990505442513,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      }
+    },
+    "new": {
+      "open": {
+        "self": 17.5,
+        "cross": 14.875,
+        "balanced_0": 14.875,
+        "balanced_1": 15.0,
+        "delivery_0": 14.625,
+        "delivery_1": 14.75,
+        "patient_0": 14.875,
+        "patient_1": 15.125,
+        "self_std": 0.0,
+        "cross_std": 0.4075302668955481,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "ring": {
+        "self": 13.0,
+        "cross": 10.541666666666668,
+        "balanced_0": 10.375,
+        "balanced_1": 10.5,
+        "delivery_0": 10.5,
+        "delivery_1": 10.5,
+        "patient_0": 10.875,
+        "patient_1": 10.5,
+        "self_std": 0.0,
+        "cross_std": 0.5106828586054589,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "bottleneck": {
+        "self": 17.5,
+        "cross": 15.0,
+        "balanced_0": 14.875,
+        "balanced_1": 15.25,
+        "delivery_0": 14.75,
+        "delivery_1": 15.0,
+        "patient_0": 14.875,
+        "patient_1": 15.25,
+        "self_std": 0.0,
+        "cross_std": 0.28867513459481287,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "handoff": {
+        "self": 12.5,
+        "cross": 9.916666666666668,
+        "balanced_0": 9.75,
+        "balanced_1": 9.75,
+        "delivery_0": 10.125,
+        "delivery_1": 10.375,
+        "patient_0": 9.75,
+        "patient_1": 9.75,
+        "self_std": 0.0,
+        "cross_std": 0.4639459910017444,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "multiroom": {
+        "self": 14.625,
+        "cross": 12.8125,
+        "balanced_0": 12.625,
+        "balanced_1": 13.0,
+        "delivery_0": 13.0,
+        "delivery_1": 12.75,
+        "patient_0": 13.0,
+        "patient_1": 12.5,
+        "self_std": 0.21650635094610965,
+        "cross_std": 0.22459846678110737,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      }
+    }
+  },
+  "maps": {
+    "cramped_room": {
+      "self": 14.0,
+      "cross": 11.708333333333334,
+      "balanced_0": 11.5,
+      "balanced_1": 11.75,
+      "delivery_0": 11.75,
+      "delivery_1": 12.0,
+      "patient_0": 11.5,
+      "patient_1": 11.75,
+      "self_std": 0.0,
+      "cross_std": 0.38317301761277633,
+      "self_zero": 0.0,
+      "cross_zero": 0.0
+    },
+    "known-open": {
+      "self": 12.0,
+      "cross": 10.458333333333334,
+      "balanced_0": 10.75,
+      "balanced_1": 10.25,
+      "delivery_0": 9.75,
+      "delivery_1": 10.25,
+      "patient_0": 10.75,
+      "patient_1": 11.0,
+      "self_std": 0.0,
+      "cross_std": 0.3608439182435161,
+      "self_zero": 0.0,
+      "cross_zero": 0.0
+    },
+    "coord_ring": {
+      "self": 18.0,
+      "cross": 13.833333333333334,
+      "balanced_0": 13.5,
+      "balanced_1": 14.0,
+      "delivery_0": 14.0,
+      "delivery_1": 13.75,
+      "patient_0": 13.75,
+      "patient_1": 14.0,
+      "self_std": 0.0,
+      "cross_std": 0.5243773949903286,
+      "self_zero": 0.0,
+      "cross_zero": 0.0
+    },
+    "counter_circuit": {
+      "self": 16.0,
+      "cross": 11.625,
+      "balanced_0": 12.0,
+      "balanced_1": 11.25,
+      "delivery_0": 11.5,
+      "delivery_1": 11.25,
+      "patient_0": 12.0,
+      "patient_1": 11.75,
+      "self_std": 0.0,
+      "cross_std": 0.299839684279443,
+      "self_zero": 0.0,
+      "cross_zero": 0.0
+    },
+    "known-ring": {
+      "self": 15.0,
+      "cross": 11.5,
+      "balanced_0": 10.75,
+      "balanced_1": 12.0,
+      "delivery_0": 10.75,
+      "delivery_1": 12.0,
+      "patient_0": 11.25,
+      "patient_1": 12.25,
+      "self_std": 0.0,
+      "cross_std": 0.9451003614840184,
+      "self_zero": 0.0,
+      "cross_zero": 0.0
+    },
+    "forced_coord": {
+      "self": 18.0,
+      "cross": 14.375,
+      "balanced_0": 14.5,
+      "balanced_1": 14.25,
+      "delivery_0": 14.25,
+      "delivery_1": 14.0,
+      "patient_0": 14.75,
+      "patient_1": 14.5,
+      "self_std": 0.0,
+      "cross_std": 0.7479114321277583,
+      "self_zero": 0.0,
+      "cross_zero": 0.0
+    },
+    "asymm_advantages": {
+      "self": 26.0,
+      "cross": 20.666666666666668,
+      "balanced_0": 20.25,
+      "balanced_1": 20.75,
+      "delivery_0": 20.75,
+      "delivery_1": 20.75,
+      "patient_0": 20.5,
+      "patient_1": 21.0,
+      "self_std": 0.0,
+      "cross_std": 4.093770106879279,
+      "self_zero": 0.0,
+      "cross_zero": 0.0
+    },
+    "known-handoff": {
+      "self": 11.0,
+      "cross": 7.416666666666667,
+      "balanced_0": 7.25,
+      "balanced_1": 7.5,
+      "delivery_0": 7.5,
+      "delivery_1": 7.5,
+      "patient_0": 7.25,
+      "patient_1": 7.5,
+      "self_std": 0.0,
+      "cross_std": 0.47767090063073975,
+      "self_zero": 0.0,
+      "cross_zero": 0.0
+    },
+    "known-bottleneck": {
+      "self": 13.0,
+      "cross": 11.083333333333334,
+      "balanced_0": 11.25,
+      "balanced_1": 11.0,
+      "delivery_0": 11.25,
+      "delivery_1": 11.0,
+      "patient_0": 11.25,
+      "patient_1": 10.75,
+      "self_std": 0.0,
+      "cross_std": 0.28867513459481287,
+      "self_zero": 0.0,
+      "cross_zero": 0.0
+    },
+    "known-multiroom": {
+      "self": 11.0,
+      "cross": 8.166666666666666,
+      "balanced_0": 8.5,
+      "balanced_1": 8.25,
+      "delivery_0": 7.5,
+      "delivery_1": 7.5,
+      "patient_0": 8.75,
+      "patient_1": 8.5,
+      "self_std": 0.0,
+      "cross_std": 0.6046990505442513,
+      "self_zero": 0.0,
+      "cross_zero": 0.0
+    },
+    "open-7301": {
+      "self": 18.0,
+      "cross": 14.416666666666666,
+      "balanced_0": 14.75,
+      "balanced_1": 14.5,
+      "delivery_0": 14.25,
+      "delivery_1": 14.25,
+      "patient_0": 14.5,
+      "patient_1": 14.25,
+      "self_std": 0.0,
+      "cross_std": 0.5873896331603564,
+      "self_zero": 0.0,
+      "cross_zero": 0.0
+    },
+    "open-7302": {
+      "self": 17.0,
+      "cross": 15.333333333333334,
+      "balanced_0": 15.0,
+      "balanced_1": 15.5,
+      "delivery_0": 15.0,
+      "delivery_1": 15.25,
+      "patient_0": 15.25,
+      "patient_1": 16.0,
+      "self_std": 0.0,
+      "cross_std": 0.22767090063073978,
+      "self_zero": 0.0,
+      "cross_zero": 0.0
+    },
+    "ring-7301": {
+      "self": 13.0,
+      "cross": 10.625,
+      "balanced_0": 10.25,
+      "balanced_1": 10.75,
+      "delivery_0": 10.5,
+      "delivery_1": 10.5,
+      "patient_0": 11.25,
+      "patient_1": 10.5,
+      "self_std": 0.0,
+      "cross_std": 0.532530266895548,
+      "self_zero": 0.0,
+      "cross_zero": 0.0
+    },
+    "ring-7302": {
+      "self": 13.0,
+      "cross": 10.458333333333334,
+      "balanced_0": 10.5,
+      "balanced_1": 10.25,
+      "delivery_0": 10.5,
+      "delivery_1": 10.5,
+      "patient_0": 10.5,
+      "patient_1": 10.5,
+      "self_std": 0.0,
+      "cross_std": 0.48883545031536985,
+      "self_zero": 0.0,
+      "cross_zero": 0.0
+    },
+    "bottleneck-7301": {
+      "self": 15.0,
+      "cross": 13.958333333333334,
+      "balanced_0": 13.75,
+      "balanced_1": 14.25,
+      "delivery_0": 13.75,
+      "delivery_1": 14.0,
+      "patient_0": 13.75,
+      "patient_1": 14.25,
+      "self_std": 0.0,
+      "cross_std": 0.3608439182435161,
+      "self_zero": 0.0,
+      "cross_zero": 0.0
+    },
+    "bottleneck-7302": {
+      "self": 20.0,
+      "cross": 16.041666666666668,
+      "balanced_0": 16.0,
+      "balanced_1": 16.25,
+      "delivery_0": 15.75,
+      "delivery_1": 16.0,
+      "patient_0": 16.0,
+      "patient_1": 16.25,
+      "self_std": 0.0,
+      "cross_std": 0.21650635094610968,
+      "self_zero": 0.0,
+      "cross_zero": 0.0
+    },
+    "handoff-7301": {
+      "self": 12.0,
+      "cross": 9.083333333333334,
+      "balanced_0": 9.25,
+      "balanced_1": 8.75,
+      "delivery_0": 9.25,
+      "delivery_1": 9.5,
+      "patient_0": 9.0,
+      "patient_1": 8.75,
+      "self_std": 0.0,
+      "cross_std": 0.3720084679281462,
+      "self_zero": 0.0,
+      "cross_zero": 0.0
+    },
+    "handoff-7302": {
+      "self": 13.0,
+      "cross": 10.75,
+      "balanced_0": 10.25,
+      "balanced_1": 10.75,
+      "delivery_0": 11.0,
+      "delivery_1": 11.25,
+      "patient_0": 10.5,
+      "patient_1": 10.75,
+      "self_std": 0.0,
+      "cross_std": 0.5558835140753425,
+      "self_zero": 0.0,
+      "cross_zero": 0.0
+    },
+    "multiroom-7301": {
+      "self": 15.25,
+      "cross": 13.833333333333334,
+      "balanced_0": 13.75,
+      "balanced_1": 14.0,
+      "delivery_0": 14.0,
+      "delivery_1": 14.0,
+      "patient_0": 14.0,
+      "patient_1": 13.25,
+      "self_std": 0.4330127018922193,
+      "cross_std": 0.21036148324684487,
+      "self_zero": 0.0,
+      "cross_zero": 0.0
+    },
+    "multiroom-7302": {
+      "self": 14.0,
+      "cross": 11.791666666666666,
+      "balanced_0": 11.5,
+      "balanced_1": 12.0,
+      "delivery_0": 12.0,
+      "delivery_1": 11.5,
+      "patient_0": 12.0,
+      "patient_1": 11.75,
+      "self_std": 0.0,
+      "cross_std": 0.23883545031536987,
+      "self_zero": 0.0,
+      "cross_zero": 0.0
+    }
+  },
+  "episodes": 560,
+  "conditions": 140,
+  "total_orders": 7148,
+  "zero_count": 0,
+  "ci95": {
+    "public_self": [
+      14.333333333333332,
+      14.333333333333332
+    ],
+    "public_cross": [
+      11.276354166666666,
+      11.452847222222223
+    ],
+    "new_self": [
+      15.0,
+      15.075
+    ],
+    "new_cross": [
+      12.5625,
+      12.7
+    ],
+    "new_transfer": [
+      13.791614583333333,
+      13.8625
+    ],
+    "b": [
+      12.878556547619048,
+      12.954776785714287
+    ]
+  },
+  "bootstrap": {
+    "samples": 1000,
+    "seed": 2026
+  },
+  "weakest": {
+    "map": "known-handoff",
+    "family": "handoff",
+    "split": "public",
+    "policy": "final",
+    "partner": "balanced",
+    "role": 0,
+    "option": null,
+    "flags": null,
+    "reused_from": null,
+    "env_seeds": [
+      80008000,
+      80008001,
+      80008002,
+      80008003
+    ],
+    "seeds0": [
+      80008100,
+      80008101,
+      80008102,
+      80008103
+    ],
+    "seeds1": [
+      80008200,
+      80008201,
+      80008202,
+      80008203
+    ],
+    "random_spawn": true,
+    "swap_starts": true,
+    "init_seconds": 0.058700199995655566,
+    "orders": [
+      7,
+      7,
+      8,
+      7
+    ],
+    "mean": 7.25,
+    "std": 0.4330127018922193,
+    "zero_rate": 0.0,
+    "act_seconds": 0.6319382005603984,
+    "max_batch_seconds": 0.014375400030985475
+  },
+  "timings": {
+    "init_seconds": 0.16866349999327213,
+    "max_batch_seconds": 0.5312864999868907,
+    "act_seconds": 2.1238623004755937
+  },
+  "timing_alerts": [],
+  "v1": {
+    "scores": {
+      "public_self": 11.35,
+      "public_cross": 9.109722222222222,
+      "new_self": 12.05,
+      "new_cross": 9.808333333333334,
+      "new_transfer": 10.929166666666667,
+      "b": 10.269642857142857
+    },
+    "splits": {
+      "public": {
+        "self": 11.35,
+        "cross": 9.109722222222222,
+        "balanced_0": 9.05,
+        "balanced_1": 9.091666666666665,
+        "delivery_0": 8.925,
+        "delivery_1": 9.175,
+        "patient_0": 9.3,
+        "patient_1": 9.116666666666667,
+        "self_std": 0.12886751345948128,
+        "cross_std": 0.6249888430774895,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "new": {
+        "self": 12.05,
+        "cross": 9.808333333333334,
+        "balanced_0": 10.075,
+        "balanced_1": 9.675,
+        "delivery_0": 9.8,
+        "delivery_1": 9.9,
+        "patient_0": 9.85,
+        "patient_1": 9.55,
+        "self_std": 0.13660254037844385,
+        "cross_std": 0.7292174576390412,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      }
+    },
+    "families": {
+      "public": {
+        "open": {
+          "self": 11.0,
+          "cross": 9.479166666666668,
+          "balanced_0": 9.25,
+          "balanced_1": 9.875,
+          "delivery_0": 9.625,
+          "delivery_1": 9.375,
+          "patient_0": 9.5,
+          "patient_1": 9.25,
+          "self_std": 0.0,
+          "cross_std": 0.43902614886202285,
+          "self_zero": 0.0,
+          "cross_zero": 0.0
+        },
+        "ring": {
+          "self": 12.333333333333334,
+          "cross": 9.152777777777777,
+          "balanced_0": 8.916666666666666,
+          "balanced_1": 9.416666666666666,
+          "delivery_0": 8.666666666666666,
+          "delivery_1": 9.666666666666666,
+          "patient_0": 9.0,
+          "patient_1": 9.25,
+          "self_std": 0.0,
+          "cross_std": 0.5372918951307014,
+          "self_zero": 0.0,
+          "cross_zero": 0.0
+        },
+        "bottleneck": {
+          "self": 12.0,
+          "cross": 9.333333333333334,
+          "balanced_0": 9.25,
+          "balanced_1": 9.25,
+          "delivery_0": 9.25,
+          "delivery_1": 9.25,
+          "patient_0": 9.75,
+          "patient_1": 9.25,
+          "self_std": 0.0,
+          "cross_std": 0.5650605337910961,
+          "self_zero": 0.0,
+          "cross_zero": 0.0
+        },
+        "handoff": {
+          "self": 14.416666666666666,
+          "cross": 11.875,
+          "balanced_0": 11.833333333333334,
+          "balanced_1": 11.666666666666666,
+          "delivery_0": 12.083333333333334,
+          "delivery_1": 11.583333333333334,
+          "patient_0": 12.25,
+          "patient_1": 11.833333333333334,
+          "self_std": 0.6443375672974064,
+          "cross_std": 1.275694593559408,
+          "self_zero": 0.0,
+          "cross_zero": 0.0
+        },
+        "multiroom": {
+          "self": 7.0,
+          "cross": 5.708333333333333,
+          "balanced_0": 6.0,
+          "balanced_1": 5.25,
+          "delivery_0": 5.0,
+          "delivery_1": 6.0,
+          "patient_0": 6.0,
+          "patient_1": 6.0,
+          "self_std": 0.0,
+          "cross_std": 0.3078710440442191,
+          "self_zero": 0.0,
+          "cross_zero": 0.0
+        }
+      },
+      "new": {
+        "open": {
+          "self": 13.5,
+          "cross": 11.541666666666668,
+          "balanced_0": 11.5,
+          "balanced_1": 11.5,
+          "delivery_0": 11.875,
+          "delivery_1": 11.625,
+          "patient_0": 11.25,
+          "patient_1": 11.5,
+          "self_std": 0.0,
+          "cross_std": 0.5142168474086759,
+          "self_zero": 0.0,
+          "cross_zero": 0.0
+        },
+        "ring": {
+          "self": 11.0,
+          "cross": 8.166666666666668,
+          "balanced_0": 8.0,
+          "balanced_1": 8.625,
+          "delivery_0": 7.5,
+          "delivery_1": 8.75,
+          "patient_0": 7.375,
+          "patient_1": 8.75,
+          "self_std": 0.0,
+          "cross_std": 0.4862750903710046,
+          "self_zero": 0.0,
+          "cross_zero": 0.0
+        },
+        "bottleneck": {
+          "self": 15.125,
+          "cross": 12.0625,
+          "balanced_0": 13.0,
+          "balanced_1": 11.5,
+          "delivery_0": 12.625,
+          "delivery_1": 11.75,
+          "patient_0": 12.625,
+          "patient_1": 10.875,
+          "self_std": 0.46650635094610965,
+          "cross_std": 0.9909175113370259,
+          "self_zero": 0.0,
+          "cross_zero": 0.0
+        },
+        "handoff": {
+          "self": 10.0,
+          "cross": 9.208333333333332,
+          "balanced_0": 9.375,
+          "balanced_1": 9.125,
+          "delivery_0": 9.125,
+          "delivery_1": 9.25,
+          "patient_0": 9.125,
+          "patient_1": 9.25,
+          "self_std": 0.0,
+          "cross_std": 0.745351072183393,
+          "self_zero": 0.0,
+          "cross_zero": 0.0
+        },
+        "multiroom": {
+          "self": 10.625,
+          "cross": 8.0625,
+          "balanced_0": 8.5,
+          "balanced_1": 7.625,
+          "delivery_0": 7.875,
+          "delivery_1": 8.125,
+          "patient_0": 8.875,
+          "patient_1": 7.375,
+          "self_std": 0.21650635094610965,
+          "cross_std": 0.9093267668951068,
+          "self_zero": 0.0,
+          "cross_zero": 0.0
+        }
+      }
+    },
+    "maps": {
+      "cramped_room": {
+        "self": 12.0,
+        "cross": 9.833333333333334,
+        "balanced_0": 9.5,
+        "balanced_1": 10.5,
+        "delivery_0": 10.25,
+        "delivery_1": 10.0,
+        "patient_0": 9.5,
+        "patient_1": 9.25,
+        "self_std": 0.0,
+        "cross_std": 0.46036148324684484,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "known-open": {
+        "self": 10.0,
+        "cross": 9.125,
+        "balanced_0": 9.0,
+        "balanced_1": 9.25,
+        "delivery_0": 9.0,
+        "delivery_1": 8.75,
+        "patient_0": 9.5,
+        "patient_1": 9.25,
+        "self_std": 0.0,
+        "cross_std": 0.4176908144772009,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "coord_ring": {
+        "self": 15.0,
+        "cross": 10.041666666666666,
+        "balanced_0": 10.0,
+        "balanced_1": 10.5,
+        "delivery_0": 9.5,
+        "delivery_1": 10.25,
+        "patient_0": 9.75,
+        "patient_1": 10.25,
+        "self_std": 0.0,
+        "cross_std": 0.3831730176127763,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "counter_circuit": {
+        "self": 10.0,
+        "cross": 7.625,
+        "balanced_0": 7.25,
+        "balanced_1": 8.0,
+        "delivery_0": 7.5,
+        "delivery_1": 8.25,
+        "patient_0": 7.5,
+        "patient_1": 7.25,
+        "self_std": 0.0,
+        "cross_std": 0.4491969335622148,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "known-ring": {
+        "self": 12.0,
+        "cross": 9.791666666666666,
+        "balanced_0": 9.5,
+        "balanced_1": 9.75,
+        "delivery_0": 9.0,
+        "delivery_1": 10.5,
+        "patient_0": 9.75,
+        "patient_1": 10.25,
+        "self_std": 0.0,
+        "cross_std": 0.7795057342171132,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "forced_coord": {
+        "self": 14.75,
+        "cross": 12.041666666666666,
+        "balanced_0": 11.75,
+        "balanced_1": 11.75,
+        "delivery_0": 12.0,
+        "delivery_1": 12.0,
+        "patient_0": 12.5,
+        "patient_1": 12.25,
+        "self_std": 0.4330127018922193,
+        "cross_std": 1.762023246887128,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "asymm_advantages": {
+        "self": 20.5,
+        "cross": 16.5,
+        "balanced_0": 17.0,
+        "balanced_1": 16.0,
+        "delivery_0": 17.0,
+        "delivery_1": 16.0,
+        "patient_0": 17.0,
+        "patient_1": 16.0,
+        "self_std": 1.5,
+        "cross_std": 1.5,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "known-handoff": {
+        "self": 8.0,
+        "cross": 7.083333333333333,
+        "balanced_0": 6.75,
+        "balanced_1": 7.25,
+        "delivery_0": 7.25,
+        "delivery_1": 6.75,
+        "patient_0": 7.25,
+        "patient_1": 7.25,
+        "self_std": 0.0,
+        "cross_std": 0.5650605337910961,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "known-bottleneck": {
+        "self": 12.0,
+        "cross": 9.333333333333334,
+        "balanced_0": 9.25,
+        "balanced_1": 9.25,
+        "delivery_0": 9.25,
+        "delivery_1": 9.25,
+        "patient_0": 9.75,
+        "patient_1": 9.25,
+        "self_std": 0.0,
+        "cross_std": 0.5650605337910961,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "known-multiroom": {
+        "self": 7.0,
+        "cross": 5.708333333333333,
+        "balanced_0": 6.0,
+        "balanced_1": 5.25,
+        "delivery_0": 5.0,
+        "delivery_1": 6.0,
+        "patient_0": 6.0,
+        "patient_1": 6.0,
+        "self_std": 0.0,
+        "cross_std": 0.3078710440442191,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "open-7301": {
+        "self": 14.0,
+        "cross": 10.708333333333334,
+        "balanced_0": 10.5,
+        "balanced_1": 11.0,
+        "delivery_0": 10.75,
+        "delivery_1": 11.0,
+        "patient_0": 10.75,
+        "patient_1": 10.25,
+        "self_std": 0.0,
+        "cross_std": 0.48371473042663937,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "open-7302": {
+        "self": 13.0,
+        "cross": 12.375,
+        "balanced_0": 12.5,
+        "balanced_1": 12.0,
+        "delivery_0": 13.0,
+        "delivery_1": 12.25,
+        "patient_0": 11.75,
+        "patient_1": 12.75,
+        "self_std": 0.0,
+        "cross_std": 0.5447189643907124,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "ring-7301": {
+        "self": 12.0,
+        "cross": 8.708333333333334,
+        "balanced_0": 8.75,
+        "balanced_1": 8.75,
+        "delivery_0": 8.5,
+        "delivery_1": 9.0,
+        "patient_0": 8.25,
+        "patient_1": 9.0,
+        "self_std": 0.0,
+        "cross_std": 0.4837147304266393,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "ring-7302": {
+        "self": 10.0,
+        "cross": 7.625,
+        "balanced_0": 7.25,
+        "balanced_1": 8.5,
+        "delivery_0": 6.5,
+        "delivery_1": 8.5,
+        "patient_0": 6.5,
+        "patient_1": 8.5,
+        "self_std": 0.0,
+        "cross_std": 0.48883545031536985,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "bottleneck-7301": {
+        "self": 13.75,
+        "cross": 11.916666666666666,
+        "balanced_0": 12.75,
+        "balanced_1": 11.5,
+        "delivery_0": 12.0,
+        "delivery_1": 12.25,
+        "patient_0": 12.5,
+        "patient_1": 10.5,
+        "self_std": 0.4330127018922193,
+        "cross_std": 1.2735621072994487,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "bottleneck-7302": {
+        "self": 16.5,
+        "cross": 12.208333333333334,
+        "balanced_0": 13.25,
+        "balanced_1": 11.5,
+        "delivery_0": 13.25,
+        "delivery_1": 11.25,
+        "patient_0": 12.75,
+        "patient_1": 11.25,
+        "self_std": 0.5,
+        "cross_std": 0.7082729153746031,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "handoff-7301": {
+        "self": 9.0,
+        "cross": 8.291666666666666,
+        "balanced_0": 8.5,
+        "balanced_1": 8.5,
+        "delivery_0": 8.25,
+        "delivery_1": 8.25,
+        "patient_0": 8.0,
+        "patient_1": 8.25,
+        "self_std": 0.0,
+        "cross_std": 0.7479114321277583,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "handoff-7302": {
+        "self": 11.0,
+        "cross": 10.125,
+        "balanced_0": 10.25,
+        "balanced_1": 9.75,
+        "delivery_0": 10.0,
+        "delivery_1": 10.25,
+        "patient_0": 10.25,
+        "patient_1": 10.25,
+        "self_std": 0.0,
+        "cross_std": 0.7427907122390277,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "multiroom-7301": {
+        "self": 11.25,
+        "cross": 8.208333333333334,
+        "balanced_0": 8.5,
+        "balanced_1": 7.25,
+        "delivery_0": 8.0,
+        "delivery_1": 9.0,
+        "patient_0": 9.5,
+        "patient_1": 7.0,
+        "self_std": 0.4330127018922193,
+        "cross_std": 1.3856408318979945,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "multiroom-7302": {
+        "self": 10.0,
+        "cross": 7.916666666666667,
+        "balanced_0": 8.5,
+        "balanced_1": 8.0,
+        "delivery_0": 7.75,
+        "delivery_1": 7.25,
+        "patient_0": 8.25,
+        "patient_1": 7.75,
+        "self_std": 0.0,
+        "cross_std": 0.43301270189221924,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      }
+    }
+  },
+  "delta": {
+    "scores": {
+      "public_self": 2.9833333333333325,
+      "public_cross": 2.251388888888888,
+      "new_self": 2.9749999999999996,
+      "new_cross": 2.8208333333333346,
+      "new_transfer": 2.897916666666667,
+      "b": 2.6452380952380956
+    },
+    "splits": {
+      "public": {
+        "self": 2.9833333333333325,
+        "cross": 2.251388888888888,
+        "balanced_0": 2.341666666666667,
+        "balanced_1": 2.2750000000000004,
+        "delivery_0": 2.2249999999999996,
+        "delivery_1": 2.033333333333333,
+        "patient_0": 2.2249999999999996,
+        "patient_1": 2.408333333333333,
+        "self_std": -0.12886751345948128,
+        "cross_std": 0.10066567956205708,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "new": {
+        "self": 2.9749999999999996,
+        "cross": 2.8208333333333346,
+        "balanced_0": 2.4250000000000007,
+        "balanced_1": 3.0249999999999986,
+        "delivery_0": 2.799999999999999,
+        "delivery_1": 2.7750000000000004,
+        "patient_0": 2.825000000000001,
+        "patient_1": 3.0749999999999993,
+        "self_std": -0.09330127018922192,
+        "cross_std": -0.3501309140633069,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      }
+    },
+    "families": {
+      "public": {
+        "open": {
+          "self": 2.0,
+          "cross": 1.604166666666666,
+          "balanced_0": 1.875,
+          "balanced_1": 1.125,
+          "delivery_0": 1.125,
+          "delivery_1": 1.75,
+          "patient_0": 1.625,
+          "patient_1": 2.125,
+          "self_std": 0.0,
+          "cross_std": -0.06701768093387661,
+          "self_zero": 0.0,
+          "cross_zero": 0.0
+        },
+        "ring": {
+          "self": 3.9999999999999982,
+          "cross": 3.166666666666668,
+          "balanced_0": 3.166666666666668,
+          "balanced_1": 3.0,
+          "delivery_0": 3.416666666666668,
+          "delivery_1": 2.666666666666668,
+          "patient_0": 3.333333333333334,
+          "patient_1": 3.416666666666666,
+          "self_std": 0.0,
+          "cross_std": 0.05248058512056186,
+          "self_zero": 0.0,
+          "cross_zero": 0.0
+        },
+        "bottleneck": {
+          "self": 1.0,
+          "cross": 1.75,
+          "balanced_0": 2.0,
+          "balanced_1": 1.75,
+          "delivery_0": 2.0,
+          "delivery_1": 1.75,
+          "patient_0": 1.5,
+          "patient_1": 1.5,
+          "self_std": 0.0,
+          "cross_std": -0.27638539919628324,
+          "self_zero": 0.0,
+          "cross_zero": 0.0
+        },
+        "handoff": {
+          "self": 3.916666666666666,
+          "cross": 2.2777777777777786,
+          "balanced_0": 2.166666666666666,
+          "balanced_1": 2.5,
+          "delivery_0": 2.083333333333332,
+          "delivery_1": 2.5,
+          "patient_0": 1.916666666666666,
+          "patient_1": 2.5,
+          "self_std": -0.6443375672974064,
+          "cross_std": 0.4974228863198511,
+          "self_zero": 0.0,
+          "cross_zero": 0.0
+        },
+        "multiroom": {
+          "self": 4.0,
+          "cross": 2.458333333333333,
+          "balanced_0": 2.5,
+          "balanced_1": 3.0,
+          "delivery_0": 2.5,
+          "delivery_1": 1.5,
+          "patient_0": 2.75,
+          "patient_1": 2.5,
+          "self_std": 0.0,
+          "cross_std": 0.2968280065000322,
+          "self_zero": 0.0,
+          "cross_zero": 0.0
+        }
+      },
+      "new": {
+        "open": {
+          "self": 4.0,
+          "cross": 3.333333333333332,
+          "balanced_0": 3.375,
+          "balanced_1": 3.5,
+          "delivery_0": 2.75,
+          "delivery_1": 3.125,
+          "patient_0": 3.625,
+          "patient_1": 3.625,
+          "self_std": 0.0,
+          "cross_std": -0.1066865805131278,
+          "self_zero": 0.0,
+          "cross_zero": 0.0
+        },
+        "ring": {
+          "self": 2.0,
+          "cross": 2.375,
+          "balanced_0": 2.375,
+          "balanced_1": 1.875,
+          "delivery_0": 3.0,
+          "delivery_1": 1.75,
+          "patient_0": 3.5,
+          "patient_1": 1.75,
+          "self_std": 0.0,
+          "cross_std": 0.02440776823445434,
+          "self_zero": 0.0,
+          "cross_zero": 0.0
+        },
+        "bottleneck": {
+          "self": 2.375,
+          "cross": 2.9375,
+          "balanced_0": 1.875,
+          "balanced_1": 3.75,
+          "delivery_0": 2.125,
+          "delivery_1": 3.25,
+          "patient_0": 2.25,
+          "patient_1": 4.375,
+          "self_std": -0.46650635094610965,
+          "cross_std": -0.702242376742213,
+          "self_zero": 0.0,
+          "cross_zero": 0.0
+        },
+        "handoff": {
+          "self": 2.5,
+          "cross": 0.7083333333333357,
+          "balanced_0": 0.375,
+          "balanced_1": 0.625,
+          "delivery_0": 1.0,
+          "delivery_1": 1.125,
+          "patient_0": 0.625,
+          "patient_1": 0.5,
+          "self_std": 0.0,
+          "cross_std": -0.28140508118164864,
+          "self_zero": 0.0,
+          "cross_zero": 0.0
+        },
+        "multiroom": {
+          "self": 4.0,
+          "cross": 4.75,
+          "balanced_0": 4.125,
+          "balanced_1": 5.375,
+          "delivery_0": 5.125,
+          "delivery_1": 4.625,
+          "patient_0": 4.125,
+          "patient_1": 5.125,
+          "self_std": 0.0,
+          "cross_std": -0.6847283001139994,
+          "self_zero": 0.0,
+          "cross_zero": 0.0
+        }
+      }
+    },
+    "maps": {
+      "cramped_room": {
+        "self": 2.0,
+        "cross": 1.875,
+        "balanced_0": 2.0,
+        "balanced_1": 1.25,
+        "delivery_0": 1.5,
+        "delivery_1": 2.0,
+        "patient_0": 2.0,
+        "patient_1": 2.5,
+        "self_std": 0.0,
+        "cross_std": -0.0771884656340685,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "known-open": {
+        "self": 2.0,
+        "cross": 1.333333333333334,
+        "balanced_0": 1.75,
+        "balanced_1": 1.0,
+        "delivery_0": 0.75,
+        "delivery_1": 1.5,
+        "patient_0": 1.25,
+        "patient_1": 1.75,
+        "self_std": 0.0,
+        "cross_std": -0.05684689623368483,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "coord_ring": {
+        "self": 3.0,
+        "cross": 3.791666666666668,
+        "balanced_0": 3.5,
+        "balanced_1": 3.5,
+        "delivery_0": 4.5,
+        "delivery_1": 3.5,
+        "patient_0": 4.0,
+        "patient_1": 3.75,
+        "self_std": 0.0,
+        "cross_std": 0.14120437737755237,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "counter_circuit": {
+        "self": 6.0,
+        "cross": 4.0,
+        "balanced_0": 4.75,
+        "balanced_1": 3.25,
+        "delivery_0": 4.0,
+        "delivery_1": 3.0,
+        "patient_0": 4.5,
+        "patient_1": 4.5,
+        "self_std": 0.0,
+        "cross_std": -0.14935724928277178,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "known-ring": {
+        "self": 3.0,
+        "cross": 1.708333333333334,
+        "balanced_0": 1.25,
+        "balanced_1": 2.25,
+        "delivery_0": 1.75,
+        "delivery_1": 1.5,
+        "patient_0": 1.5,
+        "patient_1": 2.0,
+        "self_std": 0.0,
+        "cross_std": 0.16559462726690521,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "forced_coord": {
+        "self": 3.25,
+        "cross": 2.333333333333334,
+        "balanced_0": 2.75,
+        "balanced_1": 2.5,
+        "delivery_0": 2.25,
+        "delivery_1": 2.0,
+        "patient_0": 2.25,
+        "patient_1": 2.25,
+        "self_std": -0.4330127018922193,
+        "cross_std": -1.0141118147593695,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "asymm_advantages": {
+        "self": 5.5,
+        "cross": 4.166666666666668,
+        "balanced_0": 3.25,
+        "balanced_1": 4.75,
+        "delivery_0": 3.75,
+        "delivery_1": 4.75,
+        "patient_0": 3.5,
+        "patient_1": 5.0,
+        "self_std": -1.5,
+        "cross_std": 2.593770106879279,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "known-handoff": {
+        "self": 3.0,
+        "cross": 0.3333333333333339,
+        "balanced_0": 0.5,
+        "balanced_1": 0.25,
+        "delivery_0": 0.25,
+        "delivery_1": 0.75,
+        "patient_0": 0.0,
+        "patient_1": 0.25,
+        "self_std": 0.0,
+        "cross_std": -0.08738963316035636,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "known-bottleneck": {
+        "self": 1.0,
+        "cross": 1.75,
+        "balanced_0": 2.0,
+        "balanced_1": 1.75,
+        "delivery_0": 2.0,
+        "delivery_1": 1.75,
+        "patient_0": 1.5,
+        "patient_1": 1.5,
+        "self_std": 0.0,
+        "cross_std": -0.27638539919628324,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "known-multiroom": {
+        "self": 4.0,
+        "cross": 2.458333333333333,
+        "balanced_0": 2.5,
+        "balanced_1": 3.0,
+        "delivery_0": 2.5,
+        "delivery_1": 1.5,
+        "patient_0": 2.75,
+        "patient_1": 2.5,
+        "self_std": 0.0,
+        "cross_std": 0.2968280065000322,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "open-7301": {
+        "self": 4.0,
+        "cross": 3.708333333333332,
+        "balanced_0": 4.25,
+        "balanced_1": 3.5,
+        "delivery_0": 3.5,
+        "delivery_1": 3.25,
+        "patient_0": 3.75,
+        "patient_1": 4.0,
+        "self_std": 0.0,
+        "cross_std": 0.10367490273371704,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "open-7302": {
+        "self": 4.0,
+        "cross": 2.958333333333334,
+        "balanced_0": 2.5,
+        "balanced_1": 3.5,
+        "delivery_0": 2.0,
+        "delivery_1": 3.0,
+        "patient_0": 3.5,
+        "patient_1": 3.25,
+        "self_std": 0.0,
+        "cross_std": -0.31704806375997263,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "ring-7301": {
+        "self": 1.0,
+        "cross": 1.916666666666666,
+        "balanced_0": 1.5,
+        "balanced_1": 2.0,
+        "delivery_0": 2.0,
+        "delivery_1": 1.5,
+        "patient_0": 3.0,
+        "patient_1": 1.5,
+        "self_std": 0.0,
+        "cross_std": 0.04881553646890874,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "ring-7302": {
+        "self": 3.0,
+        "cross": 2.833333333333334,
+        "balanced_0": 3.25,
+        "balanced_1": 1.75,
+        "delivery_0": 4.0,
+        "delivery_1": 2.0,
+        "patient_0": 4.0,
+        "patient_1": 2.0,
+        "self_std": 0.0,
+        "cross_std": 0.0,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "bottleneck-7301": {
+        "self": 1.25,
+        "cross": 2.041666666666668,
+        "balanced_0": 1.0,
+        "balanced_1": 2.75,
+        "delivery_0": 1.75,
+        "delivery_1": 1.75,
+        "patient_0": 1.25,
+        "patient_1": 3.75,
+        "self_std": -0.4330127018922193,
+        "cross_std": -0.9127181890559326,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "bottleneck-7302": {
+        "self": 3.5,
+        "cross": 3.833333333333334,
+        "balanced_0": 2.75,
+        "balanced_1": 4.75,
+        "delivery_0": 2.5,
+        "delivery_1": 4.75,
+        "patient_0": 3.25,
+        "patient_1": 5.0,
+        "self_std": -0.5,
+        "cross_std": -0.4917665644284934,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "handoff-7301": {
+        "self": 3.0,
+        "cross": 0.7916666666666679,
+        "balanced_0": 0.75,
+        "balanced_1": 0.25,
+        "delivery_0": 1.0,
+        "delivery_1": 1.25,
+        "patient_0": 1.0,
+        "patient_1": 0.5,
+        "self_std": 0.0,
+        "cross_std": -0.37590296419961217,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "handoff-7302": {
+        "self": 2.0,
+        "cross": 0.625,
+        "balanced_0": 0.0,
+        "balanced_1": 1.0,
+        "delivery_0": 1.0,
+        "delivery_1": 1.0,
+        "patient_0": 0.25,
+        "patient_1": 0.5,
+        "self_std": 0.0,
+        "cross_std": -0.18690719816368517,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "multiroom-7301": {
+        "self": 4.0,
+        "cross": 5.625,
+        "balanced_0": 5.25,
+        "balanced_1": 6.75,
+        "delivery_0": 6.0,
+        "delivery_1": 5.0,
+        "patient_0": 4.5,
+        "patient_1": 6.25,
+        "self_std": 0.0,
+        "cross_std": -1.1752793486511497,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      },
+      "multiroom-7302": {
+        "self": 4.0,
+        "cross": 3.874999999999999,
+        "balanced_0": 3.0,
+        "balanced_1": 4.0,
+        "delivery_0": 4.25,
+        "delivery_1": 4.25,
+        "patient_0": 3.75,
+        "patient_1": 4.0,
+        "self_std": 0.0,
+        "cross_std": -0.19417725157684937,
+        "self_zero": 0.0,
+        "cross_zero": 0.0
+      }
+    }
+  },
+  "delta_ci95": {
+    "public_self": [
+      2.883333333333333,
+      3.083333333333332
+    ],
+    "public_cross": [
+      2.138854166666667,
+      2.3611458333333313
+    ],
+    "new_self": [
+      2.875,
+      3.075000000000001
+    ],
+    "new_cross": [
+      2.6708333333333343,
+      2.966666666666667
+    ],
+    "new_transfer": [
+      2.7875000000000014,
+      3.0021354166666665
+    ],
+    "b": [
+      2.591666666666667,
+      2.701190476190476
+    ]
+  },
+  "condition_deltas": [
+    {
+      "map": "cramped_room",
+      "partner": "self",
+      "role": -1,
+      "v1": 12.0,
+      "v2": 14.0,
+      "delta": 2.0
+    },
+    {
+      "map": "cramped_room",
+      "partner": "balanced",
+      "role": 0,
+      "v1": 9.5,
+      "v2": 11.5,
+      "delta": 2.0
+    },
+    {
+      "map": "cramped_room",
+      "partner": "balanced",
+      "role": 1,
+      "v1": 10.5,
+      "v2": 11.75,
+      "delta": 1.25
+    },
+    {
+      "map": "cramped_room",
+      "partner": "delivery",
+      "role": 0,
+      "v1": 10.25,
+      "v2": 11.75,
+      "delta": 1.5
+    },
+    {
+      "map": "cramped_room",
+      "partner": "delivery",
+      "role": 1,
+      "v1": 10.0,
+      "v2": 12.0,
+      "delta": 2.0
+    },
+    {
+      "map": "cramped_room",
+      "partner": "patient",
+      "role": 0,
+      "v1": 9.5,
+      "v2": 11.5,
+      "delta": 2.0
+    },
+    {
+      "map": "cramped_room",
+      "partner": "patient",
+      "role": 1,
+      "v1": 9.25,
+      "v2": 11.75,
+      "delta": 2.5
+    },
+    {
+      "map": "coord_ring",
+      "partner": "self",
+      "role": -1,
+      "v1": 15.0,
+      "v2": 18.0,
+      "delta": 3.0
+    },
+    {
+      "map": "coord_ring",
+      "partner": "balanced",
+      "role": 0,
+      "v1": 10.0,
+      "v2": 13.5,
+      "delta": 3.5
+    },
+    {
+      "map": "coord_ring",
+      "partner": "balanced",
+      "role": 1,
+      "v1": 10.5,
+      "v2": 14.0,
+      "delta": 3.5
+    },
+    {
+      "map": "coord_ring",
+      "partner": "delivery",
+      "role": 0,
+      "v1": 9.5,
+      "v2": 14.0,
+      "delta": 4.5
+    },
+    {
+      "map": "coord_ring",
+      "partner": "delivery",
+      "role": 1,
+      "v1": 10.25,
+      "v2": 13.75,
+      "delta": 3.5
+    },
+    {
+      "map": "coord_ring",
+      "partner": "patient",
+      "role": 0,
+      "v1": 9.75,
+      "v2": 13.75,
+      "delta": 4.0
+    },
+    {
+      "map": "coord_ring",
+      "partner": "patient",
+      "role": 1,
+      "v1": 10.25,
+      "v2": 14.0,
+      "delta": 3.75
+    },
+    {
+      "map": "forced_coord",
+      "partner": "self",
+      "role": -1,
+      "v1": 14.75,
+      "v2": 18.0,
+      "delta": 3.25
+    },
+    {
+      "map": "forced_coord",
+      "partner": "balanced",
+      "role": 0,
+      "v1": 11.75,
+      "v2": 14.5,
+      "delta": 2.75
+    },
+    {
+      "map": "forced_coord",
+      "partner": "balanced",
+      "role": 1,
+      "v1": 11.75,
+      "v2": 14.25,
+      "delta": 2.5
+    },
+    {
+      "map": "forced_coord",
+      "partner": "delivery",
+      "role": 0,
+      "v1": 12.0,
+      "v2": 14.25,
+      "delta": 2.25
+    },
+    {
+      "map": "forced_coord",
+      "partner": "delivery",
+      "role": 1,
+      "v1": 12.0,
+      "v2": 14.0,
+      "delta": 2.0
+    },
+    {
+      "map": "forced_coord",
+      "partner": "patient",
+      "role": 0,
+      "v1": 12.5,
+      "v2": 14.75,
+      "delta": 2.25
+    },
+    {
+      "map": "forced_coord",
+      "partner": "patient",
+      "role": 1,
+      "v1": 12.25,
+      "v2": 14.5,
+      "delta": 2.25
+    },
+    {
+      "map": "asymm_advantages",
+      "partner": "self",
+      "role": -1,
+      "v1": 20.5,
+      "v2": 26.0,
+      "delta": 5.5
+    },
+    {
+      "map": "asymm_advantages",
+      "partner": "balanced",
+      "role": 0,
+      "v1": 17.0,
+      "v2": 20.25,
+      "delta": 3.25
+    },
+    {
+      "map": "asymm_advantages",
+      "partner": "balanced",
+      "role": 1,
+      "v1": 16.0,
+      "v2": 20.75,
+      "delta": 4.75
+    },
+    {
+      "map": "asymm_advantages",
+      "partner": "delivery",
+      "role": 0,
+      "v1": 17.0,
+      "v2": 20.75,
+      "delta": 3.75
+    },
+    {
+      "map": "asymm_advantages",
+      "partner": "delivery",
+      "role": 1,
+      "v1": 16.0,
+      "v2": 20.75,
+      "delta": 4.75
+    },
+    {
+      "map": "asymm_advantages",
+      "partner": "patient",
+      "role": 0,
+      "v1": 17.0,
+      "v2": 20.5,
+      "delta": 3.5
+    },
+    {
+      "map": "asymm_advantages",
+      "partner": "patient",
+      "role": 1,
+      "v1": 16.0,
+      "v2": 21.0,
+      "delta": 5.0
+    },
+    {
+      "map": "counter_circuit",
+      "partner": "self",
+      "role": -1,
+      "v1": 10.0,
+      "v2": 16.0,
+      "delta": 6.0
+    },
+    {
+      "map": "counter_circuit",
+      "partner": "balanced",
+      "role": 0,
+      "v1": 7.25,
+      "v2": 12.0,
+      "delta": 4.75
+    },
+    {
+      "map": "counter_circuit",
+      "partner": "balanced",
+      "role": 1,
+      "v1": 8.0,
+      "v2": 11.25,
+      "delta": 3.25
+    },
+    {
+      "map": "counter_circuit",
+      "partner": "delivery",
+      "role": 0,
+      "v1": 7.5,
+      "v2": 11.5,
+      "delta": 4.0
+    },
+    {
+      "map": "counter_circuit",
+      "partner": "delivery",
+      "role": 1,
+      "v1": 8.25,
+      "v2": 11.25,
+      "delta": 3.0
+    },
+    {
+      "map": "counter_circuit",
+      "partner": "patient",
+      "role": 0,
+      "v1": 7.5,
+      "v2": 12.0,
+      "delta": 4.5
+    },
+    {
+      "map": "counter_circuit",
+      "partner": "patient",
+      "role": 1,
+      "v1": 7.25,
+      "v2": 11.75,
+      "delta": 4.5
+    },
+    {
+      "map": "known-open",
+      "partner": "self",
+      "role": -1,
+      "v1": 10.0,
+      "v2": 12.0,
+      "delta": 2.0
+    },
+    {
+      "map": "known-open",
+      "partner": "balanced",
+      "role": 0,
+      "v1": 9.0,
+      "v2": 10.75,
+      "delta": 1.75
+    },
+    {
+      "map": "known-open",
+      "partner": "balanced",
+      "role": 1,
+      "v1": 9.25,
+      "v2": 10.25,
+      "delta": 1.0
+    },
+    {
+      "map": "known-open",
+      "partner": "delivery",
+      "role": 0,
+      "v1": 9.0,
+      "v2": 9.75,
+      "delta": 0.75
+    },
+    {
+      "map": "known-open",
+      "partner": "delivery",
+      "role": 1,
+      "v1": 8.75,
+      "v2": 10.25,
+      "delta": 1.5
+    },
+    {
+      "map": "known-open",
+      "partner": "patient",
+      "role": 0,
+      "v1": 9.5,
+      "v2": 10.75,
+      "delta": 1.25
+    },
+    {
+      "map": "known-open",
+      "partner": "patient",
+      "role": 1,
+      "v1": 9.25,
+      "v2": 11.0,
+      "delta": 1.75
+    },
+    {
+      "map": "known-ring",
+      "partner": "self",
+      "role": -1,
+      "v1": 12.0,
+      "v2": 15.0,
+      "delta": 3.0
+    },
+    {
+      "map": "known-ring",
+      "partner": "balanced",
+      "role": 0,
+      "v1": 9.5,
+      "v2": 10.75,
+      "delta": 1.25
+    },
+    {
+      "map": "known-ring",
+      "partner": "balanced",
+      "role": 1,
+      "v1": 9.75,
+      "v2": 12.0,
+      "delta": 2.25
+    },
+    {
+      "map": "known-ring",
+      "partner": "delivery",
+      "role": 0,
+      "v1": 9.0,
+      "v2": 10.75,
+      "delta": 1.75
+    },
+    {
+      "map": "known-ring",
+      "partner": "delivery",
+      "role": 1,
+      "v1": 10.5,
+      "v2": 12.0,
+      "delta": 1.5
+    },
+    {
+      "map": "known-ring",
+      "partner": "patient",
+      "role": 0,
+      "v1": 9.75,
+      "v2": 11.25,
+      "delta": 1.5
+    },
+    {
+      "map": "known-ring",
+      "partner": "patient",
+      "role": 1,
+      "v1": 10.25,
+      "v2": 12.25,
+      "delta": 2.0
+    },
+    {
+      "map": "known-bottleneck",
+      "partner": "self",
+      "role": -1,
+      "v1": 12.0,
+      "v2": 13.0,
+      "delta": 1.0
+    },
+    {
+      "map": "known-bottleneck",
+      "partner": "balanced",
+      "role": 0,
+      "v1": 9.25,
+      "v2": 11.25,
+      "delta": 2.0
+    },
+    {
+      "map": "known-bottleneck",
+      "partner": "balanced",
+      "role": 1,
+      "v1": 9.25,
+      "v2": 11.0,
+      "delta": 1.75
+    },
+    {
+      "map": "known-bottleneck",
+      "partner": "delivery",
+      "role": 0,
+      "v1": 9.25,
+      "v2": 11.25,
+      "delta": 2.0
+    },
+    {
+      "map": "known-bottleneck",
+      "partner": "delivery",
+      "role": 1,
+      "v1": 9.25,
+      "v2": 11.0,
+      "delta": 1.75
+    },
+    {
+      "map": "known-bottleneck",
+      "partner": "patient",
+      "role": 0,
+      "v1": 9.75,
+      "v2": 11.25,
+      "delta": 1.5
+    },
+    {
+      "map": "known-bottleneck",
+      "partner": "patient",
+      "role": 1,
+      "v1": 9.25,
+      "v2": 10.75,
+      "delta": 1.5
+    },
+    {
+      "map": "known-handoff",
+      "partner": "self",
+      "role": -1,
+      "v1": 8.0,
+      "v2": 11.0,
+      "delta": 3.0
+    },
+    {
+      "map": "known-handoff",
+      "partner": "balanced",
+      "role": 0,
+      "v1": 6.75,
+      "v2": 7.25,
+      "delta": 0.5
+    },
+    {
+      "map": "known-handoff",
+      "partner": "balanced",
+      "role": 1,
+      "v1": 7.25,
+      "v2": 7.5,
+      "delta": 0.25
+    },
+    {
+      "map": "known-handoff",
+      "partner": "delivery",
+      "role": 0,
+      "v1": 7.25,
+      "v2": 7.5,
+      "delta": 0.25
+    },
+    {
+      "map": "known-handoff",
+      "partner": "delivery",
+      "role": 1,
+      "v1": 6.75,
+      "v2": 7.5,
+      "delta": 0.75
+    },
+    {
+      "map": "known-handoff",
+      "partner": "patient",
+      "role": 0,
+      "v1": 7.25,
+      "v2": 7.25,
+      "delta": 0.0
+    },
+    {
+      "map": "known-handoff",
+      "partner": "patient",
+      "role": 1,
+      "v1": 7.25,
+      "v2": 7.5,
+      "delta": 0.25
+    },
+    {
+      "map": "known-multiroom",
+      "partner": "self",
+      "role": -1,
+      "v1": 7.0,
+      "v2": 11.0,
+      "delta": 4.0
+    },
+    {
+      "map": "known-multiroom",
+      "partner": "balanced",
+      "role": 0,
+      "v1": 6.0,
+      "v2": 8.5,
+      "delta": 2.5
+    },
+    {
+      "map": "known-multiroom",
+      "partner": "balanced",
+      "role": 1,
+      "v1": 5.25,
+      "v2": 8.25,
+      "delta": 3.0
+    },
+    {
+      "map": "known-multiroom",
+      "partner": "delivery",
+      "role": 0,
+      "v1": 5.0,
+      "v2": 7.5,
+      "delta": 2.5
+    },
+    {
+      "map": "known-multiroom",
+      "partner": "delivery",
+      "role": 1,
+      "v1": 6.0,
+      "v2": 7.5,
+      "delta": 1.5
+    },
+    {
+      "map": "known-multiroom",
+      "partner": "patient",
+      "role": 0,
+      "v1": 6.0,
+      "v2": 8.75,
+      "delta": 2.75
+    },
+    {
+      "map": "known-multiroom",
+      "partner": "patient",
+      "role": 1,
+      "v1": 6.0,
+      "v2": 8.5,
+      "delta": 2.5
+    },
+    {
+      "map": "open-7301",
+      "partner": "self",
+      "role": -1,
+      "v1": 14.0,
+      "v2": 18.0,
+      "delta": 4.0
+    },
+    {
+      "map": "open-7301",
+      "partner": "balanced",
+      "role": 0,
+      "v1": 10.5,
+      "v2": 14.75,
+      "delta": 4.25
+    },
+    {
+      "map": "open-7301",
+      "partner": "balanced",
+      "role": 1,
+      "v1": 11.0,
+      "v2": 14.5,
+      "delta": 3.5
+    },
+    {
+      "map": "open-7301",
+      "partner": "delivery",
+      "role": 0,
+      "v1": 10.75,
+      "v2": 14.25,
+      "delta": 3.5
+    },
+    {
+      "map": "open-7301",
+      "partner": "delivery",
+      "role": 1,
+      "v1": 11.0,
+      "v2": 14.25,
+      "delta": 3.25
+    },
+    {
+      "map": "open-7301",
+      "partner": "patient",
+      "role": 0,
+      "v1": 10.75,
+      "v2": 14.5,
+      "delta": 3.75
+    },
+    {
+      "map": "open-7301",
+      "partner": "patient",
+      "role": 1,
+      "v1": 10.25,
+      "v2": 14.25,
+      "delta": 4.0
+    },
+    {
+      "map": "open-7302",
+      "partner": "self",
+      "role": -1,
+      "v1": 13.0,
+      "v2": 17.0,
+      "delta": 4.0
+    },
+    {
+      "map": "open-7302",
+      "partner": "balanced",
+      "role": 0,
+      "v1": 12.5,
+      "v2": 15.0,
+      "delta": 2.5
+    },
+    {
+      "map": "open-7302",
+      "partner": "balanced",
+      "role": 1,
+      "v1": 12.0,
+      "v2": 15.5,
+      "delta": 3.5
+    },
+    {
+      "map": "open-7302",
+      "partner": "delivery",
+      "role": 0,
+      "v1": 13.0,
+      "v2": 15.0,
+      "delta": 2.0
+    },
+    {
+      "map": "open-7302",
+      "partner": "delivery",
+      "role": 1,
+      "v1": 12.25,
+      "v2": 15.25,
+      "delta": 3.0
+    },
+    {
+      "map": "open-7302",
+      "partner": "patient",
+      "role": 0,
+      "v1": 11.75,
+      "v2": 15.25,
+      "delta": 3.5
+    },
+    {
+      "map": "open-7302",
+      "partner": "patient",
+      "role": 1,
+      "v1": 12.75,
+      "v2": 16.0,
+      "delta": 3.25
+    },
+    {
+      "map": "ring-7301",
+      "partner": "self",
+      "role": -1,
+      "v1": 12.0,
+      "v2": 13.0,
+      "delta": 1.0
+    },
+    {
+      "map": "ring-7301",
+      "partner": "balanced",
+      "role": 0,
+      "v1": 8.75,
+      "v2": 10.25,
+      "delta": 1.5
+    },
+    {
+      "map": "ring-7301",
+      "partner": "balanced",
+      "role": 1,
+      "v1": 8.75,
+      "v2": 10.75,
+      "delta": 2.0
+    },
+    {
+      "map": "ring-7301",
+      "partner": "delivery",
+      "role": 0,
+      "v1": 8.5,
+      "v2": 10.5,
+      "delta": 2.0
+    },
+    {
+      "map": "ring-7301",
+      "partner": "delivery",
+      "role": 1,
+      "v1": 9.0,
+      "v2": 10.5,
+      "delta": 1.5
+    },
+    {
+      "map": "ring-7301",
+      "partner": "patient",
+      "role": 0,
+      "v1": 8.25,
+      "v2": 11.25,
+      "delta": 3.0
+    },
+    {
+      "map": "ring-7301",
+      "partner": "patient",
+      "role": 1,
+      "v1": 9.0,
+      "v2": 10.5,
+      "delta": 1.5
+    },
+    {
+      "map": "ring-7302",
+      "partner": "self",
+      "role": -1,
+      "v1": 10.0,
+      "v2": 13.0,
+      "delta": 3.0
+    },
+    {
+      "map": "ring-7302",
+      "partner": "balanced",
+      "role": 0,
+      "v1": 7.25,
+      "v2": 10.5,
+      "delta": 3.25
+    },
+    {
+      "map": "ring-7302",
+      "partner": "balanced",
+      "role": 1,
+      "v1": 8.5,
+      "v2": 10.25,
+      "delta": 1.75
+    },
+    {
+      "map": "ring-7302",
+      "partner": "delivery",
+      "role": 0,
+      "v1": 6.5,
+      "v2": 10.5,
+      "delta": 4.0
+    },
+    {
+      "map": "ring-7302",
+      "partner": "delivery",
+      "role": 1,
+      "v1": 8.5,
+      "v2": 10.5,
+      "delta": 2.0
+    },
+    {
+      "map": "ring-7302",
+      "partner": "patient",
+      "role": 0,
+      "v1": 6.5,
+      "v2": 10.5,
+      "delta": 4.0
+    },
+    {
+      "map": "ring-7302",
+      "partner": "patient",
+      "role": 1,
+      "v1": 8.5,
+      "v2": 10.5,
+      "delta": 2.0
+    },
+    {
+      "map": "bottleneck-7301",
+      "partner": "self",
+      "role": -1,
+      "v1": 13.75,
+      "v2": 15.0,
+      "delta": 1.25
+    },
+    {
+      "map": "bottleneck-7301",
+      "partner": "balanced",
+      "role": 0,
+      "v1": 12.75,
+      "v2": 13.75,
+      "delta": 1.0
+    },
+    {
+      "map": "bottleneck-7301",
+      "partner": "balanced",
+      "role": 1,
+      "v1": 11.5,
+      "v2": 14.25,
+      "delta": 2.75
+    },
+    {
+      "map": "bottleneck-7301",
+      "partner": "delivery",
+      "role": 0,
+      "v1": 12.0,
+      "v2": 13.75,
+      "delta": 1.75
+    },
+    {
+      "map": "bottleneck-7301",
+      "partner": "delivery",
+      "role": 1,
+      "v1": 12.25,
+      "v2": 14.0,
+      "delta": 1.75
+    },
+    {
+      "map": "bottleneck-7301",
+      "partner": "patient",
+      "role": 0,
+      "v1": 12.5,
+      "v2": 13.75,
+      "delta": 1.25
+    },
+    {
+      "map": "bottleneck-7301",
+      "partner": "patient",
+      "role": 1,
+      "v1": 10.5,
+      "v2": 14.25,
+      "delta": 3.75
+    },
+    {
+      "map": "bottleneck-7302",
+      "partner": "self",
+      "role": -1,
+      "v1": 16.5,
+      "v2": 20.0,
+      "delta": 3.5
+    },
+    {
+      "map": "bottleneck-7302",
+      "partner": "balanced",
+      "role": 0,
+      "v1": 13.25,
+      "v2": 16.0,
+      "delta": 2.75
+    },
+    {
+      "map": "bottleneck-7302",
+      "partner": "balanced",
+      "role": 1,
+      "v1": 11.5,
+      "v2": 16.25,
+      "delta": 4.75
+    },
+    {
+      "map": "bottleneck-7302",
+      "partner": "delivery",
+      "role": 0,
+      "v1": 13.25,
+      "v2": 15.75,
+      "delta": 2.5
+    },
+    {
+      "map": "bottleneck-7302",
+      "partner": "delivery",
+      "role": 1,
+      "v1": 11.25,
+      "v2": 16.0,
+      "delta": 4.75
+    },
+    {
+      "map": "bottleneck-7302",
+      "partner": "patient",
+      "role": 0,
+      "v1": 12.75,
+      "v2": 16.0,
+      "delta": 3.25
+    },
+    {
+      "map": "bottleneck-7302",
+      "partner": "patient",
+      "role": 1,
+      "v1": 11.25,
+      "v2": 16.25,
+      "delta": 5.0
+    },
+    {
+      "map": "handoff-7301",
+      "partner": "self",
+      "role": -1,
+      "v1": 9.0,
+      "v2": 12.0,
+      "delta": 3.0
+    },
+    {
+      "map": "handoff-7301",
+      "partner": "balanced",
+      "role": 0,
+      "v1": 8.5,
+      "v2": 9.25,
+      "delta": 0.75
+    },
+    {
+      "map": "handoff-7301",
+      "partner": "balanced",
+      "role": 1,
+      "v1": 8.5,
+      "v2": 8.75,
+      "delta": 0.25
+    },
+    {
+      "map": "handoff-7301",
+      "partner": "delivery",
+      "role": 0,
+      "v1": 8.25,
+      "v2": 9.25,
+      "delta": 1.0
+    },
+    {
+      "map": "handoff-7301",
+      "partner": "delivery",
+      "role": 1,
+      "v1": 8.25,
+      "v2": 9.5,
+      "delta": 1.25
+    },
+    {
+      "map": "handoff-7301",
+      "partner": "patient",
+      "role": 0,
+      "v1": 8.0,
+      "v2": 9.0,
+      "delta": 1.0
+    },
+    {
+      "map": "handoff-7301",
+      "partner": "patient",
+      "role": 1,
+      "v1": 8.25,
+      "v2": 8.75,
+      "delta": 0.5
+    },
+    {
+      "map": "handoff-7302",
+      "partner": "self",
+      "role": -1,
+      "v1": 11.0,
+      "v2": 13.0,
+      "delta": 2.0
+    },
+    {
+      "map": "handoff-7302",
+      "partner": "balanced",
+      "role": 0,
+      "v1": 10.25,
+      "v2": 10.25,
+      "delta": 0.0
+    },
+    {
+      "map": "handoff-7302",
+      "partner": "balanced",
+      "role": 1,
+      "v1": 9.75,
+      "v2": 10.75,
+      "delta": 1.0
+    },
+    {
+      "map": "handoff-7302",
+      "partner": "delivery",
+      "role": 0,
+      "v1": 10.0,
+      "v2": 11.0,
+      "delta": 1.0
+    },
+    {
+      "map": "handoff-7302",
+      "partner": "delivery",
+      "role": 1,
+      "v1": 10.25,
+      "v2": 11.25,
+      "delta": 1.0
+    },
+    {
+      "map": "handoff-7302",
+      "partner": "patient",
+      "role": 0,
+      "v1": 10.25,
+      "v2": 10.5,
+      "delta": 0.25
+    },
+    {
+      "map": "handoff-7302",
+      "partner": "patient",
+      "role": 1,
+      "v1": 10.25,
+      "v2": 10.75,
+      "delta": 0.5
+    },
+    {
+      "map": "multiroom-7301",
+      "partner": "self",
+      "role": -1,
+      "v1": 11.25,
+      "v2": 15.25,
+      "delta": 4.0
+    },
+    {
+      "map": "multiroom-7301",
+      "partner": "balanced",
+      "role": 0,
+      "v1": 8.5,
+      "v2": 13.75,
+      "delta": 5.25
+    },
+    {
+      "map": "multiroom-7301",
+      "partner": "balanced",
+      "role": 1,
+      "v1": 7.25,
+      "v2": 14.0,
+      "delta": 6.75
+    },
+    {
+      "map": "multiroom-7301",
+      "partner": "delivery",
+      "role": 0,
+      "v1": 8.0,
+      "v2": 14.0,
+      "delta": 6.0
+    },
+    {
+      "map": "multiroom-7301",
+      "partner": "delivery",
+      "role": 1,
+      "v1": 9.0,
+      "v2": 14.0,
+      "delta": 5.0
+    },
+    {
+      "map": "multiroom-7301",
+      "partner": "patient",
+      "role": 0,
+      "v1": 9.5,
+      "v2": 14.0,
+      "delta": 4.5
+    },
+    {
+      "map": "multiroom-7301",
+      "partner": "patient",
+      "role": 1,
+      "v1": 7.0,
+      "v2": 13.25,
+      "delta": 6.25
+    },
+    {
+      "map": "multiroom-7302",
+      "partner": "self",
+      "role": -1,
+      "v1": 10.0,
+      "v2": 14.0,
+      "delta": 4.0
+    },
+    {
+      "map": "multiroom-7302",
+      "partner": "balanced",
+      "role": 0,
+      "v1": 8.5,
+      "v2": 11.5,
+      "delta": 3.0
+    },
+    {
+      "map": "multiroom-7302",
+      "partner": "balanced",
+      "role": 1,
+      "v1": 8.0,
+      "v2": 12.0,
+      "delta": 4.0
+    },
+    {
+      "map": "multiroom-7302",
+      "partner": "delivery",
+      "role": 0,
+      "v1": 7.75,
+      "v2": 12.0,
+      "delta": 4.25
+    },
+    {
+      "map": "multiroom-7302",
+      "partner": "delivery",
+      "role": 1,
+      "v1": 7.25,
+      "v2": 11.5,
+      "delta": 4.25
+    },
+    {
+      "map": "multiroom-7302",
+      "partner": "patient",
+      "role": 0,
+      "v1": 8.25,
+      "v2": 12.0,
+      "delta": 3.75
+    },
+    {
+      "map": "multiroom-7302",
+      "partner": "patient",
+      "role": 1,
+      "v1": 7.75,
+      "v2": 11.75,
+      "delta": 4.0
+    }
+  ],
+  "verdict": {
+    "improved": 138,
+    "same": 2
+  },
+  "sha256": {
+    "src/coord.py": "6609d7c69380328beee4200617cb9ab92385794d9b19eabd1c8e2ebbc805abfd",
+    "src/core.py": "7f551d1ec5a7f6ba29269e825787528137261bf7a7c675ec81228af19875c930",
+    "src/cross.py": "8ec38f6bff10c8bf1f619770e854cbc7047756cbc0d5cd9d7d88fc8a309cd58c",
+    "src/dynamics.py": "8d47420d8eac40a3b99a239643d0cc4e2950134a5bd4707500b4b375cf8d9507",
+    "src/model.npz": "a799bd8222adc9b7e6921fe4b61be3b5771a1eccce06bea929dd27c96ce1c761",
+    "src/response.npz": "f1c75c35b43ce2738eab894600c089de32458d8aeb17275f4ccf31ee7a1ed05a",
+    "src/skills.npz": "40ea8a20f70ba68e897765d00c71664296370b0749f1a3972262dd993d0d8344",
+    "src/submission.py": "2fbef7b6f8850d3a747ac1e3b3957e7abe0fc03cd878b7740448f64136f16f48",
+    "src/team.py": "3aa1d0d868a5716c73c7859ced306a37a0d11e5d8c154f86bf3bc3843ba7546b"
+  },
+  "source_log_sha256": "130a390508987687090166bdd800de651e07151765e6c021e5ca6f96d97fa99e"
+}

@@ -1,0 +1,47 @@
+{
+ "trainee": "7",
+ "config": {
+  "tag": "smoke",
+  "maps": [
+   "7",
+   "ring"
+  ],
+  "seed": 413819,
+  "batch": 16,
+  "epochs": 2,
+  "workers": 10,
+  "cycles": 5,
+  "every": 5,
+  "init": null,
+  "compile": true
+ },
+ "pool": [
+  "team",
+  "coop",
+  "clerk",
+  "moss"
+ ],
+ "seed": 413874,
+ "source": [
+  "ef06e7442a26ee15732cc7cd8aaa3fe7ba8675af72109f8a957b8d891d5e8690",
+  "a265dd32d597ee43a570c51966da96865c1c4530c0d3d4595ac02ece642ed3b9",
+  "268dbeb430fb7b6c62a58af17ee9d0dd83a7e8a96adbff093e663d4ee304c2c0"
+ ],
+ "inputs": "a23d9699fd2672004c2e13dd5a96130765bacab73e860faf93e1ecc34532211f",
+ "trace": [
+  [
+   0.0,
+   0.0,
+   0.0,
+   7.0625,
+   0.040109
+  ],
+  [
+   5.0,
+   32000.0,
+   7.325,
+   6.89583,
+   0.28671
+  ]
+ ]
+}

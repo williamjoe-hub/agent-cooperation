@@ -1,0 +1,258 @@
+{
+ "version": "src",
+ "archive_sha256": "2918291b3d2e2a9b73ccc89fe3929cb6d5f4d51aa176a2d34aa34d3353a0b865",
+ "source_sha256": "74cf859934031f13bad3e7771e937d24da8231c30dc1a90759108bfc8f573e2d",
+ "script_sha256": "4f2d614fa9f1e53dc0a0d5e8d878c15edc5eb11a93e187bc224e92f3700b15fb",
+ "harness_sha256": "bc7795ef3e10444b2e1aae9de9cf50c988a15620b12beb2ce4a74cda4011687b",
+ "python": "3.11.15",
+ "numpy": "2.2.6",
+ "limits": {
+  "load": 30.0,
+  "batch": 5.0,
+  "condition": 120.0
+ },
+ "rows": [
+  {
+   "logical_cpu": 31,
+   "peak_working_set_mib": 196.0234375,
+   "peak_pagefile_mib": 187.21484375,
+   "calls": 800,
+   "wall": {
+    "load": 0.32852530002128333,
+    "batch": 0.5081280000158586,
+    "step": 1,
+    "role": 0,
+    "condition": 1.2199350009323098
+   },
+   "cpu": {
+    "load": 0.328125,
+    "batch": 0.5,
+    "step": 1,
+    "role": 0,
+    "condition": 1.125
+   },
+   "suite": "src-blind",
+   "source_sha256": "74cf859934031f13bad3e7771e937d24da8231c30dc1a90759108bfc8f573e2d",
+   "keys": [
+    "max_batch_seconds"
+   ],
+   "map": "multiroom-697119",
+   "role": -1,
+   "partner": "self",
+   "steps": 400,
+   "orders": [
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14
+   ],
+   "orders_verified": true,
+   "original_seconds": {
+    "max_batch_seconds": 1.0805513000232168
+   },
+   "alerts": [],
+   "reasons": [
+    "global_batch"
+   ],
+   "index": 110,
+   "split": "new",
+   "family": "multiroom"
+  },
+  {
+   "logical_cpu": 31,
+   "peak_working_set_mib": 202.0234375,
+   "peak_pagefile_mib": 193.44921875,
+   "calls": 400,
+   "wall": {
+    "load": 0.2598580999765545,
+    "batch": 0.5439294999814592,
+    "step": 0,
+    "role": 1,
+    "condition": 40.441120300325565
+   },
+   "cpu": {
+    "load": 0.203125,
+    "batch": 0.515625,
+    "step": 0,
+    "role": 1,
+    "condition": 40.0
+   },
+   "suite": "src-blind",
+   "source_sha256": "74cf859934031f13bad3e7771e937d24da8231c30dc1a90759108bfc8f573e2d",
+   "keys": [
+    "act_seconds"
+   ],
+   "map": "bottleneck-697119",
+   "role": 1,
+   "partner": "early",
+   "steps": 400,
+   "orders": [
+    6,
+    8,
+    0,
+    8,
+    8,
+    8,
+    7,
+    8,
+    7,
+    7,
+    6,
+    7,
+    6,
+    7,
+    6,
+    8
+   ],
+   "orders_verified": true,
+   "original_seconds": {
+    "act_seconds": 52.11310630029766
+   },
+   "alerts": [],
+   "reasons": [
+    "global_total"
+   ],
+   "index": 92,
+   "split": "new",
+   "family": "bottleneck"
+  },
+  {
+   "logical_cpu": 31,
+   "peak_working_set_mib": 166.11328125,
+   "peak_pagefile_mib": 157.8515625,
+   "calls": 800,
+   "wall": {
+    "load": 0.3167644999921322,
+    "batch": 0.606449100014288,
+    "step": 1,
+    "role": 0,
+    "condition": 1.1727864986751229
+   },
+   "cpu": {
+    "load": 0.265625,
+    "batch": 0.609375,
+    "step": 1,
+    "role": 0,
+    "condition": 1.09375
+   },
+   "suite": "src-blind",
+   "source_sha256": "74cf859934031f13bad3e7771e937d24da8231c30dc1a90759108bfc8f573e2d",
+   "keys": [
+    "max_batch_seconds"
+   ],
+   "map": "handoff-697119",
+   "role": -1,
+   "partner": "self",
+   "steps": 400,
+   "orders": [
+    16,
+    16,
+    16,
+    16,
+    16,
+    16,
+    16,
+    16,
+    16,
+    16,
+    16,
+    15,
+    16,
+    15,
+    16,
+    16
+   ],
+   "orders_verified": true,
+   "original_seconds": {
+    "max_batch_seconds": 0.7955915000056848
+   },
+   "alerts": [],
+   "reasons": [
+    "transfer_self"
+   ],
+   "index": 100,
+   "split": "new",
+   "family": "handoff"
+  },
+  {
+   "logical_cpu": 31,
+   "peak_working_set_mib": 162.91796875,
+   "peak_pagefile_mib": 153.96484375,
+   "calls": 400,
+   "wall": {
+    "load": 0.27515240001957864,
+    "batch": 0.1763560000108555,
+    "step": 322,
+    "role": 1,
+    "condition": 12.623919500387274
+   },
+   "cpu": {
+    "load": 0.25,
+    "batch": 0.15625,
+    "step": 322,
+    "role": 1,
+    "condition": 12.203125
+   },
+   "suite": "src-blind",
+   "source_sha256": "74cf859934031f13bad3e7771e937d24da8231c30dc1a90759108bfc8f573e2d",
+   "keys": [
+    "act_seconds"
+   ],
+   "map": "known-multiroom",
+   "role": 1,
+   "partner": "flex",
+   "steps": 400,
+   "orders": [
+    7,
+    7,
+    7,
+    7,
+    4,
+    7,
+    6,
+    6,
+    7,
+    7,
+    7,
+    5,
+    6,
+    6,
+    8,
+    5
+   ],
+   "orders_verified": true,
+   "original_seconds": {
+    "act_seconds": 21.5630031003966
+   },
+   "alerts": [],
+   "reasons": [
+    "target_cross"
+   ],
+   "index": 67,
+   "split": "public",
+   "family": "multiroom"
+  }
+ ],
+ "summary": {
+  "episodes": 64,
+  "max_wall": {
+   "load": 0.32852530002128333,
+   "batch": 0.606449100014288,
+   "condition": 40.441120300325565
+  },
+  "peak_working_set_mib": 202.0234375,
+  "alerts": 0
+ }
+}

@@ -35,6 +35,6 @@ build/train/*.in
 *.out
 *.synctex.gz
 figures/
-report*.py
+report[0-9]*.py
 readme[0-9]*.py
 

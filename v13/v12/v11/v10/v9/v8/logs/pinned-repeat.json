@@ -1,0 +1,258 @@
+{
+ "version": "src",
+ "archive_sha256": "ae8727991075847d04bd094c8af6c8866d5ab63d9423ba27aaaaf3d30efff260",
+ "source_sha256": "a0e1a097475bb775d75652e9db6f5d470ee8b84c3c6bf4ece64fbd2bc7cc1d3b",
+ "script_sha256": "ca1bbd37c937c6afd0182e4b9553ade361b34ce62e90b75e8c5027998bd8ecf7",
+ "harness_sha256": "bc7795ef3e10444b2e1aae9de9cf50c988a15620b12beb2ce4a74cda4011687b",
+ "python": "3.11.15",
+ "numpy": "2.2.6",
+ "limits": {
+  "load": 30.0,
+  "batch": 5.0,
+  "condition": 120.0
+ },
+ "rows": [
+  {
+   "logical_cpu": 31,
+   "peak_working_set_mib": 173.56640625,
+   "peak_pagefile_mib": 165.0859375,
+   "calls": 800,
+   "wall": {
+    "load": 0.31471160001819953,
+    "batch": 0.5706313000409864,
+    "step": 0,
+    "role": 0,
+    "condition": 1.019461499992758
+   },
+   "cpu": {
+    "load": 0.3125,
+    "batch": 0.5625,
+    "step": 0,
+    "role": 0,
+    "condition": 0.96875
+   },
+   "suite": "src-repeat",
+   "source_sha256": "a0e1a097475bb775d75652e9db6f5d470ee8b84c3c6bf4ece64fbd2bc7cc1d3b",
+   "keys": [
+    "max_batch_seconds"
+   ],
+   "map": "handoff-757371",
+   "role": -1,
+   "partner": "self",
+   "steps": 400,
+   "orders": [
+    15,
+    15,
+    15,
+    15,
+    15,
+    15,
+    15,
+    15,
+    15,
+    15,
+    15,
+    15,
+    15,
+    15,
+    15,
+    15
+   ],
+   "orders_verified": true,
+   "original_seconds": {
+    "max_batch_seconds": 1.2569006999838166
+   },
+   "alerts": [],
+   "reasons": [
+    "global_batch"
+   ],
+   "index": 105,
+   "split": "new",
+   "family": "handoff"
+  },
+  {
+   "logical_cpu": 31,
+   "peak_working_set_mib": 205.7265625,
+   "peak_pagefile_mib": 197.203125,
+   "calls": 400,
+   "wall": {
+    "load": 0.28227250004420057,
+    "batch": 0.6599822000134736,
+    "step": 0,
+    "role": 0,
+    "condition": 13.590600800118409
+   },
+   "cpu": {
+    "load": 0.25,
+    "batch": 0.640625,
+    "step": 0,
+    "role": 0,
+    "condition": 13.109375
+   },
+   "suite": "src-repeat",
+   "source_sha256": "a0e1a097475bb775d75652e9db6f5d470ee8b84c3c6bf4ece64fbd2bc7cc1d3b",
+   "keys": [
+    "act_seconds"
+   ],
+   "map": "bottleneck-757371",
+   "role": 0,
+   "partner": "shared",
+   "steps": 400,
+   "orders": [
+    9,
+    8,
+    8,
+    9,
+    7,
+    7,
+    8,
+    8,
+    8,
+    8,
+    8,
+    9,
+    8,
+    9,
+    8,
+    8
+   ],
+   "orders_verified": true,
+   "original_seconds": {
+    "act_seconds": 22.228952901030425
+   },
+   "alerts": [],
+   "reasons": [
+    "global_total"
+   ],
+   "index": 96,
+   "split": "new",
+   "family": "bottleneck"
+  },
+  {
+   "logical_cpu": 31,
+   "peak_working_set_mib": 197.17578125,
+   "peak_pagefile_mib": 188.484375,
+   "calls": 800,
+   "wall": {
+    "load": 0.37274550000438467,
+    "batch": 0.5793613000423647,
+    "step": 1,
+    "role": 0,
+    "condition": 1.3510812016902491
+   },
+   "cpu": {
+    "load": 0.34375,
+    "batch": 0.546875,
+    "step": 1,
+    "role": 0,
+    "condition": 1.25
+   },
+   "suite": "src-repeat",
+   "source_sha256": "a0e1a097475bb775d75652e9db6f5d470ee8b84c3c6bf4ece64fbd2bc7cc1d3b",
+   "keys": [
+    "max_batch_seconds"
+   ],
+   "map": "multiroom-757370",
+   "role": -1,
+   "partner": "self",
+   "steps": 400,
+   "orders": [
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18
+   ],
+   "orders_verified": true,
+   "original_seconds": {
+    "max_batch_seconds": 1.048967300041113
+   },
+   "alerts": [],
+   "reasons": [
+    "transfer_self"
+   ],
+   "index": 110,
+   "split": "new",
+   "family": "multiroom"
+  },
+  {
+   "logical_cpu": 31,
+   "peak_working_set_mib": 210.08984375,
+   "peak_pagefile_mib": 201.44140625,
+   "calls": 400,
+   "wall": {
+    "load": 0.27690110000548884,
+    "batch": 0.47523300000466406,
+    "step": 0,
+    "role": 0,
+    "condition": 14.014834899571724
+   },
+   "cpu": {
+    "load": 0.234375,
+    "batch": 0.4375,
+    "step": 0,
+    "role": 0,
+    "condition": 13.28125
+   },
+   "suite": "src-repeat",
+   "source_sha256": "a0e1a097475bb775d75652e9db6f5d470ee8b84c3c6bf4ece64fbd2bc7cc1d3b",
+   "keys": [
+    "act_seconds"
+   ],
+   "map": "bottleneck-757370",
+   "role": 0,
+   "partner": "shared",
+   "steps": 400,
+   "orders": [
+    11,
+    10,
+    11,
+    12,
+    6,
+    10,
+    8,
+    13,
+    10,
+    11,
+    8,
+    11,
+    3,
+    10,
+    10,
+    11
+   ],
+   "orders_verified": true,
+   "original_seconds": {
+    "act_seconds": 21.76001010008622
+   },
+   "alerts": [],
+   "reasons": [
+    "target_cross"
+   ],
+   "index": 91,
+   "split": "new",
+   "family": "bottleneck"
+  }
+ ],
+ "summary": {
+  "episodes": 64,
+  "max_wall": {
+   "load": 0.37274550000438467,
+   "batch": 0.6599822000134736,
+   "condition": 14.014834899571724
+  },
+  "peak_working_set_mib": 210.08984375,
+  "alerts": 0
+ }
+}

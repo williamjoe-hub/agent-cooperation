@@ -1,0 +1,2098 @@
+{
+  "hashes": {
+    "run.py": "9f787f6a4e885b073473d1049e68dc84e15fbc2d6194d7d11f590f5f3c13bd73",
+    "validate.py": "52ccdd3f71f4032e29b55b91a84a62bbf25c7ea9c4ea2d090de9d3c48d3b128b",
+    "relief.py": "5327ff5524d7525cfc8741fcb060bd2623a4b79de12cb511936f32f35fdbea12",
+    "hatch.py": "9cce57d8f0bdd512334afc8211fdb324adff82deb7fdb33bca359f2efa3d6985",
+    "partner6.py": "7b9b0cea2a3c89ade7d810f2d194901cb655fe1fcfdf8dad6a1a8ef291752e37"
+  },
+  "config": {
+    "tags": [
+      "neural",
+      "rush",
+      "team"
+    ],
+    "span": [
+      61124,
+      61140
+    ],
+    "n": 4,
+    "out": "validate",
+    "offset": 402013
+  },
+  "summary": {
+    "neural": {
+      "n": 68,
+      "old": 4.602941176470588,
+      "new": 4.411764705882353,
+      "old_zero": 8,
+      "new_zero": 8,
+      "win": 11,
+      "loss": 20,
+      "triggered": 56
+    },
+    "rush": {
+      "n": 68,
+      "old": 9.147058823529411,
+      "new": 9.161764705882353,
+      "old_zero": 0,
+      "new_zero": 0,
+      "win": 1,
+      "loss": 0,
+      "triggered": 7
+    },
+    "team": {
+      "n": 68,
+      "old": 9.264705882352942,
+      "new": 9.176470588235293,
+      "old_zero": 0,
+      "new_zero": 0,
+      "win": 1,
+      "loss": 5,
+      "triggered": 14
+    }
+  },
+  "rows": [
+    {
+      "layout": "known-handoff",
+      "n": 0,
+      "seed": 402525,
+      "partner": "neural",
+      "old": 7,
+      "side": 0,
+      "new": 6,
+      "trigger": true
+    },
+    {
+      "layout": "known-handoff",
+      "n": 1,
+      "seed": 402526,
+      "partner": "neural",
+      "old": 3,
+      "side": 1,
+      "new": 3,
+      "trigger": true
+    },
+    {
+      "layout": "known-handoff",
+      "n": 2,
+      "seed": 402527,
+      "partner": "neural",
+      "old": 7,
+      "side": 0,
+      "new": 7,
+      "trigger": true
+    },
+    {
+      "layout": "known-handoff",
+      "n": 3,
+      "seed": 402528,
+      "partner": "neural",
+      "old": 6,
+      "side": 1,
+      "new": 6,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61124",
+      "n": 0,
+      "seed": 4313949,
+      "partner": "neural",
+      "old": 6,
+      "side": 0,
+      "new": 7,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61124",
+      "n": 1,
+      "seed": 4313950,
+      "partner": "neural",
+      "old": 8,
+      "side": 1,
+      "new": 7,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61124",
+      "n": 2,
+      "seed": 4313951,
+      "partner": "neural",
+      "old": 6,
+      "side": 0,
+      "new": 7,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61124",
+      "n": 3,
+      "seed": 4313952,
+      "partner": "neural",
+      "old": 7,
+      "side": 1,
+      "new": 6,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61125",
+      "n": 0,
+      "seed": 4314013,
+      "partner": "neural",
+      "old": 7,
+      "side": 0,
+      "new": 7,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61125",
+      "n": 1,
+      "seed": 4314014,
+      "partner": "neural",
+      "old": 0,
+      "side": 1,
+      "new": 0,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61125",
+      "n": 2,
+      "seed": 4314015,
+      "partner": "neural",
+      "old": 1,
+      "side": 0,
+      "new": 2,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61125",
+      "n": 3,
+      "seed": 4314016,
+      "partner": "neural",
+      "old": 5,
+      "side": 1,
+      "new": 4,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61126",
+      "n": 0,
+      "seed": 4314077,
+      "partner": "neural",
+      "old": 1,
+      "side": 0,
+      "new": 3,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61126",
+      "n": 1,
+      "seed": 4314078,
+      "partner": "neural",
+      "old": 4,
+      "side": 1,
+      "new": 3,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61126",
+      "n": 2,
+      "seed": 4314079,
+      "partner": "neural",
+      "old": 1,
+      "side": 0,
+      "new": 1,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61126",
+      "n": 3,
+      "seed": 4314080,
+      "partner": "neural",
+      "old": 2,
+      "side": 1,
+      "new": 2,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61127",
+      "n": 0,
+      "seed": 4314141,
+      "partner": "neural",
+      "old": 8,
+      "side": 0,
+      "new": 8,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61127",
+      "n": 1,
+      "seed": 4314142,
+      "partner": "neural",
+      "old": 6,
+      "side": 1,
+      "new": 7,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61127",
+      "n": 2,
+      "seed": 4314143,
+      "partner": "neural",
+      "old": 8,
+      "side": 0,
+      "new": 6,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61127",
+      "n": 3,
+      "seed": 4314144,
+      "partner": "neural",
+      "old": 7,
+      "side": 1,
+      "new": 4,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61128",
+      "n": 0,
+      "seed": 4314205,
+      "partner": "neural",
+      "old": 1,
+      "side": 0,
+      "new": 1,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61128",
+      "n": 1,
+      "seed": 4314206,
+      "partner": "neural",
+      "old": 2,
+      "side": 1,
+      "new": 2,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61128",
+      "n": 2,
+      "seed": 4314207,
+      "partner": "neural",
+      "old": 10,
+      "side": 0,
+      "new": 10,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61128",
+      "n": 3,
+      "seed": 4314208,
+      "partner": "neural",
+      "old": 9,
+      "side": 1,
+      "new": 8,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61129",
+      "n": 0,
+      "seed": 4314269,
+      "partner": "neural",
+      "old": 7,
+      "side": 0,
+      "new": 7,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61129",
+      "n": 1,
+      "seed": 4314270,
+      "partner": "neural",
+      "old": 6,
+      "side": 1,
+      "new": 6,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61129",
+      "n": 2,
+      "seed": 4314271,
+      "partner": "neural",
+      "old": 7,
+      "side": 0,
+      "new": 7,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61129",
+      "n": 3,
+      "seed": 4314272,
+      "partner": "neural",
+      "old": 7,
+      "side": 1,
+      "new": 5,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61130",
+      "n": 0,
+      "seed": 4314333,
+      "partner": "neural",
+      "old": 7,
+      "side": 0,
+      "new": 7,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61130",
+      "n": 1,
+      "seed": 4314334,
+      "partner": "neural",
+      "old": 6,
+      "side": 1,
+      "new": 6,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61130",
+      "n": 2,
+      "seed": 4314335,
+      "partner": "neural",
+      "old": 5,
+      "side": 0,
+      "new": 6,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61130",
+      "n": 3,
+      "seed": 4314336,
+      "partner": "neural",
+      "old": 6,
+      "side": 1,
+      "new": 5,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61131",
+      "n": 0,
+      "seed": 4314397,
+      "partner": "neural",
+      "old": 7,
+      "side": 0,
+      "new": 7,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61131",
+      "n": 1,
+      "seed": 4314398,
+      "partner": "neural",
+      "old": 6,
+      "side": 1,
+      "new": 6,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61131",
+      "n": 2,
+      "seed": 4314399,
+      "partner": "neural",
+      "old": 7,
+      "side": 0,
+      "new": 7,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61131",
+      "n": 3,
+      "seed": 4314400,
+      "partner": "neural",
+      "old": 6,
+      "side": 1,
+      "new": 6,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61132",
+      "n": 0,
+      "seed": 4314461,
+      "partner": "neural",
+      "old": 0,
+      "side": 0,
+      "new": 0,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61132",
+      "n": 1,
+      "seed": 4314462,
+      "partner": "neural",
+      "old": 0,
+      "side": 1,
+      "new": 0,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61132",
+      "n": 2,
+      "seed": 4314463,
+      "partner": "neural",
+      "old": 1,
+      "side": 0,
+      "new": 1,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61132",
+      "n": 3,
+      "seed": 4314464,
+      "partner": "neural",
+      "old": 0,
+      "side": 1,
+      "new": 0,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61133",
+      "n": 0,
+      "seed": 4314525,
+      "partner": "neural",
+      "old": 2,
+      "side": 0,
+      "new": 3,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61133",
+      "n": 1,
+      "seed": 4314526,
+      "partner": "neural",
+      "old": 0,
+      "side": 1,
+      "new": 0,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61133",
+      "n": 2,
+      "seed": 4314527,
+      "partner": "neural",
+      "old": 2,
+      "side": 0,
+      "new": 3,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61133",
+      "n": 3,
+      "seed": 4314528,
+      "partner": "neural",
+      "old": 0,
+      "side": 1,
+      "new": 0,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61134",
+      "n": 0,
+      "seed": 4314589,
+      "partner": "neural",
+      "old": 6,
+      "side": 0,
+      "new": 5,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61134",
+      "n": 1,
+      "seed": 4314590,
+      "partner": "neural",
+      "old": 6,
+      "side": 1,
+      "new": 6,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61134",
+      "n": 2,
+      "seed": 4314591,
+      "partner": "neural",
+      "old": 5,
+      "side": 0,
+      "new": 7,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61134",
+      "n": 3,
+      "seed": 4314592,
+      "partner": "neural",
+      "old": 3,
+      "side": 1,
+      "new": 2,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61135",
+      "n": 0,
+      "seed": 4314653,
+      "partner": "neural",
+      "old": 3,
+      "side": 0,
+      "new": 1,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61135",
+      "n": 1,
+      "seed": 4314654,
+      "partner": "neural",
+      "old": 0,
+      "side": 1,
+      "new": 0,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61135",
+      "n": 2,
+      "seed": 4314655,
+      "partner": "neural",
+      "old": 2,
+      "side": 0,
+      "new": 2,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61135",
+      "n": 3,
+      "seed": 4314656,
+      "partner": "neural",
+      "old": 3,
+      "side": 1,
+      "new": 4,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61136",
+      "n": 0,
+      "seed": 4314717,
+      "partner": "neural",
+      "old": 8,
+      "side": 0,
+      "new": 8,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61136",
+      "n": 1,
+      "seed": 4314718,
+      "partner": "neural",
+      "old": 7,
+      "side": 1,
+      "new": 7,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61136",
+      "n": 2,
+      "seed": 4314719,
+      "partner": "neural",
+      "old": 7,
+      "side": 0,
+      "new": 7,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61136",
+      "n": 3,
+      "seed": 4314720,
+      "partner": "neural",
+      "old": 7,
+      "side": 1,
+      "new": 6,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61137",
+      "n": 0,
+      "seed": 4314781,
+      "partner": "neural",
+      "old": 3,
+      "side": 0,
+      "new": 2,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61137",
+      "n": 1,
+      "seed": 4314782,
+      "partner": "neural",
+      "old": 6,
+      "side": 1,
+      "new": 6,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61137",
+      "n": 2,
+      "seed": 4314783,
+      "partner": "neural",
+      "old": 5,
+      "side": 0,
+      "new": 4,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61137",
+      "n": 3,
+      "seed": 4314784,
+      "partner": "neural",
+      "old": 0,
+      "side": 1,
+      "new": 0,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61138",
+      "n": 0,
+      "seed": 4314845,
+      "partner": "neural",
+      "old": 3,
+      "side": 0,
+      "new": 7,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61138",
+      "n": 1,
+      "seed": 4314846,
+      "partner": "neural",
+      "old": 6,
+      "side": 1,
+      "new": 4,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61138",
+      "n": 2,
+      "seed": 4314847,
+      "partner": "neural",
+      "old": 5,
+      "side": 0,
+      "new": 5,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61138",
+      "n": 3,
+      "seed": 4314848,
+      "partner": "neural",
+      "old": 1,
+      "side": 1,
+      "new": 1,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61139",
+      "n": 0,
+      "seed": 4314909,
+      "partner": "neural",
+      "old": 8,
+      "side": 0,
+      "new": 5,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61139",
+      "n": 1,
+      "seed": 4314910,
+      "partner": "neural",
+      "old": 7,
+      "side": 1,
+      "new": 6,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61139",
+      "n": 2,
+      "seed": 4314911,
+      "partner": "neural",
+      "old": 2,
+      "side": 0,
+      "new": 2,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61139",
+      "n": 3,
+      "seed": 4314912,
+      "partner": "neural",
+      "old": 6,
+      "side": 1,
+      "new": 4,
+      "trigger": true
+    },
+    {
+      "layout": "known-handoff",
+      "n": 0,
+      "seed": 402525,
+      "partner": "rush",
+      "old": 6,
+      "side": 0,
+      "new": 7,
+      "trigger": true
+    },
+    {
+      "layout": "known-handoff",
+      "n": 1,
+      "seed": 402526,
+      "partner": "rush",
+      "old": 9,
+      "side": 1,
+      "new": 9,
+      "trigger": false
+    },
+    {
+      "layout": "known-handoff",
+      "n": 2,
+      "seed": 402527,
+      "partner": "rush",
+      "old": 6,
+      "side": 0,
+      "new": 6,
+      "trigger": false
+    },
+    {
+      "layout": "known-handoff",
+      "n": 3,
+      "seed": 402528,
+      "partner": "rush",
+      "old": 9,
+      "side": 1,
+      "new": 9,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61124",
+      "n": 0,
+      "seed": 4313949,
+      "partner": "rush",
+      "old": 10,
+      "side": 0,
+      "new": 10,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61124",
+      "n": 1,
+      "seed": 4313950,
+      "partner": "rush",
+      "old": 8,
+      "side": 1,
+      "new": 8,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61124",
+      "n": 2,
+      "seed": 4313951,
+      "partner": "rush",
+      "old": 10,
+      "side": 0,
+      "new": 10,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61124",
+      "n": 3,
+      "seed": 4313952,
+      "partner": "rush",
+      "old": 10,
+      "side": 1,
+      "new": 10,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61125",
+      "n": 0,
+      "seed": 4314013,
+      "partner": "rush",
+      "old": 8,
+      "side": 0,
+      "new": 8,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61125",
+      "n": 1,
+      "seed": 4314014,
+      "partner": "rush",
+      "old": 7,
+      "side": 1,
+      "new": 7,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61125",
+      "n": 2,
+      "seed": 4314015,
+      "partner": "rush",
+      "old": 9,
+      "side": 0,
+      "new": 9,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61125",
+      "n": 3,
+      "seed": 4314016,
+      "partner": "rush",
+      "old": 9,
+      "side": 1,
+      "new": 9,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61126",
+      "n": 0,
+      "seed": 4314077,
+      "partner": "rush",
+      "old": 7,
+      "side": 0,
+      "new": 7,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61126",
+      "n": 1,
+      "seed": 4314078,
+      "partner": "rush",
+      "old": 8,
+      "side": 1,
+      "new": 8,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61126",
+      "n": 2,
+      "seed": 4314079,
+      "partner": "rush",
+      "old": 8,
+      "side": 0,
+      "new": 8,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61126",
+      "n": 3,
+      "seed": 4314080,
+      "partner": "rush",
+      "old": 9,
+      "side": 1,
+      "new": 9,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61127",
+      "n": 0,
+      "seed": 4314141,
+      "partner": "rush",
+      "old": 12,
+      "side": 0,
+      "new": 12,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61127",
+      "n": 1,
+      "seed": 4314142,
+      "partner": "rush",
+      "old": 12,
+      "side": 1,
+      "new": 12,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61127",
+      "n": 2,
+      "seed": 4314143,
+      "partner": "rush",
+      "old": 12,
+      "side": 0,
+      "new": 12,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61127",
+      "n": 3,
+      "seed": 4314144,
+      "partner": "rush",
+      "old": 12,
+      "side": 1,
+      "new": 12,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61128",
+      "n": 0,
+      "seed": 4314205,
+      "partner": "rush",
+      "old": 10,
+      "side": 0,
+      "new": 10,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61128",
+      "n": 1,
+      "seed": 4314206,
+      "partner": "rush",
+      "old": 10,
+      "side": 1,
+      "new": 10,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61128",
+      "n": 2,
+      "seed": 4314207,
+      "partner": "rush",
+      "old": 9,
+      "side": 0,
+      "new": 9,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61128",
+      "n": 3,
+      "seed": 4314208,
+      "partner": "rush",
+      "old": 10,
+      "side": 1,
+      "new": 10,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61129",
+      "n": 0,
+      "seed": 4314269,
+      "partner": "rush",
+      "old": 9,
+      "side": 0,
+      "new": 9,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61129",
+      "n": 1,
+      "seed": 4314270,
+      "partner": "rush",
+      "old": 9,
+      "side": 1,
+      "new": 9,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61129",
+      "n": 2,
+      "seed": 4314271,
+      "partner": "rush",
+      "old": 9,
+      "side": 0,
+      "new": 9,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61129",
+      "n": 3,
+      "seed": 4314272,
+      "partner": "rush",
+      "old": 9,
+      "side": 1,
+      "new": 9,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61130",
+      "n": 0,
+      "seed": 4314333,
+      "partner": "rush",
+      "old": 10,
+      "side": 0,
+      "new": 10,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61130",
+      "n": 1,
+      "seed": 4314334,
+      "partner": "rush",
+      "old": 9,
+      "side": 1,
+      "new": 9,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61130",
+      "n": 2,
+      "seed": 4314335,
+      "partner": "rush",
+      "old": 12,
+      "side": 0,
+      "new": 12,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61130",
+      "n": 3,
+      "seed": 4314336,
+      "partner": "rush",
+      "old": 11,
+      "side": 1,
+      "new": 11,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61131",
+      "n": 0,
+      "seed": 4314397,
+      "partner": "rush",
+      "old": 9,
+      "side": 0,
+      "new": 9,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61131",
+      "n": 1,
+      "seed": 4314398,
+      "partner": "rush",
+      "old": 9,
+      "side": 1,
+      "new": 9,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61131",
+      "n": 2,
+      "seed": 4314399,
+      "partner": "rush",
+      "old": 8,
+      "side": 0,
+      "new": 8,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61131",
+      "n": 3,
+      "seed": 4314400,
+      "partner": "rush",
+      "old": 8,
+      "side": 1,
+      "new": 8,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61132",
+      "n": 0,
+      "seed": 4314461,
+      "partner": "rush",
+      "old": 11,
+      "side": 0,
+      "new": 11,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61132",
+      "n": 1,
+      "seed": 4314462,
+      "partner": "rush",
+      "old": 11,
+      "side": 1,
+      "new": 11,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61132",
+      "n": 2,
+      "seed": 4314463,
+      "partner": "rush",
+      "old": 11,
+      "side": 0,
+      "new": 11,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61132",
+      "n": 3,
+      "seed": 4314464,
+      "partner": "rush",
+      "old": 11,
+      "side": 1,
+      "new": 11,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61133",
+      "n": 0,
+      "seed": 4314525,
+      "partner": "rush",
+      "old": 6,
+      "side": 0,
+      "new": 6,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61133",
+      "n": 1,
+      "seed": 4314526,
+      "partner": "rush",
+      "old": 7,
+      "side": 1,
+      "new": 7,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61133",
+      "n": 2,
+      "seed": 4314527,
+      "partner": "rush",
+      "old": 5,
+      "side": 0,
+      "new": 5,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61133",
+      "n": 3,
+      "seed": 4314528,
+      "partner": "rush",
+      "old": 7,
+      "side": 1,
+      "new": 7,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61134",
+      "n": 0,
+      "seed": 4314589,
+      "partner": "rush",
+      "old": 9,
+      "side": 0,
+      "new": 9,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61134",
+      "n": 1,
+      "seed": 4314590,
+      "partner": "rush",
+      "old": 8,
+      "side": 1,
+      "new": 8,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61134",
+      "n": 2,
+      "seed": 4314591,
+      "partner": "rush",
+      "old": 9,
+      "side": 0,
+      "new": 9,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61134",
+      "n": 3,
+      "seed": 4314592,
+      "partner": "rush",
+      "old": 9,
+      "side": 1,
+      "new": 9,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61135",
+      "n": 0,
+      "seed": 4314653,
+      "partner": "rush",
+      "old": 8,
+      "side": 0,
+      "new": 8,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61135",
+      "n": 1,
+      "seed": 4314654,
+      "partner": "rush",
+      "old": 11,
+      "side": 1,
+      "new": 11,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61135",
+      "n": 2,
+      "seed": 4314655,
+      "partner": "rush",
+      "old": 11,
+      "side": 0,
+      "new": 11,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61135",
+      "n": 3,
+      "seed": 4314656,
+      "partner": "rush",
+      "old": 10,
+      "side": 1,
+      "new": 10,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61136",
+      "n": 0,
+      "seed": 4314717,
+      "partner": "rush",
+      "old": 8,
+      "side": 0,
+      "new": 8,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61136",
+      "n": 1,
+      "seed": 4314718,
+      "partner": "rush",
+      "old": 8,
+      "side": 1,
+      "new": 8,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61136",
+      "n": 2,
+      "seed": 4314719,
+      "partner": "rush",
+      "old": 7,
+      "side": 0,
+      "new": 7,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61136",
+      "n": 3,
+      "seed": 4314720,
+      "partner": "rush",
+      "old": 8,
+      "side": 1,
+      "new": 8,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61137",
+      "n": 0,
+      "seed": 4314781,
+      "partner": "rush",
+      "old": 11,
+      "side": 0,
+      "new": 11,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61137",
+      "n": 1,
+      "seed": 4314782,
+      "partner": "rush",
+      "old": 11,
+      "side": 1,
+      "new": 11,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61137",
+      "n": 2,
+      "seed": 4314783,
+      "partner": "rush",
+      "old": 11,
+      "side": 0,
+      "new": 11,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61137",
+      "n": 3,
+      "seed": 4314784,
+      "partner": "rush",
+      "old": 11,
+      "side": 1,
+      "new": 11,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61138",
+      "n": 0,
+      "seed": 4314845,
+      "partner": "rush",
+      "old": 8,
+      "side": 0,
+      "new": 8,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61138",
+      "n": 1,
+      "seed": 4314846,
+      "partner": "rush",
+      "old": 8,
+      "side": 1,
+      "new": 8,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61138",
+      "n": 2,
+      "seed": 4314847,
+      "partner": "rush",
+      "old": 8,
+      "side": 0,
+      "new": 8,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61138",
+      "n": 3,
+      "seed": 4314848,
+      "partner": "rush",
+      "old": 8,
+      "side": 1,
+      "new": 8,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61139",
+      "n": 0,
+      "seed": 4314909,
+      "partner": "rush",
+      "old": 10,
+      "side": 0,
+      "new": 10,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61139",
+      "n": 1,
+      "seed": 4314910,
+      "partner": "rush",
+      "old": 10,
+      "side": 1,
+      "new": 10,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61139",
+      "n": 2,
+      "seed": 4314911,
+      "partner": "rush",
+      "old": 9,
+      "side": 0,
+      "new": 9,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61139",
+      "n": 3,
+      "seed": 4314912,
+      "partner": "rush",
+      "old": 10,
+      "side": 1,
+      "new": 10,
+      "trigger": false
+    },
+    {
+      "layout": "known-handoff",
+      "n": 0,
+      "seed": 402525,
+      "partner": "team",
+      "old": 8,
+      "side": 0,
+      "new": 8,
+      "trigger": false
+    },
+    {
+      "layout": "known-handoff",
+      "n": 1,
+      "seed": 402526,
+      "partner": "team",
+      "old": 8,
+      "side": 1,
+      "new": 8,
+      "trigger": false
+    },
+    {
+      "layout": "known-handoff",
+      "n": 2,
+      "seed": 402527,
+      "partner": "team",
+      "old": 8,
+      "side": 0,
+      "new": 8,
+      "trigger": false
+    },
+    {
+      "layout": "known-handoff",
+      "n": 3,
+      "seed": 402528,
+      "partner": "team",
+      "old": 8,
+      "side": 1,
+      "new": 8,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61124",
+      "n": 0,
+      "seed": 4313949,
+      "partner": "team",
+      "old": 8,
+      "side": 0,
+      "new": 8,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61124",
+      "n": 1,
+      "seed": 4313950,
+      "partner": "team",
+      "old": 8,
+      "side": 1,
+      "new": 8,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61124",
+      "n": 2,
+      "seed": 4313951,
+      "partner": "team",
+      "old": 10,
+      "side": 0,
+      "new": 10,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61124",
+      "n": 3,
+      "seed": 4313952,
+      "partner": "team",
+      "old": 10,
+      "side": 1,
+      "new": 10,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61125",
+      "n": 0,
+      "seed": 4314013,
+      "partner": "team",
+      "old": 8,
+      "side": 0,
+      "new": 8,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61125",
+      "n": 1,
+      "seed": 4314014,
+      "partner": "team",
+      "old": 9,
+      "side": 1,
+      "new": 9,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61125",
+      "n": 2,
+      "seed": 4314015,
+      "partner": "team",
+      "old": 8,
+      "side": 0,
+      "new": 8,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61125",
+      "n": 3,
+      "seed": 4314016,
+      "partner": "team",
+      "old": 9,
+      "side": 1,
+      "new": 9,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61126",
+      "n": 0,
+      "seed": 4314077,
+      "partner": "team",
+      "old": 9,
+      "side": 0,
+      "new": 9,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61126",
+      "n": 1,
+      "seed": 4314078,
+      "partner": "team",
+      "old": 9,
+      "side": 1,
+      "new": 9,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61126",
+      "n": 2,
+      "seed": 4314079,
+      "partner": "team",
+      "old": 9,
+      "side": 0,
+      "new": 9,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61126",
+      "n": 3,
+      "seed": 4314080,
+      "partner": "team",
+      "old": 10,
+      "side": 1,
+      "new": 10,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61127",
+      "n": 0,
+      "seed": 4314141,
+      "partner": "team",
+      "old": 11,
+      "side": 0,
+      "new": 11,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61127",
+      "n": 1,
+      "seed": 4314142,
+      "partner": "team",
+      "old": 12,
+      "side": 1,
+      "new": 12,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61127",
+      "n": 2,
+      "seed": 4314143,
+      "partner": "team",
+      "old": 11,
+      "side": 0,
+      "new": 11,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61127",
+      "n": 3,
+      "seed": 4314144,
+      "partner": "team",
+      "old": 12,
+      "side": 1,
+      "new": 12,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61128",
+      "n": 0,
+      "seed": 4314205,
+      "partner": "team",
+      "old": 12,
+      "side": 0,
+      "new": 12,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61128",
+      "n": 1,
+      "seed": 4314206,
+      "partner": "team",
+      "old": 12,
+      "side": 1,
+      "new": 12,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61128",
+      "n": 2,
+      "seed": 4314207,
+      "partner": "team",
+      "old": 12,
+      "side": 0,
+      "new": 12,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61128",
+      "n": 3,
+      "seed": 4314208,
+      "partner": "team",
+      "old": 12,
+      "side": 1,
+      "new": 12,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61129",
+      "n": 0,
+      "seed": 4314269,
+      "partner": "team",
+      "old": 9,
+      "side": 0,
+      "new": 9,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61129",
+      "n": 1,
+      "seed": 4314270,
+      "partner": "team",
+      "old": 7,
+      "side": 1,
+      "new": 6,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61129",
+      "n": 2,
+      "seed": 4314271,
+      "partner": "team",
+      "old": 9,
+      "side": 0,
+      "new": 9,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61129",
+      "n": 3,
+      "seed": 4314272,
+      "partner": "team",
+      "old": 9,
+      "side": 1,
+      "new": 9,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61130",
+      "n": 0,
+      "seed": 4314333,
+      "partner": "team",
+      "old": 9,
+      "side": 0,
+      "new": 9,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61130",
+      "n": 1,
+      "seed": 4314334,
+      "partner": "team",
+      "old": 11,
+      "side": 1,
+      "new": 11,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61130",
+      "n": 2,
+      "seed": 4314335,
+      "partner": "team",
+      "old": 12,
+      "side": 0,
+      "new": 12,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61130",
+      "n": 3,
+      "seed": 4314336,
+      "partner": "team",
+      "old": 8,
+      "side": 1,
+      "new": 8,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61131",
+      "n": 0,
+      "seed": 4314397,
+      "partner": "team",
+      "old": 9,
+      "side": 0,
+      "new": 9,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61131",
+      "n": 1,
+      "seed": 4314398,
+      "partner": "team",
+      "old": 9,
+      "side": 1,
+      "new": 9,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61131",
+      "n": 2,
+      "seed": 4314399,
+      "partner": "team",
+      "old": 8,
+      "side": 0,
+      "new": 8,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61131",
+      "n": 3,
+      "seed": 4314400,
+      "partner": "team",
+      "old": 8,
+      "side": 1,
+      "new": 8,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61132",
+      "n": 0,
+      "seed": 4314461,
+      "partner": "team",
+      "old": 10,
+      "side": 0,
+      "new": 10,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61132",
+      "n": 1,
+      "seed": 4314462,
+      "partner": "team",
+      "old": 9,
+      "side": 1,
+      "new": 9,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61132",
+      "n": 2,
+      "seed": 4314463,
+      "partner": "team",
+      "old": 10,
+      "side": 0,
+      "new": 10,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61132",
+      "n": 3,
+      "seed": 4314464,
+      "partner": "team",
+      "old": 12,
+      "side": 1,
+      "new": 12,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61133",
+      "n": 0,
+      "seed": 4314525,
+      "partner": "team",
+      "old": 7,
+      "side": 0,
+      "new": 7,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61133",
+      "n": 1,
+      "seed": 4314526,
+      "partner": "team",
+      "old": 7,
+      "side": 1,
+      "new": 7,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61133",
+      "n": 2,
+      "seed": 4314527,
+      "partner": "team",
+      "old": 6,
+      "side": 0,
+      "new": 6,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61133",
+      "n": 3,
+      "seed": 4314528,
+      "partner": "team",
+      "old": 6,
+      "side": 1,
+      "new": 6,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61134",
+      "n": 0,
+      "seed": 4314589,
+      "partner": "team",
+      "old": 8,
+      "side": 0,
+      "new": 7,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61134",
+      "n": 1,
+      "seed": 4314590,
+      "partner": "team",
+      "old": 8,
+      "side": 1,
+      "new": 8,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61134",
+      "n": 2,
+      "seed": 4314591,
+      "partner": "team",
+      "old": 7,
+      "side": 0,
+      "new": 7,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61134",
+      "n": 3,
+      "seed": 4314592,
+      "partner": "team",
+      "old": 8,
+      "side": 1,
+      "new": 8,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61135",
+      "n": 0,
+      "seed": 4314653,
+      "partner": "team",
+      "old": 10,
+      "side": 0,
+      "new": 10,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61135",
+      "n": 1,
+      "seed": 4314654,
+      "partner": "team",
+      "old": 9,
+      "side": 1,
+      "new": 9,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61135",
+      "n": 2,
+      "seed": 4314655,
+      "partner": "team",
+      "old": 11,
+      "side": 0,
+      "new": 11,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61135",
+      "n": 3,
+      "seed": 4314656,
+      "partner": "team",
+      "old": 11,
+      "side": 1,
+      "new": 11,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61136",
+      "n": 0,
+      "seed": 4314717,
+      "partner": "team",
+      "old": 8,
+      "side": 0,
+      "new": 8,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61136",
+      "n": 1,
+      "seed": 4314718,
+      "partner": "team",
+      "old": 8,
+      "side": 1,
+      "new": 8,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61136",
+      "n": 2,
+      "seed": 4314719,
+      "partner": "team",
+      "old": 8,
+      "side": 0,
+      "new": 7,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61136",
+      "n": 3,
+      "seed": 4314720,
+      "partner": "team",
+      "old": 8,
+      "side": 1,
+      "new": 7,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61137",
+      "n": 0,
+      "seed": 4314781,
+      "partner": "team",
+      "old": 10,
+      "side": 0,
+      "new": 10,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61137",
+      "n": 1,
+      "seed": 4314782,
+      "partner": "team",
+      "old": 12,
+      "side": 1,
+      "new": 12,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61137",
+      "n": 2,
+      "seed": 4314783,
+      "partner": "team",
+      "old": 10,
+      "side": 0,
+      "new": 7,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61137",
+      "n": 3,
+      "seed": 4314784,
+      "partner": "team",
+      "old": 10,
+      "side": 1,
+      "new": 10,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61138",
+      "n": 0,
+      "seed": 4314845,
+      "partner": "team",
+      "old": 9,
+      "side": 0,
+      "new": 9,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61138",
+      "n": 1,
+      "seed": 4314846,
+      "partner": "team",
+      "old": 10,
+      "side": 1,
+      "new": 10,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61138",
+      "n": 2,
+      "seed": 4314847,
+      "partner": "team",
+      "old": 9,
+      "side": 0,
+      "new": 9,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61138",
+      "n": 3,
+      "seed": 4314848,
+      "partner": "team",
+      "old": 8,
+      "side": 1,
+      "new": 9,
+      "trigger": true
+    },
+    {
+      "layout": "handoff-61139",
+      "n": 0,
+      "seed": 4314909,
+      "partner": "team",
+      "old": 10,
+      "side": 0,
+      "new": 10,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61139",
+      "n": 1,
+      "seed": 4314910,
+      "partner": "team",
+      "old": 10,
+      "side": 1,
+      "new": 10,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61139",
+      "n": 2,
+      "seed": 4314911,
+      "partner": "team",
+      "old": 11,
+      "side": 0,
+      "new": 11,
+      "trigger": false
+    },
+    {
+      "layout": "handoff-61139",
+      "n": 3,
+      "seed": 4314912,
+      "partner": "team",
+      "old": 9,
+      "side": 1,
+      "new": 9,
+      "trigger": true
+    }
+  ],
+  "seconds": 80.76705259998562
+}

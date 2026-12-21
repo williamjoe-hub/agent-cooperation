@@ -1,0 +1,13 @@
+from pathlib import Path
+p=Path('build/report8.py')
+s=p.read_text(encoding='utf-8-sig')
+s=s.replace('三项最终差值分别为公开图自协作 @A@、陌生队友 @C@、新图迁移 @T@。本地使用自行训练的搭档，正式队友和地图未知。能否超过 13.038 仍须以正式评测为准。','公开图交叉增加 @C@，提升集中在瓶颈图。新图迁移增加 @T@，其中自协作增加 @SELF@，交叉仅增加 @NEW@，后者的区间包含零。本次没有观察到新图交叉配合的稳定提升。')
+s=s.replace('SUMMARY=summary(blind),MATRIX=matrix(blind)','SUMMARY=summary(blind),MATRIX=matrix(blind),SELF=fmt(blind["new"]["own"]["delta"]),NEW=fmt(blind["new"]["cross"]["delta"])').replace("C=diff(blind['public']['cross']['delta']),T=diff(blind['new']['combined']['delta'])","C=fmt(blind['public']['cross']['delta']),T=fmt(blind['new']['combined']['delta'])")
+s=s.replace('重现图搜索训练另需支持','重现图搜索训练另需支持').replace('对每种开发搭档计算','对每种开发搭档计算').replace('V8-R 的摘要前 24 位是','V8-R 的 SHA-256 前 24 位是')
+s=s.replace('若 $C\\le20$，停用两项额外的退让干预。','若 $C\\le20$，停用新增的独立寻路与死角退让。')
+s=s.replace('这次配对差值为 @D@。','配对差值为 @D@。').replace('新路线 & 净增单数','新路线 & 净增单数')
+s=s.replace('重新抽取起点，只看供货一侧。plain 的 24 对均值从 5.79 提到 14.04。共 7 个学习网络、168 对，多送 181 单。另测 3 种规则搭档、72 对，少送 9 单。这是针对失败情况调整后的复测。','重新抽取起点，只看供货一侧。plain 的 24 对均值从 5.79 提到 14.04，多送 198 单。其余六个网络合计少送 17 单。三种规则搭档另测 72 对，少送 9 单。这项修正的收益主要集中在一种取盘习惯上。')
+s=s.replace('打开 \\code{compare.html}。左边','打开 \\code{compare.html}。左边')
+s=s.replace('独立测试的 1,920 对中，V8-R 多送 @W@ 局、持平 @T@ 局、少送 @L@ 局。零单回合从 @Z@ 局变为 @ZZ@ 局。','独立测试的 1,920 对中，V8-R 在 @W@ 局多送、@T@ 局持平、@L@ 局少送。两版分别有 @Z@ 和 @ZZ@ 局零单。新版有 6 局零单出现在短隔墙与 direct 配合的条件下。')
+s=s.replace('    if s0.find(', '    if s0.find(')
+p.write_text(s,encoding='utf8')

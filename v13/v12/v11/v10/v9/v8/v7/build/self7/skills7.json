@@ -1,0 +1,25 @@
+{
+  "index": 7,
+  "quota": 14,
+  "options": 158,
+  "added": 30,
+  "first": 391,
+  "before": [
+    5376,
+    14880
+  ],
+  "after": [
+    14880,
+    14880
+  ],
+  "seconds": 5.840192499978002,
+  "args": {
+    "names": [
+      "batch",
+      "bneck"
+    ],
+    "out": "skills7"
+  },
+  "sha256": "08959c62048a23b9d2cf7f216e2eb13c2b71ad1aca23a9326346641f05716b16",
+  "reference": "6f11347b9140012026cdd6979e41d2c4aee4c889dba554059f8d3f6be9f04e43"
+}

@@ -1,0 +1,4365 @@
+{
+ "archives": {
+  "base": "ae8727991075847d04bd094c8af6c8866d5ab63d9423ba27aaaaf3d30efff260",
+  "src": "e8d384d6c2f931e87410cc725d9f5cda87b491f2e8ec850330e4fdc3ae801bb2"
+ },
+ "inputs": {
+  "check.py": "69b4abd2f6132f9f6d5e2efdef2c20c23ac514efca77880396468aa9359194ce",
+  "lab9.py": "939b351512d7c3b6014c3073e0e8a80b990b1070503cc65a18c7ddef2488c3ad",
+  "maps.py": "23fb9f37a1331b313b9220ff00a0ec8cb2bb90ef6fb1938de77ffb7625ce5101",
+  "dynamics.py": "93ef4764d51860aea8842c24f8187b52a4ad64a1a0eac8770fba2e727a8ca76e",
+  "neural_partner.py": "fbe3f987baf320a9dbac62d06766ae48ce04a7f9350d2109a88a464040dc6da4",
+  "partner6.py": "7b9b0cea2a3c89ade7d810f2d194901cb655fe1fcfdf8dad6a1a8ef291752e37",
+  "team.npz": "3c162a210f094350b66f3b52f0b3f37540a4a8b53f00abfef4daf8fa8b4457f9",
+  "plain.npz": "729c56c0cc45eaf639f1c97ab067d865a4e372cd9260aee6464e378fe90df767",
+  "direct.npz": "1910eca7369a820048aeb6fa5f255a507c46b07e6a4239dbe0d573e2760eb835",
+  "shared.npz": "2b2636b08c8539b481cc2b31147fe5222ebb981bb32fee47c14d3c924f21555c",
+  "neural_partner.npz": "b10ebfec3115cc547f4faa73d6dc6171706119cc353432af4256a358ed6d9a24"
+ },
+ "games": 2,
+ "steps": 400,
+ "jobs": [
+  {
+   "index": 0,
+   "spec": {
+    "id": "open-8959121",
+    "family": "open",
+    "grid": [
+     "WWWWOWWWW",
+     "W       W",
+     "W       W",
+     "W       B",
+     "X       P",
+     "W       W",
+     "W       W",
+     "P       W",
+     "WWWWWWWWW"
+    ],
+    "starts": [
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      6
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "fbb2abe64f553d073a4fee424d35901ce078465a3b612e0d5ebc1fa53591bcd4"
+   },
+   "partners": [
+    "neural",
+    "plain"
+   ],
+   "env": [
+    9168000,
+    9168001
+   ],
+   "seeds0": [
+    9178000,
+    9178001
+   ],
+   "seeds1": [
+    9188000,
+    9188001
+   ],
+   "base": [
+    {
+     "partner": "neural",
+     "role": 0,
+     "orders": [
+      7,
+      4
+     ],
+     "actions": [
+      "d37eed0add52d719264cae7114c8fb478f6eeb4a7b25827da42433667b7d6a4e",
+      "57e8265d8e8771b25643a4510bd2e9f9af71f2b42118a61c79a69cbdd2c41a34"
+     ]
+    },
+    {
+     "partner": "neural",
+     "role": 1,
+     "orders": [
+      2,
+      6
+     ],
+     "actions": [
+      "1d6ed532fc956f4ee242d5d0e013fa44f3be9d54c616ca834f0aa3215e8e8623",
+      "e0b52eb68ba5ac8ffffdd1388fc6df6e552ca23df8baa4d2cda34eed2f2d546d"
+     ]
+    },
+    {
+     "partner": "plain",
+     "role": 0,
+     "orders": [
+      9,
+      9
+     ],
+     "actions": [
+      "9a9a1e03ee0ac6b2293193f656dcb9e53189ef0f7a6d2385d39dcd8d7488e838",
+      "cdb99afa9c73ecfc1c2449cad3e0b9d99c4d778487d68b2f675784e3021ef36a"
+     ]
+    },
+    {
+     "partner": "plain",
+     "role": 1,
+     "orders": [
+      7,
+      9
+     ],
+     "actions": [
+      "a493bf2c2fd2f578f71079fd9b89964000fb837ad49369b85e5be1f22e601a2e",
+      "3323ed07489aca91ec3e9558d765302eb04814c08de1cd001600f95d1c539c68"
+     ]
+    }
+   ],
+   "src": [
+    {
+     "partner": "neural",
+     "role": 0,
+     "orders": [
+      6,
+      7
+     ],
+     "actions": [
+      "0c61a7ec8ca34c4e44addcfc56de245d85a47583d657b63a0fd62fe0c9e8ad50",
+      "6cd67edba63fa50dee97c7dfca228872c37605e8c45408ab86264b2ab0db9d90"
+     ]
+    },
+    {
+     "partner": "neural",
+     "role": 1,
+     "orders": [
+      6,
+      6
+     ],
+     "actions": [
+      "7818e811a38109c8b2e9b178c4f207d84922e3e72b680677dfefd536557be534",
+      "cf144741811a6a585e95ce90b20022992fac0704a16b1cd00e6498a3e589a876"
+     ]
+    },
+    {
+     "partner": "plain",
+     "role": 0,
+     "orders": [
+      9,
+      8
+     ],
+     "actions": [
+      "50232ab455a61e0403c6b8819b6dee1229d89c5113347a9d1707ce4ae494fcb9",
+      "2b43156ec8804c282ae621c7e2c964bc773ce569438763c95d325434475b08c2"
+     ]
+    },
+    {
+     "partner": "plain",
+     "role": 1,
+     "orders": [
+      8,
+      8
+     ],
+     "actions": [
+      "c117bb1169de695662b8aef8d6ea93639ff26be04e148a2da220818f7659b8ff",
+      "5c311b9ebdcfbc1631afea9cc2aca3786bf238c118eddeca6d1cb1f2fc38c801"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "spec": {
+    "id": "ring-8959122",
+    "family": "ring",
+    "grid": [
+     "WWWWWWW",
+     "W     P",
+     "W BWW W",
+     "W WWW W",
+     "P WWW W",
+     "W     W",
+     "WXWOWWW"
+    ],
+    "starts": [
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "102cdc8ddb1c445e9b03a6d3ed41cfd3818ef98483c3136094cd395003f6a3b6"
+   },
+   "partners": [
+    "team",
+    "direct"
+   ],
+   "env": [
+    9168100,
+    9168101
+   ],
+   "seeds0": [
+    9178100,
+    9178101
+   ],
+   "seeds1": [
+    9188100,
+    9188101
+   ],
+   "base": [
+    {
+     "partner": "team",
+     "role": 0,
+     "orders": [
+      9,
+      8
+     ],
+     "actions": [
+      "2cd007c309e1e5925c20729fa33279cf8d46f338231c0e77b74186f4340bf88b",
+      "d7ebabd1a502a2980c86a6b0ae7a67f263eff75c7dd7c9a4602d81469ddec44c"
+     ]
+    },
+    {
+     "partner": "team",
+     "role": 1,
+     "orders": [
+      11,
+      10
+     ],
+     "actions": [
+      "e83eae2b3fcf84b419e081ca1c90088b53cbcd2cdded7720a28a544497c171ce",
+      "498f4fc992e6212819b798710885a6eae0049f8ec1a3f4fcd8c3764c05e4eff8"
+     ]
+    },
+    {
+     "partner": "direct",
+     "role": 0,
+     "orders": [
+      10,
+      7
+     ],
+     "actions": [
+      "4abc0f4e7203dcb6a386d3e781e1c52d43bcd404c2e8ea93ae75736dab80ca91",
+      "7cd4ea020349ad004444929b9107c8e0c6b130874c4ebd7bd83309898d1dcdb6"
+     ]
+    },
+    {
+     "partner": "direct",
+     "role": 1,
+     "orders": [
+      7,
+      6
+     ],
+     "actions": [
+      "77aaf7f02c0c583255d6d25819b56a33e588ab7b8a5baa8f2d2da71af3dcd4a5",
+      "10b9d55a5275c42997b8548377fb0f7dd7849c03a68e340c26c620626893687a"
+     ]
+    }
+   ],
+   "src": [
+    {
+     "partner": "team",
+     "role": 0,
+     "orders": [
+      9,
+      8
+     ],
+     "actions": [
+      "2cd007c309e1e5925c20729fa33279cf8d46f338231c0e77b74186f4340bf88b",
+      "d7ebabd1a502a2980c86a6b0ae7a67f263eff75c7dd7c9a4602d81469ddec44c"
+     ]
+    },
+    {
+     "partner": "team",
+     "role": 1,
+     "orders": [
+      11,
+      10
+     ],
+     "actions": [
+      "e83eae2b3fcf84b419e081ca1c90088b53cbcd2cdded7720a28a544497c171ce",
+      "498f4fc992e6212819b798710885a6eae0049f8ec1a3f4fcd8c3764c05e4eff8"
+     ]
+    },
+    {
+     "partner": "direct",
+     "role": 0,
+     "orders": [
+      10,
+      7
+     ],
+     "actions": [
+      "4abc0f4e7203dcb6a386d3e781e1c52d43bcd404c2e8ea93ae75736dab80ca91",
+      "7cd4ea020349ad004444929b9107c8e0c6b130874c4ebd7bd83309898d1dcdb6"
+     ]
+    },
+    {
+     "partner": "direct",
+     "role": 1,
+     "orders": [
+      7,
+      6
+     ],
+     "actions": [
+      "77aaf7f02c0c583255d6d25819b56a33e588ab7b8a5baa8f2d2da71af3dcd4a5",
+      "10b9d55a5275c42997b8548377fb0f7dd7849c03a68e340c26c620626893687a"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "spec": {
+    "id": "bottleneck-8959123",
+    "family": "bottleneck",
+    "grid": [
+     "WWWWWWW",
+     "W  O  W",
+     "W     P",
+     "W  W  W",
+     "W  W  P",
+     "W  W  W",
+     "W  W  B",
+     "W  X  W",
+     "WWWWWWW"
+    ],
+    "starts": [
+     [
+      5,
+      1
+     ],
+     [
+      3,
+      2
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "aa21e3fe3de2269054f29457211f7962670bf247bf771b9d4923f72534bce2ed"
+   },
+   "partners": [
+    "plain",
+    "shared"
+   ],
+   "env": [
+    9168200,
+    9168201
+   ],
+   "seeds0": [
+    9178200,
+    9178201
+   ],
+   "seeds1": [
+    9188200,
+    9188201
+   ],
+   "base": [
+    {
+     "partner": "plain",
+     "role": 0,
+     "orders": [
+      14,
+      13
+     ],
+     "actions": [
+      "9f13bf48b24bddde0fc3247c901eee68d631fbfd3ad569704ed7ce1a9824631e",
+      "79c3fe01df03e34497cd8cfd749ec2e1d1476c6fb8d2470fa3f51196f9e62a71"
+     ]
+    },
+    {
+     "partner": "plain",
+     "role": 1,
+     "orders": [
+      14,
+      14
+     ],
+     "actions": [
+      "4e36f0cc0755c79ab9a61f4bccc6b562328d4ad92adcdb1d586f359425d9f8c4",
+      "9053627ada2ef25feb01192c3a816e519e4680784298ab80496dc34ce3dbec30"
+     ]
+    },
+    {
+     "partner": "shared",
+     "role": 0,
+     "orders": [
+      13,
+      12
+     ],
+     "actions": [
+      "43998ebcbaaa16501737bcfac31ef5a5a7ea85199d80dc8a1d7e528590c158e4",
+      "9be5f8765c197686b375c1f7ecb6bc2c6c8a0a71a77b4b8ac59a4e55dbaf4ee6"
+     ]
+    },
+    {
+     "partner": "shared",
+     "role": 1,
+     "orders": [
+      14,
+      14
+     ],
+     "actions": [
+      "556495c765e126bab9e2cb1143d133175ad35d289f1e480fb0feb66935d218bf",
+      "41c3f0f220c841cfdb7bc089e1bcde12310b75f7f20cf463319be71b67aaf734"
+     ]
+    }
+   ],
+   "src": [
+    {
+     "partner": "plain",
+     "role": 0,
+     "orders": [
+      14,
+      13
+     ],
+     "actions": [
+      "9166857bf24b5488d9c55b8c7c197ed9740d029fc6223cc27085e3f2d6a2dfce",
+      "4ff6bb6a2f63eee663e3e8abe4cdb62f44a35c3a38c38042c3145a573b6c0484"
+     ]
+    },
+    {
+     "partner": "plain",
+     "role": 1,
+     "orders": [
+      14,
+      14
+     ],
+     "actions": [
+      "4e36f0cc0755c79ab9a61f4bccc6b562328d4ad92adcdb1d586f359425d9f8c4",
+      "9053627ada2ef25feb01192c3a816e519e4680784298ab80496dc34ce3dbec30"
+     ]
+    },
+    {
+     "partner": "shared",
+     "role": 0,
+     "orders": [
+      13,
+      12
+     ],
+     "actions": [
+      "43998ebcbaaa16501737bcfac31ef5a5a7ea85199d80dc8a1d7e528590c158e4",
+      "4f6b7102bdfa09472e3e1e48d48b752190fefb8fa5ede76a4d26a7e471a41e14"
+     ]
+    },
+    {
+     "partner": "shared",
+     "role": 1,
+     "orders": [
+      14,
+      14
+     ],
+     "actions": [
+      "556495c765e126bab9e2cb1143d133175ad35d289f1e480fb0feb66935d218bf",
+      "41c3f0f220c841cfdb7bc089e1bcde12310b75f7f20cf463319be71b67aaf734"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "spec": {
+    "id": "handoff-8959124",
+    "family": "handoff",
+    "grid": [
+     "WWOWWWW",
+     "W  W  W",
+     "W  W  W",
+     "W  W  W",
+     "W  W  P",
+     "W  W  W",
+     "B  W  W",
+     "W  W  X",
+     "WWWWPWW"
+    ],
+    "starts": [
+     [
+      2,
+      6
+     ],
+     [
+      5,
+      1
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "ed9d62679d34729423cae1429fab6f453a51ab65d607e50290962b0f7d558d48"
+   },
+   "partners": [
+    "direct",
+    "neural"
+   ],
+   "env": [
+    9168300,
+    9168301
+   ],
+   "seeds0": [
+    9178300,
+    9178301
+   ],
+   "seeds1": [
+    9188300,
+    9188301
+   ],
+   "base": [
+    {
+     "partner": "direct",
+     "role": 0,
+     "orders": [
+      0,
+      9
+     ],
+     "actions": [
+      "f69074adeab6729c3803473adb85033f1521e31b4c8dcfab5ac77f7b6029953b",
+      "8dfb5a793968cdb446ee56742165936f28dd794ea588b782b51d5d118859ca1e"
+     ]
+    },
+    {
+     "partner": "direct",
+     "role": 1,
+     "orders": [
+      6,
+      7
+     ],
+     "actions": [
+      "c85cfcf6cc3c8d6048651b159c238f93189bc40c05627ac357c836997d3a3829",
+      "5fcd1c02947ccb1e1cb2b997fd63e2f2baff8e2c876c1c34896c86bfe84ea94f"
+     ]
+    },
+    {
+     "partner": "neural",
+     "role": 0,
+     "orders": [
+      4,
+      8
+     ],
+     "actions": [
+      "1cd1c9d1b8481fbd8ebadc34d62e1728c7be1de90890b98548adc6b50fa35e0c",
+      "0dc671426cd6b950ae93041febaed1121c6c8897a94ca20e1c2ad811c0260673"
+     ]
+    },
+    {
+     "partner": "neural",
+     "role": 1,
+     "orders": [
+      9,
+      6
+     ],
+     "actions": [
+      "91474237c9cbb8ea11f4c0622fd7768128b1aaefc93e330f65e9635386f08a39",
+      "e553f52c4ad7e72fa446f420191bea80d5607cc9dc30c2aa524014c7ccd381d6"
+     ]
+    }
+   ],
+   "src": [
+    {
+     "partner": "direct",
+     "role": 0,
+     "orders": [
+      0,
+      9
+     ],
+     "actions": [
+      "f69074adeab6729c3803473adb85033f1521e31b4c8dcfab5ac77f7b6029953b",
+      "8dfb5a793968cdb446ee56742165936f28dd794ea588b782b51d5d118859ca1e"
+     ]
+    },
+    {
+     "partner": "direct",
+     "role": 1,
+     "orders": [
+      8,
+      7
+     ],
+     "actions": [
+      "5d2b5f384743dddd08ab53d32bd1adf9b157ef0bd65853b6405ce9e250e390ef",
+      "5fcd1c02947ccb1e1cb2b997fd63e2f2baff8e2c876c1c34896c86bfe84ea94f"
+     ]
+    },
+    {
+     "partner": "neural",
+     "role": 0,
+     "orders": [
+      4,
+      8
+     ],
+     "actions": [
+      "1cd1c9d1b8481fbd8ebadc34d62e1728c7be1de90890b98548adc6b50fa35e0c",
+      "0dc671426cd6b950ae93041febaed1121c6c8897a94ca20e1c2ad811c0260673"
+     ]
+    },
+    {
+     "partner": "neural",
+     "role": 1,
+     "orders": [
+      9,
+      6
+     ],
+     "actions": [
+      "91474237c9cbb8ea11f4c0622fd7768128b1aaefc93e330f65e9635386f08a39",
+      "e553f52c4ad7e72fa446f420191bea80d5607cc9dc30c2aa524014c7ccd381d6"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "spec": {
+    "id": "multiroom-8959125",
+    "family": "multiroom",
+    "grid": [
+     "WWWWWWPXW",
+     "W  W W  W",
+     "W  W O  W",
+     "W    W  W",
+     "W  W W  W",
+     "W  P W  W",
+     "W  W    W",
+     "W  W W  W",
+     "WWWWWWWBW"
+    ],
+    "starts": [
+     [
+      6,
+      6
+     ],
+     [
+      6,
+      2
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "1eb30dc3a5b1f73605921e331801709af5ad148513ff2800248aa14e3bce6931"
+   },
+   "partners": [
+    "shared",
+    "team"
+   ],
+   "env": [
+    9168400,
+    9168401
+   ],
+   "seeds0": [
+    9178400,
+    9178401
+   ],
+   "seeds1": [
+    9188400,
+    9188401
+   ],
+   "base": [
+    {
+     "partner": "shared",
+     "role": 0,
+     "orders": [
+      13,
+      14
+     ],
+     "actions": [
+      "f389bc80b55b5fd43ca7a65186afbce6e5f9f0c7ee018fe9a98b068173dfd18e",
+      "be2c244e03eadea601fd0244831685745358a30a12cca28962d70b1f7a4e9aa1"
+     ]
+    },
+    {
+     "partner": "shared",
+     "role": 1,
+     "orders": [
+      12,
+      13
+     ],
+     "actions": [
+      "063ce60ece36ce79bb12d9d1eddb31cdda07b8f5955b3d7863788830cbc5c706",
+      "af6ebca8553a3208fa1c7a5aebbca6385acb200927d3533242fed51a9fe0851a"
+     ]
+    },
+    {
+     "partner": "team",
+     "role": 0,
+     "orders": [
+      12,
+      11
+     ],
+     "actions": [
+      "649a13a1aa45d076655279e852ad6e207c7f721fcc684fe308b8ee6c2dce0c04",
+      "06c61fd5af8d50c280397111a2405932c57f730e67dd60403fb90c97b870b531"
+     ]
+    },
+    {
+     "partner": "team",
+     "role": 1,
+     "orders": [
+      12,
+      13
+     ],
+     "actions": [
+      "17549f289cb600442296a5ca2d3ce1a195b54eae6f2b380c68f79b77e20fed84",
+      "b888b6357ddb909303f619d383204f94d17f9af51a61c9df1aaf8f2506ba34d3"
+     ]
+    }
+   ],
+   "src": [
+    {
+     "partner": "shared",
+     "role": 0,
+     "orders": [
+      13,
+      14
+     ],
+     "actions": [
+      "f389bc80b55b5fd43ca7a65186afbce6e5f9f0c7ee018fe9a98b068173dfd18e",
+      "de892d20520efa695c883f52fa571e4be5f91e0ed59a1881b373d91988b76c35"
+     ]
+    },
+    {
+     "partner": "shared",
+     "role": 1,
+     "orders": [
+      12,
+      13
+     ],
+     "actions": [
+      "063ce60ece36ce79bb12d9d1eddb31cdda07b8f5955b3d7863788830cbc5c706",
+      "af6ebca8553a3208fa1c7a5aebbca6385acb200927d3533242fed51a9fe0851a"
+     ]
+    },
+    {
+     "partner": "team",
+     "role": 0,
+     "orders": [
+      12,
+      12
+     ],
+     "actions": [
+      "c84afcbb8e03f5fd44767d2cf7607d66ccbc085b3dc1d6a09f352e2b494f31a4",
+      "497a98bc88f1511c889b90ea4795494cc8f17a7ef4976e25cf1fa707410728d8"
+     ]
+    },
+    {
+     "partner": "team",
+     "role": 1,
+     "orders": [
+      12,
+      13
+     ],
+     "actions": [
+      "17549f289cb600442296a5ca2d3ce1a195b54eae6f2b380c68f79b77e20fed84",
+      "b888b6357ddb909303f619d383204f94d17f9af51a61c9df1aaf8f2506ba34d3"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "spec": {
+    "id": "open-8959126",
+    "family": "open",
+    "grid": [
+     "WWWWWWW",
+     "W     O",
+     "W     W",
+     "X     W",
+     "W     W",
+     "W     W",
+     "WPWWBPW"
+    ],
+    "starts": [
+     [
+      5,
+      2
+     ],
+     [
+      5,
+      4
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "a5e953cd5607871f0823c759ca992a7b192c27bf0502706f091382af1bd7663f"
+   },
+   "partners": [
+    "team",
+    "direct"
+   ],
+   "env": [
+    9168500,
+    9168501
+   ],
+   "seeds0": [
+    9178500,
+    9178501
+   ],
+   "seeds1": [
+    9188500,
+    9188501
+   ],
+   "base": [
+    {
+     "partner": "team",
+     "role": 0,
+     "orders": [
+      11,
+      10
+     ],
+     "actions": [
+      "f55271e2f894bebb06d42f33fb4e069c130abd205c0522dd751bb2c715643aa6",
+      "800157a8dd79aca2445f7302dc1ee29b1d86f2f459c4f0d4c849e88da1dd7ec3"
+     ]
+    },
+    {
+     "partner": "team",
+     "role": 1,
+     "orders": [
+      11,
+      11
+     ],
+     "actions": [
+      "b88552783e838fb95a73faf2193af4409dca6997360dafb334dc8fb0562cad44",
+      "2c3e0dab56e5320af37a55ad4081f787afcc961a04bc042ceb81cfdf7eca42a8"
+     ]
+    },
+    {
+     "partner": "direct",
+     "role": 0,
+     "orders": [
+      9,
+      8
+     ],
+     "actions": [
+      "7f1e49fd2cbb1e5e8ed1eac5cc1ce9d9a41b4298e9228b5e1915c85e77510516",
+      "83aeb777024b00c403b3c75a428634fc10e046bb74b327bb0954ea0d965a66c5"
+     ]
+    },
+    {
+     "partner": "direct",
+     "role": 1,
+     "orders": [
+      10,
+      9
+     ],
+     "actions": [
+      "99a412cd375c1c82231d6b98e1eeb540c02c036bb2bc9f28c406d74722b21231",
+      "a5b5ecadb1bfce46982a8668ddfb6be7cf6d35f93e4f43c9e6f2db1f7d0ce7be"
+     ]
+    }
+   ],
+   "src": [
+    {
+     "partner": "team",
+     "role": 0,
+     "orders": [
+      11,
+      11
+     ],
+     "actions": [
+      "631c1af2b89c15b2dd35ac3ec0078ca558ef9b77e792d3d206007ca0a21bd032",
+      "b2b0a09585e6896fa91633453eabea44a90b460ca809c5dfd22e6bad887f265c"
+     ]
+    },
+    {
+     "partner": "team",
+     "role": 1,
+     "orders": [
+      12,
+      11
+     ],
+     "actions": [
+      "a86e8839a84e6a8677e4f6a1bb0326525d0d7fbc017c62f5e46394dc6448a303",
+      "a908797d2f77a1231deee43137a098a6378176c790d490ebe440d5466e62346e"
+     ]
+    },
+    {
+     "partner": "direct",
+     "role": 0,
+     "orders": [
+      11,
+      9
+     ],
+     "actions": [
+      "85a60e128e96966ec4ffa398f5a7d6f745dbe80c9a6dedd933f8b88114dd1a04",
+      "0497c152250503a24a4b2e3ea82b251025b6d752bb008449487666e6afaf3b14"
+     ]
+    },
+    {
+     "partner": "direct",
+     "role": 1,
+     "orders": [
+      10,
+      10
+     ],
+     "actions": [
+      "02f6acb5a14a9a6cce74d35233820259563f868f91ba0dac3ed5e6e51c84e2d0",
+      "8211fe7762655931a08e7359ef6a2bca55725140173baa13e8a0562035cd4bf7"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "spec": {
+    "id": "ring-8959127",
+    "family": "ring",
+    "grid": [
+     "WPWWPBW",
+     "W     X",
+     "W WWW W",
+     "O WWW W",
+     "W WWW W",
+     "W     W",
+     "WWWWWWW"
+    ],
+    "starts": [
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      5
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "56fe6172858c6863c1088265f4cfe2b5feeb82fd082f17878ee0148918ac01f5"
+   },
+   "partners": [
+    "plain",
+    "shared"
+   ],
+   "env": [
+    9168600,
+    9168601
+   ],
+   "seeds0": [
+    9178600,
+    9178601
+   ],
+   "seeds1": [
+    9188600,
+    9188601
+   ],
+   "base": [
+    {
+     "partner": "plain",
+     "role": 0,
+     "orders": [
+      8,
+      9
+     ],
+     "actions": [
+      "7f3f4793bf612c8307f2db20696075f1ca89dae84bfc0dc354585cec1273b9f0",
+      "044969a5984e7a4c3968d97a7be6020937d8e43f11d45f685062aafc42538716"
+     ]
+    },
+    {
+     "partner": "plain",
+     "role": 1,
+     "orders": [
+      9,
+      11
+     ],
+     "actions": [
+      "9a6a77227179e31852e852cff5399c316c2334e09930bb1d414842dacb51e9bc",
+      "7e54d3007d40ad22c9f31e5f700ea8e03ac0ca86efa224e94706fabc9e606079"
+     ]
+    },
+    {
+     "partner": "shared",
+     "role": 0,
+     "orders": [
+      9,
+      5
+     ],
+     "actions": [
+      "d2f5d94aa7eab8ead5e8c94234458d29351d7cef480fde789346a90d3c900df0",
+      "1257e357a341bb8905265f4ff9e53411c763152993d85cbccd82dfb43389ea4b"
+     ]
+    },
+    {
+     "partner": "shared",
+     "role": 1,
+     "orders": [
+      8,
+      8
+     ],
+     "actions": [
+      "4d3e4f69150b509c83201d156bfbccb69ea3dd7d558f8e0ee11930513c139b75",
+      "8469b1f1d5afad82f452bef0d60a2e4612a2c9cadf0f4fbd54c685e1fffa8238"
+     ]
+    }
+   ],
+   "src": [
+    {
+     "partner": "plain",
+     "role": 0,
+     "orders": [
+      8,
+      9
+     ],
+     "actions": [
+      "7f3f4793bf612c8307f2db20696075f1ca89dae84bfc0dc354585cec1273b9f0",
+      "044969a5984e7a4c3968d97a7be6020937d8e43f11d45f685062aafc42538716"
+     ]
+    },
+    {
+     "partner": "plain",
+     "role": 1,
+     "orders": [
+      9,
+      11
+     ],
+     "actions": [
+      "9a6a77227179e31852e852cff5399c316c2334e09930bb1d414842dacb51e9bc",
+      "7e54d3007d40ad22c9f31e5f700ea8e03ac0ca86efa224e94706fabc9e606079"
+     ]
+    },
+    {
+     "partner": "shared",
+     "role": 0,
+     "orders": [
+      9,
+      5
+     ],
+     "actions": [
+      "d2f5d94aa7eab8ead5e8c94234458d29351d7cef480fde789346a90d3c900df0",
+      "1257e357a341bb8905265f4ff9e53411c763152993d85cbccd82dfb43389ea4b"
+     ]
+    },
+    {
+     "partner": "shared",
+     "role": 1,
+     "orders": [
+      8,
+      8
+     ],
+     "actions": [
+      "4d3e4f69150b509c83201d156bfbccb69ea3dd7d558f8e0ee11930513c139b75",
+      "8469b1f1d5afad82f452bef0d60a2e4612a2c9cadf0f4fbd54c685e1fffa8238"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "spec": {
+    "id": "bottleneck-8959128",
+    "family": "bottleneck",
+    "grid": [
+     "WWBWWXW",
+     "P  W  W",
+     "W  W  W",
+     "W     W",
+     "W  W  W",
+     "W  W  W",
+     "W  W  W",
+     "W  W  P",
+     "WWWWWOW"
+    ],
+    "starts": [
+     [
+      5,
+      7
+     ],
+     [
+      4,
+      1
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "b29e83a973d454fb9d8e9f9c70ac3f7966842d44a3e48a3cdba1141421f7c7c2"
+   },
+   "partners": [
+    "direct",
+    "neural"
+   ],
+   "env": [
+    9168700,
+    9168701
+   ],
+   "seeds0": [
+    9178700,
+    9178701
+   ],
+   "seeds1": [
+    9188700,
+    9188701
+   ],
+   "base": [
+    {
+     "partner": "direct",
+     "role": 0,
+     "orders": [
+      9,
+      9
+     ],
+     "actions": [
+      "66dc3cfeaebb4344798888b5250260dfb022d6c7c0e0edac4b9f579d1dba958a",
+      "06c8bff1c641ebf5e50210e9aaf043e9c0509b444e20e0d714a4f8ad2dd350c8"
+     ]
+    },
+    {
+     "partner": "direct",
+     "role": 1,
+     "orders": [
+      6,
+      9
+     ],
+     "actions": [
+      "d5abd4f0f2244ed4f5d1a974fbe37b472b4006a1736590910602265cfa1039e7",
+      "1b1f4efcd45c9c0c2d54170dba96d730d51aa555752dd6435e79c1172e56932f"
+     ]
+    },
+    {
+     "partner": "neural",
+     "role": 0,
+     "orders": [
+      8,
+      6
+     ],
+     "actions": [
+      "f160a44f7e8f89ae11ba1e23ed55bab4d5e4f8ee5f1f5efb72974d433ed1b506",
+      "7775437ee9424049bdfe14eef7cc4eb6484c019e16d412d6e9685488677a162d"
+     ]
+    },
+    {
+     "partner": "neural",
+     "role": 1,
+     "orders": [
+      6,
+      9
+     ],
+     "actions": [
+      "191a5e8fa68ad545734716fc9878b9f1d99e8d5a846ca2d905e7a07c2d2cd88d",
+      "03d7ae7134a8f205a4b62970d84fdd9a75fbf4cd25f79d92e49eb3a5f5427684"
+     ]
+    }
+   ],
+   "src": [
+    {
+     "partner": "direct",
+     "role": 0,
+     "orders": [
+      9,
+      9
+     ],
+     "actions": [
+      "66dc3cfeaebb4344798888b5250260dfb022d6c7c0e0edac4b9f579d1dba958a",
+      "06c8bff1c641ebf5e50210e9aaf043e9c0509b444e20e0d714a4f8ad2dd350c8"
+     ]
+    },
+    {
+     "partner": "direct",
+     "role": 1,
+     "orders": [
+      8,
+      9
+     ],
+     "actions": [
+      "aa2a30b4680a1fc5ebc19598ebaea361f66f3cce3883c17390551f966453945c",
+      "1b1f4efcd45c9c0c2d54170dba96d730d51aa555752dd6435e79c1172e56932f"
+     ]
+    },
+    {
+     "partner": "neural",
+     "role": 0,
+     "orders": [
+      8,
+      6
+     ],
+     "actions": [
+      "f160a44f7e8f89ae11ba1e23ed55bab4d5e4f8ee5f1f5efb72974d433ed1b506",
+      "5a48e724f0fb5bcec5a6c408eaf37a48dd23e676cf4493d6aee356b7f2cd16eb"
+     ]
+    },
+    {
+     "partner": "neural",
+     "role": 1,
+     "orders": [
+      6,
+      9
+     ],
+     "actions": [
+      "191a5e8fa68ad545734716fc9878b9f1d99e8d5a846ca2d905e7a07c2d2cd88d",
+      "dd93bf5c564d5bef1046304c05a0715239a48435ced09625aa734b9640e459cb"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "spec": {
+    "id": "handoff-8959129",
+    "family": "handoff",
+    "grid": [
+     "WWWWWWW",
+     "W  W  W",
+     "W  W  W",
+     "O  W  W",
+     "W  W  W",
+     "W  W  W",
+     "W  W  P",
+     "B  W  W",
+     "WWWWPXW"
+    ],
+    "starts": [
+     [
+      2,
+      5
+     ],
+     [
+      4,
+      7
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "d0a3918facef8d47d05f059a63c3b382737300d7fce9b73c1ed5c6838b4865e8"
+   },
+   "partners": [
+    "shared",
+    "team"
+   ],
+   "env": [
+    9168800,
+    9168801
+   ],
+   "seeds0": [
+    9178800,
+    9178801
+   ],
+   "seeds1": [
+    9188800,
+    9188801
+   ],
+   "base": [
+    {
+     "partner": "shared",
+     "role": 0,
+     "orders": [
+      9,
+      9
+     ],
+     "actions": [
+      "b36124a3a1f5279aa23ee00a94fe7f801e0a0fff78a8acae465079dfb59e5096",
+      "40000c28b885ff6f6f3808479f51bed5fda346a31da280b5d1a96159cc3e4fd9"
+     ]
+    },
+    {
+     "partner": "shared",
+     "role": 1,
+     "orders": [
+      9,
+      9
+     ],
+     "actions": [
+      "532b122b0e1ffc7a438710cbc40bd7dd41ed6983341afd8ba6ee5df221cb30b6",
+      "417586c4d6a9a9f3a7dfa897ece346b38a130c4f465ff819e9eae45d5a43af2e"
+     ]
+    },
+    {
+     "partner": "team",
+     "role": 0,
+     "orders": [
+      9,
+      10
+     ],
+     "actions": [
+      "9118790be9b135fa8dc97a11013cedddc9023afdd7e4d4dfc3dc2b6681e78d70",
+      "73dbb656e02ee724041ee131128dec2a7ffb27109795a4b6447a7eda9783b2f6"
+     ]
+    },
+    {
+     "partner": "team",
+     "role": 1,
+     "orders": [
+      10,
+      12
+     ],
+     "actions": [
+      "2bd6276e89e1a99fc467455219cde1fffbc0b7ea1abf35a3919a722cc78ae8a3",
+      "fd4cee3ad30832c5fce3fd10daaaa6d4c4cbdb4ef503da50ce523b64614e816c"
+     ]
+    }
+   ],
+   "src": [
+    {
+     "partner": "shared",
+     "role": 0,
+     "orders": [
+      9,
+      9
+     ],
+     "actions": [
+      "b36124a3a1f5279aa23ee00a94fe7f801e0a0fff78a8acae465079dfb59e5096",
+      "40000c28b885ff6f6f3808479f51bed5fda346a31da280b5d1a96159cc3e4fd9"
+     ]
+    },
+    {
+     "partner": "shared",
+     "role": 1,
+     "orders": [
+      9,
+      9
+     ],
+     "actions": [
+      "532b122b0e1ffc7a438710cbc40bd7dd41ed6983341afd8ba6ee5df221cb30b6",
+      "417586c4d6a9a9f3a7dfa897ece346b38a130c4f465ff819e9eae45d5a43af2e"
+     ]
+    },
+    {
+     "partner": "team",
+     "role": 0,
+     "orders": [
+      9,
+      10
+     ],
+     "actions": [
+      "9118790be9b135fa8dc97a11013cedddc9023afdd7e4d4dfc3dc2b6681e78d70",
+      "73dbb656e02ee724041ee131128dec2a7ffb27109795a4b6447a7eda9783b2f6"
+     ]
+    },
+    {
+     "partner": "team",
+     "role": 1,
+     "orders": [
+      10,
+      12
+     ],
+     "actions": [
+      "2bd6276e89e1a99fc467455219cde1fffbc0b7ea1abf35a3919a722cc78ae8a3",
+      "fd4cee3ad30832c5fce3fd10daaaa6d4c4cbdb4ef503da50ce523b64614e816c"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "spec": {
+    "id": "multiroom-8959130",
+    "family": "multiroom",
+    "grid": [
+     "WXWWPWWWW",
+     "P  W W  W",
+     "B    W  W",
+     "W  W W  W",
+     "W  W    O",
+     "W  W W  W",
+     "WWWWWWWWW"
+    ],
+    "starts": [
+     [
+      4,
+      3
+     ],
+     [
+      2,
+      2
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "44a8911045c893276d73aaa14a7e08fc4a57285b6b6159c3fad17d211d315293"
+   },
+   "partners": [
+    "neural",
+    "plain"
+   ],
+   "env": [
+    9168900,
+    9168901
+   ],
+   "seeds0": [
+    9178900,
+    9178901
+   ],
+   "seeds1": [
+    9188900,
+    9188901
+   ],
+   "base": [
+    {
+     "partner": "neural",
+     "role": 0,
+     "orders": [
+      1,
+      2
+     ],
+     "actions": [
+      "c069e3dfedf481ac44830e78bdb6247885365a30b26105ce876af6d8a5253bc6",
+      "560c6f962d54ec7ed32c037a980662e0b72469ed8b59b306ba510e0c8a1f839a"
+     ]
+    },
+    {
+     "partner": "neural",
+     "role": 1,
+     "orders": [
+      2,
+      4
+     ],
+     "actions": [
+      "acd007203897f930e44eb13eea28041b581a4cfeece6d2a7485cbf91915afc6b",
+      "5c53bc2e4282c61078180ae502e6ccafdcf0ac85ea5148803b5a74db2ddff933"
+     ]
+    },
+    {
+     "partner": "plain",
+     "role": 0,
+     "orders": [
+      7,
+      6
+     ],
+     "actions": [
+      "530898cddb8d2e414e4be1bd6009c764ec39f57ba1f70797bcc45129089e21ab",
+      "9accec0f0c999abb9c06fa86356b0767788c15b1771140a646e9dbe0501718ee"
+     ]
+    },
+    {
+     "partner": "plain",
+     "role": 1,
+     "orders": [
+      5,
+      5
+     ],
+     "actions": [
+      "bcf9a581ec17b7047da8124f2898b24ceb62199a61a318c1bf07f6c7d649f565",
+      "d0ab16f80440c31d1532dbce3e701eabd8c9a3827eedf346b44390cbb84fe398"
+     ]
+    }
+   ],
+   "src": [
+    {
+     "partner": "neural",
+     "role": 0,
+     "orders": [
+      1,
+      2
+     ],
+     "actions": [
+      "c069e3dfedf481ac44830e78bdb6247885365a30b26105ce876af6d8a5253bc6",
+      "3f264c7d63d0abf70ed779ad058fb730770d0b547821bef8419ce132570d4c59"
+     ]
+    },
+    {
+     "partner": "neural",
+     "role": 1,
+     "orders": [
+      2,
+      2
+     ],
+     "actions": [
+      "7433a605a72575381be143d7143effef087f0f19afcceed2781e0c7431dd3352",
+      "eb7ef01550bfb254ff9318879b320baeb70343d0f55b573b5915d2be34bf4ee2"
+     ]
+    },
+    {
+     "partner": "plain",
+     "role": 0,
+     "orders": [
+      7,
+      5
+     ],
+     "actions": [
+      "530898cddb8d2e414e4be1bd6009c764ec39f57ba1f70797bcc45129089e21ab",
+      "83c173ffa2ada0ecbe2e11792831368842aee19a5571630f8f50323468065725"
+     ]
+    },
+    {
+     "partner": "plain",
+     "role": 1,
+     "orders": [
+      4,
+      6
+     ],
+     "actions": [
+      "77eb160cd920f6edff2cd0b3dc006a7ca4a27aa2cdc7444f025642cce9473ac9",
+      "9b5c62db0fd521be7cb4e908853fda9d415e57b97d821cb2708bf56c81d732f2"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "spec": {
+    "id": "open-8959131",
+    "family": "open",
+    "grid": [
+     "WWWWWPWWW",
+     "W       W",
+     "W       W",
+     "W       X",
+     "W       W",
+     "O       W",
+     "WWWWBWWPW"
+    ],
+    "starts": [
+     [
+      7,
+      4
+     ],
+     [
+      4,
+      5
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "521a56e34f1ccef1051843ddd59c5af276561b17e6997b8f4725d91b0b1535dc"
+   },
+   "partners": [
+    "plain",
+    "shared"
+   ],
+   "env": [
+    9169000,
+    9169001
+   ],
+   "seeds0": [
+    9179000,
+    9179001
+   ],
+   "seeds1": [
+    9189000,
+    9189001
+   ],
+   "base": [
+    {
+     "partner": "plain",
+     "role": 0,
+     "orders": [
+      9,
+      8
+     ],
+     "actions": [
+      "adf01dcd02328b663c30a6f25375b9ed4940a6eecb186613c8aa5a5eda653867",
+      "d135cfef70ed70e598409bfecf0f2af0cf7da3bbe22c318bd4260ca5c013775e"
+     ]
+    },
+    {
+     "partner": "plain",
+     "role": 1,
+     "orders": [
+      8,
+      8
+     ],
+     "actions": [
+      "eee4de6ec767a67389aad2a1cd6ce3378c0d66c8d492dfea62c677771a77530b",
+      "ec902c49ead93a746876bd32e38f2964b46a1de830e86969c871cec3d356c8db"
+     ]
+    },
+    {
+     "partner": "shared",
+     "role": 0,
+     "orders": [
+      8,
+      8
+     ],
+     "actions": [
+      "991809fc355c35f15515483efb12288f937f668733da4bf6da06f89621afcb53",
+      "64466471aff258372d315e2875f16dbf0497cf8540e8b4c96ad977b96e5c6056"
+     ]
+    },
+    {
+     "partner": "shared",
+     "role": 1,
+     "orders": [
+      9,
+      7
+     ],
+     "actions": [
+      "9bcd772ef935f63f268bb8add7abd23c79b67b0a5170fd574746e5862fad0d1e",
+      "f13ae77995f68fa9353e67a77128014768a35cdbe169be71f030130068e1e6bb"
+     ]
+    }
+   ],
+   "src": [
+    {
+     "partner": "plain",
+     "role": 0,
+     "orders": [
+      8,
+      9
+     ],
+     "actions": [
+      "f978b6bd4a58af3d4b13c76667ad9d933f1cc434a1bebd48e743a445b807ac84",
+      "1bf5a49ca4c601676e06282894d4df6dc5c9ce71c101daa22b730e8481d706aa"
+     ]
+    },
+    {
+     "partner": "plain",
+     "role": 1,
+     "orders": [
+      8,
+      8
+     ],
+     "actions": [
+      "ce4377b2edf1c0009efd70b8e52cbbf5210c181c16da110f235c0d5a4c554644",
+      "6579d393ecdea243147a5f8451b594bd42fd7086badade64ea4d3fa6b407a78a"
+     ]
+    },
+    {
+     "partner": "shared",
+     "role": 0,
+     "orders": [
+      9,
+      9
+     ],
+     "actions": [
+      "dab42a9d45c4cb49b4a103ce3afa37c2fc7abdea274d3fe33c8b784e8be06e38",
+      "97f45aabb9477a33e45ec676ecd014826cdfdceaea844ca92509ceeb51847fdb"
+     ]
+    },
+    {
+     "partner": "shared",
+     "role": 1,
+     "orders": [
+      8,
+      8
+     ],
+     "actions": [
+      "8969a93e3b73f7c4f0f46b3d9aaf4d7477028ec5925c642c8cfabfed8b5383f7",
+      "7e6fe96cb30c70fbc3c52cf1a927ed1e7549af425054dcb2620b285a2d533044"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "spec": {
+    "id": "ring-8959132",
+    "family": "ring",
+    "grid": [
+     "WWBOXWW",
+     "P     W",
+     "W WWW W",
+     "W WWW P",
+     "W WWW W",
+     "W     W",
+     "WWWWWWW"
+    ],
+    "starts": [
+     [
+      5,
+      1
+     ],
+     [
+      2,
+      5
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "faa270aafc5d4eceee0b420e71e22a7aa3392f6a043d15a05ba43405e75a6d77"
+   },
+   "partners": [
+    "direct",
+    "neural"
+   ],
+   "env": [
+    9169100,
+    9169101
+   ],
+   "seeds0": [
+    9179100,
+    9179101
+   ],
+   "seeds1": [
+    9189100,
+    9189101
+   ],
+   "base": [
+    {
+     "partner": "direct",
+     "role": 0,
+     "orders": [
+      10,
+      9
+     ],
+     "actions": [
+      "e3e79fbd5b37e7d36e8e04b8ad91219c3a1790e4efb03e7485a5991173668fc1",
+      "5b0dbf555abd5ffb2030e6a74afd876f8ec94c8ac056393551c81ae25cd3c6f8"
+     ]
+    },
+    {
+     "partner": "direct",
+     "role": 1,
+     "orders": [
+      8,
+      8
+     ],
+     "actions": [
+      "03a336714bc14ac8682b0796a85ad8e17031a21b1d1d6dc2ee2e9fc8a388d812",
+      "a300e027e4cf7c880ea35b4c2b560eab1b3401a5571e5c068f0b18d3bd7added"
+     ]
+    },
+    {
+     "partner": "neural",
+     "role": 0,
+     "orders": [
+      7,
+      6
+     ],
+     "actions": [
+      "5938f70014583343c95bc49218e013b212d6835abcb6f93c039210131dd474e1",
+      "e169119c406eb0ac2791982df853df082d8cb7bfa84ba3a023911748974783dd"
+     ]
+    },
+    {
+     "partner": "neural",
+     "role": 1,
+     "orders": [
+      6,
+      7
+     ],
+     "actions": [
+      "772f1e11635543e09da1373b1721d71832936177d718885e94e284d93b9cfeb4",
+      "c496046ccab054ec346f7cdb97a57372de3e8e395ecce92b0b8c99a87c1cb4b8"
+     ]
+    }
+   ],
+   "src": [
+    {
+     "partner": "direct",
+     "role": 0,
+     "orders": [
+      10,
+      9
+     ],
+     "actions": [
+      "e3e79fbd5b37e7d36e8e04b8ad91219c3a1790e4efb03e7485a5991173668fc1",
+      "5b0dbf555abd5ffb2030e6a74afd876f8ec94c8ac056393551c81ae25cd3c6f8"
+     ]
+    },
+    {
+     "partner": "direct",
+     "role": 1,
+     "orders": [
+      8,
+      8
+     ],
+     "actions": [
+      "03a336714bc14ac8682b0796a85ad8e17031a21b1d1d6dc2ee2e9fc8a388d812",
+      "a300e027e4cf7c880ea35b4c2b560eab1b3401a5571e5c068f0b18d3bd7added"
+     ]
+    },
+    {
+     "partner": "neural",
+     "role": 0,
+     "orders": [
+      7,
+      6
+     ],
+     "actions": [
+      "5938f70014583343c95bc49218e013b212d6835abcb6f93c039210131dd474e1",
+      "e169119c406eb0ac2791982df853df082d8cb7bfa84ba3a023911748974783dd"
+     ]
+    },
+    {
+     "partner": "neural",
+     "role": 1,
+     "orders": [
+      6,
+      7
+     ],
+     "actions": [
+      "772f1e11635543e09da1373b1721d71832936177d718885e94e284d93b9cfeb4",
+      "c496046ccab054ec346f7cdb97a57372de3e8e395ecce92b0b8c99a87c1cb4b8"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "spec": {
+    "id": "bottleneck-8959133",
+    "family": "bottleneck",
+    "grid": [
+     "WWWWWBW",
+     "W  W  W",
+     "W  W  W",
+     "W     W",
+     "W  W  W",
+     "W  O  W",
+     "WXPWPWW"
+    ],
+    "starts": [
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "bee67b884680bf2b13d83a2056d01b8a4445fe5811f35ae2d47d6aac5eea37dc"
+   },
+   "partners": [
+    "shared",
+    "team"
+   ],
+   "env": [
+    9169200,
+    9169201
+   ],
+   "seeds0": [
+    9179200,
+    9179201
+   ],
+   "seeds1": [
+    9189200,
+    9189201
+   ],
+   "base": [
+    {
+     "partner": "shared",
+     "role": 0,
+     "orders": [
+      11,
+      12
+     ],
+     "actions": [
+      "b35110e203c8c6fa5406e46c7b0b85c0deba626cde6fc10211e785e40aeff76f",
+      "1a1c045bceb425b9712a12005978557b9107c8d2d095503b6e33e825ed1a1cd0"
+     ]
+    },
+    {
+     "partner": "shared",
+     "role": 1,
+     "orders": [
+      12,
+      17
+     ],
+     "actions": [
+      "6564bbb219eb25f80cd6ee543f2e429ba5e09ed7e92aa28fa4fe61beb729d647",
+      "7d51c0d492f4413ae5dcae28652315d554ccae66c06447610557aa365e80f964"
+     ]
+    },
+    {
+     "partner": "team",
+     "role": 0,
+     "orders": [
+      16,
+      13
+     ],
+     "actions": [
+      "c81ef87d696d7dfa7d083b348dc67f83b4b9e2fae36ca28551587a5a07c68cc2",
+      "9845d68d31d6284620af9fd52b987847e07411ed56b5bb3b9505082e1bb4648b"
+     ]
+    },
+    {
+     "partner": "team",
+     "role": 1,
+     "orders": [
+      16,
+      13
+     ],
+     "actions": [
+      "b6b49e1896460f0a78cfba783c28deddbe92a83cf32ef1065d90c1c5c13fea2e",
+      "c6588696b04e0faa69a698076e119ecc1b6c840e2b890d6a2bb91c541adfde75"
+     ]
+    }
+   ],
+   "src": [
+    {
+     "partner": "shared",
+     "role": 0,
+     "orders": [
+      11,
+      12
+     ],
+     "actions": [
+      "b35110e203c8c6fa5406e46c7b0b85c0deba626cde6fc10211e785e40aeff76f",
+      "1a1c045bceb425b9712a12005978557b9107c8d2d095503b6e33e825ed1a1cd0"
+     ]
+    },
+    {
+     "partner": "shared",
+     "role": 1,
+     "orders": [
+      12,
+      17
+     ],
+     "actions": [
+      "6564bbb219eb25f80cd6ee543f2e429ba5e09ed7e92aa28fa4fe61beb729d647",
+      "d5b18da44d891aef02648d87f3c5f329bd97dd0e9290ece5781d763adb352e4c"
+     ]
+    },
+    {
+     "partner": "team",
+     "role": 0,
+     "orders": [
+      16,
+      13
+     ],
+     "actions": [
+      "0e5d5bbb9021a5f4e9f8a68db025478b2d3a9254aa82d79c5b84ae2ec8c20f63",
+      "9845d68d31d6284620af9fd52b987847e07411ed56b5bb3b9505082e1bb4648b"
+     ]
+    },
+    {
+     "partner": "team",
+     "role": 1,
+     "orders": [
+      16,
+      13
+     ],
+     "actions": [
+      "779e5634d07e3440a622831bd09a79bdb63c046b10f8497e8347c1ec4b02d7d9",
+      "81e4b9a9ebbcb920f12da5abe29118ae2d876cf1e623c865c0687807f1ef85c6"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "spec": {
+    "id": "handoff-8959134",
+    "family": "handoff",
+    "grid": [
+     "WWWWWWW",
+     "W  W  P",
+     "W  W  P",
+     "W  W  W",
+     "W  W  W",
+     "B  W  X",
+     "WWOWWWW"
+    ],
+    "starts": [
+     [
+      1,
+      5
+     ],
+     [
+      4,
+      1
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "fbb0baa861cc25953f8c05475dc4c8f78ca5f107a5b89fca03be01175e39517f"
+   },
+   "partners": [
+    "neural",
+    "plain"
+   ],
+   "env": [
+    9169300,
+    9169301
+   ],
+   "seeds0": [
+    9179300,
+    9179301
+   ],
+   "seeds1": [
+    9189300,
+    9189301
+   ],
+   "base": [
+    {
+     "partner": "neural",
+     "role": 0,
+     "orders": [
+      8,
+      0
+     ],
+     "actions": [
+      "a9d53db1c9ac6b54b7f46c7dc162f882a8d8cb585b668118d12b679b225230af",
+      "be9c5e8bc8664cdaa64299f540267f94244600d23450cfcbf5859994f2c9b3ab"
+     ]
+    },
+    {
+     "partner": "neural",
+     "role": 1,
+     "orders": [
+      0,
+      8
+     ],
+     "actions": [
+      "038c743eb8d90accc7b026375a86e58bcd1b657c789c5b6cf873ec38cc423889",
+      "9affe8a959425d7a8c3382886ad595bff4a6e0ec37a3f2d6fb6edb14bd47a37f"
+     ]
+    },
+    {
+     "partner": "plain",
+     "role": 0,
+     "orders": [
+      9,
+      9
+     ],
+     "actions": [
+      "45921381f4eae7acb31e544f006c8777c7377b0dea0e5d84a0adad025b5a0731",
+      "2d8534c2f4b3bc7efa1c3aa53f3e57881a3b92a910b324e990b899d1671c60d6"
+     ]
+    },
+    {
+     "partner": "plain",
+     "role": 1,
+     "orders": [
+      9,
+      4
+     ],
+     "actions": [
+      "e5194eab8d006c9e042bfdfba799a13fcbddc120d66d23caf89032dd26b46536",
+      "134f6c49a0edb39bf089cbb8e1de627c50a006183bdc6e8721e84002197c9d42"
+     ]
+    }
+   ],
+   "src": [
+    {
+     "partner": "neural",
+     "role": 0,
+     "orders": [
+      8,
+      0
+     ],
+     "actions": [
+      "a9d53db1c9ac6b54b7f46c7dc162f882a8d8cb585b668118d12b679b225230af",
+      "be9c5e8bc8664cdaa64299f540267f94244600d23450cfcbf5859994f2c9b3ab"
+     ]
+    },
+    {
+     "partner": "neural",
+     "role": 1,
+     "orders": [
+      0,
+      8
+     ],
+     "actions": [
+      "038c743eb8d90accc7b026375a86e58bcd1b657c789c5b6cf873ec38cc423889",
+      "9affe8a959425d7a8c3382886ad595bff4a6e0ec37a3f2d6fb6edb14bd47a37f"
+     ]
+    },
+    {
+     "partner": "plain",
+     "role": 0,
+     "orders": [
+      9,
+      9
+     ],
+     "actions": [
+      "45921381f4eae7acb31e544f006c8777c7377b0dea0e5d84a0adad025b5a0731",
+      "2d8534c2f4b3bc7efa1c3aa53f3e57881a3b92a910b324e990b899d1671c60d6"
+     ]
+    },
+    {
+     "partner": "plain",
+     "role": 1,
+     "orders": [
+      9,
+      4
+     ],
+     "actions": [
+      "e5194eab8d006c9e042bfdfba799a13fcbddc120d66d23caf89032dd26b46536",
+      "134f6c49a0edb39bf089cbb8e1de627c50a006183bdc6e8721e84002197c9d42"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "spec": {
+    "id": "multiroom-8959135",
+    "family": "multiroom",
+    "grid": [
+     "WWWWWWWWW",
+     "W  W W  W",
+     "W  P W  W",
+     "W  W X  W",
+     "W  W    W",
+     "W    W  W",
+     "W  W W  W",
+     "P  W W  W",
+     "WWWWWWBOW"
+    ],
+    "starts": [
+     [
+      2,
+      2
+     ],
+     [
+      7,
+      6
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "7a0b24aab5e13ede7a67f07b26537af02d36931cedebf30e96dd100b949ebc2b"
+   },
+   "partners": [
+    "team",
+    "direct"
+   ],
+   "env": [
+    9169400,
+    9169401
+   ],
+   "seeds0": [
+    9179400,
+    9179401
+   ],
+   "seeds1": [
+    9189400,
+    9189401
+   ],
+   "base": [
+    {
+     "partner": "team",
+     "role": 0,
+     "orders": [
+      6,
+      6
+     ],
+     "actions": [
+      "d33cb39ec3536313d4174a257be86ee061365e7932fba984619490e132c969f8",
+      "2135461f3b0e930ace90574791635f486e1f7bc3a7199496f7bd3793f8fa4715"
+     ]
+    },
+    {
+     "partner": "team",
+     "role": 1,
+     "orders": [
+      6,
+      6
+     ],
+     "actions": [
+      "09168bb2bb5dfa80e01d9e448ba0f426c3f7f3994a62e3d9414cd83fe5c37b60",
+      "f22e37cb42fff7775112e5083dbb188636db982be0d855433bb72adbf30344ce"
+     ]
+    },
+    {
+     "partner": "direct",
+     "role": 0,
+     "orders": [
+      5,
+      5
+     ],
+     "actions": [
+      "8ccc36785dd91ea46cfe03912ac7ba586dc0871c034f05c9140c00b45d6c57df",
+      "21a103f6bd994462610c4faf1a6941bf055c0b6c21f2f6fbb5ad9a6730374c11"
+     ]
+    },
+    {
+     "partner": "direct",
+     "role": 1,
+     "orders": [
+      5,
+      5
+     ],
+     "actions": [
+      "62f2632566973aa3a552dc05429101b04b5e7d550915348a432336594aac99f4",
+      "23bbeedf651e36bb69ea426f9cecd523652515fc7d7ac47be8ac911e04e35075"
+     ]
+    }
+   ],
+   "src": [
+    {
+     "partner": "team",
+     "role": 0,
+     "orders": [
+      6,
+      6
+     ],
+     "actions": [
+      "d33cb39ec3536313d4174a257be86ee061365e7932fba984619490e132c969f8",
+      "2135461f3b0e930ace90574791635f486e1f7bc3a7199496f7bd3793f8fa4715"
+     ]
+    },
+    {
+     "partner": "team",
+     "role": 1,
+     "orders": [
+      6,
+      6
+     ],
+     "actions": [
+      "35d10fd85eb13fddf074b6d69e289f49620bd30f15a89106be794262423cf0a5",
+      "c03273cd04249f851a5f3e7d04282614f00978438ca0f2f1f1ace2495ca706ec"
+     ]
+    },
+    {
+     "partner": "direct",
+     "role": 0,
+     "orders": [
+      5,
+      6
+     ],
+     "actions": [
+      "15cf8d3d94f1db8f38e13b19f371150c5e03a61761c228995f217053d0dec7ad",
+      "fcde05f717bd10fd62d046aca90d0c7c57281d869c4351bcd260a8c28511b40b"
+     ]
+    },
+    {
+     "partner": "direct",
+     "role": 1,
+     "orders": [
+      5,
+      5
+     ],
+     "actions": [
+      "62f2632566973aa3a552dc05429101b04b5e7d550915348a432336594aac99f4",
+      "db028b1d15b90e7fc5fb097769c782c1f1d4ccb31c8365353193f0a531e3e323"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "spec": {
+    "id": "open-8959136",
+    "family": "open",
+    "grid": [
+     "WPWOWPWWW",
+     "W       W",
+     "W       W",
+     "W       W",
+     "B       W",
+     "X       W",
+     "WWWWWWWWW"
+    ],
+    "starts": [
+     [
+      6,
+      2
+     ],
+     [
+      4,
+      5
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "50dbc861e445725e6f4b22f77796ee6ee078d7bfed819a3fc008694bb5ba6738"
+   },
+   "partners": [
+    "direct",
+    "neural"
+   ],
+   "env": [
+    9169500,
+    9169501
+   ],
+   "seeds0": [
+    9179500,
+    9179501
+   ],
+   "seeds1": [
+    9189500,
+    9189501
+   ],
+   "base": [
+    {
+     "partner": "direct",
+     "role": 0,
+     "orders": [
+      12,
+      11
+     ],
+     "actions": [
+      "c9c15918c31484e813f31a0dfc7cf336421bc202ded7552b5ec2ef307c17166f",
+      "a458a70789d40fb1beb7f6c274eb204c8e8f757e06efd9f5bcef9b0b8f756df5"
+     ]
+    },
+    {
+     "partner": "direct",
+     "role": 1,
+     "orders": [
+      11,
+      11
+     ],
+     "actions": [
+      "85211fa162f9002705079a0d00bc623951d1f57d6339dd4dd7478ad5d0f070b4",
+      "eba64d24e163fb85d9a542fe7cde724489b08b9a01336b360e89e8e6b7ff5e5d"
+     ]
+    },
+    {
+     "partner": "neural",
+     "role": 0,
+     "orders": [
+      8,
+      7
+     ],
+     "actions": [
+      "38fc47e2c69af4279a21908d0681e940b503e6cff9bd1d84539f64486dff0be5",
+      "30909191c10084d8fa1faf06ab0d45337bbb80e2305b56321833c3ca31a5d336"
+     ]
+    },
+    {
+     "partner": "neural",
+     "role": 1,
+     "orders": [
+      9,
+      11
+     ],
+     "actions": [
+      "ce0ce86cfa7216b6f95f6fac44df866d6c6dd0f9829f185e068113f8d6858e42",
+      "4b060738bb070f44325666de6ae7d8fcfe601fbffc0f756933d5b1113552e5f9"
+     ]
+    }
+   ],
+   "src": [
+    {
+     "partner": "direct",
+     "role": 0,
+     "orders": [
+      13,
+      13
+     ],
+     "actions": [
+      "165a2c90ff34af219d820f7dfa09125be57c828f50b7f1b0e5dde0cf004c09bc",
+      "75520b7946acf019dc2d52f67dbefa52ada4700ca368e1eebeb57c118b347f97"
+     ]
+    },
+    {
+     "partner": "direct",
+     "role": 1,
+     "orders": [
+      11,
+      10
+     ],
+     "actions": [
+      "550a59304953f28aeb6fb9ec7b8ebb0e708e4ae2b52ffdbcff7fbf8bf819a676",
+      "9b3f10654b398c443d40806b560c467eadb9401653cab9f49ac803e79d4589ea"
+     ]
+    },
+    {
+     "partner": "neural",
+     "role": 0,
+     "orders": [
+      8,
+      7
+     ],
+     "actions": [
+      "38fc47e2c69af4279a21908d0681e940b503e6cff9bd1d84539f64486dff0be5",
+      "10981431d1f006794505a9f43a9b82231603e06f0f65bc19aeace3c3d5c79d97"
+     ]
+    },
+    {
+     "partner": "neural",
+     "role": 1,
+     "orders": [
+      9,
+      11
+     ],
+     "actions": [
+      "1cf1c4a19c7f906750a73d1a9e64beac711732a310d06f0998517172c110131b",
+      "4b060738bb070f44325666de6ae7d8fcfe601fbffc0f756933d5b1113552e5f9"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "spec": {
+    "id": "ring-8959137",
+    "family": "ring",
+    "grid": [
+     "WWWWWOBWW",
+     "W       P",
+     "W WWWWW W",
+     "W WWWWP W",
+     "W WWWWW W",
+     "W       W",
+     "WWWWWWXWW"
+    ],
+    "starts": [
+     [
+      5,
+      5
+     ],
+     [
+      6,
+      5
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "d60ba2670ebe87f6ff49b56884dc9a03ac53f453463af22ff0e0652dbcf68e35"
+   },
+   "partners": [
+    "shared",
+    "team"
+   ],
+   "env": [
+    9169600,
+    9169601
+   ],
+   "seeds0": [
+    9179600,
+    9179601
+   ],
+   "seeds1": [
+    9189600,
+    9189601
+   ],
+   "base": [
+    {
+     "partner": "shared",
+     "role": 0,
+     "orders": [
+      6,
+      8
+     ],
+     "actions": [
+      "3ff3ed898aaa7f653b22d67c483c2f0736e5ea72171e564e1f0a7edfc7cf3dda",
+      "d2793afc9b1036a7fd4f9e5c00140c424a1f459d904f1e0a5cbdab90d9046bce"
+     ]
+    },
+    {
+     "partner": "shared",
+     "role": 1,
+     "orders": [
+      7,
+      5
+     ],
+     "actions": [
+      "d3bf1ce8aa74383a8fd2a26e8dd72d1c6c14fffe12623184fbc2ffa0782d716f",
+      "350323e4a8682803da64b885066950c00c9470d99293174c5cd48c9f827f8cb7"
+     ]
+    },
+    {
+     "partner": "team",
+     "role": 0,
+     "orders": [
+      5,
+      5
+     ],
+     "actions": [
+      "174286c5e82f3194544d7d675fa9c4f44e0e362fa27dc4c57a29f1c601768462",
+      "03020c88c2eca9301e1915a512ba74571cedf3b2c6a224a0508141940ee7ba86"
+     ]
+    },
+    {
+     "partner": "team",
+     "role": 1,
+     "orders": [
+      7,
+      5
+     ],
+     "actions": [
+      "d6c8068f7994934a2039737e83a70a487f194473bfc61f0ab03be81770ab5cf0",
+      "d7fb60c50d03bd14abf99b408d3a6ce17b98131080bad1b7b0f0f4358d35bc09"
+     ]
+    }
+   ],
+   "src": [
+    {
+     "partner": "shared",
+     "role": 0,
+     "orders": [
+      6,
+      8
+     ],
+     "actions": [
+      "3ff3ed898aaa7f653b22d67c483c2f0736e5ea72171e564e1f0a7edfc7cf3dda",
+      "d2793afc9b1036a7fd4f9e5c00140c424a1f459d904f1e0a5cbdab90d9046bce"
+     ]
+    },
+    {
+     "partner": "shared",
+     "role": 1,
+     "orders": [
+      7,
+      5
+     ],
+     "actions": [
+      "d3bf1ce8aa74383a8fd2a26e8dd72d1c6c14fffe12623184fbc2ffa0782d716f",
+      "350323e4a8682803da64b885066950c00c9470d99293174c5cd48c9f827f8cb7"
+     ]
+    },
+    {
+     "partner": "team",
+     "role": 0,
+     "orders": [
+      5,
+      5
+     ],
+     "actions": [
+      "174286c5e82f3194544d7d675fa9c4f44e0e362fa27dc4c57a29f1c601768462",
+      "03020c88c2eca9301e1915a512ba74571cedf3b2c6a224a0508141940ee7ba86"
+     ]
+    },
+    {
+     "partner": "team",
+     "role": 1,
+     "orders": [
+      7,
+      5
+     ],
+     "actions": [
+      "d6c8068f7994934a2039737e83a70a487f194473bfc61f0ab03be81770ab5cf0",
+      "d7fb60c50d03bd14abf99b408d3a6ce17b98131080bad1b7b0f0f4358d35bc09"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "spec": {
+    "id": "bottleneck-8959138",
+    "family": "bottleneck",
+    "grid": [
+     "WWWWWPWWW",
+     "W       W",
+     "W   X   W",
+     "W   W   P",
+     "W   W   W",
+     "O   W   W",
+     "WWWBWWWWW"
+    ],
+    "starts": [
+     [
+      6,
+      3
+     ],
+     [
+      5,
+      1
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "4a0560e3f127a8d6115cc16329a323e069985f7f0c71e46a365be2e1a0281c06"
+   },
+   "partners": [
+    "neural",
+    "plain"
+   ],
+   "env": [
+    9169700,
+    9169701
+   ],
+   "seeds0": [
+    9179700,
+    9179701
+   ],
+   "seeds1": [
+    9189700,
+    9189701
+   ],
+   "base": [
+    {
+     "partner": "neural",
+     "role": 0,
+     "orders": [
+      6,
+      4
+     ],
+     "actions": [
+      "b955b3432828736a2847bfafeb52bd22aa7e114889ab10a1b1806095a4bf5d4c",
+      "2d8b62f4e8560b8b441abcec523c6def56ae2800d2744991a7234ce5ad9413ae"
+     ]
+    },
+    {
+     "partner": "neural",
+     "role": 1,
+     "orders": [
+      6,
+      6
+     ],
+     "actions": [
+      "dfe218dcbd47dbfec1e25542a17fdb8a1cb1972af34a04f59f92e5946158f72b",
+      "86d50fb0d0f050213a8dc3dee11a2af32ebe3e2324fd2797505a026b2b939b1f"
+     ]
+    },
+    {
+     "partner": "plain",
+     "role": 0,
+     "orders": [
+      6,
+      6
+     ],
+     "actions": [
+      "f2ebe906ebbccf1eb18da81e647f5658005045bca9c111698b0bc1c27b31070b",
+      "79bbcbc66d4c3daa19ec44b5f3d0643bdb6402e5c2ef8c579b33a2301582d4ae"
+     ]
+    },
+    {
+     "partner": "plain",
+     "role": 1,
+     "orders": [
+      6,
+      7
+     ],
+     "actions": [
+      "f549418806fa9811837d07f211ee19896fdf1a34e7cfbfbac359725775fbcb80",
+      "e44a69ea92088e44aed821bacee39b347ff45589bbf40e776c9c0829cdfa710a"
+     ]
+    }
+   ],
+   "src": [
+    {
+     "partner": "neural",
+     "role": 0,
+     "orders": [
+      6,
+      4
+     ],
+     "actions": [
+      "b955b3432828736a2847bfafeb52bd22aa7e114889ab10a1b1806095a4bf5d4c",
+      "2d8b62f4e8560b8b441abcec523c6def56ae2800d2744991a7234ce5ad9413ae"
+     ]
+    },
+    {
+     "partner": "neural",
+     "role": 1,
+     "orders": [
+      5,
+      6
+     ],
+     "actions": [
+      "c8866970f51ba36c8d794bac9706c506c730201f83748cda0c92f3c307710505",
+      "86d50fb0d0f050213a8dc3dee11a2af32ebe3e2324fd2797505a026b2b939b1f"
+     ]
+    },
+    {
+     "partner": "plain",
+     "role": 0,
+     "orders": [
+      6,
+      6
+     ],
+     "actions": [
+      "f2ebe906ebbccf1eb18da81e647f5658005045bca9c111698b0bc1c27b31070b",
+      "79bbcbc66d4c3daa19ec44b5f3d0643bdb6402e5c2ef8c579b33a2301582d4ae"
+     ]
+    },
+    {
+     "partner": "plain",
+     "role": 1,
+     "orders": [
+      6,
+      7
+     ],
+     "actions": [
+      "f549418806fa9811837d07f211ee19896fdf1a34e7cfbfbac359725775fbcb80",
+      "e44a69ea92088e44aed821bacee39b347ff45589bbf40e776c9c0829cdfa710a"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "spec": {
+    "id": "handoff-8959139",
+    "family": "handoff",
+    "grid": [
+     "WBWWWWW",
+     "W  W  W",
+     "W  W  W",
+     "W  W  P",
+     "O  W  P",
+     "W  W  W",
+     "WWWWXWW"
+    ],
+    "starts": [
+     [
+      1,
+      3
+     ],
+     [
+      4,
+      5
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "6f5eb82675246cacb80a30d281ebe7815e34b2ffb315caada4a78da7d1b880a1"
+   },
+   "partners": [
+    "team",
+    "direct"
+   ],
+   "env": [
+    9169800,
+    9169801
+   ],
+   "seeds0": [
+    9179800,
+    9179801
+   ],
+   "seeds1": [
+    9189800,
+    9189801
+   ],
+   "base": [
+    {
+     "partner": "team",
+     "role": 0,
+     "orders": [
+      11,
+      12
+     ],
+     "actions": [
+      "c340fec3763741c3c273c9ba1cb006d69efd853fdd0e97e2be7299de34110410",
+      "b231145f235bb9e249429bad1befc658f672b3c52bf13b4fd530871151ca626e"
+     ]
+    },
+    {
+     "partner": "team",
+     "role": 1,
+     "orders": [
+      13,
+      13
+     ],
+     "actions": [
+      "e8965e3c1e093a541e7fb92cf1412ee08964096dbef54f34eecf04a3638cd090",
+      "d7eb3646dc3f5afe04ee715e78abe716b492d73920daed7aba02515f1a825622"
+     ]
+    },
+    {
+     "partner": "direct",
+     "role": 0,
+     "orders": [
+      10,
+      2
+     ],
+     "actions": [
+      "9b48e90b64ea7f5c6efb9a4abe97509ece42487f3ba61144fdc8a7368ece489f",
+      "33f8bf8ca6220a0767749c4cb9ab6c413408272f0dc6736872a5999bf20876de"
+     ]
+    },
+    {
+     "partner": "direct",
+     "role": 1,
+     "orders": [
+      0,
+      10
+     ],
+     "actions": [
+      "f27607c1c30850b2ef721aa7190efc0eff958af91c5426ac081b2f833051bb18",
+      "4d349548936c27b4c04fc03ddb3c65fb598612ae5818e35a76cae85e12febc66"
+     ]
+    }
+   ],
+   "src": [
+    {
+     "partner": "team",
+     "role": 0,
+     "orders": [
+      11,
+      12
+     ],
+     "actions": [
+      "c340fec3763741c3c273c9ba1cb006d69efd853fdd0e97e2be7299de34110410",
+      "e77e0a31a459c6f92f969266dca3bc99f566b1241efc130f48f3d51e0f608501"
+     ]
+    },
+    {
+     "partner": "team",
+     "role": 1,
+     "orders": [
+      13,
+      13
+     ],
+     "actions": [
+      "e8965e3c1e093a541e7fb92cf1412ee08964096dbef54f34eecf04a3638cd090",
+      "d7eb3646dc3f5afe04ee715e78abe716b492d73920daed7aba02515f1a825622"
+     ]
+    },
+    {
+     "partner": "direct",
+     "role": 0,
+     "orders": [
+      10,
+      10
+     ],
+     "actions": [
+      "9b48e90b64ea7f5c6efb9a4abe97509ece42487f3ba61144fdc8a7368ece489f",
+      "8e45b779824668e96899bdcc52090ed2ebedb488914d9010f29eff9f033175a8"
+     ]
+    },
+    {
+     "partner": "direct",
+     "role": 1,
+     "orders": [
+      0,
+      10
+     ],
+     "actions": [
+      "88d971fc7084eb0c5678430510622ccac6ff8562d608ad98d14969444b0c4148",
+      "4d349548936c27b4c04fc03ddb3c65fb598612ae5818e35a76cae85e12febc66"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "spec": {
+    "id": "multiroom-8959140",
+    "family": "multiroom",
+    "grid": [
+     "WXWWWWWWW",
+     "W  W W  W",
+     "W  W    W",
+     "W  W W  O",
+     "W  W P  B",
+     "W  W W  W",
+     "W    W  W",
+     "W  W P  W",
+     "WWWWWWWWW"
+    ],
+    "starts": [
+     [
+      6,
+      3
+     ],
+     [
+      5,
+      2
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "30dd9626dbbdfb641676a9bf4fdc09c605aadef6c9dfb592e46c4a1d17c10331"
+   },
+   "partners": [
+    "plain",
+    "shared"
+   ],
+   "env": [
+    9169900,
+    9169901
+   ],
+   "seeds0": [
+    9179900,
+    9179901
+   ],
+   "seeds1": [
+    9189900,
+    9189901
+   ],
+   "base": [
+    {
+     "partner": "plain",
+     "role": 0,
+     "orders": [
+      7,
+      9
+     ],
+     "actions": [
+      "2008d207c50bea34633f661642cc93e03c081d8fcf893f16432715aa7f991182",
+      "1df83e0c4d9b405688628916d1b33f944bffc98f9eaf30314b68af136db8ee10"
+     ]
+    },
+    {
+     "partner": "plain",
+     "role": 1,
+     "orders": [
+      7,
+      8
+     ],
+     "actions": [
+      "ac61122ada90d7e5577d659fbf576a3db26d3942288a131fc0c7bb6b5d46bec1",
+      "396283d973f036d0ebd0b9b4c9f2052847e65002ce65c703d72cec0841564892"
+     ]
+    },
+    {
+     "partner": "shared",
+     "role": 0,
+     "orders": [
+      7,
+      7
+     ],
+     "actions": [
+      "0790c0eef237887c8c4fed0277d46f1cd709396a052c6d43d9a4fe196d2fdb35",
+      "e9990b7744320b8e57062a917d102a7f0a30ad5c3a58d8976ef9262678955b74"
+     ]
+    },
+    {
+     "partner": "shared",
+     "role": 1,
+     "orders": [
+      7,
+      6
+     ],
+     "actions": [
+      "e2b9aa6ab40ad6d04ad1486952898c1418505b74ff7170c550a8712ac25a71c9",
+      "1c851ab5eff755db7fa9ec03650ca6b37a7b5142ac58194b97523b6bb53e6e78"
+     ]
+    }
+   ],
+   "src": [
+    {
+     "partner": "plain",
+     "role": 0,
+     "orders": [
+      7,
+      9
+     ],
+     "actions": [
+      "9f8a770f5d416b4a8878be8a7680936238842875d35b057601181d7d87d6d993",
+      "1df83e0c4d9b405688628916d1b33f944bffc98f9eaf30314b68af136db8ee10"
+     ]
+    },
+    {
+     "partner": "plain",
+     "role": 1,
+     "orders": [
+      6,
+      8
+     ],
+     "actions": [
+      "6535ae5751300b0c3e8984ec2804adf1aee69f17a339cbd6b91ca69c4e10dc92",
+      "a190d3bf57518d297b8f2e868105518120abdf6179d1c3584b407de711094d6a"
+     ]
+    },
+    {
+     "partner": "shared",
+     "role": 0,
+     "orders": [
+      7,
+      7
+     ],
+     "actions": [
+      "0790c0eef237887c8c4fed0277d46f1cd709396a052c6d43d9a4fe196d2fdb35",
+      "e9990b7744320b8e57062a917d102a7f0a30ad5c3a58d8976ef9262678955b74"
+     ]
+    },
+    {
+     "partner": "shared",
+     "role": 1,
+     "orders": [
+      7,
+      2
+     ],
+     "actions": [
+      "e2b9aa6ab40ad6d04ad1486952898c1418505b74ff7170c550a8712ac25a71c9",
+      "901be29630b26f72be92cfa58eafc969523aa1f395ab6267b009b14c8b5b4778"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "spec": {
+    "id": "open-8959141",
+    "family": "open",
+    "grid": [
+     "WPWWOXW",
+     "W     W",
+     "W     W",
+     "W     W",
+     "W     W",
+     "B     W",
+     "WWWWPWW"
+    ],
+    "starts": [
+     [
+      5,
+      5
+     ],
+     [
+      4,
+      1
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "319d19c17a8132fe5d777af535ef31aa8d7d4f795daa1b28aee5bd889f4dd00d"
+   },
+   "partners": [
+    "shared",
+    "team"
+   ],
+   "env": [
+    9170000,
+    9170001
+   ],
+   "seeds0": [
+    9180000,
+    9180001
+   ],
+   "seeds1": [
+    9190000,
+    9190001
+   ],
+   "base": [
+    {
+     "partner": "shared",
+     "role": 0,
+     "orders": [
+      12,
+      13
+     ],
+     "actions": [
+      "247e5f879968841f40652183d4383d5200135a73e1ab3854f62323ed5eaa447e",
+      "fe642457711a353a1f90c3acd1a0d8e78861ce529def0bb9ef9801aed082d9d2"
+     ]
+    },
+    {
+     "partner": "shared",
+     "role": 1,
+     "orders": [
+      14,
+      13
+     ],
+     "actions": [
+      "3f51d286ff613e73a83f092649ad5010372ec2feac6e7a7425ab5b048ab808d5",
+      "63f8a80b9b8ef2465b8c9e7af78338731830166f10481b61533eae4458581fcb"
+     ]
+    },
+    {
+     "partner": "team",
+     "role": 0,
+     "orders": [
+      13,
+      14
+     ],
+     "actions": [
+      "8af868c70a13f9678b11111ce505f21666ba9d4db1e97a50ae0d750838658913",
+      "997a1bc808424246cab1c8cda1d1031fe2cd739773f8526747b36d6891301f56"
+     ]
+    },
+    {
+     "partner": "team",
+     "role": 1,
+     "orders": [
+      13,
+      13
+     ],
+     "actions": [
+      "e333be6cd95249a4ba259d793625d92629f707354489835f8c62f171d13b4796",
+      "293d042727857d4260d69ca9505f0c41dd1d0058f11d21e01e6b91c6ac064e13"
+     ]
+    }
+   ],
+   "src": [
+    {
+     "partner": "shared",
+     "role": 0,
+     "orders": [
+      13,
+      13
+     ],
+     "actions": [
+      "41e80f7e5dedee18ff27d1ffdc19d07fe5a27d8b05ed6fd6dc252ef16f87fdb7",
+      "dd12ebb799500ff6d0114abbc7711183d9b74ea84db629c96bc96b1edce5d85d"
+     ]
+    },
+    {
+     "partner": "shared",
+     "role": 1,
+     "orders": [
+      14,
+      13
+     ],
+     "actions": [
+      "abc04ebe6bef1a41c5de46ffb22a7126e909dd9c3b21a8bef3a6221e1142a847",
+      "3f3c8c71d43b06e7d5c593298e64d1437384e4d2d7937c2c4ee5d02f4fdc12b4"
+     ]
+    },
+    {
+     "partner": "team",
+     "role": 0,
+     "orders": [
+      13,
+      14
+     ],
+     "actions": [
+      "515165190140ca6fa73153b3c1d79b11eb0653426d54a2c6de45657abafff468",
+      "a12ffc2411d30cc0c2980b1ed536d145979f917352798b37bc3116e1bf37f3f9"
+     ]
+    },
+    {
+     "partner": "team",
+     "role": 1,
+     "orders": [
+      13,
+      14
+     ],
+     "actions": [
+      "99a9f89bc923e1d5672fc7fe0f6abb2e9a529309ffc134dbbdcf58c83d6a8f60",
+      "85bc91e8dc826bf662f442f7128f84f292244677cc27b9a6508bd474d667aba2"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "spec": {
+    "id": "ring-8959142",
+    "family": "ring",
+    "grid": [
+     "WWWWWWW",
+     "W     W",
+     "W WWW X",
+     "W WWW W",
+     "P WWW W",
+     "W     W",
+     "WWOPBWW"
+    ],
+    "starts": [
+     [
+      1,
+      5
+     ],
+     [
+      3,
+      5
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "e776f26ad33cda05d2016c07fe15d38bbe23663cbb63d1ae55648f679902caae"
+   },
+   "partners": [
+    "neural",
+    "plain"
+   ],
+   "env": [
+    9170100,
+    9170101
+   ],
+   "seeds0": [
+    9180100,
+    9180101
+   ],
+   "seeds1": [
+    9190100,
+    9190101
+   ],
+   "base": [
+    {
+     "partner": "neural",
+     "role": 0,
+     "orders": [
+      6,
+      7
+     ],
+     "actions": [
+      "fe78d5e4b6e7685a4bde258513604848ca7139a04baff3e5dc8e71bfb2896a77",
+      "62341c1011e7fd985e198ffc683f746891345739b135d62b6c9ed8057abe5361"
+     ]
+    },
+    {
+     "partner": "neural",
+     "role": 1,
+     "orders": [
+      8,
+      6
+     ],
+     "actions": [
+      "b33d582ec17fe512a5802b21a9d16d0aea781a53cc1feaae9663448aa1da91e1",
+      "1152702789558fb3556f1ac5c282c4a0f8b3b00f7af974964bff8d43e327f0c7"
+     ]
+    },
+    {
+     "partner": "plain",
+     "role": 0,
+     "orders": [
+      7,
+      10
+     ],
+     "actions": [
+      "1eff87b97665ae2596553dc9576c33b5bf9d866de4557c63a430e93f1c7040c9",
+      "757dd8ec73f513dd816c4bcfaeec84c1fb2678efbd549a5f7b3abd62393a754e"
+     ]
+    },
+    {
+     "partner": "plain",
+     "role": 1,
+     "orders": [
+      10,
+      10
+     ],
+     "actions": [
+      "fbdef4ce64c96498e96fe971890e73dbb0f2f255d830f24781a927e520f5c1a5",
+      "37e6aea387654a55fbaf49934eefe8e14a6113af69a41787f2c72c0c4a484ddf"
+     ]
+    }
+   ],
+   "src": [
+    {
+     "partner": "neural",
+     "role": 0,
+     "orders": [
+      6,
+      7
+     ],
+     "actions": [
+      "fe78d5e4b6e7685a4bde258513604848ca7139a04baff3e5dc8e71bfb2896a77",
+      "62341c1011e7fd985e198ffc683f746891345739b135d62b6c9ed8057abe5361"
+     ]
+    },
+    {
+     "partner": "neural",
+     "role": 1,
+     "orders": [
+      8,
+      6
+     ],
+     "actions": [
+      "b33d582ec17fe512a5802b21a9d16d0aea781a53cc1feaae9663448aa1da91e1",
+      "1152702789558fb3556f1ac5c282c4a0f8b3b00f7af974964bff8d43e327f0c7"
+     ]
+    },
+    {
+     "partner": "plain",
+     "role": 0,
+     "orders": [
+      7,
+      10
+     ],
+     "actions": [
+      "1eff87b97665ae2596553dc9576c33b5bf9d866de4557c63a430e93f1c7040c9",
+      "757dd8ec73f513dd816c4bcfaeec84c1fb2678efbd549a5f7b3abd62393a754e"
+     ]
+    },
+    {
+     "partner": "plain",
+     "role": 1,
+     "orders": [
+      10,
+      10
+     ],
+     "actions": [
+      "fbdef4ce64c96498e96fe971890e73dbb0f2f255d830f24781a927e520f5c1a5",
+      "37e6aea387654a55fbaf49934eefe8e14a6113af69a41787f2c72c0c4a484ddf"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "spec": {
+    "id": "bottleneck-8959143",
+    "family": "bottleneck",
+    "grid": [
+     "WWPWWWW",
+     "W     W",
+     "W  W  W",
+     "W  B  P",
+     "W  W  W",
+     "W  W  W",
+     "WWWWXOW"
+    ],
+    "starts": [
+     [
+      4,
+      2
+     ],
+     [
+      5,
+      1
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "4445299a2a4c8d67e6531085093deeb887035c3970706e7a82b9dfbc0f9fc824"
+   },
+   "partners": [
+    "team",
+    "direct"
+   ],
+   "env": [
+    9170200,
+    9170201
+   ],
+   "seeds0": [
+    9180200,
+    9180201
+   ],
+   "seeds1": [
+    9190200,
+    9190201
+   ],
+   "base": [
+    {
+     "partner": "team",
+     "role": 0,
+     "orders": [
+      12,
+      12
+     ],
+     "actions": [
+      "02613afc972845bc1ae5414dabe12ba04696a329ea8181fb8c047c1cdda0958b",
+      "2cb70cbc34698f97ae0f2686f177f4d163863e82fff746ce730efa47c78c9a9e"
+     ]
+    },
+    {
+     "partner": "team",
+     "role": 1,
+     "orders": [
+      12,
+      11
+     ],
+     "actions": [
+      "3fae7660d8e8bf7863d85a38d9b24e729cd7e93953fef7e5b1d670cc4a085039",
+      "ab42cee3e2a116423b0b4b3a9c8370c7d138653aedbe82d334a5b5c0b62cf122"
+     ]
+    },
+    {
+     "partner": "direct",
+     "role": 0,
+     "orders": [
+      5,
+      9
+     ],
+     "actions": [
+      "a4bf6f1368c19ea4caed71d6928eb4bfb21e51a05708f3e7c7e78de550771533",
+      "c572368aead95cacf4e346846ca6c1deebb822c67f29b53e0347e6bd5ab36be8"
+     ]
+    },
+    {
+     "partner": "direct",
+     "role": 1,
+     "orders": [
+      8,
+      9
+     ],
+     "actions": [
+      "68bcddea752f0f593ac2df69a671813b323a3dea136b0c371a82a563f6753e13",
+      "4da262f08d01212e7d6fd956f2aecd4404e79c5a9f45bc92c3d8c6078c755c0a"
+     ]
+    }
+   ],
+   "src": [
+    {
+     "partner": "team",
+     "role": 0,
+     "orders": [
+      12,
+      12
+     ],
+     "actions": [
+      "02613afc972845bc1ae5414dabe12ba04696a329ea8181fb8c047c1cdda0958b",
+      "2cb70cbc34698f97ae0f2686f177f4d163863e82fff746ce730efa47c78c9a9e"
+     ]
+    },
+    {
+     "partner": "team",
+     "role": 1,
+     "orders": [
+      12,
+      12
+     ],
+     "actions": [
+      "3fae7660d8e8bf7863d85a38d9b24e729cd7e93953fef7e5b1d670cc4a085039",
+      "d22ecef050209c7abac7bcc2cd3fb641bc9ceca76229c004bd517c3bdab4a4cd"
+     ]
+    },
+    {
+     "partner": "direct",
+     "role": 0,
+     "orders": [
+      5,
+      10
+     ],
+     "actions": [
+      "a4bf6f1368c19ea4caed71d6928eb4bfb21e51a05708f3e7c7e78de550771533",
+      "c7839c37916ee3999939978364411c85405c4935f73e887e5f8d8c32d693e533"
+     ]
+    },
+    {
+     "partner": "direct",
+     "role": 1,
+     "orders": [
+      8,
+      9
+     ],
+     "actions": [
+      "68bcddea752f0f593ac2df69a671813b323a3dea136b0c371a82a563f6753e13",
+      "4da262f08d01212e7d6fd956f2aecd4404e79c5a9f45bc92c3d8c6078c755c0a"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 23,
+   "spec": {
+    "id": "handoff-8959144",
+    "family": "handoff",
+    "grid": [
+     "WWWOWWWPW",
+     "B   W   W",
+     "W   W   W",
+     "W   W   W",
+     "W   W   W",
+     "W   W   X",
+     "WWWWWPWWW"
+    ],
+    "starts": [
+     [
+      3,
+      5
+     ],
+     [
+      7,
+      2
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "2e6bd7070611665cd1e9931c885f2ea76f26eb615ef9fe72119bb61e0208705e"
+   },
+   "partners": [
+    "plain",
+    "shared"
+   ],
+   "env": [
+    9170300,
+    9170301
+   ],
+   "seeds0": [
+    9180300,
+    9180301
+   ],
+   "seeds1": [
+    9190300,
+    9190301
+   ],
+   "base": [
+    {
+     "partner": "plain",
+     "role": 0,
+     "orders": [
+      5,
+      5
+     ],
+     "actions": [
+      "017de324460e9bfe7220f651b2cf151edb44108507145aa2f79c519ccec00992",
+      "7ff9a747ee9bcaa735231eef9cd37057887bce11a6bf9f8858d873d7b04a4de9"
+     ]
+    },
+    {
+     "partner": "plain",
+     "role": 1,
+     "orders": [
+      6,
+      5
+     ],
+     "actions": [
+      "8b54cb8148db2f377371037e9694a5fefa2179c77dc5355ce9c995c5cee3dbde",
+      "315a75179b90eed57365bc841630eefa4eeea20f170a363956cb97c04e3f9eb5"
+     ]
+    },
+    {
+     "partner": "shared",
+     "role": 0,
+     "orders": [
+      8,
+      10
+     ],
+     "actions": [
+      "ed69edb6dd3f1ddcacd33ec0325673af0f2b4ea811c6e97affacbdb7f9b2111a",
+      "fa7a05eeea24ad4f68eb4c1fa805a3ae5d063a3e36e6a103a75e8188360b461a"
+     ]
+    },
+    {
+     "partner": "shared",
+     "role": 1,
+     "orders": [
+      10,
+      8
+     ],
+     "actions": [
+      "00e9c372dd2d86df862dc757f84d67cefdfd76a709be9fc947851e64836faea1",
+      "83f8a5427d6e61d02c296376036f2b023fe7641a5cf4510088a649f1980758a3"
+     ]
+    }
+   ],
+   "src": [
+    {
+     "partner": "plain",
+     "role": 0,
+     "orders": [
+      5,
+      5
+     ],
+     "actions": [
+      "017de324460e9bfe7220f651b2cf151edb44108507145aa2f79c519ccec00992",
+      "7ff9a747ee9bcaa735231eef9cd37057887bce11a6bf9f8858d873d7b04a4de9"
+     ]
+    },
+    {
+     "partner": "plain",
+     "role": 1,
+     "orders": [
+      6,
+      5
+     ],
+     "actions": [
+      "6b0503b00e38c992c3461c9f8d72adc28800091af4ffa4baca0affac6134ba75",
+      "315a75179b90eed57365bc841630eefa4eeea20f170a363956cb97c04e3f9eb5"
+     ]
+    },
+    {
+     "partner": "shared",
+     "role": 0,
+     "orders": [
+      8,
+      10
+     ],
+     "actions": [
+      "ed69edb6dd3f1ddcacd33ec0325673af0f2b4ea811c6e97affacbdb7f9b2111a",
+      "fa7a05eeea24ad4f68eb4c1fa805a3ae5d063a3e36e6a103a75e8188360b461a"
+     ]
+    },
+    {
+     "partner": "shared",
+     "role": 1,
+     "orders": [
+      10,
+      8
+     ],
+     "actions": [
+      "00e9c372dd2d86df862dc757f84d67cefdfd76a709be9fc947851e64836faea1",
+      "83f8a5427d6e61d02c296376036f2b023fe7641a5cf4510088a649f1980758a3"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 24,
+   "spec": {
+    "id": "multiroom-8959145",
+    "family": "multiroom",
+    "grid": [
+     "WWPWOWWWW",
+     "W  W W  W",
+     "W  W W  W",
+     "W  W W  W",
+     "W  W W  W",
+     "W  W    B",
+     "W  W W  X",
+     "W    W  W",
+     "WWWWWWWPW"
+    ],
+    "starts": [
+     [
+      2,
+      4
+     ],
+     [
+      4,
+      1
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "c38f7863fc7e088565ed4fae1f4cb823ff142009ef7819fc9ba093e64ccccf15"
+   },
+   "partners": [
+    "direct",
+    "neural"
+   ],
+   "env": [
+    9170400,
+    9170401
+   ],
+   "seeds0": [
+    9180400,
+    9180401
+   ],
+   "seeds1": [
+    9190400,
+    9190401
+   ],
+   "base": [
+    {
+     "partner": "direct",
+     "role": 0,
+     "orders": [
+      4,
+      3
+     ],
+     "actions": [
+      "9df774c84bb7fece113ffa85f3db02f5f9dcf82d7951489f3d6d8c6d5101c53b",
+      "6c61f81c0ff425006f6fc4bc87e3d948aa9e3bad40f38f81cd16cc329465e9bf"
+     ]
+    },
+    {
+     "partner": "direct",
+     "role": 1,
+     "orders": [
+      6,
+      4
+     ],
+     "actions": [
+      "ed17b43af5afa8767db03ee34c857a1bbd1976c7b21e59fe289d0f7bf0aa149d",
+      "e0ae6f91670718ebcd03c802f5ec1d4bcd0e24b1e0ce4a02304dfcb0e555aa78"
+     ]
+    },
+    {
+     "partner": "neural",
+     "role": 0,
+     "orders": [
+      5,
+      2
+     ],
+     "actions": [
+      "8002c0101f6ddf8c8e117e3b5adc449039d24d120d14b17cbf7c474ac40b9fac",
+      "c6bb72726fbf2a5de3ddaee16e027b0b8fa42a65e8ce195d448a025b4c271dda"
+     ]
+    },
+    {
+     "partner": "neural",
+     "role": 1,
+     "orders": [
+      3,
+      4
+     ],
+     "actions": [
+      "4322bc9c17bb7656e08618af2cf11d773d83887ed07fdcef2aa8c5a8a904cf0e",
+      "8ecbfdbee1ac87d7e63344e6608e26e231ad3ffffba4ada17f54c6a6e9923a51"
+     ]
+    }
+   ],
+   "src": [
+    {
+     "partner": "direct",
+     "role": 0,
+     "orders": [
+      3,
+      2
+     ],
+     "actions": [
+      "d29af4582cab4bda3bd86f27f795b30badcdc83dc9aabb3a2bcc4076b57e0ecf",
+      "7ee08da750363657853f46bc5035daa49146350966c7081ce086f2402cf9e5a3"
+     ]
+    },
+    {
+     "partner": "direct",
+     "role": 1,
+     "orders": [
+      6,
+      3
+     ],
+     "actions": [
+      "3b666b10ec470efadf402181022e6d3962eee834cd487d863f758fe61886fa0e",
+      "b3568dfbea6d8b6573400b84e39f60c149cf7460934b5db6f834d6e92dbfce53"
+     ]
+    },
+    {
+     "partner": "neural",
+     "role": 0,
+     "orders": [
+      4,
+      2
+     ],
+     "actions": [
+      "2bbc34237709b79b401b0cad8fd837f1e5bf70cc5a8853e762251f1bc6be0f30",
+      "d8d3badb88de189b2249f26a2c8dc5de47568b7f1892fb2cc0f786768751b4f9"
+     ]
+    },
+    {
+     "partner": "neural",
+     "role": 1,
+     "orders": [
+      3,
+      4
+     ],
+     "actions": [
+      "4322bc9c17bb7656e08618af2cf11d773d83887ed07fdcef2aa8c5a8a904cf0e",
+      "9313a723ffdd2cb6217e5e902233d82f643cd0b9641e3801abc5ae4501aa8fc6"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 25,
+   "spec": {
+    "id": "open-8959146",
+    "family": "open",
+    "grid": [
+     "WWWWWWWWW",
+     "W       W",
+     "W       P",
+     "W       W",
+     "W       W",
+     "O       W",
+     "W       W",
+     "B       W",
+     "WPWWWWXWW"
+    ],
+    "starts": [
+     [
+      6,
+      6
+     ],
+     [
+      4,
+      1
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "fadb2da1188320342329c9369996ea2a89fa5dde631ddd4209e1f4f103a92b22"
+   },
+   "partners": [
+    "neural",
+    "plain"
+   ],
+   "env": [
+    9170500,
+    9170501
+   ],
+   "seeds0": [
+    9180500,
+    9180501
+   ],
+   "seeds1": [
+    9190500,
+    9190501
+   ],
+   "base": [
+    {
+     "partner": "neural",
+     "role": 0,
+     "orders": [
+      9,
+      10
+     ],
+     "actions": [
+      "94f2b42dfbfd91251768516979beba1ebd596f30fa14953f9129ba97c57480db",
+      "6f816e7451d75364a757fde62946d9c355521d0a1cf8c0397aa1e8a3416e7689"
+     ]
+    },
+    {
+     "partner": "neural",
+     "role": 1,
+     "orders": [
+      7,
+      10
+     ],
+     "actions": [
+      "d1413b2b84f670cb0ad0d7ad0d45ff6ae89f6883d66a6a7890bd8c6c7b4cf1a8",
+      "ac263fd3ba5c7379d50a1643a1e214784d5dd096663f281c3b52fe3fee5a71f7"
+     ]
+    },
+    {
+     "partner": "plain",
+     "role": 0,
+     "orders": [
+      10,
+      10
+     ],
+     "actions": [
+      "fa239e88a62e9730ec3647cb45136733528a8d3b1104eb632f5b0c200390006d",
+      "1e1f0d39598bc6e8038ad00fa28a30a6e11231ef25c8de43f71e1e2e2b619fd2"
+     ]
+    },
+    {
+     "partner": "plain",
+     "role": 1,
+     "orders": [
+      9,
+      8
+     ],
+     "actions": [
+      "ebfb7be0307f59625556342ca131e1eb178b9bddc9e0d8c89dc6f21fae724014",
+      "ec4d227b2b75d5ac6c4608849f3b792274816409981313352abd81613aee97bf"
+     ]
+    }
+   ],
+   "src": [
+    {
+     "partner": "neural",
+     "role": 0,
+     "orders": [
+      11,
+      10
+     ],
+     "actions": [
+      "41dd182b3003f40bffe3a2e7a95c2b6a069eb48c7f50a184ca058c388c1cdd41",
+      "46f568d729f47e441264a5a0a70ee0a9d31a188331e0a71b515a5f0bef3ca53a"
+     ]
+    },
+    {
+     "partner": "neural",
+     "role": 1,
+     "orders": [
+      9,
+      10
+     ],
+     "actions": [
+      "513656920c9ef423374a1f9a21970c0547758a90b3a890e726629668bb20912d",
+      "e3765e565f50bab8fed6a72d026404b35edc125347710857d6159ff90bbdf6e4"
+     ]
+    },
+    {
+     "partner": "plain",
+     "role": 0,
+     "orders": [
+      9,
+      9
+     ],
+     "actions": [
+      "b52be430ad58ac487760bfb84037b4e37ee047fc1372a421f8dce8196cce7cff",
+      "0a35e22b941432fe06242ec385cd9df75028fb8644d59a88a7e285e8df62292f"
+     ]
+    },
+    {
+     "partner": "plain",
+     "role": 1,
+     "orders": [
+      10,
+      10
+     ],
+     "actions": [
+      "3b60c34573014ad6c5546643bb66b5dbe4f747a96774cb710a98ab99fbf8e50b",
+      "d93fdc7e7060ea3d6c4f0260053bdf38b8cc06c623c14aa35fab1707fb329944"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 26,
+   "spec": {
+    "id": "ring-8959147",
+    "family": "ring",
+    "grid": [
+     "WWWWWWW",
+     "W     W",
+     "W WWW W",
+     "W WWW W",
+     "P XWW W",
+     "B     W",
+     "WOPWWWW"
+    ],
+    "starts": [
+     [
+      5,
+      3
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "9ce39823dbae1bc7214f8710577b6bf2dc244e41c191319a01b596c780032160"
+   },
+   "partners": [
+    "team",
+    "direct"
+   ],
+   "env": [
+    9170600,
+    9170601
+   ],
+   "seeds0": [
+    9180600,
+    9180601
+   ],
+   "seeds1": [
+    9190600,
+    9190601
+   ],
+   "base": [
+    {
+     "partner": "team",
+     "role": 0,
+     "orders": [
+      15,
+      14
+     ],
+     "actions": [
+      "0d84e5f3e76fb90986fb8bf45bdb9a2820424e235d0c5ef12fc37c98216fdaf5",
+      "67dff1ab237b857746ec49c52c7fcebcab938a9a95e29fa8755082aee3c0ef5e"
+     ]
+    },
+    {
+     "partner": "team",
+     "role": 1,
+     "orders": [
+      14,
+      15
+     ],
+     "actions": [
+      "d2537905801373dcdf7601b0359ebded2cc6c556b3ec86b4ab0e73f6c27fd8c9",
+      "1f771241f328b275063ebc3cb20efd5fb38ce201f70f1f822288568a05fef5db"
+     ]
+    },
+    {
+     "partner": "direct",
+     "role": 0,
+     "orders": [
+      10,
+      13
+     ],
+     "actions": [
+      "eb24f581fed21c1a0a8ae2539b1e8d1d1ab2a52add898871b1d0c44e0ebd1cb5",
+      "387e53bc27601f6bb9c4ab49d9465027ce49495313b079e6e765ee01a1623b01"
+     ]
+    },
+    {
+     "partner": "direct",
+     "role": 1,
+     "orders": [
+      10,
+      7
+     ],
+     "actions": [
+      "a8afa3670411f487136890041397f1bc34f6543c8fa0869ab23890d1daef0966",
+      "046b41e81301d2232dde921371d2f91fff019b70b013ac95c46e589f4aae6d72"
+     ]
+    }
+   ],
+   "src": [
+    {
+     "partner": "team",
+     "role": 0,
+     "orders": [
+      15,
+      14
+     ],
+     "actions": [
+      "0d84e5f3e76fb90986fb8bf45bdb9a2820424e235d0c5ef12fc37c98216fdaf5",
+      "67dff1ab237b857746ec49c52c7fcebcab938a9a95e29fa8755082aee3c0ef5e"
+     ]
+    },
+    {
+     "partner": "team",
+     "role": 1,
+     "orders": [
+      14,
+      15
+     ],
+     "actions": [
+      "d2537905801373dcdf7601b0359ebded2cc6c556b3ec86b4ab0e73f6c27fd8c9",
+      "1f771241f328b275063ebc3cb20efd5fb38ce201f70f1f822288568a05fef5db"
+     ]
+    },
+    {
+     "partner": "direct",
+     "role": 0,
+     "orders": [
+      10,
+      13
+     ],
+     "actions": [
+      "eb24f581fed21c1a0a8ae2539b1e8d1d1ab2a52add898871b1d0c44e0ebd1cb5",
+      "387e53bc27601f6bb9c4ab49d9465027ce49495313b079e6e765ee01a1623b01"
+     ]
+    },
+    {
+     "partner": "direct",
+     "role": 1,
+     "orders": [
+      10,
+      7
+     ],
+     "actions": [
+      "a8afa3670411f487136890041397f1bc34f6543c8fa0869ab23890d1daef0966",
+      "046b41e81301d2232dde921371d2f91fff019b70b013ac95c46e589f4aae6d72"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 27,
+   "spec": {
+    "id": "bottleneck-8959148",
+    "family": "bottleneck",
+    "grid": [
+     "WOWWWWW",
+     "W  W  W",
+     "W  W  W",
+     "X  W  P",
+     "W  W  W",
+     "W     P",
+     "WWWBWWW"
+    ],
+    "starts": [
+     [
+      5,
+      4
+     ],
+     [
+      1,
+      4
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "473a46518b283b9cf28153b71cb8dcf22ce8efb2c962387f5b85eaab4a931db0"
+   },
+   "partners": [
+    "plain",
+    "shared"
+   ],
+   "env": [
+    9170700,
+    9170701
+   ],
+   "seeds0": [
+    9180700,
+    9180701
+   ],
+   "seeds1": [
+    9190700,
+    9190701
+   ],
+   "base": [
+    {
+     "partner": "plain",
+     "role": 0,
+     "orders": [
+      7,
+      6
+     ],
+     "actions": [
+      "2a24ee766e4718494d3999ba2edaf674b1265686087058f147460e4fd00a317a",
+      "935f8cfd5338e629ba43a457fa1ac9011db1b5977718aedbc7e1346836166318"
+     ]
+    },
+    {
+     "partner": "plain",
+     "role": 1,
+     "orders": [
+      7,
+      6
+     ],
+     "actions": [
+      "8d60ccad5e4ef34530e04eb5863b5da7da87f5123c1182a22a6e563c567c4844",
+      "4b2587951417aacbb890923d035a96e1f070915ca92d860b822fa7796c2acd96"
+     ]
+    },
+    {
+     "partner": "shared",
+     "role": 0,
+     "orders": [
+      7,
+      7
+     ],
+     "actions": [
+      "a5615041e9d8daf6e915a2e6bf14e18dd01dbb2f34712ec1a38ccf36727b1907",
+      "a381c1420865e9b68829feec38468301fd23efb44565a5114907a81930ace2fd"
+     ]
+    },
+    {
+     "partner": "shared",
+     "role": 1,
+     "orders": [
+      8,
+      7
+     ],
+     "actions": [
+      "ac1a3ecc6ef18b1d79dfdcd73ef5fb33f7a691700b33686103ce6d2bd0df4316",
+      "d7c4a8ec73da9c57e6902ea6bfe4961d9b81f3b85a4d410f7bdcd7a7fb72864f"
+     ]
+    }
+   ],
+   "src": [
+    {
+     "partner": "plain",
+     "role": 0,
+     "orders": [
+      7,
+      6
+     ],
+     "actions": [
+      "bb44cb422ae1eefd911109f3443c1449571353181660bacb67e5f5da6dda0374",
+      "f1ffb8416fe3a9d1edca1f98f4918e58a703e686220bf9172a647e5277b429fb"
+     ]
+    },
+    {
+     "partner": "plain",
+     "role": 1,
+     "orders": [
+      7,
+      6
+     ],
+     "actions": [
+      "8d60ccad5e4ef34530e04eb5863b5da7da87f5123c1182a22a6e563c567c4844",
+      "4b2587951417aacbb890923d035a96e1f070915ca92d860b822fa7796c2acd96"
+     ]
+    },
+    {
+     "partner": "shared",
+     "role": 0,
+     "orders": [
+      7,
+      7
+     ],
+     "actions": [
+      "a5615041e9d8daf6e915a2e6bf14e18dd01dbb2f34712ec1a38ccf36727b1907",
+      "a381c1420865e9b68829feec38468301fd23efb44565a5114907a81930ace2fd"
+     ]
+    },
+    {
+     "partner": "shared",
+     "role": 1,
+     "orders": [
+      8,
+      7
+     ],
+     "actions": [
+      "ac1a3ecc6ef18b1d79dfdcd73ef5fb33f7a691700b33686103ce6d2bd0df4316",
+      "d7c4a8ec73da9c57e6902ea6bfe4961d9b81f3b85a4d410f7bdcd7a7fb72864f"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 28,
+   "spec": {
+    "id": "handoff-8959149",
+    "family": "handoff",
+    "grid": [
+     "WWBWWWWWW",
+     "W   W   W",
+     "W   W   W",
+     "O   W   W",
+     "W   W   W",
+     "W   W   W",
+     "WWWWWPPXW"
+    ],
+    "starts": [
+     [
+      1,
+      1
+     ],
+     [
+      7,
+      1
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "6804110d4897ab90e01146a7e52dd6ca4075feccd35478af61c7f017779b9c0e"
+   },
+   "partners": [
+    "direct",
+    "neural"
+   ],
+   "env": [
+    9170800,
+    9170801
+   ],
+   "seeds0": [
+    9180800,
+    9180801
+   ],
+   "seeds1": [
+    9190800,
+    9190801
+   ],
+   "base": [
+    {
+     "partner": "direct",
+     "role": 0,
+     "orders": [
+      9,
+      9
+     ],
+     "actions": [
+      "24a8980eb398641da2e15ea5710318a5ca6d453cd6db6ec68bdaf290868c0746",
+      "ca4275dce6701fb57e85864de419c2319ca8c516794878c8ebb0558b3c035abc"
+     ]
+    },
+    {
+     "partner": "direct",
+     "role": 1,
+     "orders": [
+      3,
+      10
+     ],
+     "actions": [
+      "f36210f6196bb613d68a3c1ae77fb86a785ce326755e5e0ee8e605cb065fba53",
+      "e727e41d3c16d4b5897604e96df42a1c517b92c73a670a84a685cf9ab0dfe63d"
+     ]
+    },
+    {
+     "partner": "neural",
+     "role": 0,
+     "orders": [
+      5,
+      10
+     ],
+     "actions": [
+      "7b4bda236f73b96c8bbd8869ecab45e478c640d524e4b55bc412c6392d3ae93a",
+      "22837536a71fb1c1074914f064481d3043b60e4b9adc85c91dd7aeb09166c5eb"
+     ]
+    },
+    {
+     "partner": "neural",
+     "role": 1,
+     "orders": [
+      7,
+      5
+     ],
+     "actions": [
+      "b1079e2346398d1ccbdb294c10bac035eaf6d6367347dbaf92d6dc0d1ffb2d6b",
+      "9fdd452a951ce51b3edc034195498fbb0355098fa464a83cb5045af24426e68e"
+     ]
+    }
+   ],
+   "src": [
+    {
+     "partner": "direct",
+     "role": 0,
+     "orders": [
+      9,
+      9
+     ],
+     "actions": [
+      "24a8980eb398641da2e15ea5710318a5ca6d453cd6db6ec68bdaf290868c0746",
+      "a3739160738c705f5ea161b83006422314ed00fcce34f708f91d5ae960f0a86e"
+     ]
+    },
+    {
+     "partner": "direct",
+     "role": 1,
+     "orders": [
+      3,
+      10
+     ],
+     "actions": [
+      "f36210f6196bb613d68a3c1ae77fb86a785ce326755e5e0ee8e605cb065fba53",
+      "e727e41d3c16d4b5897604e96df42a1c517b92c73a670a84a685cf9ab0dfe63d"
+     ]
+    },
+    {
+     "partner": "neural",
+     "role": 0,
+     "orders": [
+      5,
+      9
+     ],
+     "actions": [
+      "7b4bda236f73b96c8bbd8869ecab45e478c640d524e4b55bc412c6392d3ae93a",
+      "591996430778e240c7e05e357bbaebcb433413804b294ebeeb79193aa7382f3c"
+     ]
+    },
+    {
+     "partner": "neural",
+     "role": 1,
+     "orders": [
+      8,
+      5
+     ],
+     "actions": [
+      "87f03cef48877162475e90618c94658b051eb83b702854c9f8426d4c0bc7778c",
+      "9fdd452a951ce51b3edc034195498fbb0355098fa464a83cb5045af24426e68e"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 29,
+   "spec": {
+    "id": "multiroom-8959150",
+    "family": "multiroom",
+    "grid": [
+     "WWWWWWWWW",
+     "W  W W  W",
+     "P  B    W",
+     "W  W X  W",
+     "W  W W  W",
+     "O    P  W",
+     "W  W W  W",
+     "W  W W  W",
+     "WWWWWWWWW"
+    ],
+    "starts": [
+     [
+      7,
+      5
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "3a4c749b128456d2cd4e02a144f8fc9550d92cee74333dc49a7b87e2f9330ad9"
+   },
+   "partners": [
+    "shared",
+    "team"
+   ],
+   "env": [
+    9170900,
+    9170901
+   ],
+   "seeds0": [
+    9180900,
+    9180901
+   ],
+   "seeds1": [
+    9190900,
+    9190901
+   ],
+   "base": [
+    {
+     "partner": "shared",
+     "role": 0,
+     "orders": [
+      12,
+      10
+     ],
+     "actions": [
+      "7199dcfb687f81a46c8c0315df0a0552f28147ff9adcf6d1ece4af59348f6eab",
+      "1cc57f8526d7291fdc951aa0026f9230b10b58853023aaaab0042740b4eba51f"
+     ]
+    },
+    {
+     "partner": "shared",
+     "role": 1,
+     "orders": [
+      11,
+      11
+     ],
+     "actions": [
+      "50219c851d083f39976c7667bc2b9c0ce30e7dfd7b65be98a59fcf6ccc5fc651",
+      "9611766c78c5a90855ad45b2aa63fdd737615c183e868dad6a93af851a3a656c"
+     ]
+    },
+    {
+     "partner": "team",
+     "role": 0,
+     "orders": [
+      11,
+      13
+     ],
+     "actions": [
+      "110640d0e359857b51af586ce8d98c213c9d6e3ab3ac06d41dbaae8d71bbc5c7",
+      "bcfe679b6e4daa25a509346102741f2f02c1a5bb9aeb5178c123d1675ed96fa1"
+     ]
+    },
+    {
+     "partner": "team",
+     "role": 1,
+     "orders": [
+      12,
+      13
+     ],
+     "actions": [
+      "d74ee43c053fb429dbebc15a66a43ee2fcb4e2ba22a54e4b19bb0f7b1f23b466",
+      "badd0c9d194d191cc1be53cefd6ceea194362f5a5ccc68b2192d7ca6e72daa22"
+     ]
+    }
+   ],
+   "src": [
+    {
+     "partner": "shared",
+     "role": 0,
+     "orders": [
+      12,
+      10
+     ],
+     "actions": [
+      "6fbea2f3fbe2ca15b77013d36e724ae8751ec68005838ef7c540adf8ccae9707",
+      "1cc57f8526d7291fdc951aa0026f9230b10b58853023aaaab0042740b4eba51f"
+     ]
+    },
+    {
+     "partner": "shared",
+     "role": 1,
+     "orders": [
+      11,
+      11
+     ],
+     "actions": [
+      "50219c851d083f39976c7667bc2b9c0ce30e7dfd7b65be98a59fcf6ccc5fc651",
+      "2f95385ffeaf03ddadf8d3dca6cfad4e626588a138592abd80444368b52d5514"
+     ]
+    },
+    {
+     "partner": "team",
+     "role": 0,
+     "orders": [
+      11,
+      12
+     ],
+     "actions": [
+      "9c64e225c1f045d53cb425197b79ec58236ca946c40850b393f4e57361a32aff",
+      "3d3198a7f01c0f42ac460dc8d7199475c2a8b7787f165ae29a9df37a73c7b5d7"
+     ]
+    },
+    {
+     "partner": "team",
+     "role": 1,
+     "orders": [
+      12,
+      13
+     ],
+     "actions": [
+      "d74ee43c053fb429dbebc15a66a43ee2fcb4e2ba22a54e4b19bb0f7b1f23b466",
+      "badd0c9d194d191cc1be53cefd6ceea194362f5a5ccc68b2192d7ca6e72daa22"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,7367 @@
+{
+  "config": {
+    "offset": 983133,
+    "n": 12,
+    "modes": [
+      "base",
+      "pot10",
+      "pot13",
+      "pot16",
+      "pot19"
+    ],
+    "out": "fresh",
+    "workers": 4
+  },
+  "hashes": {
+    "build/supplytest/check.py": "d2a1c73ec660b7c21dd6212e2fda913e1a1f184098686a573cb61c7c7457b937",
+    "src/hatch.py": "9cce57d8f0bdd512334afc8211fdb324adff82deb7fdb33bca359f2efa3d6985",
+    "logs/neural_partner.npz": "b10ebfec3115cc547f4faa73d6dc6171706119cc353432af4256a358ed6d9a24",
+    "logs/manifest.txt": "83df8d9d2368e1b067d725af829e8b22d15c9b8a14bbb7acd0d4bfa733f6b9fb"
+  },
+  "rows": [
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 0,
+      "role": 0,
+      "tag": "base",
+      "orders": 16,
+      "idle": 8,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 1,
+      "role": 1,
+      "tag": "base",
+      "orders": 6,
+      "idle": 164,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 2,
+      "role": 0,
+      "tag": "base",
+      "orders": 1,
+      "idle": 320,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 3,
+      "role": 1,
+      "tag": "base",
+      "orders": 1,
+      "idle": 326,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 4,
+      "role": 0,
+      "tag": "base",
+      "orders": 14,
+      "idle": 10,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 5,
+      "role": 1,
+      "tag": "base",
+      "orders": 13,
+      "idle": 16,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 6,
+      "role": 0,
+      "tag": "base",
+      "orders": 16,
+      "idle": 17,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 7,
+      "role": 1,
+      "tag": "base",
+      "orders": 4,
+      "idle": 150,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 8,
+      "role": 0,
+      "tag": "base",
+      "orders": 2,
+      "idle": 302,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 9,
+      "role": 1,
+      "tag": "base",
+      "orders": 12,
+      "idle": 16,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 10,
+      "role": 0,
+      "tag": "base",
+      "orders": 15,
+      "idle": 9,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 11,
+      "role": 1,
+      "tag": "base",
+      "orders": 15,
+      "idle": 10,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 16,
+      "idle": 8,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 6,
+      "idle": 164,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 1,
+      "idle": 320,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 1,
+      "idle": 326,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 14,
+      "idle": 10,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 13,
+      "idle": 16,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 16,
+      "idle": 17,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 4,
+      "idle": 150,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 2,
+      "idle": 302,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 12,
+      "idle": 16,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 15,
+      "idle": 9,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 15,
+      "idle": 10,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 16,
+      "idle": 8,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 6,
+      "idle": 164,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 1,
+      "idle": 320,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 1,
+      "idle": 326,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 14,
+      "idle": 10,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 13,
+      "idle": 16,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 16,
+      "idle": 17,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 4,
+      "idle": 150,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 2,
+      "idle": 302,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 12,
+      "idle": 16,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 15,
+      "idle": 9,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 15,
+      "idle": 10,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 16,
+      "idle": 8,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 6,
+      "idle": 164,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 1,
+      "idle": 320,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 1,
+      "idle": 326,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 14,
+      "idle": 10,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 13,
+      "idle": 16,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 16,
+      "idle": 17,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 4,
+      "idle": 150,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 2,
+      "idle": 302,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 12,
+      "idle": 16,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 15,
+      "idle": 9,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 15,
+      "idle": 10,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 16,
+      "idle": 8,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 6,
+      "idle": 164,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 1,
+      "idle": 320,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 1,
+      "idle": 326,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 14,
+      "idle": 10,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 13,
+      "idle": 16,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 16,
+      "idle": 17,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 4,
+      "idle": 150,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 2,
+      "idle": 302,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 12,
+      "idle": 16,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 15,
+      "idle": 9,
+      "rescue_steps": 0
+    },
+    {
+      "id": "forced_coord",
+      "seed": 2,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 15,
+      "idle": 10,
+      "rescue_steps": 0
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 0,
+      "role": 0,
+      "tag": "base",
+      "orders": 7,
+      "idle": 23,
+      "rescue_steps": 0
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 1,
+      "role": 1,
+      "tag": "base",
+      "orders": 7,
+      "idle": 23,
+      "rescue_steps": 0
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 2,
+      "role": 0,
+      "tag": "base",
+      "orders": 8,
+      "idle": 17,
+      "rescue_steps": 0
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 3,
+      "role": 1,
+      "tag": "base",
+      "orders": 7,
+      "idle": 25,
+      "rescue_steps": 0
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 4,
+      "role": 0,
+      "tag": "base",
+      "orders": 7,
+      "idle": 20,
+      "rescue_steps": 0
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 5,
+      "role": 1,
+      "tag": "base",
+      "orders": 8,
+      "idle": 32,
+      "rescue_steps": 0
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 6,
+      "role": 0,
+      "tag": "base",
+      "orders": 7,
+      "idle": 22,
+      "rescue_steps": 0
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 7,
+      "role": 1,
+      "tag": "base",
+      "orders": 7,
+      "idle": 21,
+      "rescue_steps": 0
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 8,
+      "role": 0,
+      "tag": "base",
+      "orders": 7,
+      "idle": 20,
+      "rescue_steps": 0
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 9,
+      "role": 1,
+      "tag": "base",
+      "orders": 5,
+      "idle": 116,
+      "rescue_steps": 0
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 10,
+      "role": 0,
+      "tag": "base",
+      "orders": 7,
+      "idle": 21,
+      "rescue_steps": 0
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 11,
+      "role": 1,
+      "tag": "base",
+      "orders": 7,
+      "idle": 24,
+      "rescue_steps": 0
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 6,
+      "idle": 22,
+      "rescue_steps": 69
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 7,
+      "idle": 26,
+      "rescue_steps": 58
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 8,
+      "idle": 17,
+      "rescue_steps": 0
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 7,
+      "idle": 22,
+      "rescue_steps": 57
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 6,
+      "idle": 27,
+      "rescue_steps": 64
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 7,
+      "idle": 32,
+      "rescue_steps": 31
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 7,
+      "idle": 22,
+      "rescue_steps": 50
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 7,
+      "idle": 25,
+      "rescue_steps": 52
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 7,
+      "idle": 26,
+      "rescue_steps": 53
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 5,
+      "idle": 116,
+      "rescue_steps": 51
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 7,
+      "idle": 30,
+      "rescue_steps": 50
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 7,
+      "idle": 24,
+      "rescue_steps": 48
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 7,
+      "idle": 24,
+      "rescue_steps": 52
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 7,
+      "idle": 27,
+      "rescue_steps": 54
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 8,
+      "idle": 17,
+      "rescue_steps": 0
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 7,
+      "idle": 21,
+      "rescue_steps": 41
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 7,
+      "idle": 28,
+      "rescue_steps": 49
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 6,
+      "idle": 32,
+      "rescue_steps": 37
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 7,
+      "idle": 21,
+      "rescue_steps": 36
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 7,
+      "idle": 21,
+      "rescue_steps": 37
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 7,
+      "idle": 23,
+      "rescue_steps": 34
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 5,
+      "idle": 116,
+      "rescue_steps": 41
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 7,
+      "idle": 21,
+      "rescue_steps": 35
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 7,
+      "idle": 25,
+      "rescue_steps": 46
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 7,
+      "idle": 23,
+      "rescue_steps": 25
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 7,
+      "idle": 24,
+      "rescue_steps": 30
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 8,
+      "idle": 17,
+      "rescue_steps": 0
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 6,
+      "idle": 54,
+      "rescue_steps": 36
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 7,
+      "idle": 28,
+      "rescue_steps": 31
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 7,
+      "idle": 32,
+      "rescue_steps": 12
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 7,
+      "idle": 22,
+      "rescue_steps": 28
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 6,
+      "idle": 21,
+      "rescue_steps": 26
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 7,
+      "idle": 20,
+      "rescue_steps": 22
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 5,
+      "idle": 116,
+      "rescue_steps": 30
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 6,
+      "idle": 40,
+      "rescue_steps": 33
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 6,
+      "idle": 22,
+      "rescue_steps": 31
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 7,
+      "idle": 23,
+      "rescue_steps": 12
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 7,
+      "idle": 23,
+      "rescue_steps": 11
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 8,
+      "idle": 17,
+      "rescue_steps": 0
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 7,
+      "idle": 23,
+      "rescue_steps": 10
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 7,
+      "idle": 24,
+      "rescue_steps": 14
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 7,
+      "idle": 32,
+      "rescue_steps": 6
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 7,
+      "idle": 22,
+      "rescue_steps": 11
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 7,
+      "idle": 21,
+      "rescue_steps": 10
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 7,
+      "idle": 20,
+      "rescue_steps": 6
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 5,
+      "idle": 116,
+      "rescue_steps": 32
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 7,
+      "idle": 23,
+      "rescue_steps": 12
+    },
+    {
+      "id": "known-handoff",
+      "seed": 8,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 7,
+      "idle": 23,
+      "rescue_steps": 15
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 0,
+      "role": 0,
+      "tag": "base",
+      "orders": 7,
+      "idle": 68,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 1,
+      "role": 1,
+      "tag": "base",
+      "orders": 6,
+      "idle": 34,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 2,
+      "role": 0,
+      "tag": "base",
+      "orders": 8,
+      "idle": 34,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 3,
+      "role": 1,
+      "tag": "base",
+      "orders": 1,
+      "idle": 299,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 4,
+      "role": 0,
+      "tag": "base",
+      "orders": 5,
+      "idle": 43,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 5,
+      "role": 1,
+      "tag": "base",
+      "orders": 7,
+      "idle": 32,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 6,
+      "role": 0,
+      "tag": "base",
+      "orders": 7,
+      "idle": 47,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 7,
+      "role": 1,
+      "tag": "base",
+      "orders": 9,
+      "idle": 49,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 8,
+      "role": 0,
+      "tag": "base",
+      "orders": 7,
+      "idle": 29,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 9,
+      "role": 1,
+      "tag": "base",
+      "orders": 5,
+      "idle": 39,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 10,
+      "role": 0,
+      "tag": "base",
+      "orders": 7,
+      "idle": 37,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 11,
+      "role": 1,
+      "tag": "base",
+      "orders": 7,
+      "idle": 37,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 6,
+      "idle": 77,
+      "rescue_steps": 66
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 6,
+      "idle": 32,
+      "rescue_steps": 61
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 6,
+      "idle": 24,
+      "rescue_steps": 47
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 7,
+      "idle": 72,
+      "rescue_steps": 53
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 0,
+      "idle": 309,
+      "rescue_steps": 145
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 8,
+      "idle": 22,
+      "rescue_steps": 47
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 8,
+      "idle": 29,
+      "rescue_steps": 49
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 9,
+      "idle": 39,
+      "rescue_steps": 37
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 6,
+      "idle": 39,
+      "rescue_steps": 88
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 8,
+      "idle": 24,
+      "rescue_steps": 51
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 7,
+      "idle": 35,
+      "rescue_steps": 45
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 6,
+      "idle": 64,
+      "rescue_steps": 100
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 5,
+      "idle": 123,
+      "rescue_steps": 82
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 8,
+      "idle": 32,
+      "rescue_steps": 33
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 6,
+      "idle": 27,
+      "rescue_steps": 38
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 1,
+      "idle": 299,
+      "rescue_steps": 106
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 0,
+      "idle": 307,
+      "rescue_steps": 110
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 8,
+      "idle": 38,
+      "rescue_steps": 21
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 2,
+      "idle": 267,
+      "rescue_steps": 108
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 6,
+      "idle": 51,
+      "rescue_steps": 59
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 6,
+      "idle": 39,
+      "rescue_steps": 61
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 8,
+      "idle": 22,
+      "rescue_steps": 26
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 8,
+      "idle": 35,
+      "rescue_steps": 22
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 7,
+      "idle": 20,
+      "rescue_steps": 33
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 7,
+      "idle": 62,
+      "rescue_steps": 34
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 6,
+      "idle": 25,
+      "rescue_steps": 31
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 8,
+      "idle": 17,
+      "rescue_steps": 4
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 1,
+      "idle": 299,
+      "rescue_steps": 92
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 0,
+      "idle": 305,
+      "rescue_steps": 91
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 7,
+      "idle": 29,
+      "rescue_steps": 27
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 6,
+      "idle": 47,
+      "rescue_steps": 25
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 9,
+      "idle": 49,
+      "rescue_steps": 8
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 7,
+      "idle": 23,
+      "rescue_steps": 18
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 7,
+      "idle": 40,
+      "rescue_steps": 23
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 8,
+      "idle": 35,
+      "rescue_steps": 18
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 7,
+      "idle": 37,
+      "rescue_steps": 30
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 2,
+      "idle": 328,
+      "rescue_steps": 71
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 7,
+      "idle": 36,
+      "rescue_steps": 30
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 8,
+      "idle": 30,
+      "rescue_steps": 9
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 1,
+      "idle": 299,
+      "rescue_steps": 78
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 6,
+      "idle": 70,
+      "rescue_steps": 64
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 7,
+      "idle": 26,
+      "rescue_steps": 18
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 6,
+      "idle": 47,
+      "rescue_steps": 15
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 9,
+      "idle": 49,
+      "rescue_steps": 8
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 8,
+      "idle": 25,
+      "rescue_steps": 10
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 6,
+      "idle": 33,
+      "rescue_steps": 26
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 7,
+      "idle": 35,
+      "rescue_steps": 13
+    },
+    {
+      "id": "handoff-47100",
+      "seed": 47100,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 7,
+      "idle": 37,
+      "rescue_steps": 22
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 0,
+      "role": 0,
+      "tag": "base",
+      "orders": 4,
+      "idle": 65,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 1,
+      "role": 1,
+      "tag": "base",
+      "orders": 3,
+      "idle": 120,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 2,
+      "role": 0,
+      "tag": "base",
+      "orders": 3,
+      "idle": 94,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 3,
+      "role": 1,
+      "tag": "base",
+      "orders": 5,
+      "idle": 56,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 4,
+      "role": 0,
+      "tag": "base",
+      "orders": 3,
+      "idle": 110,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 5,
+      "role": 1,
+      "tag": "base",
+      "orders": 3,
+      "idle": 88,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 6,
+      "role": 0,
+      "tag": "base",
+      "orders": 2,
+      "idle": 66,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 7,
+      "role": 1,
+      "tag": "base",
+      "orders": 4,
+      "idle": 61,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 8,
+      "role": 0,
+      "tag": "base",
+      "orders": 4,
+      "idle": 65,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 9,
+      "role": 1,
+      "tag": "base",
+      "orders": 1,
+      "idle": 158,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 10,
+      "role": 0,
+      "tag": "base",
+      "orders": 3,
+      "idle": 61,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 11,
+      "role": 1,
+      "tag": "base",
+      "orders": 3,
+      "idle": 63,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 4,
+      "idle": 79,
+      "rescue_steps": 156
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 0,
+      "idle": 248,
+      "rescue_steps": 240
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 4,
+      "idle": 88,
+      "rescue_steps": 161
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 4,
+      "idle": 40,
+      "rescue_steps": 125
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 3,
+      "idle": 86,
+      "rescue_steps": 193
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 3,
+      "idle": 88,
+      "rescue_steps": 143
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 2,
+      "idle": 157,
+      "rescue_steps": 238
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 5,
+      "idle": 52,
+      "rescue_steps": 124
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 3,
+      "idle": 123,
+      "rescue_steps": 230
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 3,
+      "idle": 154,
+      "rescue_steps": 218
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 3,
+      "idle": 113,
+      "rescue_steps": 190
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 2,
+      "idle": 115,
+      "rescue_steps": 239
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 4,
+      "idle": 61,
+      "rescue_steps": 119
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 0,
+      "idle": 248,
+      "rescue_steps": 204
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 4,
+      "idle": 64,
+      "rescue_steps": 123
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 4,
+      "idle": 65,
+      "rescue_steps": 115
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 3,
+      "idle": 80,
+      "rescue_steps": 176
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 3,
+      "idle": 93,
+      "rescue_steps": 144
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 0,
+      "idle": 157,
+      "rescue_steps": 233
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 3,
+      "idle": 104,
+      "rescue_steps": 164
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 3,
+      "idle": 163,
+      "rescue_steps": 204
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 2,
+      "idle": 154,
+      "rescue_steps": 224
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 4,
+      "idle": 113,
+      "rescue_steps": 161
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 2,
+      "idle": 138,
+      "rescue_steps": 212
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 4,
+      "idle": 69,
+      "rescue_steps": 130
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 0,
+      "idle": 248,
+      "rescue_steps": 195
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 4,
+      "idle": 86,
+      "rescue_steps": 124
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 3,
+      "idle": 115,
+      "rescue_steps": 151
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 3,
+      "idle": 90,
+      "rescue_steps": 135
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 4,
+      "idle": 88,
+      "rescue_steps": 102
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 3,
+      "idle": 69,
+      "rescue_steps": 107
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 3,
+      "idle": 107,
+      "rescue_steps": 146
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 2,
+      "idle": 163,
+      "rescue_steps": 173
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 1,
+      "idle": 132,
+      "rescue_steps": 171
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 3,
+      "idle": 113,
+      "rescue_steps": 167
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 2,
+      "idle": 115,
+      "rescue_steps": 150
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 4,
+      "idle": 69,
+      "rescue_steps": 106
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 0,
+      "idle": 248,
+      "rescue_steps": 170
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 4,
+      "idle": 98,
+      "rescue_steps": 121
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 3,
+      "idle": 84,
+      "rescue_steps": 142
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 4,
+      "idle": 64,
+      "rescue_steps": 98
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 4,
+      "idle": 88,
+      "rescue_steps": 82
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 4,
+      "idle": 80,
+      "rescue_steps": 103
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 4,
+      "idle": 72,
+      "rescue_steps": 53
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 2,
+      "idle": 163,
+      "rescue_steps": 159
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 3,
+      "idle": 154,
+      "rescue_steps": 172
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 3,
+      "idle": 113,
+      "rescue_steps": 170
+    },
+    {
+      "id": "handoff-47101",
+      "seed": 47101,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 1,
+      "idle": 115,
+      "rescue_steps": 204
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 0,
+      "role": 0,
+      "tag": "base",
+      "orders": 1,
+      "idle": 130,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 1,
+      "role": 1,
+      "tag": "base",
+      "orders": 2,
+      "idle": 111,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 2,
+      "role": 0,
+      "tag": "base",
+      "orders": 0,
+      "idle": 294,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 3,
+      "role": 1,
+      "tag": "base",
+      "orders": 1,
+      "idle": 116,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 4,
+      "role": 0,
+      "tag": "base",
+      "orders": 1,
+      "idle": 168,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 5,
+      "role": 1,
+      "tag": "base",
+      "orders": 0,
+      "idle": 194,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 6,
+      "role": 0,
+      "tag": "base",
+      "orders": 0,
+      "idle": 246,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 7,
+      "role": 1,
+      "tag": "base",
+      "orders": 1,
+      "idle": 91,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 8,
+      "role": 0,
+      "tag": "base",
+      "orders": 0,
+      "idle": 151,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 9,
+      "role": 1,
+      "tag": "base",
+      "orders": 0,
+      "idle": 134,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 10,
+      "role": 0,
+      "tag": "base",
+      "orders": 0,
+      "idle": 220,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 11,
+      "role": 1,
+      "tag": "base",
+      "orders": 1,
+      "idle": 118,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 2,
+      "idle": 151,
+      "rescue_steps": 198
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 3,
+      "idle": 141,
+      "rescue_steps": 221
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 2,
+      "idle": 104,
+      "rescue_steps": 141
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 1,
+      "idle": 166,
+      "rescue_steps": 204
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 1,
+      "idle": 154,
+      "rescue_steps": 283
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 1,
+      "idle": 159,
+      "rescue_steps": 259
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 1,
+      "idle": 125,
+      "rescue_steps": 200
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 1,
+      "idle": 228,
+      "rescue_steps": 231
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 0,
+      "idle": 209,
+      "rescue_steps": 181
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 1,
+      "idle": 126,
+      "rescue_steps": 198
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 1,
+      "idle": 192,
+      "rescue_steps": 242
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 1,
+      "idle": 112,
+      "rescue_steps": 162
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 1,
+      "idle": 254,
+      "rescue_steps": 250
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 3,
+      "idle": 52,
+      "rescue_steps": 112
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 0,
+      "idle": 294,
+      "rescue_steps": 129
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 1,
+      "idle": 64,
+      "rescue_steps": 127
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 1,
+      "idle": 154,
+      "rescue_steps": 253
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 1,
+      "idle": 160,
+      "rescue_steps": 208
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 1,
+      "idle": 104,
+      "rescue_steps": 144
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 0,
+      "idle": 193,
+      "rescue_steps": 143
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 1,
+      "idle": 138,
+      "rescue_steps": 176
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 1,
+      "idle": 125,
+      "rescue_steps": 210
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 0,
+      "idle": 303,
+      "rescue_steps": 150
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 1,
+      "idle": 213,
+      "rescue_steps": 263
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 1,
+      "idle": 214,
+      "rescue_steps": 138
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 1,
+      "idle": 260,
+      "rescue_steps": 316
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 0,
+      "idle": 294,
+      "rescue_steps": 113
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 0,
+      "idle": 254,
+      "rescue_steps": 135
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 0,
+      "idle": 155,
+      "rescue_steps": 173
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 0,
+      "idle": 199,
+      "rescue_steps": 143
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 0,
+      "idle": 206,
+      "rescue_steps": 126
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 1,
+      "idle": 247,
+      "rescue_steps": 212
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 0,
+      "idle": 157,
+      "rescue_steps": 138
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 0,
+      "idle": 146,
+      "rescue_steps": 168
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 1,
+      "idle": 219,
+      "rescue_steps": 194
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 2,
+      "idle": 76,
+      "rescue_steps": 93
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 0,
+      "idle": 179,
+      "rescue_steps": 165
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 2,
+      "idle": 135,
+      "rescue_steps": 175
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 1,
+      "idle": 145,
+      "rescue_steps": 173
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 0,
+      "idle": 254,
+      "rescue_steps": 103
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 1,
+      "idle": 155,
+      "rescue_steps": 222
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 0,
+      "idle": 213,
+      "rescue_steps": 137
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 0,
+      "idle": 231,
+      "rescue_steps": 112
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 1,
+      "idle": 73,
+      "rescue_steps": 139
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 0,
+      "idle": 161,
+      "rescue_steps": 136
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 2,
+      "idle": 118,
+      "rescue_steps": 158
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 1,
+      "idle": 112,
+      "rescue_steps": 121
+    },
+    {
+      "id": "handoff-47102",
+      "seed": 47102,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 1,
+      "idle": 113,
+      "rescue_steps": 128
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 0,
+      "role": 0,
+      "tag": "base",
+      "orders": 0,
+      "idle": 274,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 1,
+      "role": 1,
+      "tag": "base",
+      "orders": 1,
+      "idle": 116,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 2,
+      "role": 0,
+      "tag": "base",
+      "orders": 2,
+      "idle": 57,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 3,
+      "role": 1,
+      "tag": "base",
+      "orders": 0,
+      "idle": 168,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 4,
+      "role": 0,
+      "tag": "base",
+      "orders": 1,
+      "idle": 262,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 5,
+      "role": 1,
+      "tag": "base",
+      "orders": 0,
+      "idle": 357,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 6,
+      "role": 0,
+      "tag": "base",
+      "orders": 0,
+      "idle": 313,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 7,
+      "role": 1,
+      "tag": "base",
+      "orders": 0,
+      "idle": 204,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 8,
+      "role": 0,
+      "tag": "base",
+      "orders": 0,
+      "idle": 357,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 9,
+      "role": 1,
+      "tag": "base",
+      "orders": 3,
+      "idle": 43,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 10,
+      "role": 0,
+      "tag": "base",
+      "orders": 2,
+      "idle": 59,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 11,
+      "role": 1,
+      "tag": "base",
+      "orders": 3,
+      "idle": 49,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 1,
+      "idle": 244,
+      "rescue_steps": 229
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 2,
+      "idle": 171,
+      "rescue_steps": 165
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 0,
+      "idle": 221,
+      "rescue_steps": 281
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 0,
+      "idle": 293,
+      "rescue_steps": 253
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 2,
+      "idle": 201,
+      "rescue_steps": 223
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 0,
+      "idle": 357,
+      "rescue_steps": 243
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 0,
+      "idle": 330,
+      "rescue_steps": 247
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 0,
+      "idle": 102,
+      "rescue_steps": 223
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 0,
+      "idle": 357,
+      "rescue_steps": 320
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 3,
+      "idle": 66,
+      "rescue_steps": 126
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 3,
+      "idle": 172,
+      "rescue_steps": 185
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 1,
+      "idle": 225,
+      "rescue_steps": 252
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 1,
+      "idle": 164,
+      "rescue_steps": 223
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 0,
+      "idle": 312,
+      "rescue_steps": 207
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 0,
+      "idle": 223,
+      "rescue_steps": 257
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 0,
+      "idle": 180,
+      "rescue_steps": 258
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 2,
+      "idle": 155,
+      "rescue_steps": 167
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 0,
+      "idle": 357,
+      "rescue_steps": 231
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 0,
+      "idle": 320,
+      "rescue_steps": 217
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 2,
+      "idle": 118,
+      "rescue_steps": 135
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 0,
+      "idle": 357,
+      "rescue_steps": 284
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 1,
+      "idle": 189,
+      "rescue_steps": 194
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 2,
+      "idle": 154,
+      "rescue_steps": 121
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 0,
+      "idle": 289,
+      "rescue_steps": 267
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 2,
+      "idle": 119,
+      "rescue_steps": 126
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 0,
+      "idle": 148,
+      "rescue_steps": 212
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 0,
+      "idle": 228,
+      "rescue_steps": 243
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 0,
+      "idle": 141,
+      "rescue_steps": 194
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 2,
+      "idle": 57,
+      "rescue_steps": 75
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 0,
+      "idle": 357,
+      "rescue_steps": 216
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 0,
+      "idle": 314,
+      "rescue_steps": 161
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 0,
+      "idle": 316,
+      "rescue_steps": 228
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 1,
+      "idle": 211,
+      "rescue_steps": 257
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 3,
+      "idle": 118,
+      "rescue_steps": 124
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 2,
+      "idle": 83,
+      "rescue_steps": 109
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 0,
+      "idle": 216,
+      "rescue_steps": 236
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 0,
+      "idle": 290,
+      "rescue_steps": 179
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 1,
+      "idle": 175,
+      "rescue_steps": 129
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 0,
+      "idle": 189,
+      "rescue_steps": 231
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 0,
+      "idle": 220,
+      "rescue_steps": 161
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 1,
+      "idle": 262,
+      "rescue_steps": 239
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 0,
+      "idle": 357,
+      "rescue_steps": 189
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 0,
+      "idle": 310,
+      "rescue_steps": 142
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 1,
+      "idle": 116,
+      "rescue_steps": 101
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 1,
+      "idle": 211,
+      "rescue_steps": 267
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 2,
+      "idle": 105,
+      "rescue_steps": 89
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 2,
+      "idle": 158,
+      "rescue_steps": 125
+    },
+    {
+      "id": "handoff-47103",
+      "seed": 47103,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 0,
+      "idle": 283,
+      "rescue_steps": 243
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 0,
+      "role": 0,
+      "tag": "base",
+      "orders": 9,
+      "idle": 20,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 1,
+      "role": 1,
+      "tag": "base",
+      "orders": 6,
+      "idle": 96,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 2,
+      "role": 0,
+      "tag": "base",
+      "orders": 9,
+      "idle": 14,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 3,
+      "role": 1,
+      "tag": "base",
+      "orders": 9,
+      "idle": 17,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 4,
+      "role": 0,
+      "tag": "base",
+      "orders": 8,
+      "idle": 29,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 5,
+      "role": 1,
+      "tag": "base",
+      "orders": 9,
+      "idle": 25,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 6,
+      "role": 0,
+      "tag": "base",
+      "orders": 9,
+      "idle": 19,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 7,
+      "role": 1,
+      "tag": "base",
+      "orders": 7,
+      "idle": 44,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 8,
+      "role": 0,
+      "tag": "base",
+      "orders": 8,
+      "idle": 28,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 9,
+      "role": 1,
+      "tag": "base",
+      "orders": 9,
+      "idle": 19,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 10,
+      "role": 0,
+      "tag": "base",
+      "orders": 8,
+      "idle": 25,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 11,
+      "role": 1,
+      "tag": "base",
+      "orders": 9,
+      "idle": 28,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 8,
+      "idle": 25,
+      "rescue_steps": 30
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 6,
+      "idle": 89,
+      "rescue_steps": 108
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 7,
+      "idle": 49,
+      "rescue_steps": 80
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 8,
+      "idle": 42,
+      "rescue_steps": 56
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 8,
+      "idle": 33,
+      "rescue_steps": 51
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 9,
+      "idle": 19,
+      "rescue_steps": 32
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 7,
+      "idle": 55,
+      "rescue_steps": 78
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 7,
+      "idle": 77,
+      "rescue_steps": 106
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 9,
+      "idle": 25,
+      "rescue_steps": 30
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 8,
+      "idle": 23,
+      "rescue_steps": 52
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 8,
+      "idle": 21,
+      "rescue_steps": 49
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 6,
+      "idle": 79,
+      "rescue_steps": 137
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 6,
+      "idle": 93,
+      "rescue_steps": 100
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 7,
+      "idle": 55,
+      "rescue_steps": 82
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 7,
+      "idle": 61,
+      "rescue_steps": 64
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 9,
+      "idle": 16,
+      "rescue_steps": 12
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 8,
+      "idle": 20,
+      "rescue_steps": 12
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 8,
+      "idle": 28,
+      "rescue_steps": 17
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 7,
+      "idle": 31,
+      "rescue_steps": 48
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 7,
+      "idle": 59,
+      "rescue_steps": 74
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 8,
+      "idle": 35,
+      "rescue_steps": 42
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 9,
+      "idle": 14,
+      "rescue_steps": 3
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 7,
+      "idle": 51,
+      "rescue_steps": 69
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 8,
+      "idle": 34,
+      "rescue_steps": 16
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 9,
+      "idle": 20,
+      "rescue_steps": 10
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 7,
+      "idle": 55,
+      "rescue_steps": 76
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 9,
+      "idle": 14,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 9,
+      "idle": 17,
+      "rescue_steps": 2
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 8,
+      "idle": 29,
+      "rescue_steps": 17
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 8,
+      "idle": 18,
+      "rescue_steps": 5
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 9,
+      "idle": 19,
+      "rescue_steps": 5
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 6,
+      "idle": 59,
+      "rescue_steps": 37
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 9,
+      "idle": 17,
+      "rescue_steps": 2
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 8,
+      "idle": 19,
+      "rescue_steps": 6
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 8,
+      "idle": 25,
+      "rescue_steps": 14
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 8,
+      "idle": 40,
+      "rescue_steps": 17
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 8,
+      "idle": 22,
+      "rescue_steps": 8
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 8,
+      "idle": 44,
+      "rescue_steps": 27
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 9,
+      "idle": 14,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 9,
+      "idle": 17,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 8,
+      "idle": 29,
+      "rescue_steps": 11
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 8,
+      "idle": 25,
+      "rescue_steps": 7
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 9,
+      "idle": 19,
+      "rescue_steps": 1
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 7,
+      "idle": 31,
+      "rescue_steps": 27
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 8,
+      "idle": 30,
+      "rescue_steps": 11
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 9,
+      "idle": 19,
+      "rescue_steps": 1
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 8,
+      "idle": 25,
+      "rescue_steps": 7
+    },
+    {
+      "id": "handoff-47104",
+      "seed": 47104,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 9,
+      "idle": 28,
+      "rescue_steps": 10
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 0,
+      "role": 0,
+      "tag": "base",
+      "orders": 3,
+      "idle": 110,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 1,
+      "role": 1,
+      "tag": "base",
+      "orders": 6,
+      "idle": 36,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 2,
+      "role": 0,
+      "tag": "base",
+      "orders": 4,
+      "idle": 102,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 3,
+      "role": 1,
+      "tag": "base",
+      "orders": 3,
+      "idle": 72,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 4,
+      "role": 0,
+      "tag": "base",
+      "orders": 2,
+      "idle": 171,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 5,
+      "role": 1,
+      "tag": "base",
+      "orders": 2,
+      "idle": 175,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 6,
+      "role": 0,
+      "tag": "base",
+      "orders": 3,
+      "idle": 66,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 7,
+      "role": 1,
+      "tag": "base",
+      "orders": 3,
+      "idle": 46,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 8,
+      "role": 0,
+      "tag": "base",
+      "orders": 5,
+      "idle": 43,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 9,
+      "role": 1,
+      "tag": "base",
+      "orders": 3,
+      "idle": 58,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 10,
+      "role": 0,
+      "tag": "base",
+      "orders": 4,
+      "idle": 58,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 11,
+      "role": 1,
+      "tag": "base",
+      "orders": 4,
+      "idle": 109,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 2,
+      "idle": 155,
+      "rescue_steps": 268
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 4,
+      "idle": 83,
+      "rescue_steps": 109
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 4,
+      "idle": 62,
+      "rescue_steps": 134
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 2,
+      "idle": 107,
+      "rescue_steps": 179
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 4,
+      "idle": 97,
+      "rescue_steps": 182
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 0,
+      "idle": 241,
+      "rescue_steps": 270
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 0,
+      "idle": 280,
+      "rescue_steps": 308
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 4,
+      "idle": 43,
+      "rescue_steps": 115
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 3,
+      "idle": 91,
+      "rescue_steps": 157
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 2,
+      "idle": 111,
+      "rescue_steps": 224
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 2,
+      "idle": 83,
+      "rescue_steps": 211
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 3,
+      "idle": 109,
+      "rescue_steps": 158
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 3,
+      "idle": 116,
+      "rescue_steps": 175
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 5,
+      "idle": 33,
+      "rescue_steps": 63
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 5,
+      "idle": 70,
+      "rescue_steps": 103
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 2,
+      "idle": 107,
+      "rescue_steps": 211
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 1,
+      "idle": 138,
+      "rescue_steps": 262
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 0,
+      "idle": 241,
+      "rescue_steps": 247
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 0,
+      "idle": 280,
+      "rescue_steps": 296
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 4,
+      "idle": 59,
+      "rescue_steps": 115
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 1,
+      "idle": 289,
+      "rescue_steps": 267
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 3,
+      "idle": 111,
+      "rescue_steps": 169
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 4,
+      "idle": 57,
+      "rescue_steps": 125
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 2,
+      "idle": 109,
+      "rescue_steps": 194
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 4,
+      "idle": 116,
+      "rescue_steps": 133
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 3,
+      "idle": 105,
+      "rescue_steps": 160
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 6,
+      "idle": 28,
+      "rescue_steps": 49
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 2,
+      "idle": 107,
+      "rescue_steps": 199
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 0,
+      "idle": 138,
+      "rescue_steps": 266
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 0,
+      "idle": 241,
+      "rescue_steps": 230
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 0,
+      "idle": 280,
+      "rescue_steps": 292
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 5,
+      "idle": 46,
+      "rescue_steps": 79
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 0,
+      "idle": 289,
+      "rescue_steps": 251
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 4,
+      "idle": 77,
+      "rescue_steps": 107
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 3,
+      "idle": 77,
+      "rescue_steps": 109
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 3,
+      "idle": 109,
+      "rescue_steps": 154
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 2,
+      "idle": 139,
+      "rescue_steps": 222
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 4,
+      "idle": 72,
+      "rescue_steps": 58
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 4,
+      "idle": 94,
+      "rescue_steps": 97
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 2,
+      "idle": 107,
+      "rescue_steps": 181
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 0,
+      "idle": 138,
+      "rescue_steps": 251
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 1,
+      "idle": 241,
+      "rescue_steps": 204
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 0,
+      "idle": 280,
+      "rescue_steps": 278
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 5,
+      "idle": 46,
+      "rescue_steps": 65
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 0,
+      "idle": 289,
+      "rescue_steps": 240
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 1,
+      "idle": 154,
+      "rescue_steps": 187
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 2,
+      "idle": 79,
+      "rescue_steps": 138
+    },
+    {
+      "id": "handoff-47105",
+      "seed": 47105,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 3,
+      "idle": 109,
+      "rescue_steps": 124
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 0,
+      "role": 0,
+      "tag": "base",
+      "orders": 10,
+      "idle": 13,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 1,
+      "role": 1,
+      "tag": "base",
+      "orders": 9,
+      "idle": 26,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 2,
+      "role": 0,
+      "tag": "base",
+      "orders": 9,
+      "idle": 23,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 3,
+      "role": 1,
+      "tag": "base",
+      "orders": 9,
+      "idle": 16,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 4,
+      "role": 0,
+      "tag": "base",
+      "orders": 9,
+      "idle": 17,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 5,
+      "role": 1,
+      "tag": "base",
+      "orders": 9,
+      "idle": 15,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 6,
+      "role": 0,
+      "tag": "base",
+      "orders": 9,
+      "idle": 31,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 7,
+      "role": 1,
+      "tag": "base",
+      "orders": 10,
+      "idle": 15,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 8,
+      "role": 0,
+      "tag": "base",
+      "orders": 9,
+      "idle": 18,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 9,
+      "role": 1,
+      "tag": "base",
+      "orders": 9,
+      "idle": 31,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 10,
+      "role": 0,
+      "tag": "base",
+      "orders": 5,
+      "idle": 146,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 11,
+      "role": 1,
+      "tag": "base",
+      "orders": 9,
+      "idle": 16,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 10,
+      "idle": 13,
+      "rescue_steps": 8
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 8,
+      "idle": 27,
+      "rescue_steps": 51
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 9,
+      "idle": 15,
+      "rescue_steps": 9
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 9,
+      "idle": 13,
+      "rescue_steps": 17
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 7,
+      "idle": 22,
+      "rescue_steps": 24
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 7,
+      "idle": 27,
+      "rescue_steps": 38
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 9,
+      "idle": 21,
+      "rescue_steps": 23
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 9,
+      "idle": 25,
+      "rescue_steps": 22
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 9,
+      "idle": 15,
+      "rescue_steps": 17
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 8,
+      "idle": 35,
+      "rescue_steps": 22
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 5,
+      "idle": 146,
+      "rescue_steps": 80
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 9,
+      "idle": 16,
+      "rescue_steps": 16
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 10,
+      "idle": 13,
+      "rescue_steps": 1
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 8,
+      "idle": 21,
+      "rescue_steps": 16
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 8,
+      "idle": 22,
+      "rescue_steps": 14
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 8,
+      "idle": 25,
+      "rescue_steps": 27
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 9,
+      "idle": 16,
+      "rescue_steps": 4
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 8,
+      "idle": 33,
+      "rescue_steps": 24
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 8,
+      "idle": 22,
+      "rescue_steps": 16
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 10,
+      "idle": 15,
+      "rescue_steps": 2
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 8,
+      "idle": 15,
+      "rescue_steps": 5
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 8,
+      "idle": 31,
+      "rescue_steps": 6
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 2,
+      "idle": 254,
+      "rescue_steps": 90
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 9,
+      "idle": 16,
+      "rescue_steps": 4
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 10,
+      "idle": 13,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 7,
+      "idle": 26,
+      "rescue_steps": 28
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 9,
+      "idle": 25,
+      "rescue_steps": 10
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 9,
+      "idle": 16,
+      "rescue_steps": 1
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 9,
+      "idle": 17,
+      "rescue_steps": 2
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 9,
+      "idle": 15,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 9,
+      "idle": 26,
+      "rescue_steps": 8
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 10,
+      "idle": 15,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 9,
+      "idle": 18,
+      "rescue_steps": 3
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 9,
+      "idle": 31,
+      "rescue_steps": 4
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 5,
+      "idle": 146,
+      "rescue_steps": 43
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 9,
+      "idle": 16,
+      "rescue_steps": 1
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 10,
+      "idle": 13,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 9,
+      "idle": 25,
+      "rescue_steps": 10
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 9,
+      "idle": 25,
+      "rescue_steps": 7
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 9,
+      "idle": 16,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 9,
+      "idle": 17,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 9,
+      "idle": 15,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 9,
+      "idle": 31,
+      "rescue_steps": 7
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 10,
+      "idle": 15,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 9,
+      "idle": 18,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 9,
+      "idle": 31,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 5,
+      "idle": 166,
+      "rescue_steps": 48
+    },
+    {
+      "id": "handoff-47106",
+      "seed": 47106,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 9,
+      "idle": 16,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 0,
+      "role": 0,
+      "tag": "base",
+      "orders": 3,
+      "idle": 47,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 1,
+      "role": 1,
+      "tag": "base",
+      "orders": 4,
+      "idle": 43,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 2,
+      "role": 0,
+      "tag": "base",
+      "orders": 3,
+      "idle": 64,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 3,
+      "role": 1,
+      "tag": "base",
+      "orders": 5,
+      "idle": 49,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 4,
+      "role": 0,
+      "tag": "base",
+      "orders": 3,
+      "idle": 95,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 5,
+      "role": 1,
+      "tag": "base",
+      "orders": 5,
+      "idle": 37,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 6,
+      "role": 0,
+      "tag": "base",
+      "orders": 3,
+      "idle": 72,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 7,
+      "role": 1,
+      "tag": "base",
+      "orders": 5,
+      "idle": 41,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 8,
+      "role": 0,
+      "tag": "base",
+      "orders": 3,
+      "idle": 84,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 9,
+      "role": 1,
+      "tag": "base",
+      "orders": 2,
+      "idle": 95,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 10,
+      "role": 0,
+      "tag": "base",
+      "orders": 4,
+      "idle": 49,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 11,
+      "role": 1,
+      "tag": "base",
+      "orders": 4,
+      "idle": 35,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 6,
+      "idle": 37,
+      "rescue_steps": 101
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 6,
+      "idle": 31,
+      "rescue_steps": 76
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 5,
+      "idle": 40,
+      "rescue_steps": 94
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 4,
+      "idle": 57,
+      "rescue_steps": 124
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 6,
+      "idle": 27,
+      "rescue_steps": 90
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 6,
+      "idle": 24,
+      "rescue_steps": 77
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 6,
+      "idle": 21,
+      "rescue_steps": 91
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 7,
+      "idle": 31,
+      "rescue_steps": 68
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 6,
+      "idle": 31,
+      "rescue_steps": 91
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 6,
+      "idle": 36,
+      "rescue_steps": 88
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 6,
+      "idle": 31,
+      "rescue_steps": 83
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 6,
+      "idle": 30,
+      "rescue_steps": 75
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 5,
+      "idle": 35,
+      "rescue_steps": 86
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 4,
+      "idle": 38,
+      "rescue_steps": 66
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 5,
+      "idle": 29,
+      "rescue_steps": 74
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 4,
+      "idle": 59,
+      "rescue_steps": 93
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 5,
+      "idle": 41,
+      "rescue_steps": 82
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 6,
+      "idle": 38,
+      "rescue_steps": 71
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 3,
+      "idle": 50,
+      "rescue_steps": 117
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 6,
+      "idle": 52,
+      "rescue_steps": 69
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 5,
+      "idle": 31,
+      "rescue_steps": 74
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 5,
+      "idle": 78,
+      "rescue_steps": 94
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 5,
+      "idle": 33,
+      "rescue_steps": 74
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 5,
+      "idle": 43,
+      "rescue_steps": 78
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 4,
+      "idle": 58,
+      "rescue_steps": 70
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 5,
+      "idle": 37,
+      "rescue_steps": 63
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 4,
+      "idle": 46,
+      "rescue_steps": 70
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 5,
+      "idle": 73,
+      "rescue_steps": 62
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 5,
+      "idle": 58,
+      "rescue_steps": 67
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 5,
+      "idle": 87,
+      "rescue_steps": 112
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 1,
+      "idle": 155,
+      "rescue_steps": 132
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 4,
+      "idle": 55,
+      "rescue_steps": 98
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 3,
+      "idle": 100,
+      "rescue_steps": 104
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 5,
+      "idle": 27,
+      "rescue_steps": 48
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 3,
+      "idle": 35,
+      "rescue_steps": 60
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 1,
+      "idle": 204,
+      "rescue_steps": 168
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 4,
+      "idle": 33,
+      "rescue_steps": 64
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 3,
+      "idle": 39,
+      "rescue_steps": 67
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 5,
+      "idle": 46,
+      "rescue_steps": 58
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 6,
+      "idle": 49,
+      "rescue_steps": 34
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 4,
+      "idle": 33,
+      "rescue_steps": 66
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 5,
+      "idle": 25,
+      "rescue_steps": 45
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 3,
+      "idle": 155,
+      "rescue_steps": 130
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 5,
+      "idle": 33,
+      "rescue_steps": 52
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 3,
+      "idle": 110,
+      "rescue_steps": 74
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 5,
+      "idle": 29,
+      "rescue_steps": 59
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 4,
+      "idle": 35,
+      "rescue_steps": 54
+    },
+    {
+      "id": "handoff-47107",
+      "seed": 47107,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 4,
+      "idle": 78,
+      "rescue_steps": 95
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 0,
+      "role": 0,
+      "tag": "base",
+      "orders": 2,
+      "idle": 149,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 1,
+      "role": 1,
+      "tag": "base",
+      "orders": 4,
+      "idle": 113,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 2,
+      "role": 0,
+      "tag": "base",
+      "orders": 4,
+      "idle": 50,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 3,
+      "role": 1,
+      "tag": "base",
+      "orders": 1,
+      "idle": 146,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 4,
+      "role": 0,
+      "tag": "base",
+      "orders": 3,
+      "idle": 112,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 5,
+      "role": 1,
+      "tag": "base",
+      "orders": 2,
+      "idle": 145,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 6,
+      "role": 0,
+      "tag": "base",
+      "orders": 2,
+      "idle": 212,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 7,
+      "role": 1,
+      "tag": "base",
+      "orders": 2,
+      "idle": 79,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 8,
+      "role": 0,
+      "tag": "base",
+      "orders": 2,
+      "idle": 128,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 9,
+      "role": 1,
+      "tag": "base",
+      "orders": 4,
+      "idle": 68,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 10,
+      "role": 0,
+      "tag": "base",
+      "orders": 2,
+      "idle": 157,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 11,
+      "role": 1,
+      "tag": "base",
+      "orders": 3,
+      "idle": 67,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 5,
+      "idle": 51,
+      "rescue_steps": 92
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 1,
+      "idle": 181,
+      "rescue_steps": 266
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 4,
+      "idle": 50,
+      "rescue_steps": 111
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 2,
+      "idle": 121,
+      "rescue_steps": 214
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 5,
+      "idle": 55,
+      "rescue_steps": 87
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 4,
+      "idle": 49,
+      "rescue_steps": 123
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 2,
+      "idle": 83,
+      "rescue_steps": 179
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 4,
+      "idle": 60,
+      "rescue_steps": 120
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 3,
+      "idle": 62,
+      "rescue_steps": 157
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 4,
+      "idle": 66,
+      "rescue_steps": 116
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 4,
+      "idle": 88,
+      "rescue_steps": 140
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 2,
+      "idle": 175,
+      "rescue_steps": 219
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 4,
+      "idle": 42,
+      "rescue_steps": 87
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 2,
+      "idle": 113,
+      "rescue_steps": 169
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 2,
+      "idle": 125,
+      "rescue_steps": 163
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 4,
+      "idle": 72,
+      "rescue_steps": 102
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 2,
+      "idle": 97,
+      "rescue_steps": 180
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 4,
+      "idle": 101,
+      "rescue_steps": 122
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 3,
+      "idle": 104,
+      "rescue_steps": 113
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 4,
+      "idle": 47,
+      "rescue_steps": 109
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 5,
+      "idle": 32,
+      "rescue_steps": 58
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 4,
+      "idle": 88,
+      "rescue_steps": 120
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 4,
+      "idle": 88,
+      "rescue_steps": 124
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 4,
+      "idle": 46,
+      "rescue_steps": 84
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 5,
+      "idle": 41,
+      "rescue_steps": 50
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 1,
+      "idle": 143,
+      "rescue_steps": 239
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 1,
+      "idle": 135,
+      "rescue_steps": 162
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 4,
+      "idle": 72,
+      "rescue_steps": 96
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 4,
+      "idle": 60,
+      "rescue_steps": 70
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 4,
+      "idle": 44,
+      "rescue_steps": 86
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 5,
+      "idle": 40,
+      "rescue_steps": 53
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 5,
+      "idle": 43,
+      "rescue_steps": 45
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 3,
+      "idle": 80,
+      "rescue_steps": 116
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 4,
+      "idle": 81,
+      "rescue_steps": 56
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 3,
+      "idle": 88,
+      "rescue_steps": 142
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 3,
+      "idle": 59,
+      "rescue_steps": 87
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 5,
+      "idle": 31,
+      "rescue_steps": 44
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 3,
+      "idle": 113,
+      "rescue_steps": 102
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 3,
+      "idle": 81,
+      "rescue_steps": 118
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 4,
+      "idle": 72,
+      "rescue_steps": 54
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 2,
+      "idle": 168,
+      "rescue_steps": 98
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 2,
+      "idle": 165,
+      "rescue_steps": 182
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 2,
+      "idle": 98,
+      "rescue_steps": 166
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 4,
+      "idle": 63,
+      "rescue_steps": 51
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 4,
+      "idle": 45,
+      "rescue_steps": 50
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 5,
+      "idle": 30,
+      "rescue_steps": 41
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 3,
+      "idle": 88,
+      "rescue_steps": 127
+    },
+    {
+      "id": "handoff-47108",
+      "seed": 47108,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 4,
+      "idle": 48,
+      "rescue_steps": 75
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 0,
+      "role": 0,
+      "tag": "base",
+      "orders": 4,
+      "idle": 100,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 1,
+      "role": 1,
+      "tag": "base",
+      "orders": 7,
+      "idle": 32,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 2,
+      "role": 0,
+      "tag": "base",
+      "orders": 7,
+      "idle": 26,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 3,
+      "role": 1,
+      "tag": "base",
+      "orders": 8,
+      "idle": 26,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 4,
+      "role": 0,
+      "tag": "base",
+      "orders": 8,
+      "idle": 28,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 5,
+      "role": 1,
+      "tag": "base",
+      "orders": 7,
+      "idle": 24,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 6,
+      "role": 0,
+      "tag": "base",
+      "orders": 8,
+      "idle": 22,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 7,
+      "role": 1,
+      "tag": "base",
+      "orders": 6,
+      "idle": 58,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 8,
+      "role": 0,
+      "tag": "base",
+      "orders": 7,
+      "idle": 27,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 9,
+      "role": 1,
+      "tag": "base",
+      "orders": 7,
+      "idle": 24,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 10,
+      "role": 0,
+      "tag": "base",
+      "orders": 7,
+      "idle": 20,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 11,
+      "role": 1,
+      "tag": "base",
+      "orders": 8,
+      "idle": 18,
+      "rescue_steps": 0
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 7,
+      "idle": 24,
+      "rescue_steps": 52
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 7,
+      "idle": 27,
+      "rescue_steps": 58
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 8,
+      "idle": 23,
+      "rescue_steps": 41
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 7,
+      "idle": 22,
+      "rescue_steps": 53
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 8,
+      "idle": 21,
+      "rescue_steps": 49
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 8,
+      "idle": 19,
+      "rescue_steps": 50
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 8,
+      "idle": 24,
+      "rescue_steps": 48
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 7,
+      "idle": 34,
+      "rescue_steps": 56
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 7,
+      "idle": 20,
+      "rescue_steps": 52
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 7,
+      "idle": 26,
+      "rescue_steps": 57
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot10",
+      "orders": 7,
+      "idle": 20,
+      "rescue_steps": 50
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot10",
+      "orders": 7,
+      "idle": 22,
+      "rescue_steps": 47
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 8,
+      "idle": 23,
+      "rescue_steps": 41
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 7,
+      "idle": 21,
+      "rescue_steps": 43
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 7,
+      "idle": 22,
+      "rescue_steps": 30
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 8,
+      "idle": 19,
+      "rescue_steps": 32
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 8,
+      "idle": 16,
+      "rescue_steps": 33
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 8,
+      "idle": 19,
+      "rescue_steps": 31
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 7,
+      "idle": 21,
+      "rescue_steps": 43
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 7,
+      "idle": 43,
+      "rescue_steps": 41
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 7,
+      "idle": 25,
+      "rescue_steps": 31
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 8,
+      "idle": 17,
+      "rescue_steps": 30
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot13",
+      "orders": 7,
+      "idle": 24,
+      "rescue_steps": 40
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot13",
+      "orders": 9,
+      "idle": 21,
+      "rescue_steps": 28
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 7,
+      "idle": 20,
+      "rescue_steps": 26
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 8,
+      "idle": 21,
+      "rescue_steps": 16
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 7,
+      "idle": 19,
+      "rescue_steps": 16
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 8,
+      "idle": 19,
+      "rescue_steps": 14
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 8,
+      "idle": 19,
+      "rescue_steps": 9
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 8,
+      "idle": 19,
+      "rescue_steps": 17
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 7,
+      "idle": 19,
+      "rescue_steps": 18
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 6,
+      "idle": 46,
+      "rescue_steps": 32
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 8,
+      "idle": 19,
+      "rescue_steps": 12
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 8,
+      "idle": 20,
+      "rescue_steps": 7
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot16",
+      "orders": 8,
+      "idle": 25,
+      "rescue_steps": 12
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot16",
+      "orders": 8,
+      "idle": 18,
+      "rescue_steps": 7
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 0,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 7,
+      "idle": 22,
+      "rescue_steps": 9
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 1,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 7,
+      "idle": 31,
+      "rescue_steps": 14
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 2,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 7,
+      "idle": 22,
+      "rescue_steps": 13
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 3,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 6,
+      "idle": 23,
+      "rescue_steps": 19
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 4,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 8,
+      "idle": 22,
+      "rescue_steps": 6
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 5,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 7,
+      "idle": 22,
+      "rescue_steps": 5
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 6,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 8,
+      "idle": 22,
+      "rescue_steps": 4
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 7,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 6,
+      "idle": 35,
+      "rescue_steps": 25
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 8,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 7,
+      "idle": 24,
+      "rescue_steps": 15
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 9,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 7,
+      "idle": 22,
+      "rescue_steps": 6
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 10,
+      "role": 0,
+      "tag": "pot19",
+      "orders": 7,
+      "idle": 20,
+      "rescue_steps": 5
+    },
+    {
+      "id": "handoff-47109",
+      "seed": 47109,
+      "episode": 11,
+      "role": 1,
+      "tag": "pot19",
+      "orders": 8,
+      "idle": 18,
+      "rescue_steps": 0
+    }
+  ],
+  "summary": {
+    "all": {
+      "base": {
+        "n": 144,
+        "mean": 5.131944444444445,
+        "zero": 12,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0,
+        "idle": 83.45833333333333
+      },
+      "pot10": {
+        "n": 144,
+        "mean": 5.236111111111111,
+        "zero": 11,
+        "wins": 43,
+        "losses": 39,
+        "delta": 0.10416666666666667,
+        "idle": 87.11805555555556
+      },
+      "pot13": {
+        "n": 144,
+        "mean": 5.006944444444445,
+        "zero": 15,
+        "wins": 40,
+        "losses": 44,
+        "delta": -0.125,
+        "idle": 94.71527777777777
+      },
+      "pot16": {
+        "n": 144,
+        "mean": 5.034722222222222,
+        "zero": 20,
+        "wins": 35,
+        "losses": 38,
+        "delta": -0.09722222222222222,
+        "idle": 92.07638888888889
+      },
+      "pot19": {
+        "n": 144,
+        "mean": 5.083333333333333,
+        "zero": 15,
+        "wins": 29,
+        "losses": 29,
+        "delta": -0.04861111111111111,
+        "idle": 90.5
+      }
+    },
+    "generated": {
+      "base": {
+        "n": 120,
+        "mean": 4.5,
+        "zero": 12,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0,
+        "idle": 85.88333333333334
+      },
+      "pot10": {
+        "n": 120,
+        "mean": 4.65,
+        "zero": 11,
+        "wins": 43,
+        "losses": 36,
+        "delta": 0.15,
+        "idle": 90.06666666666666
+      },
+      "pot13": {
+        "n": 120,
+        "mean": 4.366666666666666,
+        "zero": 15,
+        "wins": 40,
+        "losses": 43,
+        "delta": -0.13333333333333333,
+        "idle": 99.29166666666667
+      },
+      "pot16": {
+        "n": 120,
+        "mean": 4.425,
+        "zero": 20,
+        "wins": 35,
+        "losses": 33,
+        "delta": -0.075,
+        "idle": 95.76666666666667
+      },
+      "pot19": {
+        "n": 120,
+        "mean": 4.45,
+        "zero": 15,
+        "wins": 29,
+        "losses": 28,
+        "delta": -0.05,
+        "idle": 94.30833333333334
+      }
+    },
+    "public": {
+      "base": {
+        "n": 24,
+        "mean": 8.291666666666666,
+        "zero": 0,
+        "wins": 0,
+        "losses": 0,
+        "delta": 0,
+        "idle": 71.33333333333333
+      },
+      "pot10": {
+        "n": 24,
+        "mean": 8.166666666666666,
+        "zero": 0,
+        "wins": 0,
+        "losses": 3,
+        "delta": -0.125,
+        "idle": 72.375
+      },
+      "pot13": {
+        "n": 24,
+        "mean": 8.208333333333334,
+        "zero": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.08333333333333333,
+        "idle": 71.83333333333333
+      },
+      "pot16": {
+        "n": 24,
+        "mean": 8.083333333333334,
+        "zero": 0,
+        "wins": 0,
+        "losses": 5,
+        "delta": -0.20833333333333334,
+        "idle": 73.625
+      },
+      "pot19": {
+        "n": 24,
+        "mean": 8.25,
+        "zero": 0,
+        "wins": 0,
+        "losses": 1,
+        "delta": -0.041666666666666664,
+        "idle": 71.45833333333333
+      }
+    }
+  },
+  "seconds": 29.253542400023434
+}

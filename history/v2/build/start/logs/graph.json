@@ -1,0 +1,95 @@
+{
+  "time": 2.863585199986119,
+  "stats": {
+    "cramped_room": {
+      "states": 38198,
+      "edges": 219832,
+      "candidates": 32,
+      "visits": 160,
+      "best_before": 14,
+      "best_after": 14,
+      "seconds": 1.5026253999676555
+    },
+    "coord_ring": {
+      "states": 6304,
+      "edges": 15918,
+      "candidates": 4,
+      "visits": 160,
+      "best_before": 18,
+      "best_after": 18,
+      "seconds": 0.246399299998302
+    },
+    "forced_coord": {
+      "states": 7862,
+      "edges": 19014,
+      "candidates": 30,
+      "visits": 159,
+      "best_before": 18,
+      "best_after": 18,
+      "seconds": 0.3283965999726206
+    },
+    "asymm_advantages": {
+      "states": 22560,
+      "edges": 94759,
+      "candidates": 4,
+      "visits": 160,
+      "best_before": 26,
+      "best_after": 26,
+      "seconds": 0.7696188000263646
+    },
+    "counter_circuit": {
+      "states": 32258,
+      "edges": 79121,
+      "candidates": 6,
+      "visits": 160,
+      "best_before": 16,
+      "best_after": 16,
+      "seconds": 0.8880513000185601
+    },
+    "known-open": {
+      "states": 35916,
+      "edges": 116626,
+      "candidates": 354,
+      "visits": 154,
+      "best_before": 12,
+      "best_after": 12,
+      "seconds": 1.2133231000043452
+    },
+    "known-ring": {
+      "states": 15750,
+      "edges": 41714,
+      "candidates": 118,
+      "visits": 160,
+      "best_before": 15,
+      "best_after": 15,
+      "seconds": 0.5085035999654792
+    },
+    "known-bottleneck": {
+      "states": 36370,
+      "edges": 116372,
+      "candidates": 114,
+      "visits": 160,
+      "best_before": 13,
+      "best_after": 14,
+      "seconds": 1.1637862999923527
+    },
+    "known-handoff": {
+      "states": 68186,
+      "edges": 183230,
+      "candidates": 262,
+      "visits": 157,
+      "best_before": 10,
+      "best_after": 11,
+      "seconds": 2.119219200045336
+    },
+    "known-multiroom": {
+      "states": 53324,
+      "edges": 178929,
+      "candidates": 96,
+      "visits": 160,
+      "best_before": 11,
+      "best_after": 12,
+      "seconds": 1.770403299946338
+    }
+  }
+}

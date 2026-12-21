@@ -1,0 +1,3017 @@
+{
+  "layouts": [
+    {
+      "id": "cramped_room",
+      "family": "open",
+      "grid": [
+        "WWPWW",
+        "O   O",
+        "W   W",
+        "WBWXW"
+      ],
+      "starts": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "source": "classic",
+      "map_hash": "22dcb05b37a99b1bc445b5647b69209302c9e7e6f1c5e3397ce8bcb4e6d8ee69"
+    },
+    {
+      "id": "coord_ring",
+      "family": "ring",
+      "grid": [
+        "WWWPW",
+        "W   P",
+        "B W W",
+        "O   W",
+        "WOXWW"
+      ],
+      "starts": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "source": "classic",
+      "map_hash": "30c467191412aca335f6eed74728e5da9bfae66a1c59f580537943ae8ea2b140"
+    },
+    {
+      "id": "forced_coord",
+      "family": "handoff",
+      "grid": [
+        "WWWPW",
+        "O W P",
+        "O W W",
+        "B W W",
+        "WWWXW"
+      ],
+      "starts": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "source": "classic",
+      "map_hash": "22d30a966a6ab6115f4225f5989409649163423031108ade9118d0f54e85bc04"
+    },
+    {
+      "id": "asymm_advantages",
+      "family": "handoff",
+      "grid": [
+        "WWWWWWWWW",
+        "O WXWOW X",
+        "W   P   W",
+        "W   P   W",
+        "WWWBWBWWW"
+      ],
+      "starts": [
+        [
+          2,
+          3
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "source": "classic",
+      "map_hash": "b04d29a5152a94a16064c960f5eb53b8148936a2d560e87165337cfd56782b45"
+    },
+    {
+      "id": "counter_circuit",
+      "family": "ring",
+      "grid": [
+        "WWWPPWWW",
+        "W      W",
+        "B WWWW X",
+        "W      W",
+        "WWWOOWWW"
+      ],
+      "starts": [
+        [
+          2,
+          1
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "source": "classic",
+      "map_hash": "69aed4177f01d568b4286577c8d6d25d72b84f6994ad8854f7ab508868e232eb"
+    },
+    {
+      "id": "known-open",
+      "family": "open",
+      "grid": [
+        "WPXWWWWWW",
+        "W       O",
+        "W       W",
+        "W       W",
+        "W       W",
+        "W       B",
+        "WWWWWPWWW"
+      ],
+      "starts": [
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "source": "generated",
+      "map_hash": "78bc467b14470f7aa5f89f52cd8ca7dd64487cee57f54d5d2c64640e21175569"
+    },
+    {
+      "id": "known-ring",
+      "family": "ring",
+      "grid": [
+        "WWWWWWW",
+        "W     W",
+        "W PWW W",
+        "W WWW W",
+        "O WWP W",
+        "W     W",
+        "WBWXWWW"
+      ],
+      "starts": [
+        [
+          4,
+          1
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "source": "generated",
+      "map_hash": "131bbc305060a4445097fe1892016977194299820278e1935f24daeb2739e4d5"
+    },
+    {
+      "id": "known-bottleneck",
+      "family": "bottleneck",
+      "grid": [
+        "WWWWWWWPW",
+        "W   P   W",
+        "O       W",
+        "W   W   W",
+        "W   W   W",
+        "B   W   W",
+        "WWWWWXWWW"
+      ],
+      "starts": [
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "source": "generated",
+      "map_hash": "0f5e0f05cc4838a75b8b7abb8531fcffe42ede7090bf54e21c77cfbab29b918a"
+    },
+    {
+      "id": "known-handoff",
+      "family": "handoff",
+      "grid": [
+        "WWWWWWPXW",
+        "B   W   W",
+        "W   W   W",
+        "W   W   W",
+        "W   W   W",
+        "O   W   W",
+        "W   W   W",
+        "W   W   W",
+        "WWWWWWPWW"
+      ],
+      "starts": [
+        [
+          2,
+          4
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "source": "generated",
+      "map_hash": "dd22b5f9bc2450846bb9c79733120a02bb31e3c2587d60c9cac4fbaf23866772"
+    },
+    {
+      "id": "known-multiroom",
+      "family": "multiroom",
+      "grid": [
+        "WWWWWWPWW",
+        "O  W W  X",
+        "W  W W  W",
+        "W  W P  W",
+        "W  W W  W",
+        "W       W",
+        "WWWWWWWBW"
+      ],
+      "starts": [
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "source": "generated",
+      "map_hash": "6c6a0dc039b2be1294c8697ef430766e08cc228a5ac4ae795fc31c7427dbf001"
+    },
+    {
+      "id": "open-61301",
+      "family": "open",
+      "grid": [
+        "WWWWWWW",
+        "W     W",
+        "W     W",
+        "W     W",
+        "P     W",
+        "W     O",
+        "B     X",
+        "W     P",
+        "WWWWWWW"
+      ],
+      "starts": [
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "source": "generated",
+      "map_hash": "2f5e239355574b5750457b07860da1030b606b13a59c84213750ec608b678d27"
+    },
+    {
+      "id": "open-61302",
+      "family": "open",
+      "grid": [
+        "WWXWWWBWW",
+        "W       P",
+        "W       W",
+        "P       W",
+        "W       O",
+        "W       W",
+        "WWWWWWWWW"
+      ],
+      "starts": [
+        [
+          2,
+          2
+        ],
+        [
+          7,
+          4
+        ]
+      ],
+      "source": "generated",
+      "map_hash": "89892c4feae664aceefa3056f2eaf86b0c70f02c5fb82f5960b160d478c700dc"
+    },
+    {
+      "id": "ring-61301",
+      "family": "ring",
+      "grid": [
+        "WWWWWWW",
+        "W     W",
+        "W WWW W",
+        "W XWW W",
+        "W WWW W",
+        "W WWW W",
+        "W BWO W",
+        "W     W",
+        "WPWPWWW"
+      ],
+      "starts": [
+        [
+          5,
+          2
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "source": "generated",
+      "map_hash": "36c1cf4fd5c48b9240913a53b41af5240fa3ebb5e5edb284981e0e63fd389818"
+    },
+    {
+      "id": "ring-61302",
+      "family": "ring",
+      "grid": [
+        "WWWWWWPWW",
+        "W       W",
+        "W XWWWW W",
+        "W WWWWW W",
+        "W PWWWW W",
+        "W       W",
+        "WBWWWOWWW"
+      ],
+      "starts": [
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "source": "generated",
+      "map_hash": "522a11d8a4a1043e4d759d6975edf482f716c2f463332b9b9e266ff1a404eadd"
+    },
+    {
+      "id": "bottleneck-61301",
+      "family": "bottleneck",
+      "grid": [
+        "WWWWWWW",
+        "P  W  W",
+        "W  W  W",
+        "O  W  W",
+        "X  W  W",
+        "W  W  P",
+        "W     W",
+        "B  W  W",
+        "WWWWWWW"
+      ],
+      "starts": [
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "source": "generated",
+      "map_hash": "724d87c3de516b7e598d6d183f806114a6832473219aadee4194e4c3152e31a1"
+    },
+    {
+      "id": "bottleneck-61302",
+      "family": "bottleneck",
+      "grid": [
+        "WWWWWWWOW",
+        "W   W   B",
+        "X   P   W",
+        "W       W",
+        "W   W   W",
+        "W   W   P",
+        "WWWWWWWWW"
+      ],
+      "starts": [
+        [
+          5,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "source": "generated",
+      "map_hash": "233bb428a4f5b228b712aabf106aea57abe98287cb27b4d06445a3ee1165e09e"
+    },
+    {
+      "id": "handoff-61301",
+      "family": "handoff",
+      "grid": [
+        "WWWWWWW",
+        "B  W  X",
+        "W  W  W",
+        "O  W  W",
+        "W  W  W",
+        "W  W  P",
+        "W  W  P",
+        "W  W  W",
+        "WWWWWWW"
+      ],
+      "starts": [
+        [
+          2,
+          7
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "source": "generated",
+      "map_hash": "4f70122bb435ca6d3a406b74c557f191538d298dbf0f3835286e66b729c84144"
+    },
+    {
+      "id": "handoff-61302",
+      "family": "handoff",
+      "grid": [
+        "WWWWWWWPW",
+        "W   W   P",
+        "O   W   W",
+        "W   W   W",
+        "W   W   W",
+        "B   W   W",
+        "WWWWWWWXW"
+      ],
+      "starts": [
+        [
+          3,
+          3
+        ],
+        [
+          7,
+          3
+        ]
+      ],
+      "source": "generated",
+      "map_hash": "1cbe85540b1427dfe4dcfe178dc2ca70cc5ec657ca5a9c37acc3e8cdfd48abae"
+    },
+    {
+      "id": "multiroom-61301",
+      "family": "multiroom",
+      "grid": [
+        "WWWWWWWWW",
+        "W  W W  W",
+        "W  W W  W",
+        "X  W W  W",
+        "W  W W  W",
+        "W  W W  W",
+        "B       W",
+        "O  W W  W",
+        "WPWWPWWWW"
+      ],
+      "starts": [
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "source": "generated",
+      "map_hash": "4340ae54cf9a282ebc27a48c88171839c58918a6fc5286fc393b9179ebb33637"
+    },
+    {
+      "id": "multiroom-61302",
+      "family": "multiroom",
+      "grid": [
+        "WWWWPWWWW",
+        "W  W W  W",
+        "W  B P  W",
+        "W    W  W",
+        "W  W W  W",
+        "W  W    O",
+        "WWXWWWWWW"
+      ],
+      "starts": [
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          2
+        ]
+      ],
+      "source": "generated",
+      "map_hash": "24635f237e93d0f02a86f963789272377a21ad4778b4bb90d2fe9544a4268d70"
+    }
+  ],
+  "rows": [
+    {
+      "map": "cramped_room",
+      "family": "open",
+      "players": [
+        "rush",
+        "rush"
+      ],
+      "env_seeds": [
+        9020000,
+        9020001,
+        9020002,
+        9020003,
+        9020004,
+        9020005,
+        9020006,
+        9020007
+      ],
+      "orders": [
+        0,
+        3,
+        4,
+        3,
+        2,
+        1,
+        3,
+        3
+      ],
+      "zero": 1,
+      "mean": 2.375
+    },
+    {
+      "map": "cramped_room",
+      "family": "open",
+      "players": [
+        "team",
+        "team"
+      ],
+      "env_seeds": [
+        9020000,
+        9020001,
+        9020002,
+        9020003,
+        9020004,
+        9020005,
+        9020006,
+        9020007
+      ],
+      "orders": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "zero": 0,
+      "mean": 12
+    },
+    {
+      "map": "cramped_room",
+      "family": "open",
+      "players": [
+        "rush",
+        "team"
+      ],
+      "env_seeds": [
+        9020000,
+        9020001,
+        9020002,
+        9020003,
+        9020004,
+        9020005,
+        9020006,
+        9020007
+      ],
+      "orders": [
+        8,
+        9,
+        9,
+        9,
+        8,
+        8,
+        7,
+        9
+      ],
+      "zero": 0,
+      "mean": 8.375
+    },
+    {
+      "map": "cramped_room",
+      "family": "open",
+      "players": [
+        "team",
+        "rush"
+      ],
+      "env_seeds": [
+        9020000,
+        9020001,
+        9020002,
+        9020003,
+        9020004,
+        9020005,
+        9020006,
+        9020007
+      ],
+      "orders": [
+        9,
+        9,
+        8,
+        9,
+        8,
+        8,
+        9,
+        8
+      ],
+      "zero": 0,
+      "mean": 8.5
+    },
+    {
+      "map": "coord_ring",
+      "family": "ring",
+      "players": [
+        "rush",
+        "rush"
+      ],
+      "env_seeds": [
+        9021000,
+        9021001,
+        9021002,
+        9021003,
+        9021004,
+        9021005,
+        9021006,
+        9021007
+      ],
+      "orders": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "zero": 3,
+      "mean": 0.625
+    },
+    {
+      "map": "coord_ring",
+      "family": "ring",
+      "players": [
+        "team",
+        "team"
+      ],
+      "env_seeds": [
+        9021000,
+        9021001,
+        9021002,
+        9021003,
+        9021004,
+        9021005,
+        9021006,
+        9021007
+      ],
+      "orders": [
+        10,
+        11,
+        11,
+        10,
+        11,
+        11,
+        11,
+        10
+      ],
+      "zero": 0,
+      "mean": 10.625
+    },
+    {
+      "map": "coord_ring",
+      "family": "ring",
+      "players": [
+        "rush",
+        "team"
+      ],
+      "env_seeds": [
+        9021000,
+        9021001,
+        9021002,
+        9021003,
+        9021004,
+        9021005,
+        9021006,
+        9021007
+      ],
+      "orders": [
+        11,
+        8,
+        10,
+        9,
+        10,
+        10,
+        11,
+        9
+      ],
+      "zero": 0,
+      "mean": 9.75
+    },
+    {
+      "map": "coord_ring",
+      "family": "ring",
+      "players": [
+        "team",
+        "rush"
+      ],
+      "env_seeds": [
+        9021000,
+        9021001,
+        9021002,
+        9021003,
+        9021004,
+        9021005,
+        9021006,
+        9021007
+      ],
+      "orders": [
+        8,
+        10,
+        8,
+        9,
+        5,
+        10,
+        9,
+        9
+      ],
+      "zero": 0,
+      "mean": 8.5
+    },
+    {
+      "map": "forced_coord",
+      "family": "handoff",
+      "players": [
+        "rush",
+        "rush"
+      ],
+      "env_seeds": [
+        9022000,
+        9022001,
+        9022002,
+        9022003,
+        9022004,
+        9022005,
+        9022006,
+        9022007
+      ],
+      "orders": [
+        12,
+        12,
+        13,
+        13,
+        12,
+        13,
+        12,
+        12
+      ],
+      "zero": 0,
+      "mean": 12.375
+    },
+    {
+      "map": "forced_coord",
+      "family": "handoff",
+      "players": [
+        "team",
+        "team"
+      ],
+      "env_seeds": [
+        9022000,
+        9022001,
+        9022002,
+        9022003,
+        9022004,
+        9022005,
+        9022006,
+        9022007
+      ],
+      "orders": [
+        13,
+        13,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14
+      ],
+      "zero": 0,
+      "mean": 13.75
+    },
+    {
+      "map": "forced_coord",
+      "family": "handoff",
+      "players": [
+        "rush",
+        "team"
+      ],
+      "env_seeds": [
+        9022000,
+        9022001,
+        9022002,
+        9022003,
+        9022004,
+        9022005,
+        9022006,
+        9022007
+      ],
+      "orders": [
+        13,
+        11,
+        13,
+        10,
+        13,
+        11,
+        13,
+        11
+      ],
+      "zero": 0,
+      "mean": 11.875
+    },
+    {
+      "map": "forced_coord",
+      "family": "handoff",
+      "players": [
+        "team",
+        "rush"
+      ],
+      "env_seeds": [
+        9022000,
+        9022001,
+        9022002,
+        9022003,
+        9022004,
+        9022005,
+        9022006,
+        9022007
+      ],
+      "orders": [
+        11,
+        12,
+        11,
+        13,
+        11,
+        13,
+        9,
+        13
+      ],
+      "zero": 0,
+      "mean": 11.625
+    },
+    {
+      "map": "asymm_advantages",
+      "family": "handoff",
+      "players": [
+        "rush",
+        "rush"
+      ],
+      "env_seeds": [
+        9023000,
+        9023001,
+        9023002,
+        9023003,
+        9023004,
+        9023005,
+        9023006,
+        9023007
+      ],
+      "orders": [
+        15,
+        14,
+        14,
+        15,
+        14,
+        14,
+        15,
+        14
+      ],
+      "zero": 0,
+      "mean": 14.375
+    },
+    {
+      "map": "asymm_advantages",
+      "family": "handoff",
+      "players": [
+        "team",
+        "team"
+      ],
+      "env_seeds": [
+        9023000,
+        9023001,
+        9023002,
+        9023003,
+        9023004,
+        9023005,
+        9023006,
+        9023007
+      ],
+      "orders": [
+        18,
+        19,
+        18,
+        18,
+        20,
+        18,
+        18,
+        18
+      ],
+      "zero": 0,
+      "mean": 18.375
+    },
+    {
+      "map": "asymm_advantages",
+      "family": "handoff",
+      "players": [
+        "rush",
+        "team"
+      ],
+      "env_seeds": [
+        9023000,
+        9023001,
+        9023002,
+        9023003,
+        9023004,
+        9023005,
+        9023006,
+        9023007
+      ],
+      "orders": [
+        16,
+        14,
+        16,
+        14,
+        16,
+        14,
+        16,
+        14
+      ],
+      "zero": 0,
+      "mean": 15
+    },
+    {
+      "map": "asymm_advantages",
+      "family": "handoff",
+      "players": [
+        "team",
+        "rush"
+      ],
+      "env_seeds": [
+        9023000,
+        9023001,
+        9023002,
+        9023003,
+        9023004,
+        9023005,
+        9023006,
+        9023007
+      ],
+      "orders": [
+        15,
+        18,
+        14,
+        18,
+        15,
+        18,
+        14,
+        18
+      ],
+      "zero": 0,
+      "mean": 16.25
+    },
+    {
+      "map": "counter_circuit",
+      "family": "ring",
+      "players": [
+        "rush",
+        "rush"
+      ],
+      "env_seeds": [
+        9024000,
+        9024001,
+        9024002,
+        9024003,
+        9024004,
+        9024005,
+        9024006,
+        9024007
+      ],
+      "orders": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      "zero": 7,
+      "mean": 0.25
+    },
+    {
+      "map": "counter_circuit",
+      "family": "ring",
+      "players": [
+        "team",
+        "team"
+      ],
+      "env_seeds": [
+        9024000,
+        9024001,
+        9024002,
+        9024003,
+        9024004,
+        9024005,
+        9024006,
+        9024007
+      ],
+      "orders": [
+        7,
+        7,
+        7,
+        7,
+        8,
+        7,
+        7,
+        9
+      ],
+      "zero": 0,
+      "mean": 7.375
+    },
+    {
+      "map": "counter_circuit",
+      "family": "ring",
+      "players": [
+        "rush",
+        "team"
+      ],
+      "env_seeds": [
+        9024000,
+        9024001,
+        9024002,
+        9024003,
+        9024004,
+        9024005,
+        9024006,
+        9024007
+      ],
+      "orders": [
+        7,
+        5,
+        7,
+        7,
+        5,
+        5,
+        7,
+        8
+      ],
+      "zero": 0,
+      "mean": 6.375
+    },
+    {
+      "map": "counter_circuit",
+      "family": "ring",
+      "players": [
+        "team",
+        "rush"
+      ],
+      "env_seeds": [
+        9024000,
+        9024001,
+        9024002,
+        9024003,
+        9024004,
+        9024005,
+        9024006,
+        9024007
+      ],
+      "orders": [
+        6,
+        7,
+        4,
+        8,
+        5,
+        6,
+        7,
+        7
+      ],
+      "zero": 0,
+      "mean": 6.25
+    },
+    {
+      "map": "known-open",
+      "family": "open",
+      "players": [
+        "rush",
+        "rush"
+      ],
+      "env_seeds": [
+        9025000,
+        9025001,
+        9025002,
+        9025003,
+        9025004,
+        9025005,
+        9025006,
+        9025007
+      ],
+      "orders": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "zero": 2,
+      "mean": 0.75
+    },
+    {
+      "map": "known-open",
+      "family": "open",
+      "players": [
+        "team",
+        "team"
+      ],
+      "env_seeds": [
+        9025000,
+        9025001,
+        9025002,
+        9025003,
+        9025004,
+        9025005,
+        9025006,
+        9025007
+      ],
+      "orders": [
+        9,
+        7,
+        8,
+        9,
+        8,
+        9,
+        9,
+        8
+      ],
+      "zero": 0,
+      "mean": 8.375
+    },
+    {
+      "map": "known-open",
+      "family": "open",
+      "players": [
+        "rush",
+        "team"
+      ],
+      "env_seeds": [
+        9025000,
+        9025001,
+        9025002,
+        9025003,
+        9025004,
+        9025005,
+        9025006,
+        9025007
+      ],
+      "orders": [
+        5,
+        8,
+        7,
+        8,
+        7,
+        8,
+        6,
+        4
+      ],
+      "zero": 0,
+      "mean": 6.625
+    },
+    {
+      "map": "known-open",
+      "family": "open",
+      "players": [
+        "team",
+        "rush"
+      ],
+      "env_seeds": [
+        9025000,
+        9025001,
+        9025002,
+        9025003,
+        9025004,
+        9025005,
+        9025006,
+        9025007
+      ],
+      "orders": [
+        8,
+        8,
+        8,
+        5,
+        7,
+        8,
+        6,
+        8
+      ],
+      "zero": 0,
+      "mean": 7.25
+    },
+    {
+      "map": "known-ring",
+      "family": "ring",
+      "players": [
+        "rush",
+        "rush"
+      ],
+      "env_seeds": [
+        9026000,
+        9026001,
+        9026002,
+        9026003,
+        9026004,
+        9026005,
+        9026006,
+        9026007
+      ],
+      "orders": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        2
+      ],
+      "zero": 5,
+      "mean": 0.5
+    },
+    {
+      "map": "known-ring",
+      "family": "ring",
+      "players": [
+        "team",
+        "team"
+      ],
+      "env_seeds": [
+        9026000,
+        9026001,
+        9026002,
+        9026003,
+        9026004,
+        9026005,
+        9026006,
+        9026007
+      ],
+      "orders": [
+        9,
+        8,
+        9,
+        6,
+        10,
+        8,
+        9,
+        9
+      ],
+      "zero": 0,
+      "mean": 8.5
+    },
+    {
+      "map": "known-ring",
+      "family": "ring",
+      "players": [
+        "rush",
+        "team"
+      ],
+      "env_seeds": [
+        9026000,
+        9026001,
+        9026002,
+        9026003,
+        9026004,
+        9026005,
+        9026006,
+        9026007
+      ],
+      "orders": [
+        8,
+        9,
+        9,
+        5,
+        8,
+        9,
+        9,
+        8
+      ],
+      "zero": 0,
+      "mean": 8.125
+    },
+    {
+      "map": "known-ring",
+      "family": "ring",
+      "players": [
+        "team",
+        "rush"
+      ],
+      "env_seeds": [
+        9026000,
+        9026001,
+        9026002,
+        9026003,
+        9026004,
+        9026005,
+        9026006,
+        9026007
+      ],
+      "orders": [
+        9,
+        9,
+        9,
+        8,
+        9,
+        8,
+        9,
+        7
+      ],
+      "zero": 0,
+      "mean": 8.5
+    },
+    {
+      "map": "known-bottleneck",
+      "family": "bottleneck",
+      "players": [
+        "rush",
+        "rush"
+      ],
+      "env_seeds": [
+        9027000,
+        9027001,
+        9027002,
+        9027003,
+        9027004,
+        9027005,
+        9027006,
+        9027007
+      ],
+      "orders": [
+        5,
+        2,
+        2,
+        3,
+        2,
+        5,
+        3,
+        3
+      ],
+      "zero": 0,
+      "mean": 3.125
+    },
+    {
+      "map": "known-bottleneck",
+      "family": "bottleneck",
+      "players": [
+        "team",
+        "team"
+      ],
+      "env_seeds": [
+        9027000,
+        9027001,
+        9027002,
+        9027003,
+        9027004,
+        9027005,
+        9027006,
+        9027007
+      ],
+      "orders": [
+        10,
+        11,
+        8,
+        9,
+        9,
+        10,
+        10,
+        9
+      ],
+      "zero": 0,
+      "mean": 9.5
+    },
+    {
+      "map": "known-bottleneck",
+      "family": "bottleneck",
+      "players": [
+        "rush",
+        "team"
+      ],
+      "env_seeds": [
+        9027000,
+        9027001,
+        9027002,
+        9027003,
+        9027004,
+        9027005,
+        9027006,
+        9027007
+      ],
+      "orders": [
+        8,
+        9,
+        8,
+        5,
+        8,
+        5,
+        7,
+        6
+      ],
+      "zero": 0,
+      "mean": 7
+    },
+    {
+      "map": "known-bottleneck",
+      "family": "bottleneck",
+      "players": [
+        "team",
+        "rush"
+      ],
+      "env_seeds": [
+        9027000,
+        9027001,
+        9027002,
+        9027003,
+        9027004,
+        9027005,
+        9027006,
+        9027007
+      ],
+      "orders": [
+        7,
+        8,
+        7,
+        7,
+        9,
+        8,
+        9,
+        6
+      ],
+      "zero": 0,
+      "mean": 7.625
+    },
+    {
+      "map": "known-handoff",
+      "family": "handoff",
+      "players": [
+        "rush",
+        "rush"
+      ],
+      "env_seeds": [
+        9028000,
+        9028001,
+        9028002,
+        9028003,
+        9028004,
+        9028005,
+        9028006,
+        9028007
+      ],
+      "orders": [
+        7,
+        7,
+        7,
+        7,
+        6,
+        6,
+        7,
+        7
+      ],
+      "zero": 0,
+      "mean": 6.75
+    },
+    {
+      "map": "known-handoff",
+      "family": "handoff",
+      "players": [
+        "team",
+        "team"
+      ],
+      "env_seeds": [
+        9028000,
+        9028001,
+        9028002,
+        9028003,
+        9028004,
+        9028005,
+        9028006,
+        9028007
+      ],
+      "orders": [
+        7,
+        7,
+        8,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "zero": 0,
+      "mean": 7.125
+    },
+    {
+      "map": "known-handoff",
+      "family": "handoff",
+      "players": [
+        "rush",
+        "team"
+      ],
+      "env_seeds": [
+        9028000,
+        9028001,
+        9028002,
+        9028003,
+        9028004,
+        9028005,
+        9028006,
+        9028007
+      ],
+      "orders": [
+        7,
+        6,
+        7,
+        6,
+        7,
+        7,
+        7,
+        6
+      ],
+      "zero": 0,
+      "mean": 6.625
+    },
+    {
+      "map": "known-handoff",
+      "family": "handoff",
+      "players": [
+        "team",
+        "rush"
+      ],
+      "env_seeds": [
+        9028000,
+        9028001,
+        9028002,
+        9028003,
+        9028004,
+        9028005,
+        9028006,
+        9028007
+      ],
+      "orders": [
+        7,
+        7,
+        6,
+        7,
+        6,
+        7,
+        7,
+        7
+      ],
+      "zero": 0,
+      "mean": 6.75
+    },
+    {
+      "map": "known-multiroom",
+      "family": "multiroom",
+      "players": [
+        "rush",
+        "rush"
+      ],
+      "env_seeds": [
+        9029000,
+        9029001,
+        9029002,
+        9029003,
+        9029004,
+        9029005,
+        9029006,
+        9029007
+      ],
+      "orders": [
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "zero": 0,
+      "mean": 1.25
+    },
+    {
+      "map": "known-multiroom",
+      "family": "multiroom",
+      "players": [
+        "team",
+        "team"
+      ],
+      "env_seeds": [
+        9029000,
+        9029001,
+        9029002,
+        9029003,
+        9029004,
+        9029005,
+        9029006,
+        9029007
+      ],
+      "orders": [
+        6,
+        5,
+        6,
+        6,
+        6,
+        4,
+        6,
+        6
+      ],
+      "zero": 0,
+      "mean": 5.625
+    },
+    {
+      "map": "known-multiroom",
+      "family": "multiroom",
+      "players": [
+        "rush",
+        "team"
+      ],
+      "env_seeds": [
+        9029000,
+        9029001,
+        9029002,
+        9029003,
+        9029004,
+        9029005,
+        9029006,
+        9029007
+      ],
+      "orders": [
+        5,
+        2,
+        4,
+        5,
+        3,
+        5,
+        3,
+        4
+      ],
+      "zero": 0,
+      "mean": 3.875
+    },
+    {
+      "map": "known-multiroom",
+      "family": "multiroom",
+      "players": [
+        "team",
+        "rush"
+      ],
+      "env_seeds": [
+        9029000,
+        9029001,
+        9029002,
+        9029003,
+        9029004,
+        9029005,
+        9029006,
+        9029007
+      ],
+      "orders": [
+        4,
+        5,
+        4,
+        3,
+        6,
+        5,
+        3,
+        6
+      ],
+      "zero": 0,
+      "mean": 4.5
+    },
+    {
+      "map": "open-61301",
+      "family": "open",
+      "players": [
+        "rush",
+        "rush"
+      ],
+      "env_seeds": [
+        9030000,
+        9030001,
+        9030002,
+        9030003,
+        9030004,
+        9030005,
+        9030006,
+        9030007
+      ],
+      "orders": [
+        3,
+        1,
+        2,
+        2,
+        2,
+        1,
+        2,
+        1
+      ],
+      "zero": 0,
+      "mean": 1.75
+    },
+    {
+      "map": "open-61301",
+      "family": "open",
+      "players": [
+        "team",
+        "team"
+      ],
+      "env_seeds": [
+        9030000,
+        9030001,
+        9030002,
+        9030003,
+        9030004,
+        9030005,
+        9030006,
+        9030007
+      ],
+      "orders": [
+        9,
+        9,
+        11,
+        10,
+        10,
+        11,
+        10,
+        10
+      ],
+      "zero": 0,
+      "mean": 10
+    },
+    {
+      "map": "open-61301",
+      "family": "open",
+      "players": [
+        "rush",
+        "team"
+      ],
+      "env_seeds": [
+        9030000,
+        9030001,
+        9030002,
+        9030003,
+        9030004,
+        9030005,
+        9030006,
+        9030007
+      ],
+      "orders": [
+        8,
+        4,
+        7,
+        8,
+        10,
+        5,
+        7,
+        5
+      ],
+      "zero": 0,
+      "mean": 6.75
+    },
+    {
+      "map": "open-61301",
+      "family": "open",
+      "players": [
+        "team",
+        "rush"
+      ],
+      "env_seeds": [
+        9030000,
+        9030001,
+        9030002,
+        9030003,
+        9030004,
+        9030005,
+        9030006,
+        9030007
+      ],
+      "orders": [
+        8,
+        9,
+        8,
+        8,
+        10,
+        11,
+        9,
+        4
+      ],
+      "zero": 0,
+      "mean": 8.375
+    },
+    {
+      "map": "open-61302",
+      "family": "open",
+      "players": [
+        "rush",
+        "rush"
+      ],
+      "env_seeds": [
+        9031000,
+        9031001,
+        9031002,
+        9031003,
+        9031004,
+        9031005,
+        9031006,
+        9031007
+      ],
+      "orders": [
+        1,
+        4,
+        1,
+        2,
+        4,
+        1,
+        1,
+        1
+      ],
+      "zero": 0,
+      "mean": 1.875
+    },
+    {
+      "map": "open-61302",
+      "family": "open",
+      "players": [
+        "team",
+        "team"
+      ],
+      "env_seeds": [
+        9031000,
+        9031001,
+        9031002,
+        9031003,
+        9031004,
+        9031005,
+        9031006,
+        9031007
+      ],
+      "orders": [
+        8,
+        9,
+        9,
+        9,
+        8,
+        7,
+        7,
+        8
+      ],
+      "zero": 0,
+      "mean": 8.125
+    },
+    {
+      "map": "open-61302",
+      "family": "open",
+      "players": [
+        "rush",
+        "team"
+      ],
+      "env_seeds": [
+        9031000,
+        9031001,
+        9031002,
+        9031003,
+        9031004,
+        9031005,
+        9031006,
+        9031007
+      ],
+      "orders": [
+        9,
+        8,
+        7,
+        9,
+        9,
+        10,
+        10,
+        8
+      ],
+      "zero": 0,
+      "mean": 8.75
+    },
+    {
+      "map": "open-61302",
+      "family": "open",
+      "players": [
+        "team",
+        "rush"
+      ],
+      "env_seeds": [
+        9031000,
+        9031001,
+        9031002,
+        9031003,
+        9031004,
+        9031005,
+        9031006,
+        9031007
+      ],
+      "orders": [
+        9,
+        9,
+        8,
+        10,
+        7,
+        6,
+        11,
+        9
+      ],
+      "zero": 0,
+      "mean": 8.625
+    },
+    {
+      "map": "ring-61301",
+      "family": "ring",
+      "players": [
+        "rush",
+        "rush"
+      ],
+      "env_seeds": [
+        9032000,
+        9032001,
+        9032002,
+        9032003,
+        9032004,
+        9032005,
+        9032006,
+        9032007
+      ],
+      "orders": [
+        3,
+        0,
+        0,
+        0,
+        2,
+        3,
+        1,
+        0
+      ],
+      "zero": 4,
+      "mean": 1.125
+    },
+    {
+      "map": "ring-61301",
+      "family": "ring",
+      "players": [
+        "team",
+        "team"
+      ],
+      "env_seeds": [
+        9032000,
+        9032001,
+        9032002,
+        9032003,
+        9032004,
+        9032005,
+        9032006,
+        9032007
+      ],
+      "orders": [
+        6,
+        6,
+        8,
+        5,
+        8,
+        5,
+        8,
+        7
+      ],
+      "zero": 0,
+      "mean": 6.625
+    },
+    {
+      "map": "ring-61301",
+      "family": "ring",
+      "players": [
+        "rush",
+        "team"
+      ],
+      "env_seeds": [
+        9032000,
+        9032001,
+        9032002,
+        9032003,
+        9032004,
+        9032005,
+        9032006,
+        9032007
+      ],
+      "orders": [
+        2,
+        1,
+        8,
+        2,
+        7,
+        5,
+        8,
+        2
+      ],
+      "zero": 0,
+      "mean": 4.375
+    },
+    {
+      "map": "ring-61301",
+      "family": "ring",
+      "players": [
+        "team",
+        "rush"
+      ],
+      "env_seeds": [
+        9032000,
+        9032001,
+        9032002,
+        9032003,
+        9032004,
+        9032005,
+        9032006,
+        9032007
+      ],
+      "orders": [
+        5,
+        5,
+        3,
+        4,
+        3,
+        2,
+        6,
+        4
+      ],
+      "zero": 0,
+      "mean": 4
+    },
+    {
+      "map": "ring-61302",
+      "family": "ring",
+      "players": [
+        "rush",
+        "rush"
+      ],
+      "env_seeds": [
+        9033000,
+        9033001,
+        9033002,
+        9033003,
+        9033004,
+        9033005,
+        9033006,
+        9033007
+      ],
+      "orders": [
+        0,
+        0,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "zero": 5,
+      "mean": 0.5
+    },
+    {
+      "map": "ring-61302",
+      "family": "ring",
+      "players": [
+        "team",
+        "team"
+      ],
+      "env_seeds": [
+        9033000,
+        9033001,
+        9033002,
+        9033003,
+        9033004,
+        9033005,
+        9033006,
+        9033007
+      ],
+      "orders": [
+        6,
+        4,
+        4,
+        5,
+        3,
+        5,
+        5,
+        5
+      ],
+      "zero": 0,
+      "mean": 4.625
+    },
+    {
+      "map": "ring-61302",
+      "family": "ring",
+      "players": [
+        "rush",
+        "team"
+      ],
+      "env_seeds": [
+        9033000,
+        9033001,
+        9033002,
+        9033003,
+        9033004,
+        9033005,
+        9033006,
+        9033007
+      ],
+      "orders": [
+        5,
+        2,
+        5,
+        3,
+        4,
+        2,
+        7,
+        4
+      ],
+      "zero": 0,
+      "mean": 4
+    },
+    {
+      "map": "ring-61302",
+      "family": "ring",
+      "players": [
+        "team",
+        "rush"
+      ],
+      "env_seeds": [
+        9033000,
+        9033001,
+        9033002,
+        9033003,
+        9033004,
+        9033005,
+        9033006,
+        9033007
+      ],
+      "orders": [
+        3,
+        3,
+        5,
+        4,
+        4,
+        4,
+        2,
+        3
+      ],
+      "zero": 0,
+      "mean": 3.5
+    },
+    {
+      "map": "bottleneck-61301",
+      "family": "bottleneck",
+      "players": [
+        "rush",
+        "rush"
+      ],
+      "env_seeds": [
+        9034000,
+        9034001,
+        9034002,
+        9034003,
+        9034004,
+        9034005,
+        9034006,
+        9034007
+      ],
+      "orders": [
+        3,
+        1,
+        2,
+        1,
+        2,
+        1,
+        3,
+        1
+      ],
+      "zero": 0,
+      "mean": 1.75
+    },
+    {
+      "map": "bottleneck-61301",
+      "family": "bottleneck",
+      "players": [
+        "team",
+        "team"
+      ],
+      "env_seeds": [
+        9034000,
+        9034001,
+        9034002,
+        9034003,
+        9034004,
+        9034005,
+        9034006,
+        9034007
+      ],
+      "orders": [
+        7,
+        8,
+        9,
+        7,
+        9,
+        9,
+        7,
+        9
+      ],
+      "zero": 0,
+      "mean": 8.125
+    },
+    {
+      "map": "bottleneck-61301",
+      "family": "bottleneck",
+      "players": [
+        "rush",
+        "team"
+      ],
+      "env_seeds": [
+        9034000,
+        9034001,
+        9034002,
+        9034003,
+        9034004,
+        9034005,
+        9034006,
+        9034007
+      ],
+      "orders": [
+        4,
+        6,
+        5,
+        3,
+        3,
+        5,
+        7,
+        4
+      ],
+      "zero": 0,
+      "mean": 4.625
+    },
+    {
+      "map": "bottleneck-61301",
+      "family": "bottleneck",
+      "players": [
+        "team",
+        "rush"
+      ],
+      "env_seeds": [
+        9034000,
+        9034001,
+        9034002,
+        9034003,
+        9034004,
+        9034005,
+        9034006,
+        9034007
+      ],
+      "orders": [
+        5,
+        2,
+        7,
+        4,
+        6,
+        4,
+        6,
+        4
+      ],
+      "zero": 0,
+      "mean": 4.75
+    },
+    {
+      "map": "bottleneck-61302",
+      "family": "bottleneck",
+      "players": [
+        "rush",
+        "rush"
+      ],
+      "env_seeds": [
+        9035000,
+        9035001,
+        9035002,
+        9035003,
+        9035004,
+        9035005,
+        9035006,
+        9035007
+      ],
+      "orders": [
+        9,
+        6,
+        11,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "zero": 0,
+      "mean": 9.5
+    },
+    {
+      "map": "bottleneck-61302",
+      "family": "bottleneck",
+      "players": [
+        "team",
+        "team"
+      ],
+      "env_seeds": [
+        9035000,
+        9035001,
+        9035002,
+        9035003,
+        9035004,
+        9035005,
+        9035006,
+        9035007
+      ],
+      "orders": [
+        10,
+        10,
+        11,
+        11,
+        8,
+        11,
+        9,
+        9
+      ],
+      "zero": 0,
+      "mean": 9.875
+    },
+    {
+      "map": "bottleneck-61302",
+      "family": "bottleneck",
+      "players": [
+        "rush",
+        "team"
+      ],
+      "env_seeds": [
+        9035000,
+        9035001,
+        9035002,
+        9035003,
+        9035004,
+        9035005,
+        9035006,
+        9035007
+      ],
+      "orders": [
+        9,
+        9,
+        9,
+        8,
+        9,
+        9,
+        5,
+        7
+      ],
+      "zero": 0,
+      "mean": 8.125
+    },
+    {
+      "map": "bottleneck-61302",
+      "family": "bottleneck",
+      "players": [
+        "team",
+        "rush"
+      ],
+      "env_seeds": [
+        9035000,
+        9035001,
+        9035002,
+        9035003,
+        9035004,
+        9035005,
+        9035006,
+        9035007
+      ],
+      "orders": [
+        7,
+        5,
+        8,
+        7,
+        8,
+        8,
+        9,
+        7
+      ],
+      "zero": 0,
+      "mean": 7.375
+    },
+    {
+      "map": "handoff-61301",
+      "family": "handoff",
+      "players": [
+        "rush",
+        "rush"
+      ],
+      "env_seeds": [
+        9036000,
+        9036001,
+        9036002,
+        9036003,
+        9036004,
+        9036005,
+        9036006,
+        9036007
+      ],
+      "orders": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "zero": 0,
+      "mean": 8
+    },
+    {
+      "map": "handoff-61301",
+      "family": "handoff",
+      "players": [
+        "team",
+        "team"
+      ],
+      "env_seeds": [
+        9036000,
+        9036001,
+        9036002,
+        9036003,
+        9036004,
+        9036005,
+        9036006,
+        9036007
+      ],
+      "orders": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "zero": 0,
+      "mean": 8
+    },
+    {
+      "map": "handoff-61301",
+      "family": "handoff",
+      "players": [
+        "rush",
+        "team"
+      ],
+      "env_seeds": [
+        9036000,
+        9036001,
+        9036002,
+        9036003,
+        9036004,
+        9036005,
+        9036006,
+        9036007
+      ],
+      "orders": [
+        7,
+        8,
+        7,
+        7,
+        7,
+        7,
+        8,
+        7
+      ],
+      "zero": 0,
+      "mean": 7.25
+    },
+    {
+      "map": "handoff-61301",
+      "family": "handoff",
+      "players": [
+        "team",
+        "rush"
+      ],
+      "env_seeds": [
+        9036000,
+        9036001,
+        9036002,
+        9036003,
+        9036004,
+        9036005,
+        9036006,
+        9036007
+      ],
+      "orders": [
+        7,
+        8,
+        7,
+        7,
+        7,
+        7,
+        8,
+        7
+      ],
+      "zero": 0,
+      "mean": 7.25
+    },
+    {
+      "map": "handoff-61302",
+      "family": "handoff",
+      "players": [
+        "rush",
+        "rush"
+      ],
+      "env_seeds": [
+        9037000,
+        9037001,
+        9037002,
+        9037003,
+        9037004,
+        9037005,
+        9037006,
+        9037007
+      ],
+      "orders": [
+        7,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "zero": 0,
+      "mean": 7.875
+    },
+    {
+      "map": "handoff-61302",
+      "family": "handoff",
+      "players": [
+        "team",
+        "team"
+      ],
+      "env_seeds": [
+        9037000,
+        9037001,
+        9037002,
+        9037003,
+        9037004,
+        9037005,
+        9037006,
+        9037007
+      ],
+      "orders": [
+        7,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "zero": 0,
+      "mean": 7.875
+    },
+    {
+      "map": "handoff-61302",
+      "family": "handoff",
+      "players": [
+        "rush",
+        "team"
+      ],
+      "env_seeds": [
+        9037000,
+        9037001,
+        9037002,
+        9037003,
+        9037004,
+        9037005,
+        9037006,
+        9037007
+      ],
+      "orders": [
+        8,
+        7,
+        7,
+        7,
+        8,
+        7,
+        8,
+        7
+      ],
+      "zero": 0,
+      "mean": 7.375
+    },
+    {
+      "map": "handoff-61302",
+      "family": "handoff",
+      "players": [
+        "team",
+        "rush"
+      ],
+      "env_seeds": [
+        9037000,
+        9037001,
+        9037002,
+        9037003,
+        9037004,
+        9037005,
+        9037006,
+        9037007
+      ],
+      "orders": [
+        7,
+        8,
+        7,
+        8,
+        7,
+        8,
+        7,
+        8
+      ],
+      "zero": 0,
+      "mean": 7.5
+    },
+    {
+      "map": "multiroom-61301",
+      "family": "multiroom",
+      "players": [
+        "rush",
+        "rush"
+      ],
+      "env_seeds": [
+        9038000,
+        9038001,
+        9038002,
+        9038003,
+        9038004,
+        9038005,
+        9038006,
+        9038007
+      ],
+      "orders": [
+        5,
+        8,
+        5,
+        7,
+        4,
+        8,
+        5,
+        3
+      ],
+      "zero": 0,
+      "mean": 5.625
+    },
+    {
+      "map": "multiroom-61301",
+      "family": "multiroom",
+      "players": [
+        "team",
+        "team"
+      ],
+      "env_seeds": [
+        9038000,
+        9038001,
+        9038002,
+        9038003,
+        9038004,
+        9038005,
+        9038006,
+        9038007
+      ],
+      "orders": [
+        9,
+        9,
+        9,
+        8,
+        7,
+        8,
+        3,
+        8
+      ],
+      "zero": 0,
+      "mean": 7.625
+    },
+    {
+      "map": "multiroom-61301",
+      "family": "multiroom",
+      "players": [
+        "rush",
+        "team"
+      ],
+      "env_seeds": [
+        9038000,
+        9038001,
+        9038002,
+        9038003,
+        9038004,
+        9038005,
+        9038006,
+        9038007
+      ],
+      "orders": [
+        6,
+        11,
+        7,
+        8,
+        4,
+        10,
+        9,
+        6
+      ],
+      "zero": 0,
+      "mean": 7.625
+    },
+    {
+      "map": "multiroom-61301",
+      "family": "multiroom",
+      "players": [
+        "team",
+        "rush"
+      ],
+      "env_seeds": [
+        9038000,
+        9038001,
+        9038002,
+        9038003,
+        9038004,
+        9038005,
+        9038006,
+        9038007
+      ],
+      "orders": [
+        6,
+        8,
+        10,
+        7,
+        9,
+        8,
+        6,
+        11
+      ],
+      "zero": 0,
+      "mean": 8.125
+    },
+    {
+      "map": "multiroom-61302",
+      "family": "multiroom",
+      "players": [
+        "rush",
+        "rush"
+      ],
+      "env_seeds": [
+        9039000,
+        9039001,
+        9039002,
+        9039003,
+        9039004,
+        9039005,
+        9039006,
+        9039007
+      ],
+      "orders": [
+        3,
+        3,
+        5,
+        4,
+        3,
+        5,
+        3,
+        1
+      ],
+      "zero": 0,
+      "mean": 3.375
+    },
+    {
+      "map": "multiroom-61302",
+      "family": "multiroom",
+      "players": [
+        "team",
+        "team"
+      ],
+      "env_seeds": [
+        9039000,
+        9039001,
+        9039002,
+        9039003,
+        9039004,
+        9039005,
+        9039006,
+        9039007
+      ],
+      "orders": [
+        7,
+        7,
+        7,
+        6,
+        9,
+        7,
+        5,
+        6
+      ],
+      "zero": 0,
+      "mean": 6.75
+    },
+    {
+      "map": "multiroom-61302",
+      "family": "multiroom",
+      "players": [
+        "rush",
+        "team"
+      ],
+      "env_seeds": [
+        9039000,
+        9039001,
+        9039002,
+        9039003,
+        9039004,
+        9039005,
+        9039006,
+        9039007
+      ],
+      "orders": [
+        5,
+        3,
+        3,
+        5,
+        4,
+        5,
+        2,
+        3
+      ],
+      "zero": 0,
+      "mean": 3.75
+    },
+    {
+      "map": "multiroom-61302",
+      "family": "multiroom",
+      "players": [
+        "team",
+        "rush"
+      ],
+      "env_seeds": [
+        9039000,
+        9039001,
+        9039002,
+        9039003,
+        9039004,
+        9039005,
+        9039006,
+        9039007
+      ],
+      "orders": [
+        5,
+        3,
+        3,
+        3,
+        5,
+        3,
+        4,
+        4
+      ],
+      "zero": 0,
+      "mean": 3.75
+    }
+  ],
+  "summary": {
+    "public": {
+      "rush-rush": {
+        "by_family": {
+          "open": 1.5625,
+          "ring": 0.4583333333333333,
+          "bottleneck": 3.125,
+          "handoff": 11.166666666666666,
+          "multiroom": 1.25
+        },
+        "score": 3.5124999999999997,
+        "zero": 18,
+        "episodes": 80
+      },
+      "team-team": {
+        "by_family": {
+          "open": 10.1875,
+          "ring": 8.833333333333334,
+          "bottleneck": 9.5,
+          "handoff": 13.083333333333334,
+          "multiroom": 5.625
+        },
+        "score": 9.445833333333333,
+        "zero": 0,
+        "episodes": 80
+      },
+      "rush-team": {
+        "by_family": {
+          "open": 7.5,
+          "ring": 8.083333333333334,
+          "bottleneck": 7,
+          "handoff": 11.166666666666666,
+          "multiroom": 3.875
+        },
+        "score": 7.525,
+        "zero": 0,
+        "episodes": 80
+      },
+      "team-rush": {
+        "by_family": {
+          "open": 7.875,
+          "ring": 7.75,
+          "bottleneck": 7.625,
+          "handoff": 11.541666666666666,
+          "multiroom": 4.5
+        },
+        "score": 7.858333333333333,
+        "zero": 0,
+        "episodes": 80
+      }
+    },
+    "generated": {
+      "rush-rush": {
+        "by_family": {
+          "open": 1.8125,
+          "ring": 0.8125,
+          "bottleneck": 5.625,
+          "handoff": 7.9375,
+          "multiroom": 4.5
+        },
+        "score": 4.1375,
+        "zero": 9,
+        "episodes": 80
+      },
+      "team-team": {
+        "by_family": {
+          "open": 9.0625,
+          "ring": 5.625,
+          "bottleneck": 9.0,
+          "handoff": 7.9375,
+          "multiroom": 7.1875
+        },
+        "score": 7.7625,
+        "zero": 0,
+        "episodes": 80
+      },
+      "rush-team": {
+        "by_family": {
+          "open": 7.75,
+          "ring": 4.1875,
+          "bottleneck": 6.375,
+          "handoff": 7.3125,
+          "multiroom": 5.6875
+        },
+        "score": 6.2625,
+        "zero": 0,
+        "episodes": 80
+      },
+      "team-rush": {
+        "by_family": {
+          "open": 8.5,
+          "ring": 3.75,
+          "bottleneck": 6.0625,
+          "handoff": 7.375,
+          "multiroom": 5.9375
+        },
+        "score": 6.325,
+        "zero": 0,
+        "episodes": 80
+      }
+    }
+  },
+  "seconds": 14.81652250001207,
+  "sha256": {
+    "build/zoo6/test6.py": "799646e37127c7b1c514aca0d221cdcf9c5521a3a8c63d0710f69f26459abd0e",
+    "build/zoo6/rush.npz": "61c36722540b1fa43a9288f6590efe4365028af5a92557ee83258682eaeef54b",
+    "build/zoo6/team.npz": "3c162a210f094350b66f3b52f0b3f37540a4a8b53f00abfef4daf8fa8b4457f9",
+    "build/zoo6/partner6.py": "7b9b0cea2a3c89ade7d810f2d194901cb655fe1fcfdf8dad6a1a8ef291752e37",
+    "src/arena/maps.py": "23fb9f37a1331b313b9220ff00a0ec8cb2bb90ef6fb1938de77ffb7625ce5101"
+  }
+}

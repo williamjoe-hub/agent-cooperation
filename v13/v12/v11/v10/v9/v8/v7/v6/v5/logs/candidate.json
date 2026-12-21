@@ -1,0 +1,52 @@
+{
+  "params": {
+    "logs": [
+      "schedules",
+      "improve"
+    ],
+    "maps": [
+      9,
+      7
+    ],
+    "workers": 4,
+    "name": "candidate",
+    "audit": true
+  },
+  "results": [
+    {
+      "index": 7,
+      "attempts": 2,
+      "verified": 3,
+      "added": 18,
+      "quota": 14,
+      "finish": 398,
+      "seconds": 0.09339709999039769,
+      "before": [
+        5376,
+        14880
+      ],
+      "after": [
+        5376,
+        14880
+      ]
+    },
+    {
+      "index": 9,
+      "attempts": 214,
+      "verified": 204,
+      "added": 43,
+      "quota": 13,
+      "finish": 391,
+      "seconds": 0.46328189998166636,
+      "before": [
+        7360,
+        11232
+      ],
+      "after": [
+        9472,
+        11232
+      ]
+    }
+  ],
+  "seconds": 2.66166240000166
+}

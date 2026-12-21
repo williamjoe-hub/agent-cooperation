@@ -1,0 +1,310 @@
+{
+  "signature": "01b2eb3f05e165845eb8f0bf09f516f3cb5875a6d26fe6b3a625c34ec81ae5a6",
+  "checksum": "97baab19da0f2e7babfcbe1fc2cfe24b723b0357a35aacffbb265cb25108d7dc",
+  "record": {
+    "rows": [
+      {
+        "map": "known-open",
+        "family": "open",
+        "split": "public",
+        "policy": "final",
+        "partner": "self",
+        "role": -1,
+        "option": null,
+        "flags": null,
+        "reused_from": null,
+        "env_seeds": [
+          80005000,
+          80005001,
+          80005002,
+          80005003
+        ],
+        "seeds0": [
+          80005100,
+          80005101,
+          80005102,
+          80005103
+        ],
+        "seeds1": [
+          80005200,
+          80005201,
+          80005202,
+          80005203
+        ],
+        "random_spawn": true,
+        "swap_starts": true,
+        "init_seconds": 0.16866349999327213,
+        "orders": [
+          12,
+          12,
+          12,
+          12
+        ],
+        "mean": 12.0,
+        "std": 0.0,
+        "zero_rate": 0.0,
+        "act_seconds": 0.041272200585808605,
+        "max_batch_seconds": 0.01050739997299388
+      },
+      {
+        "map": "known-open",
+        "family": "open",
+        "split": "public",
+        "policy": "final",
+        "partner": "balanced",
+        "role": 0,
+        "option": null,
+        "flags": null,
+        "reused_from": null,
+        "env_seeds": [
+          80005000,
+          80005001,
+          80005002,
+          80005003
+        ],
+        "seeds0": [
+          80005100,
+          80005101,
+          80005102,
+          80005103
+        ],
+        "seeds1": [
+          80005200,
+          80005201,
+          80005202,
+          80005203
+        ],
+        "random_spawn": true,
+        "swap_starts": true,
+        "init_seconds": 0.07853609998710454,
+        "orders": [
+          11,
+          11,
+          10,
+          11
+        ],
+        "mean": 10.75,
+        "std": 0.4330127018922193,
+        "zero_rate": 0.0,
+        "act_seconds": 1.4459322004113346,
+        "max_batch_seconds": 0.16449980001198128
+      },
+      {
+        "map": "known-open",
+        "family": "open",
+        "split": "public",
+        "policy": "final",
+        "partner": "balanced",
+        "role": 1,
+        "option": null,
+        "flags": null,
+        "reused_from": null,
+        "env_seeds": [
+          80005000,
+          80005001,
+          80005002,
+          80005003
+        ],
+        "seeds0": [
+          80005100,
+          80005101,
+          80005102,
+          80005103
+        ],
+        "seeds1": [
+          80005200,
+          80005201,
+          80005202,
+          80005203
+        ],
+        "random_spawn": true,
+        "swap_starts": true,
+        "init_seconds": 0.0965680000372231,
+        "orders": [
+          10,
+          10,
+          10,
+          11
+        ],
+        "mean": 10.25,
+        "std": 0.4330127018922193,
+        "zero_rate": 0.0,
+        "act_seconds": 1.82724249974126,
+        "max_batch_seconds": 0.14278799999738112
+      },
+      {
+        "map": "known-open",
+        "family": "open",
+        "split": "public",
+        "policy": "final",
+        "partner": "delivery",
+        "role": 0,
+        "option": null,
+        "flags": null,
+        "reused_from": null,
+        "env_seeds": [
+          80005000,
+          80005001,
+          80005002,
+          80005003
+        ],
+        "seeds0": [
+          80005100,
+          80005101,
+          80005102,
+          80005103
+        ],
+        "seeds1": [
+          80005200,
+          80005201,
+          80005202,
+          80005203
+        ],
+        "random_spawn": true,
+        "swap_starts": true,
+        "init_seconds": 0.05746839998755604,
+        "orders": [
+          10,
+          10,
+          9,
+          10
+        ],
+        "mean": 9.75,
+        "std": 0.4330127018922193,
+        "zero_rate": 0.0,
+        "act_seconds": 1.2657033000141382,
+        "max_batch_seconds": 0.029440199956297874
+      },
+      {
+        "map": "known-open",
+        "family": "open",
+        "split": "public",
+        "policy": "final",
+        "partner": "delivery",
+        "role": 1,
+        "option": null,
+        "flags": null,
+        "reused_from": null,
+        "env_seeds": [
+          80005000,
+          80005001,
+          80005002,
+          80005003
+        ],
+        "seeds0": [
+          80005100,
+          80005101,
+          80005102,
+          80005103
+        ],
+        "seeds1": [
+          80005200,
+          80005201,
+          80005202,
+          80005203
+        ],
+        "random_spawn": true,
+        "swap_starts": true,
+        "init_seconds": 0.057966899999883026,
+        "orders": [
+          10,
+          10,
+          10,
+          11
+        ],
+        "mean": 10.25,
+        "std": 0.4330127018922193,
+        "zero_rate": 0.0,
+        "act_seconds": 1.1776366996346042,
+        "max_batch_seconds": 0.0335035000462085
+      },
+      {
+        "map": "known-open",
+        "family": "open",
+        "split": "public",
+        "policy": "final",
+        "partner": "patient",
+        "role": 0,
+        "option": null,
+        "flags": null,
+        "reused_from": null,
+        "env_seeds": [
+          80005000,
+          80005001,
+          80005002,
+          80005003
+        ],
+        "seeds0": [
+          80005100,
+          80005101,
+          80005102,
+          80005103
+        ],
+        "seeds1": [
+          80005200,
+          80005201,
+          80005202,
+          80005203
+        ],
+        "random_spawn": true,
+        "swap_starts": true,
+        "init_seconds": 0.06932720000622794,
+        "orders": [
+          11,
+          11,
+          11,
+          10
+        ],
+        "mean": 10.75,
+        "std": 0.4330127018922193,
+        "zero_rate": 0.0,
+        "act_seconds": 1.2615546999149956,
+        "max_batch_seconds": 0.11918759997934103
+      },
+      {
+        "map": "known-open",
+        "family": "open",
+        "split": "public",
+        "policy": "final",
+        "partner": "patient",
+        "role": 1,
+        "option": null,
+        "flags": null,
+        "reused_from": null,
+        "env_seeds": [
+          80005000,
+          80005001,
+          80005002,
+          80005003
+        ],
+        "seeds0": [
+          80005100,
+          80005101,
+          80005102,
+          80005103
+        ],
+        "seeds1": [
+          80005200,
+          80005201,
+          80005202,
+          80005203
+        ],
+        "random_spawn": true,
+        "swap_starts": true,
+        "init_seconds": 0.06616210000356659,
+        "orders": [
+          11,
+          11,
+          11,
+          11
+        ],
+        "mean": 11.0,
+        "std": 0.0,
+        "zero_rate": 0.0,
+        "act_seconds": 1.3118542994488962,
+        "max_batch_seconds": 0.11220239999238402
+      }
+    ],
+    "worker_seconds": 19.325321300013456
+  }
+}

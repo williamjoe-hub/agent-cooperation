@@ -1,0 +1,70 @@
+{
+  "calibrate": {
+    "n": 168,
+    "groups": 14,
+    "base": 9.006,
+    "new": 9.2917,
+    "delta": 0.2857,
+    "exploratory_ci": [
+      0.006,
+      0.5714
+    ],
+    "won": 70,
+    "tied": 56,
+    "lost": 42,
+    "by_partner": {
+      "direct": 15,
+      "early": 2,
+      "flex": -5,
+      "neural": 7,
+      "plain": 21,
+      "shared": 14,
+      "team": -6
+    },
+    "peak_batch_s": 0.5914
+  },
+  "public_review": {
+    "n": 40,
+    "groups": 10,
+    "base": 8.95,
+    "new": 9.425,
+    "delta": 0.475,
+    "exploratory_ci": [
+      -0.05,
+      1.05
+    ],
+    "won": 17,
+    "tied": 12,
+    "lost": 11,
+    "by_partner": {
+      "direct": 2,
+      "flex": -1,
+      "neural": 12,
+      "shared": 8,
+      "team": -2
+    },
+    "peak_batch_s": 0.2823
+  },
+  "generated_review": {
+    "n": 120,
+    "groups": 30,
+    "base": 9.825,
+    "new": 9.55,
+    "delta": -0.275,
+    "exploratory_ci": [
+      -0.5917,
+      0.0333
+    ],
+    "won": 30,
+    "tied": 38,
+    "lost": 52,
+    "by_partner": {
+      "direct": 2,
+      "flex": -5,
+      "neural": -23,
+      "shared": -3,
+      "team": -4
+    },
+    "peak_batch_s": 0.865
+  }
+}

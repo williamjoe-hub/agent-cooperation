@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>V7-S / V8-R · 陌生队友配合回放</title>
+<style>
+:root{--ink:#163748;--muted:#56707c;--line:#d3e1e4;--jade:#00776c;--pale:#e8f6f2;--blue:#356eba;--orange:#cd5425;--stage:clamp(288px,43vh,430px);color-scheme:light}
+*{box-sizing:border-box}
+html{background:#f3f7f7;color:var(--ink);font:14px/1.5 "Segoe UI","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+body,h1,h2,h3,p,figure{margin:0}
+body{padding:0 24px 24px;background:linear-gradient(165deg,#e6f2ef 0,transparent 52%);min-height:100vh}
+main{max-width:1240px;margin:auto}
+svg{display:block;flex:none}
+.icon{width:20px;height:20px;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.9;fill:none}
+button,select,input{font:inherit;color:inherit;margin:0;cursor:pointer;touch-action:manipulation}
+button,select{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);background:white;height:36px;padding:0 12px;border-radius:9px;gap:6px;white-space:nowrap;font-size:13px;font-weight:600}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #67bfb6;outline-offset:2px}
+button:hover,select:hover{color:var(--jade);border-color:#85b8af;background:#f2faf7}
+button:active{transform:translateY(1px)}
+button:disabled{opacity:.4;cursor:default}
+header,.flex,.legend,.transport,.toolbar,.steps,.info,.jump,.person,.station,.stamp,.tag,.caption,.version,.score,.head,.keys,.brand{display:flex;align-items:center}
+header,.head,.toolbar,.person,.station,.caption,.keys{justify-content:space-between}
+header{min-height:92px;padding:20px 0 18px;gap:12px}
+.brand{gap:14px}
+.logo{width:51px;height:51px;display:grid;place-items:center;background:var(--ink);border-radius:15px;color:#e0fff7;box-shadow:0 3px 0 #c4dcd7}
+.logo .icon{width:34px;height:34px}
+h1{font-size:25px;line-height:1.3;letter-spacing:.015em}
+.eyebrow{font:600 11px/1.6 "Segoe UI",sans-serif;letter-spacing:.14em;color:var(--jade);margin-bottom:2px}
+.meta{text-align:right;color:var(--muted);font-size:12px}
+.meta b{display:block;font-size:14px;color:var(--ink);margin-bottom:2px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.panel,.controls{background:white;border:1px solid var(--line);border-radius:18px;box-shadow:0 4px 13px #193f5106;overflow:hidden}
+.panel{min-width:0;--main:#496575;--bg:#edf2f5}
+.panel.new{--main:var(--jade);--bg:var(--pale);border-color:#accebf}
+.head{padding:12px 18px;min-height:62px;border-bottom:1px solid var(--line);gap:6px}
+.version{gap:9px}
+.version span{font-size:14px;font-weight:700;color:white;background:var(--main);padding:4px 10px;border-radius:7px}
+h2{font-size:17px;letter-spacing:.02em}
+.score{gap:10px;line-height:1}
+.score b{font-size:32px;font-weight:650;color:var(--main)}
+.score div{color:var(--muted);font-size:12px;line-height:1.35}
+.score strong{display:block;color:var(--ink);font-weight:600}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) clamp(162px,15vw,198px);align-items:center}
+.board{height:calc(var(--stage) + 26px);display:grid;place-items:center;padding:13px;background:radial-gradient(#cedfdede .9px,transparent 1px) center/15px 15px,#f0f6f6}
+.board svg{width:100%;max-width:var(--stage);max-height:100%;height:auto;overflow:visible}
+.details{border-left:1px solid var(--line);align-self:stretch;display:flex;flex-direction:column;justify-content:space-evenly;padding:0 16px}
+.person{gap:6px;font-size:13px;font-weight:600}
+.person .flex{gap:7px}
+.role,.letter{display:inline-grid;place-items:center;line-height:1;width:21px;height:21px;font-weight:700;font-size:12px;border-radius:50%;flex:none;color:white}
+.blue{background:var(--blue)}.orange{background:var(--orange)}
+.letter{background:var(--ink);border-radius:6px}
+.held{font-weight:500;display:flex;align-items:center;gap:1px}
+.held svg{width:20px;height:20px}
+.sub{font-size:12px;color:var(--muted);margin:5px 0 0 28px}
+.players{display:grid;gap:16px}
+.stoves{display:grid;gap:15px;border-top:1px solid var(--line);padding-top:16px}
+.station{font-size:12px;margin-bottom:7px;gap:4px}
+.station .flex{gap:6px;font-weight:600;font-size:13px}
+.ready{color:var(--jade);font-weight:700}.hot{color:#a45613}
+.gauge{height:6px;background:#e3eaed;border-radius:4px;overflow:hidden;position:relative}
+.gauge i{display:block;height:100%;background:var(--v);border-radius:3px}
+.gauge.triple:after{content:"";position:absolute;inset:0;background:linear-gradient(to right,transparent 32.5%,white 32.5% 34%,transparent 34% 66%,white 66% 67.5%,transparent 67.5%)}
+.caption{border-top:1px solid var(--line);padding:9px 16px;min-height:42px;color:var(--muted);font-size:12px;gap:5px}
+.caption b{font-weight:600;color:var(--main)}
+.caption .flex{gap:8px}.caption svg{height:20px;width:20px}
+.controls{margin-top:14px;padding:16px 20px 14px}
+.toolbar{gap:12px}
+.transport,.jump,.steps{gap:8px}
+.transport button{padding:0;width:36px}
+#play{color:white;background:var(--jade);border-color:var(--jade);width:89px;font-size:14px}
+#play:hover{background:#005b54}
+#play svg{width:17px;height:17px;fill:currentColor;stroke:none}
+#speed{width:78px;padding:0 7px}
+.steps{color:var(--muted);white-space:nowrap;font-size:13px;margin-left:9px}
+.steps output{color:var(--ink);font-size:23px;font-weight:650;min-width: 2em;text-align:right}
+.jump{flex-wrap:wrap}
+.jump button{border-color:transparent;background:#f1f5f6;height:32px;font-size:12px}
+.jump button:hover,.jump button[aria-pressed=true]{color:var(--jade);background:var(--pale);border-color:#8bcaba}
+.jump span{font-size:12px;color:var(--muted);margin-right:1px}
+.rail{position:relative;height:55px;margin:7px 10px 0}
+.track{position:absolute;left:0;right:0;top:15px;height:6px;border-radius:5px;background:linear-gradient(90deg,var(--jade) var(--at),#d4e3e5 var(--at))}
+input[type=range]{-webkit-appearance:none;appearance:none;position:absolute;top:0;margin:0;left:-10px;width:calc(100% + 20px);height:36px;background:transparent;z-index:3;cursor:ew-resize;touch-action:pan-y}
+input[type=range]::-webkit-slider-runnable-track{height:6px;background:none}
+input[type=range]::-moz-range-track{height:6px;background:none}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:20px;height:20px;background:white;border:5px solid var(--jade);box-shadow:0 1px 5px #0f4c5260;border-radius:50%;margin-top:-7px}
+input[type=range]::-moz-range-thumb{width:12px;height:12px;background:white;border:4px solid var(--jade);box-shadow:0 1px 5px #0f4c5260;border-radius:50%}
+.tick{position:absolute;top:31px;transform:translateX(-50%);font-size:11px;color:var(--muted)}
+.pin{position:absolute;top:9px;z-index:1;width:10px;height:10px;border:2px solid white;background:#d3831b;transform:translate(-50%,40%) rotate(45deg);border-radius:2px;pointer-events:none}
+.info{border-top:1px solid var(--line);padding-top:12px;gap:12px;font-size:13px;min-height:43px}
+#reason{flex:1}
+.tag{background:var(--pale);color:#006e64;font-size:12px;white-space:nowrap;font-weight:700;line-height:24px;border-radius:6px;padding:0 8px}
+#next{height:31px;font-size:12px}
+#next .icon{width:15px;height:15px}
+.keys{padding:12px 5px 0;gap:10px;flex-wrap:wrap;font-size:12px;color:var(--muted)}
+.legend{gap:14px;flex-wrap:wrap}
+.legend span{display:inline-flex;gap:5px;align-items:center}
+.legend svg{height:18px;width:18px}
+.diamond{display:inline-block;background:#d3831b;width:8px;height:8px;transform:rotate(45deg);border-radius:1px}
+kbd{font:inherit;padding:1px 5px;border:1px solid #cad8df;background:white;border-radius:5px}
+@media(min-width:1000px) and (max-height:775px){
+ :root{--stage:clamp(262px,calc(100vh - 432px),345px)}
+ header{padding:14px 0;min-height:77px}.head{padding:8px 15px;min-height:54px}
+ .controls{padding:12px 17px;margin-top:12px}.rail{margin-top:5px;height:53px}
+ .caption{min-height:38px;padding:7px 14px}.keys{padding-top:8px}
+}
+@media(max-width:1080px){
+ body{padding-inline:14px}.pair{gap:12px}.stage{grid-template-columns:minmax(0,1fr) 157px}
+ .details{padding:0 11px}.board{height:min(calc(var(--stage) + 26px),calc(50vw - 180px));padding:9px}.jump{gap:4px}
+ .jump button{padding-inline:8px}.jump span{display:none}
+}
+@media(max-width:900px){
+ body{padding-inline:10px}.pair{gap:10px}.stage{display:block}
+ .board{height:clamp(240px,43vw,350px);padding:10px}
+ .board svg{height:100%;width:auto;max-width:100%}
+ .details{border-left:none;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;padding:12px;gap:10px}
+ .stoves{border:0;padding-top:0}.players,.stoves{gap:10px}
+ .head{padding:10px 12px}.toolbar{flex-wrap:wrap;gap:9px}.jump,.transport{flex:1;justify-content:center}
+ .controls{padding:12px 14px}.jump{min-width:345px;gap:6px}.caption{padding:7px 11px}
+ .caption .flex{gap:4px}.keys .shortcuts{display:none}.meta b{font-size:13px}
+ .steps{margin-left:3px}.head h2{font-size:15px}.score b{font-size:26px}
+}
+@media(max-width:670px){
+ header{min-height:0;padding:14px 2px;align-items:center}
+ h1{font-size:17px;letter-spacing:0}.logo{display:none}.eyebrow{font-size:10px;letter-spacing:.05em}
+ .meta{font-size:10px}.meta b{font-size:11px}.meta .hide{display:none}
+ .pair{gap:7px}.panel,.controls{border-radius:12px}
+ .head{padding:8px 9px;min-height:47px}.head h2{display:none}.version span{padding:3px 6px;font-size:13px}
+ .score{gap:6px}.score b{font-size:24px}.score div{font-size:10px}
+ .board{padding:5px;height:calc(50vw - 16px)}
+ .details{display:flex;padding:9px;gap:9px}
+ .players{gap:8px}.sub{font-size:11px;margin:2px 0 0 24px}.stoves{padding-top:8px;border-top:1px solid var(--line);gap:8px}
+ .station,.station .flex,.person{font-size:11px}.person .flex,.station .flex{gap:5px}.role,.letter{width:18px;height:18px;font-size:10px}
+ .station{margin-bottom:4px}.gauge{height:4px}.caption{padding:6px 8px;min-height:30px;font-size:11px}.caption .flex{gap:3px}.caption .hide{display:none}
+ .caption svg,.held svg{width:16px;height:16px}.controls{padding:10px;margin-top:8px}
+ .toolbar{display:grid;grid-template-columns:minmax(0,1fr);gap:9px}.transport,.jump{justify-content:space-between;gap:4px}
+ .transport button{width:31px;padding:0}#play{width:68px;font-size:13px;gap:4px}
+ #speed{width:63px;padding:0 3px;font-size:12px}.steps{gap:3px;margin:0;font-size:11px}.steps output{font-size:19px}
+ .jump{min-width:0}.jump button{padding:0 5px;height:30px;font-size:11px}
+ .info{flex-wrap:wrap;gap:6px;padding-top:8px;font-size:12px}.tag{font-size:11px}.info #reason{order:3;flex:1 0 100%}
+ .rail{margin-top:3px;height:51px}#next{margin-left:auto;height:27px;font-size:11px;padding:0 7px}
+ .keys{font-size:11px;padding:8px 2px}.legend{gap:6px 11px}.legend svg{width:15px;height:15px}
+ .keys .note{display:none}
+}
+@media(max-width:365px){body{padding-inline:5px}.details{padding:7px}.steps .unit{display:none}.transport button{width:27px}.jump button{padding:0 3px}.meta b{display:none}.caption .flex{gap:1px}.caption .aux{display:none}}
+.board{grid-template-rows:minmax(0,1fr);grid-template-columns:minmax(0,1fr)}
+.board svg{height:100%;width:100%;max-width:100%}
+.switch,#choices{display:flex;align-items:center;gap:10px}
+.switch{flex-wrap:wrap;margin:0 0 14px;color:var(--muted);font-size:12px}
+.switch button{height:32px}
+.switch button[aria-pressed=true]{background:var(--jade);border-color:var(--jade);color:white}
+.switch button.loss[aria-pressed=true]{background:#af4921;border-color:#af4921}
+.pin.v5,.diamond.v5{background:#496575}
+.pin.v5{top:1px}
+.pin.v6{top:16px}
+.pin.v6,.diamond.v6{background:var(--jade)}
+.jump{flex-wrap:wrap}
+@media(max-width:650px){.switch{gap:5px;font-size:11px}.meta{max-width:41%;overflow-wrap:anywhere}.switch button{height:29px}.caption{font-size:11px}}
+@media(max-width:420px){#choices{gap:6px}#choices button{padding:0 6px;font-size:11px}.transport{gap:2px}.transport button{width:27px}.steps .unit{display:none}.meta{max-width:39%}.person .flex{gap:2px}.held{gap:0}.board svg{height:100%;width:100%}}
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="logo" viewBox="0 0 32 32"><path d="M5 14h22v6a8 8 0 0 1-8 8h-6a8 8 0 0 1-8-8ZM2 16h3m22 0h3M10 10c3-3-3-4 0-7m6 7c3-3-3-4 0-7m6 7c3-3-3-4 0-7"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+<symbol id="playIcon" viewBox="0 0 24 24"><path d="M7 4 20 12 7 20Z"/></symbol>
+<symbol id="pauseIcon" viewBox="0 0 24 24"><path d="M6 4h3v16H6zM15 4h3v16h-3z"/></symbol>
+<symbol id="back" viewBox="0 0 24 24"><path d="M5 5v14M19 5 9 12l10 7Z"/></symbol>
+<symbol id="forward" viewBox="0 0 24 24"><path d="M19 5v14M5 5l10 7-10 7Z"/></symbol>
+<symbol id="replay" viewBox="0 0 24 24"><path d="M3 5v6h6M3 11a9 9 0 1 1 2 7"/></symbol>
+<symbol id="onion" viewBox="0 0 60 60">
+<path d="M30 20Q17 9 21 3Q30 3 30 15Q33 4 42 5Q41 12 30 20Z" fill="#418358"/>
+<path d="M30 12C21 23 9 22 9 37C9 58 51 58 51 37C51 22 39 23 30 12Z" fill="#ffc655" stroke="#a86521" stroke-width="2.6"/>
+<path d="M29 19C25 29 17 34 25 48M34 22C39 30 43 37 37 47" stroke="#e89c35" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M15 36Q16 31 21 28" stroke="#fff4cf" stroke-width="4" stroke-linecap="round" fill="none"/>
+</symbol>
+<symbol id="plate" viewBox="0 0 60 60">
+<g stroke="#42738e" stroke-width="2.6" fill="#d2e8f2"><ellipse cx="30" cy="37" rx="24" ry="14"/><ellipse cx="30" cy="31" rx="24" ry="14"/><ellipse cx="30" cy="25" rx="24" ry="14" fill="#fff"/></g>
+<ellipse cx="30" cy="25" rx="15" ry="7" fill="#e4f3f6" stroke="#99c3d5" stroke-width="1.8"/>
+</symbol>
+<symbol id="soup" viewBox="0 0 60 60">
+<path d="M7 26q1 26 23 26t23-26Z" fill="#fcffff" stroke="#236d73" stroke-width="3"/>
+<ellipse cx="30" cy="26" rx="23" ry="10" fill="#f9bc47" stroke="#236d73" stroke-width="3"/>
+<path d="M18 24l4 2m11 2 5-2" stroke="#469066" stroke-width="3" stroke-linecap="round"/>
+<path d="M24 16c3-5-4-5-1-10m11 10c3-5-4-5-1-10" stroke="#ae572e" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+</symbol>
+<symbol id="pot" viewBox="0 0 60 60">
+<path d="M6 28h48" stroke="#15384d" stroke-width="7" stroke-linecap="round"/>
+<path d="M11 22h38v15q0 11-10 11H21q-10 0-10-11Z" fill="#31566b" stroke="#123345" stroke-width="3"/>
+<path d="M17 29v7q0 5 5 5" fill="none" stroke="#6892a3" stroke-width="3" stroke-linecap="round"/>
+<path d="M9 21Q30 6 51 21Z" fill="#6592a2" stroke="#123345" stroke-width="3" stroke-linejoin="round"/>
+<rect x="24" y="8" width="12" height="7" rx="3.5" fill="#123345"/>
+</symbol>
+<symbol id="goal" viewBox="0 0 60 60">
+<path d="M10 40Q10 17 30 17T50 40Z" fill="#b8e6dc" stroke="#00675f" stroke-width="3"/>
+<path d="M16 34Q18 25 25 24" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+<path d="M6 47h48M30 17v-6m-4 0h8" fill="none" stroke="#00675f" stroke-width="5" stroke-linecap="round"/>
+</symbol>
+</defs></svg>
+<main>
+<header>
+ <div class="brand"><span class="logo"><svg class="icon"><use href="#logo"/></svg></span>
+ <div><div class="eyebrow">AI3002　/　LAB 04　·　开发样例</div><h1>与陌生队友一起送餐</h1></div></div>
+ <div class="meta"><b id="map"></b><span id="seed"></span></div>
+</header>
+<nav class="switch" aria-label="选择对照样本">
+ <div id="choices"></div>
+ <span>0 号为本组策略，1 号为同一学习型搭档。每图 12 对中各选一例，单局差值不代表平均提升。</span>
+</nav>
+<section class="pair" id="pair" aria-label="两版策略同步回放"></section>
+<section class="controls" aria-label="同步控制">
+ <div class="toolbar">
+ <div class="transport">
+ <button id="play" aria-label="播放"></button>
+ <button id="prev" aria-label="前一步" title="前一步（←）"><svg class="icon"><use href="#back"/></svg></button>
+ <button id="step" aria-label="后一步" title="后一步（→）"><svg class="icon"><use href="#forward"/></svg></button>
+ <select id="speed" aria-label="播放速度" title="播放速度">
+ <option value=".25">0.25×</option><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option>
+ </select>
+ <div class="steps"><output id="clock" for="slider"></output><span>/ <span id="length"></span> <span class="unit">步</span></span></div>
+ </div>
+ <nav class="jump" id="jump" aria-label="跳转到关键时刻"> </nav>
+ </div>
+ <div class="rail"><div class="track" id="track"></div><div id="ticks"></div>
+ <input id="slider" type="range" min="0" max="400" step="1" value="0" aria-label="当前步数"></div>
+ <div class="info"><span class="tag" id="event"></span><p id="reason"></p>
+ <button id="next">跳至下次交付 <svg class="icon"><use href="#arrow"/></svg></button></div>
+</section>
+<footer class="keys">
+ <div class="legend">
+ <span><svg><use href="#onion"/></svg>洋葱</span><span><svg><use href="#plate"/></svg>盘子</span>
+ <span><svg><use href="#soup"/></svg>汤</span><span><svg><use href="#goal"/></svg>交付点</span>
+ <span><i class="diamond v5"></i> V7-S 交付</span><span><i class="diamond v6"></i> V8-R 交付</span>
+ <span class="note">步数显示已完成动作数，侧栏显示下一步动作。</span>
+ </div>
+ <span class="shortcuts"><kbd>空格</kbd> 播放 / 暂停　<kbd>←</kbd> <kbd>→</kbd> 逐步查看</span>
+</footer>
+</main>
+<script>
+'use strict';
+const cases=/*CASES*/;
+let scenes,active,deliveries;
+
+const $=id=>document.getElementById(id);
+const colors=['#D75C2D','#447ABB'], vectors=[[0,-1],[0,1],[1,0],[-1,0]];
+const labels=['上','下','右','左'], acts=['↑ 上移','↓ 下移','→ 右移','← 左移','等待','交互'];
+const symbols={3:'onion',5:'plate',9:'soup'},items={1:'空手',3:'洋葱',5:'盘子',9:'汤'};
+let scene,t=0,last,timer=null;
+const potName=i=>String.fromCharCode(65+i);
+const use=(id,x,y,size)=>'<use href="#'+id+'" x="'+x+'" y="'+y+'" width="'+size+'" height="'+size+'"/>';
+const tile=(x,y,w,h,r,c)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+r+'" fill="'+c+'"/>';
+const circle=(x,y,r,c)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'"/>';
+const text=(x,y,size,c,v)=>'<text x="'+x+'" y="'+y+'" fill="'+c+'" text-anchor="middle" font-size="'+size+'" font-weight="700">'+v+'</text>';
+const pct=v=>100*v/last+'%';
+
+function board(f){
+ const h=scene.grid.length,w=scene.grid[0].length;
+ let svg='<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="厨房平面与两个角色的位置" viewBox="-32 -32 '+(w*80+44)+' '+(h*80+48)+'">';
+ svg+=tile(-3,2,w*80+6,h*80+7,13,'#a5bfc4')+tile(-3,-3,w*80+6,h*80+6,13,'#d5e1e1');
+ for(let x=0;x<w;x++)svg+=text(40+x*80,-10,22,'#496976',x);
+ scene.grid.forEach((line,y)=>{
+  svg+=text(-18,47+y*80,22,'#496976',y);
+  [...line].forEach((c,x)=>{
+   let icon=({O:'onion',B:'plate',P:'pot',X:'goal'})[c];
+   svg+='<g transform="translate('+80*x+' '+80*y+')">';
+   if(c===' ')svg+=tile(1,1,78,78,6,'#fffaf0');
+   else{
+    svg+=tile(1,1,78,78,8,'#92acb7')+tile(1,1,78,72,8,c==='X'?'#bef0e3':icon?'#eff5f7':'#bed2d8');
+    if(c==='W')svg+=tile(8,7,64,3,1.5,'#d1e1e4');
+    else if(c==='P'){
+     const i=scene.pots.findIndex(p=>p[0]===x&&p[1]===y),u=f.pots[i];
+     svg+=use(icon,22,5,45)+circle(16,16,13,'#123345')+text(16,23,20,'white',potName(i));
+     svg+=tile(6,44,68,27,6,u===0?'#007F77':u<=20?'#9f481d':'#d5e3e9');
+     svg+=text(40,65,20,u<=20?'white':'#123345',u===0?'出锅':u<=20?u+' 步':(23-u)+' / 3');
+    }else svg+=use(icon,9,6,62);
+   }
+   svg+='</g>';
+  });
+ });
+ f.loose.forEach(([x,y,k])=>{svg+=circle(80*x+40,80*y+36,24,'#fff')+use(symbols[k],80*x+18,80*y+14,44)});
+ if(scene.transfers.length){
+   const pass=scene.transfers.find(d=>d.item===5 && d.drop<=t && t<=d.take+1);
+   if(pass)svg+='<rect x="'+(pass.cell[0]*80+3)+'" y="'+(pass.cell[1]*80+3)+'" width="74" height="74" rx="8" fill="#00776c" fill-opacity=".07" stroke="#00776c" stroke-width="5"/>';
+ }
+ const targets=new Set();
+ f.p.forEach((p,i)=>{
+  if(p.block||p.a===5){
+   const [dx,dy]=vectors[p.block?p.a:p.dir],x=p.x+dx,y=p.y+dy;
+   if(targets.has(x+','+y))return;targets.add(x+','+y);
+   const c=p.block?'#D75C2D':'#007F77';
+   svg+='<rect x="'+(80*x+3)+'" y="'+(80*y+3)+'" width="74" height="74" rx="8" fill="'+c+'" fill-opacity=".10" stroke="'+c+'" stroke-width="3" stroke-dasharray="7 4"/>';
+   if(p.block)svg+=text(80*x+40,80*y+51,32,c,'×');
+  }
+ });
+ f.p.forEach((p,i)=>{
+  const x=80*p.x+40,y=80*p.y+40,c=colors[i];
+  svg+=circle(x,y+3,28,'#12334524')+circle(x,y,28,'white')+circle(x,y,25,c)+text(x,y+11,31,'white',i);
+  svg+='<path d="M-10 -28 L0 -39 L10 -28Z" fill="'+c+'" transform="translate('+x+' '+y+') rotate('+[0,180,90,-90][p.dir]+')"/>';
+  if(p.item!==1)svg+=circle(x+21,y+20,17,'#fff')+use(symbols[p.item],x+5,y+4,32);
+ });
+ return svg+'</svg>';
+}
+function action(p){
+ if(p.a===null)return '已结束';
+ if(p.block)return acts[p.a][0]+' 受阻';
+ if(p.a<4){
+  const [dx,dy]=vectors[p.a];
+  if(scene.grid[p.y+dy][p.x+dx]!==' ')return '朝'+labels[p.a]+'转向';
+ }
+ if(p.a===5){
+  const [dx,dy]=vectors[p.dir],c=scene.grid[p.y+dy][p.x+dx],next=scene.frames[t+1].p[scene.frames[t].p.indexOf(p)].item;
+  if(p.item===next)return '交互未果';
+  if(next===9)return '取汤';
+  if(p.item===9&&c==='X')return '交付';
+  if(p.item===3&&c==='P')return '加洋葱';
+  if(p.item===1)return '取'+items[next];
+  return '放下'+items[p.item];
+ }
+ return acts[p.a];
+}
+
+
+const icon=id=>'<svg aria-hidden="true"><use href="#'+id+'"/></svg>';
+const versions=['V7-S','V8-R'];
+$('choices').innerHTML=cases.map((q,i)=>'<button class="'+(q.delta<0?'loss':'')+'" data-i="'+i+'">'+(i?'瓶颈图':'隔墙图')+' · '+q.scenes[0].total+' → '+q.scenes[1].total+' 单</button>').join('');
+$('choices').onclick=e=>{const b=e.target.closest('[data-i]');if(b)load(+b.dataset.i)};
+$('jump').onclick=e=>{const b=e.target.closest('[data-t]');if(b)seek(+b.dataset.t)};
+function load(index){
+ stop();
+ active=cases[index];scenes=active.scenes;
+ last=scenes[0].frames.length-1;t=0;active.plate=scenes[1].transfers.find(d=>d.item===5);
+ $('length').textContent=$('slider').max=last;
+ document.querySelectorAll('[data-i]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.i===index));
+ const s=scenes[0];
+ $('map').textContent=s.name+' · neural';
+ $('seed').textContent='紧凑模拟器 · 种子 '+s.seed;
+ deliveries=[...new Set(scenes.flatMap(s=>s.deliveries.map(v=>v+1)))].sort((a,b)=>a-b);
+ $('pair').innerHTML=scenes.map((s,i)=>`
+ <article class="panel ${i?'new':''}">
+ <div class="head"><div class="version"><span>${versions[i]}</span><h2>${i?(index?'取盘预测':'按需供料'):'基线策略'}</h2></div>
+ <div class="score"><b id="count${i}">0</b><div>已交付<strong>终局 ${s.total} 单</strong></div></div></div>
+ <div class="stage"><figure class="board" id="board${i}"></figure><div class="details" id="detail${i}"></div></div>
+ <div class="caption" id="cap${i}"></div></article>`).join('');
+ active.title=index?'瓶颈图':'隔墙图';
+ active.pass=scenes[1].transfers.find(d=>d.item===5 && d.drop>=active.diverge);
+ const marks=[[0,'起点'],[active.diverge,'首次分歧'],...(active.pass?[[active.pass.drop+1,'放盘'],[active.pass.take+1,'取盘']]:[[scenes[1].deliveries.find(j=>j>=active.diverge)+1,'V8-R 交付'],[Math.max(...deliveries),'末单']]),[last,'终局']];
+ $('jump').innerHTML=marks.filter(([k])=>Number.isFinite(k)).map(([k,label])=>`<button data-t="${k}" title="第 ${k} 步">${label}</button>`).join('');
+ $('ticks').innerHTML=Array.from({length:9},(_,i)=>Math.round(i*last/8)).map(k=>`<span class="tick" style="left:${pct(k)}">${k}</span>`).join('')+
+ scenes.flatMap((s,i)=>s.deliveries.map(k=>`<i class="pin v${i+5}" style="left:${pct(k+1)}"></i>`)).join('');
+ render();
+}
+function person(f,i){
+ const p=f.p[i];
+ return `<div><div class="person"><div class="flex"><i class="role ${i?'blue':'orange'}">${i}</i>${i?'搭档':'本组'}</div>
+ <span class="held">${p.item===1?'':icon(symbols[p.item])}${items[p.item]}</span></div>
+ <div class="sub">${action(p)}</div></div>`;
+}
+function stove(v,i){
+ const ready=v===0, prep=v>20;
+ return `<div><div class="station"><div class="flex"><span class="letter">${potName(i)}</span>汤锅</div>
+ <span class="${ready?'ready':prep?'':'hot'}">${ready?'可盛汤':prep?(23-v)+' / 3':'剩 '+v+' 步'}</span></div>
+ <div class="gauge ${prep?'triple':''}"><i style="width:${100*(prep?(23-v)/3:1-v/20)}%;--v:${ready?'var(--jade)':prep?'#d6a029':'#cc661b'}"></i></div></div>`;
+}
+function explain(){
+ const a=scenes[0], b=scenes[1], d=active.delta;
+ if(t===0)return ['开发样例',active.title==='隔墙图'?'左侧供料，右侧烹饪。观察 0 号何时停送洋葱，改送盘子。':'狭道连接两侧。V8-R 根据搭档离盘子和锅的距离，估计谁更适合取盘。'];
+ if(t===last)return ['终局','V7-S 交付 '+a.total+' 单，V8-R 交付 '+b.total+' 单。'+(d?'V8-R 在本局'+(d>0?'多':'少')+'送 '+Math.abs(d)+' 单。':'本局交付数相同。')];
+ if(t===active.diverge)return ['首次分歧','前 '+t+' 步相同。下一步，V7-S 将'+acts[a.frames[t].p[0].a]+'，V8-R 将'+acts[b.frames[t].p[0].a]+'。'];
+ for(const p of b.transfers){
+  if(p.item!==5)continue;
+  if(t===p.drop+1)return ['V8-R 放盘',p.giver+' 号把盘子放到柜台（'+p.cell.join('，')+'），'+p.receiver+' 号在第 '+(p.take+1)+' 步取走。'];
+  if(t===p.take+1)return ['V8-R 取盘',p.receiver+' 号从柜台取走盘子，距放盘已过 '+(p.take-p.drop)+' 步。'];
+ }
+ const done=scenes.flatMap((s,i)=>s.frames[t-1].gain?[versions[i]+' 刚交付第 '+s.frames[t].orders+' 单']:[]);
+ if(done.length)return ['已交付',done.join('，')+'。'];
+ const delta=b.frames[t].orders-a.frames[t].orders;
+ return ['当前进度',(delta===0?'两版交付数相同':versions[+(delta>0)]+' 领先 '+Math.abs(delta)+' 单')+'，还剩 '+(last-t)+' 步。'];
+}
+function paintPlay(){
+ const label=timer?'暂停':t===last?'重播':'播放';
+ $('play').innerHTML=icon(timer?'pauseIcon':t===last?'replay':'playIcon')+'<span>'+label+'</span>';
+ $('play').setAttribute('aria-label',label);
+}
+function render(){
+ scenes.forEach((s,i)=>{
+  scene=s;const f=s.frames[t];
+  $('board'+i).innerHTML=board(f);
+  $('count'+i).textContent=f.orders;
+  $('detail'+i).innerHTML='<div class="players">'+person(f,0)+person(f,1)+'</div><div class="stoves">'+f.pots.map(stove).join('')+'</div>';
+  const due=s.deliveries.find(k=>k>=t);
+  const past=s.deliveries.filter(k=>k<t);
+  const own=past.filter(k=>{
+   const p=s.frames[k].p[0],[dx,dy]=vectors[p.dir];
+   return p.a===5&&p.item===9&&s.grid[p.y+dy][p.x+dx]==='X';
+  }).length;
+  const detail=due==null?'0 号 '+own+' 单 · 1 号 '+(f.orders-own)+' 单':due===t?'本步交付 '+f.gain+' 单':'下一单在第 '+(due+1)+' 步';
+  $('cap'+i).innerHTML='<b>交付</b><span>'+detail+'</span>';
+ });
+ $('clock').textContent=t;$('slider').value=t;$('track').style.setProperty('--at',pct(t));
+ $('prev').disabled=!t;$('step').disabled=t===last;
+ $('next').disabled=!deliveries.some(k=>k>t);
+ document.querySelectorAll('[data-t]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.t===t));
+ [$('event').textContent,$('reason').textContent]=explain();paintPlay();
+}
+function stop(){clearInterval(timer);timer=null;paintPlay()}
+function seek(k){stop();t=Math.max(0,Math.min(last,k));render()}
+function toggle(){
+ if(timer)return stop();
+ if(t===last)t=0;
+ timer=setInterval(()=>{t++;if(t===last)stop();render()},200/Number($('speed').value));render();
+}
+$('play').onclick=toggle;
+$('prev').onclick=()=>seek(t-1);$('step').onclick=()=>seek(t+1);
+$('slider').oninput=e=>seek(+e.target.value);$('slider').onpointerdown=stop;
+$('speed').onchange=()=>{if(timer){stop();toggle()}};
+$('next').onclick=()=>seek(deliveries.find(k=>k>t)??last);
+
+document.addEventListener('keydown',e=>{
+ if(e.altKey||e.metaKey||e.ctrlKey||e.target.tagName==='SELECT')return;
+ if(e.code==='Space'&&e.target.tagName!=='BUTTON'){e.preventDefault();if(!e.repeat)toggle()}
+ if(['ArrowLeft','ArrowRight'].includes(e.code)){e.preventDefault();seek(t+(e.code==='ArrowRight'?1:-1))}
+});
+load(0);
+</script></body></html>
+
+

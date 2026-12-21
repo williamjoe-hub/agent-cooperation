@@ -1,0 +1,2491 @@
+{
+ "base": "d5bcfc181de4c1616f8074260eec0b088ad43a620e91621b7763aa779e696a3b",
+ "candidate": "b4af13dce37b56876a0415da940ff0538038358c34cf38d1c6743f39a3e05590",
+ "adapter": "a0d6623313217f81b6c7e6d5604ca388c5bed2ef14bc6731e3f65df1e09452ba",
+ "script": "00b2e5c0c7a2b9cacc7336d2f1808b39c63dff0ebed79b13bbf7c4e7fe5db9aa",
+ "generator": "23fb9f37a1331b313b9220ff00a0ec8cb2bb90ef6fb1938de77ffb7625ce5101",
+ "workers": 3,
+ "batch": 8,
+ "steps": 400,
+ "total": {
+  "n": 160,
+  "base": 14.7,
+  "candidate": 14.71875,
+  "total": [
+   2352,
+   2355
+  ],
+  "delta": 0.01875,
+  "wins": 3,
+  "losses": 0,
+  "ties": 157,
+  "improved_maps": 2,
+  "slower_maps": 0,
+  "max_t5": {
+   "candidate": 1.0160362999886274,
+   "base": 9.700015652924776e-06
+  }
+ },
+ "eligible": 20,
+ "families": {
+  "open": {
+   "n": 40,
+   "base": 16.05,
+   "candidate": 16.1,
+   "total": [
+    642,
+    644
+   ],
+   "delta": 0.05,
+   "wins": 2,
+   "losses": 0,
+   "ties": 38,
+   "improved_maps": 1,
+   "slower_maps": 0,
+   "max_t5": {
+    "candidate": 0.6506087000016123,
+    "base": 9.400013368576765e-06
+   }
+  },
+  "ring": {
+   "n": 40,
+   "base": 12.2,
+   "candidate": 12.2,
+   "total": [
+    488,
+    488
+   ],
+   "delta": 0.0,
+   "wins": 0,
+   "losses": 0,
+   "ties": 40,
+   "improved_maps": 0,
+   "slower_maps": 0,
+   "max_t5": {
+    "candidate": 0.75283800001489,
+    "base": 9.700015652924776e-06
+   }
+  },
+  "bottleneck": {
+   "n": 40,
+   "base": 16.625,
+   "candidate": 16.625,
+   "total": [
+    665,
+    665
+   ],
+   "delta": 0.0,
+   "wins": 0,
+   "losses": 0,
+   "ties": 40,
+   "improved_maps": 0,
+   "slower_maps": 0,
+   "max_t5": {
+    "candidate": 1.0160362999886274,
+    "base": 7.199996616691351e-06
+   }
+  },
+  "multiroom": {
+   "n": 40,
+   "base": 13.925,
+   "candidate": 13.95,
+   "total": [
+    557,
+    558
+   ],
+   "delta": 0.025,
+   "wins": 1,
+   "losses": 0,
+   "ties": 39,
+   "improved_maps": 1,
+   "slower_maps": 0,
+   "max_t5": {
+    "candidate": 1.012085800000932,
+    "base": 5.499983672052622e-06
+   }
+  }
+ },
+ "wall": 18.621994099987205,
+ "rows": [
+  {
+   "index": 0,
+   "spec": {
+    "id": "open-8870521",
+    "family": "open",
+    "grid": [
+     "WOWBWWWWW",
+     "P       X",
+     "W       W",
+     "W       W",
+     "W       W",
+     "W       W",
+     "WWWPWWWWW"
+    ],
+    "starts": [
+     [
+      3,
+      1
+     ],
+     [
+      6,
+      2
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "d9cffe8c1df6e6182ab1ab6bcc9343ea53cbc3317c5dcf3fedca4391a1330b87"
+   },
+   "seeds": [
+    9014500,
+    9014501,
+    9014502,
+    9014503,
+    9014504,
+    9014505,
+    9014506,
+    9014507
+   ],
+   "eligible": true,
+   "option": 3,
+   "candidate": {
+    "orders": [
+     18,
+     17,
+     17,
+     18,
+     17,
+     17,
+     17,
+     17
+    ],
+    "first_five": [
+     "62542e97246f9b77c04547fcefa68a1adfaed60fed35740dba52f706d9a1eef8",
+     "589d0a10a5c109203179b6cd3d30483f86a0e6267c2206455bfd3e720600e147",
+     "dbda5da465810478f5f61b03c8744106cbffe08605d30b5eb695470c087897d8",
+     "e5d335e582dbc326c643f62be73d73af4b069f9b54c9decaf4ca696841959e84",
+     "d951582ab67207b51444324062827ddf1f71d7bc5ba072e842a598de503d65ac",
+     "c203e53998ca60c8934be877090edcb34ff164ff9faaca6b7941cc021c6d4f9b",
+     "3887842d9e43c01478a023025029de81b17b9e2f570b383398ef64560e8e0e49",
+     "f13964b96618df788230ce2bbf1bbb344781699d7c02f6854b07270deb3255cc"
+    ],
+    "actions": [
+     "b14a39b2f60075810a013d88c14f826cc74e365d08ea090e3ee88f0ec8d8c003",
+     "e468452a76c4a24464f3abfc3401bd3b70f359b6c418a439c8eff23c806f9535",
+     "e5c67fb1c555a7a51cd24a7b2b41f06e627db260b43a6c30f562fecb9e9eb8e5",
+     "d3145ee00018b5b80417447c25c3edc3223d977994f819faada0190d81ab8c57",
+     "215b107e7be7d59a219473e7330f59d83d6719aa08611a7554db419384b32c4e",
+     "bd8d7e7345c456814328e8488a2635a0ed4b07919fc3f50e60e0e986b26d2e4a",
+     "eb50befba7c5cf72e8e827398087801c3c718f9d607c44b98ab1bf3f04976db8",
+     "a4335f7c2bab8ae27fec267db0eae3c2893b6dccf6f45d4a22a59651117b01a0"
+    ],
+    "batch_seconds": {
+     "0": 0.4610069000045769,
+     "1": 0.28140320000238717,
+     "3": 0.14629489998333156,
+     "4": 9.700015652924776e-06,
+     "5": 0.3808763000415638
+    }
+   },
+   "base": {
+    "orders": [
+     18,
+     17,
+     17,
+     18,
+     17,
+     17,
+     17,
+     17
+    ],
+    "first_five": [
+     "62542e97246f9b77c04547fcefa68a1adfaed60fed35740dba52f706d9a1eef8",
+     "589d0a10a5c109203179b6cd3d30483f86a0e6267c2206455bfd3e720600e147",
+     "dbda5da465810478f5f61b03c8744106cbffe08605d30b5eb695470c087897d8",
+     "e5d335e582dbc326c643f62be73d73af4b069f9b54c9decaf4ca696841959e84",
+     "d951582ab67207b51444324062827ddf1f71d7bc5ba072e842a598de503d65ac",
+     "c203e53998ca60c8934be877090edcb34ff164ff9faaca6b7941cc021c6d4f9b",
+     "3887842d9e43c01478a023025029de81b17b9e2f570b383398ef64560e8e0e49",
+     "f13964b96618df788230ce2bbf1bbb344781699d7c02f6854b07270deb3255cc"
+    ],
+    "actions": [
+     "b14a39b2f60075810a013d88c14f826cc74e365d08ea090e3ee88f0ec8d8c003",
+     "e468452a76c4a24464f3abfc3401bd3b70f359b6c418a439c8eff23c806f9535",
+     "e5c67fb1c555a7a51cd24a7b2b41f06e627db260b43a6c30f562fecb9e9eb8e5",
+     "d3145ee00018b5b80417447c25c3edc3223d977994f819faada0190d81ab8c57",
+     "215b107e7be7d59a219473e7330f59d83d6719aa08611a7554db419384b32c4e",
+     "bd8d7e7345c456814328e8488a2635a0ed4b07919fc3f50e60e0e986b26d2e4a",
+     "eb50befba7c5cf72e8e827398087801c3c718f9d607c44b98ab1bf3f04976db8",
+     "a4335f7c2bab8ae27fec267db0eae3c2893b6dccf6f45d4a22a59651117b01a0"
+    ],
+    "batch_seconds": {
+     "0": 8.840003283694386e-05,
+     "1": 6.54000323265791e-05,
+     "3": 5.8100034948438406e-05,
+     "4": 5.399982910603285e-06,
+     "5": 5.299982149153948e-06
+    }
+   }
+  },
+  {
+   "index": 1,
+   "spec": {
+    "id": "ring-8870522",
+    "family": "ring",
+    "grid": [
+     "WWBOWWW",
+     "W     W",
+     "W WWW W",
+     "W WWW W",
+     "P WWP W",
+     "W WWW W",
+     "W WWW W",
+     "W     W",
+     "WWWWWXW"
+    ],
+    "starts": [
+     [
+      5,
+      4
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "c5a000a3bdc10e3e1c410f93c39f16d1ffabba7c47ea987b90d307117f0201ff"
+   },
+   "seeds": [
+    9014600,
+    9014601,
+    9014602,
+    9014603,
+    9014604,
+    9014605,
+    9014606,
+    9014607
+   ],
+   "eligible": true,
+   "option": 0,
+   "candidate": {
+    "orders": [
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11
+    ],
+    "first_five": [
+     "2be72df54d991b6eafaf24edb96090c20e30bd4045fbc49130c208533fbe9d72",
+     "8a73cbb301b4a9f5e429980f5b112319f4d31524c08684c124bf9aa38aeaf686",
+     "a4445592ed776a74bb2ce01d5ffb1660ed6d67d99185b8a090df8e68e0668c27",
+     "4bdb40c317b9c101777a277cdf4905da38d9d7b8ddf15e3a862c38302e098a01",
+     "a4445592ed776a74bb2ce01d5ffb1660ed6d67d99185b8a090df8e68e0668c27",
+     "abd552a5b67037f38a4b44143861e658b62f79ed875fe7fb90e8c5784e708a61",
+     "cc4ae648ac5ff0209a951eff56bda4ebf2e90685b889037144bf0dfbfdef279c",
+     "c0b4dcc2974f59a6501c941e71fdadfcaee3b480a39f7b5e38ab0c8c1c59ad9a"
+    ],
+    "actions": [
+     "0d7eafa92d8b0fea3d7cc6eb5c4ef0f10ee49d3a9dfb360e8febc8a94141bbf6",
+     "242d427b64eb9bdc085a07c9c5c0142acc573dc7a2288e4fbf542a06c500ff6d",
+     "b16ba305bd278f3a1514b663be51e773189abab0d79a987338c35ea706ec5ef1",
+     "145a152358b1e10c4ee64963d31bab3fe53ffdcbd715c14a6c644e9bb86d780a",
+     "0d3b37f4ffa7f6ab4ba4a6d225a5cc257ce3ba0c63067bc41f8d98391562c28b",
+     "ceef8599eec6968d35f1465df78a6b9864f3bd262a2a9c0a11aea0f98a91b05e",
+     "baae2be7b617cca219cb7eb0ee25e553d206767820799180eb540382fbaa59da",
+     "19bc90be32d2f51479bb81e9f35b1f3a3361196ad153583e513b0a3cfb39afbe"
+    ],
+    "batch_seconds": {
+     "0": 0.6523181999800727,
+     "1": 0.5680468999780715,
+     "3": 0.09823689999757335,
+     "4": 7.599999662488699e-06,
+     "5": 0.6473746999981813
+    }
+   },
+   "base": {
+    "orders": [
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11
+    ],
+    "first_five": [
+     "2be72df54d991b6eafaf24edb96090c20e30bd4045fbc49130c208533fbe9d72",
+     "8a73cbb301b4a9f5e429980f5b112319f4d31524c08684c124bf9aa38aeaf686",
+     "a4445592ed776a74bb2ce01d5ffb1660ed6d67d99185b8a090df8e68e0668c27",
+     "4bdb40c317b9c101777a277cdf4905da38d9d7b8ddf15e3a862c38302e098a01",
+     "a4445592ed776a74bb2ce01d5ffb1660ed6d67d99185b8a090df8e68e0668c27",
+     "abd552a5b67037f38a4b44143861e658b62f79ed875fe7fb90e8c5784e708a61",
+     "cc4ae648ac5ff0209a951eff56bda4ebf2e90685b889037144bf0dfbfdef279c",
+     "c0b4dcc2974f59a6501c941e71fdadfcaee3b480a39f7b5e38ab0c8c1c59ad9a"
+    ],
+    "actions": [
+     "0d7eafa92d8b0fea3d7cc6eb5c4ef0f10ee49d3a9dfb360e8febc8a94141bbf6",
+     "242d427b64eb9bdc085a07c9c5c0142acc573dc7a2288e4fbf542a06c500ff6d",
+     "b16ba305bd278f3a1514b663be51e773189abab0d79a987338c35ea706ec5ef1",
+     "145a152358b1e10c4ee64963d31bab3fe53ffdcbd715c14a6c644e9bb86d780a",
+     "0d3b37f4ffa7f6ab4ba4a6d225a5cc257ce3ba0c63067bc41f8d98391562c28b",
+     "ceef8599eec6968d35f1465df78a6b9864f3bd262a2a9c0a11aea0f98a91b05e",
+     "baae2be7b617cca219cb7eb0ee25e553d206767820799180eb540382fbaa59da",
+     "19bc90be32d2f51479bb81e9f35b1f3a3361196ad153583e513b0a3cfb39afbe"
+    ],
+    "batch_seconds": {
+     "0": 0.00011510000331327319,
+     "1": 8.259998867288232e-05,
+     "3": 7.230002665892243e-05,
+     "4": 5.999987479299307e-06,
+     "5": 5.699985194951296e-06
+    }
+   }
+  },
+  {
+   "index": 2,
+   "spec": {
+    "id": "bottleneck-8870523",
+    "family": "bottleneck",
+    "grid": [
+     "WWWWPWW",
+     "W  W  W",
+     "W  W  B",
+     "W  W  W",
+     "W  W  W",
+     "W     P",
+     "W  W  W",
+     "W  W  W",
+     "WXWWOWW"
+    ],
+    "starts": [
+     [
+      2,
+      2
+     ],
+     [
+      4,
+      2
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "707cc4c6a72955d116a3d17d42ddcd3894a841c658fa61a20e897a5796c4f281"
+   },
+   "seeds": [
+    9014700,
+    9014701,
+    9014702,
+    9014703,
+    9014704,
+    9014705,
+    9014706,
+    9014707
+   ],
+   "eligible": true,
+   "option": 2,
+   "candidate": {
+    "orders": [
+     14,
+     15,
+     14,
+     14,
+     14,
+     14,
+     14,
+     14
+    ],
+    "first_five": [
+     "d8a26320a9056f9ae203635f0fb544249e64a6ae5b80c55b6ec4c0bb3c437500",
+     "1e71d6780c2cf44419d1969b43cf22e6756b1d1e68484d44980eb5e193721468",
+     "a049dfd1ac930c2b8c6e9b819b058b6161d2e14fc7c86f4dfe28632e0c5d2309",
+     "63b9aec9ec17eb08efc71e0cfc9910b52d18bf2765f1e12b0e1fba8e5efd02ff",
+     "faf2b0395279c2b490aa29a8db7f4bc45eb87eb6954073ad063bb8538a82b5a5",
+     "b333ebebf0c18e4fd2a7bb64e5261c260c2aba3f3427a3132da35eaf203a652b",
+     "8c4c4358ca74ef005fe1ed7428feb34e6dabb091e53528455d52e487caf02d8e",
+     "4b8a5b84090f0553bc698881f088f33f6c39f4f8a05c1c9c795b55a35a116b66"
+    ],
+    "actions": [
+     "00dba2b0f25724706e4cea4843455cd667a9c2b07785cd930678a6ec14b167dd",
+     "83a3fe3d4b53a28950f1bcede44f8387c4e63d737ea7c906a50d0c9051cea039",
+     "01ae6479c2ff32c47f440e763dd478eaca7f6a34545bd814d174926418923c32",
+     "991cd953d501d44c70a6dcee2ad9147502c247b7ef42ddd67cb5ff3f2261d5ea",
+     "28ee4f4597472b39576d7e9f5e9835c342a6596ba3b9270bc1da28566e1a8160",
+     "338f17e48c575cf785dfcb96e527b3cc8263c9403d7670e0622abb300ce23d41",
+     "3a03f6c1726395fd317616ab156b91a9849635af2bfddbc3f9fd83d034c75063",
+     "7316f90b1c251f1f254e77201561c4634a5ef91dc0ab6b061797e5802e1f9db6"
+    ],
+    "batch_seconds": {
+     "0": 0.4162552999914624,
+     "1": 0.27144769998267293,
+     "3": 0.11426100000971928,
+     "4": 8.400005754083395e-06,
+     "5": 0.45395619998453185
+    }
+   },
+   "base": {
+    "orders": [
+     14,
+     15,
+     14,
+     14,
+     14,
+     14,
+     14,
+     14
+    ],
+    "first_five": [
+     "d8a26320a9056f9ae203635f0fb544249e64a6ae5b80c55b6ec4c0bb3c437500",
+     "1e71d6780c2cf44419d1969b43cf22e6756b1d1e68484d44980eb5e193721468",
+     "a049dfd1ac930c2b8c6e9b819b058b6161d2e14fc7c86f4dfe28632e0c5d2309",
+     "63b9aec9ec17eb08efc71e0cfc9910b52d18bf2765f1e12b0e1fba8e5efd02ff",
+     "faf2b0395279c2b490aa29a8db7f4bc45eb87eb6954073ad063bb8538a82b5a5",
+     "b333ebebf0c18e4fd2a7bb64e5261c260c2aba3f3427a3132da35eaf203a652b",
+     "8c4c4358ca74ef005fe1ed7428feb34e6dabb091e53528455d52e487caf02d8e",
+     "4b8a5b84090f0553bc698881f088f33f6c39f4f8a05c1c9c795b55a35a116b66"
+    ],
+    "actions": [
+     "00dba2b0f25724706e4cea4843455cd667a9c2b07785cd930678a6ec14b167dd",
+     "83a3fe3d4b53a28950f1bcede44f8387c4e63d737ea7c906a50d0c9051cea039",
+     "01ae6479c2ff32c47f440e763dd478eaca7f6a34545bd814d174926418923c32",
+     "991cd953d501d44c70a6dcee2ad9147502c247b7ef42ddd67cb5ff3f2261d5ea",
+     "28ee4f4597472b39576d7e9f5e9835c342a6596ba3b9270bc1da28566e1a8160",
+     "338f17e48c575cf785dfcb96e527b3cc8263c9403d7670e0622abb300ce23d41",
+     "3a03f6c1726395fd317616ab156b91a9849635af2bfddbc3f9fd83d034c75063",
+     "7316f90b1c251f1f254e77201561c4634a5ef91dc0ab6b061797e5802e1f9db6"
+    ],
+    "batch_seconds": {
+     "0": 9.710004087537527e-05,
+     "1": 6.990000838413835e-05,
+     "3": 6.259995279833674e-05,
+     "4": 4.700035788118839e-06,
+     "5": 5.199981387704611e-06
+    }
+   }
+  },
+  {
+   "index": 3,
+   "spec": {
+    "id": "multiroom-8870524",
+    "family": "multiroom",
+    "grid": [
+     "WWWWBWWWW",
+     "W  W W  W",
+     "W  W W  W",
+     "W  W    W",
+     "W  W O  P",
+     "W    W  W",
+     "W  W W  W",
+     "W  W W  W",
+     "WPWWXWWWW"
+    ],
+    "starts": [
+     [
+      6,
+      5
+     ],
+     [
+      7,
+      3
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "f7f6d835f8ccbd58a13055ef43d6b2318b468da3a72c1b97f3d2dde2a9d6878b"
+   },
+   "seeds": [
+    9014800,
+    9014801,
+    9014802,
+    9014803,
+    9014804,
+    9014805,
+    9014806,
+    9014807
+   ],
+   "eligible": true,
+   "option": 0,
+   "candidate": {
+    "orders": [
+     14,
+     15,
+     15,
+     15,
+     14,
+     14,
+     15,
+     14
+    ],
+    "first_five": [
+     "ae46b2023af7c236ed7c763557fafdf3a5ca5f3ab4b4f5e976fce93641861921",
+     "9223d049114ae9e2257961b6d3902e9b07160f3bb6ffc3ddd32b2ee0648dc909",
+     "0920eb99fd4b8aefdd48da3ccda3aa9ee7d64d957e98bbb74142a77f8fee3cf2",
+     "91878bf6c6c663f101993c8ae32766e83490d96670242fa0ba7f9b3152ae7758",
+     "fe23d094da9f11342c2de7a59f145aa8a86320f984e4ea6cc1838580a43e26fd",
+     "c51f730e442eccd7a9707b5ea6e4227c8724fc0d48e1dc3531daf19f79d1da45",
+     "514079e8c78145612bb1b62966e58f542b7a676d2e88ce3ef2fbe1279b519415",
+     "764c859a56e98f480bc96bc0933ee20f5e0b1996c5c4acec6feb3cbc30be5404"
+    ],
+    "actions": [
+     "a0766bd276606d8020588a785997c5deecac1722669676bf16acecfb27cf46f5",
+     "699a2fe79c90aa4837ba052e54841c38c165d43bdcdaa5066309eb78887de0c6",
+     "84b5d8ef1b85556268d9b818f917d3517c2548446d62dfb379ea3f192afb4624",
+     "1d1c5b10cac1ed7f1a61f9fe9c17607f688f8bf40d3bf35a9905cc62e509682a",
+     "9724e3db3861fe7d05e1662aa5bae8f6a71387d6aad2476ec51f4f3ba7216c8f",
+     "b3dcf09f2ae9ca344915af4ce666f4721a6866dfead749c72da15a7dce2d9333",
+     "c481a09fd26013c1386dcf7934ddc9884e17bcc6add3fcefbb037c1f4a98d4b1",
+     "2e69328dd6c28866452b1cf19b859f3028b3494fc3abb2daf9e46b384d5da775"
+    ],
+    "batch_seconds": {
+     "0": 0.8371906999964267,
+     "1": 0.814871700014919,
+     "3": 0.181163800007198,
+     "4": 1.5400000847876072e-05,
+     "5": 0.9919737000018358
+    }
+   },
+   "base": {
+    "orders": [
+     14,
+     15,
+     15,
+     15,
+     14,
+     14,
+     15,
+     14
+    ],
+    "first_five": [
+     "ae46b2023af7c236ed7c763557fafdf3a5ca5f3ab4b4f5e976fce93641861921",
+     "9223d049114ae9e2257961b6d3902e9b07160f3bb6ffc3ddd32b2ee0648dc909",
+     "0920eb99fd4b8aefdd48da3ccda3aa9ee7d64d957e98bbb74142a77f8fee3cf2",
+     "91878bf6c6c663f101993c8ae32766e83490d96670242fa0ba7f9b3152ae7758",
+     "fe23d094da9f11342c2de7a59f145aa8a86320f984e4ea6cc1838580a43e26fd",
+     "c51f730e442eccd7a9707b5ea6e4227c8724fc0d48e1dc3531daf19f79d1da45",
+     "514079e8c78145612bb1b62966e58f542b7a676d2e88ce3ef2fbe1279b519415",
+     "764c859a56e98f480bc96bc0933ee20f5e0b1996c5c4acec6feb3cbc30be5404"
+    ],
+    "actions": [
+     "a0766bd276606d8020588a785997c5deecac1722669676bf16acecfb27cf46f5",
+     "699a2fe79c90aa4837ba052e54841c38c165d43bdcdaa5066309eb78887de0c6",
+     "84b5d8ef1b85556268d9b818f917d3517c2548446d62dfb379ea3f192afb4624",
+     "1d1c5b10cac1ed7f1a61f9fe9c17607f688f8bf40d3bf35a9905cc62e509682a",
+     "9724e3db3861fe7d05e1662aa5bae8f6a71387d6aad2476ec51f4f3ba7216c8f",
+     "b3dcf09f2ae9ca344915af4ce666f4721a6866dfead749c72da15a7dce2d9333",
+     "c481a09fd26013c1386dcf7934ddc9884e17bcc6add3fcefbb037c1f4a98d4b1",
+     "2e69328dd6c28866452b1cf19b859f3028b3494fc3abb2daf9e46b384d5da775"
+    ],
+    "batch_seconds": {
+     "0": 0.00010710000060498714,
+     "1": 7.35999783501029e-05,
+     "3": 6.630003917962313e-05,
+     "4": 4.8999791033566e-06,
+     "5": 4.800036549568176e-06
+    }
+   }
+  },
+  {
+   "index": 4,
+   "spec": {
+    "id": "open-8870525",
+    "family": "open",
+    "grid": [
+     "WWWWWWW",
+     "W     W",
+     "B     W",
+     "W     P",
+     "W     P",
+     "W     W",
+     "W     X",
+     "W     W",
+     "WWWWOWW"
+    ],
+    "starts": [
+     [
+      3,
+      2
+     ],
+     [
+      1,
+      3
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "63e8fbe0c2cc03c647eca454bcd78dc33ed0b9eb84f56eb04f7541cbceba104b"
+   },
+   "seeds": [
+    9014900,
+    9014901,
+    9014902,
+    9014903,
+    9014904,
+    9014905,
+    9014906,
+    9014907
+   ],
+   "eligible": true,
+   "option": 3,
+   "candidate": {
+    "orders": [
+     15,
+     15,
+     15,
+     15,
+     16,
+     16,
+     15,
+     15
+    ],
+    "first_five": [
+     "7c52530ff76bdb349f692b66992456c4a08f0f6e9e75ee2eed1251fad2233193",
+     "a95ede058befb2e2077fac629097d56bb2fae3cab500149b7a37e893bdf93673",
+     "503be51cf00bb0e4bb6592b02e5a07dc1c546bd19a974d29d6ef05a8093a9837",
+     "4e868da12739893d0a9285d4c9cc1f618a2af4a521de257a099b36b8ae636e9d",
+     "c85a0224646774c5d9b07d1986fe38f337e33c6c56538fbde6a10e2afee7d933",
+     "12800c4910608894d105c299a8529903b6894dd6339f771aa48d84816cfad17d",
+     "71b5b730eee0431f00a0222488aee48fa6a5a33f61cfd4d759537d05b4f0f6e6",
+     "0ebbe2d8821f19b88cdd190cc2608c344ab971c93a89222ca4167c95c8d3fcf3"
+    ],
+    "actions": [
+     "202db2c876024eec8ebfeb6e919688f4eb6b1e3514f1a3ca3bab215583f1292a",
+     "27559e6a52549e9975f55f9c4de4f9d2de04006fb30febbf0ff3cfdc413ef5f4",
+     "8d987b31340fd95caf7764e0652f2bdf439b9717dedc6b1c133f84c11f8321e5",
+     "c72157b755338821c44d4a6446cb9aa1678b32c7978b1dade479bfc9ae884be3",
+     "e4a925322295b93bcb4888ad5e45a83b7886aaf07bcaf137aae909f5ea520734",
+     "3fb0a8ecd40b5201f29579d13543216558ef0ea086b9d35f5e60d0116f536bea",
+     "b9b2a902c87e7621b3fc95045acb7a8a3ed96c9cc19eca8b253b5990cedbf597",
+     "ca364cdb478b1219a1fdde1b34cd741688019bdc72494ceeafc1d77bac17db4d"
+    ],
+    "batch_seconds": {
+     "0": 0.5941371000371873,
+     "1": 0.3082754999632016,
+     "3": 0.13596919999690726,
+     "4": 1.3800046872347593e-05,
+     "5": 0.3938575999927707
+    }
+   },
+   "base": {
+    "orders": [
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15
+    ],
+    "first_five": [
+     "7c52530ff76bdb349f692b66992456c4a08f0f6e9e75ee2eed1251fad2233193",
+     "a95ede058befb2e2077fac629097d56bb2fae3cab500149b7a37e893bdf93673",
+     "503be51cf00bb0e4bb6592b02e5a07dc1c546bd19a974d29d6ef05a8093a9837",
+     "4e868da12739893d0a9285d4c9cc1f618a2af4a521de257a099b36b8ae636e9d",
+     "c85a0224646774c5d9b07d1986fe38f337e33c6c56538fbde6a10e2afee7d933",
+     "12800c4910608894d105c299a8529903b6894dd6339f771aa48d84816cfad17d",
+     "71b5b730eee0431f00a0222488aee48fa6a5a33f61cfd4d759537d05b4f0f6e6",
+     "0ebbe2d8821f19b88cdd190cc2608c344ab971c93a89222ca4167c95c8d3fcf3"
+    ],
+    "actions": [
+     "202db2c876024eec8ebfeb6e919688f4eb6b1e3514f1a3ca3bab215583f1292a",
+     "27559e6a52549e9975f55f9c4de4f9d2de04006fb30febbf0ff3cfdc413ef5f4",
+     "8d987b31340fd95caf7764e0652f2bdf439b9717dedc6b1c133f84c11f8321e5",
+     "c72157b755338821c44d4a6446cb9aa1678b32c7978b1dade479bfc9ae884be3",
+     "80b0b0cfefcffaf979270392d0716c13cb8bb70d714f2a3f5b8eb36268928b74",
+     "86efcc35e5ee38ce8d88df15d430626fa514c719fb16fdb2fe19d9df6a96a374",
+     "b9b2a902c87e7621b3fc95045acb7a8a3ed96c9cc19eca8b253b5990cedbf597",
+     "ca364cdb478b1219a1fdde1b34cd741688019bdc72494ceeafc1d77bac17db4d"
+    ],
+    "batch_seconds": {
+     "0": 9.590003173798323e-05,
+     "1": 7.550005102530122e-05,
+     "3": 6.379996193572879e-05,
+     "4": 5.499983672052622e-06,
+     "5": 5.00003807246685e-06
+    }
+   }
+  },
+  {
+   "index": 5,
+   "spec": {
+    "id": "ring-8870526",
+    "family": "ring",
+    "grid": [
+     "WWWPXWWWW",
+     "W       W",
+     "W WWWWW W",
+     "W WWWWW W",
+     "W BPWWW W",
+     "O       W",
+     "WWWWWWWWW"
+    ],
+    "starts": [
+     [
+      4,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "d42e34e6bfe59f98a46162c1213640672cb885a324c7a99cf64fd0c3964a0334"
+   },
+   "seeds": [
+    9015000,
+    9015001,
+    9015002,
+    9015003,
+    9015004,
+    9015005,
+    9015006,
+    9015007
+   ],
+   "eligible": true,
+   "option": 0,
+   "candidate": {
+    "orders": [
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13
+    ],
+    "first_five": [
+     "97947175876022c4eb814d12f5c06ae672aaf4b5e9f86f9f35197ee1b408da65",
+     "810a5c0485ba1f838f72ad77835e1428369e5b57c6cb0d707a92346b057336fc",
+     "cea130d88cb0768664c2383d4472ee4289ee1488ee283b3ae6d462aa8f56beaa",
+     "932953e52c60d3ed9d089cbfa4501deb5af29c5710f122ec0030023a3f6611d0",
+     "f65fc04d13225c5c2f31d164b486f1b01031703bd4b85b71c28fb363a147a3b3",
+     "d471378c3eb896077d811b7474a4ad19952935f2129ccf8c9b2e431321f51f1f",
+     "ef05eb8b85819dd950fa580182ba9929b9832d94d9e6a4cca278df1ed748193b",
+     "930b7c7389739c0e1e532d2fa6265f5dcaacead9dd9da30d9e9fc4c11927097d"
+    ],
+    "actions": [
+     "3c4560166dfc2aebfcf355ab43b4380f5b36a49315f72573ca541f6b358009f2",
+     "86a08b12dc0d128cc0dc12220c0e91ebea42a04bf87ffeabce208c40c6266b89",
+     "ec47caa35f029817ffca071b2f8d86b5d53cee5bd230538b10e2b802a11b8983",
+     "aeea2222460afca221117983837051d0d5e718a9e46d72ab5bb75527d5c9690e",
+     "c8959ccc30d08c68c5b1197b8f5057bf53e915edafe94f2ff3dccd78df2febb5",
+     "6526f31686305f8a2cef607b800dff0645af06dcfa7b0ffd01e9ba87df7e7d45",
+     "1809f4fbc99da00b19a7c2b5f9d1d2e84f5894a037e8b75659a2db1d7525eb7c",
+     "2678987d0a8ad630cd847fffbd44057cd208661b29100d98d2ff8c0f23e56784"
+    ],
+    "batch_seconds": {
+     "0": 0.7585246000089683,
+     "1": 0.567849799990654,
+     "3": 0.13417009997647256,
+     "4": 1.3599987141788006e-05,
+     "5": 0.7240698999958113
+    }
+   },
+   "base": {
+    "orders": [
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13
+    ],
+    "first_five": [
+     "97947175876022c4eb814d12f5c06ae672aaf4b5e9f86f9f35197ee1b408da65",
+     "810a5c0485ba1f838f72ad77835e1428369e5b57c6cb0d707a92346b057336fc",
+     "cea130d88cb0768664c2383d4472ee4289ee1488ee283b3ae6d462aa8f56beaa",
+     "932953e52c60d3ed9d089cbfa4501deb5af29c5710f122ec0030023a3f6611d0",
+     "f65fc04d13225c5c2f31d164b486f1b01031703bd4b85b71c28fb363a147a3b3",
+     "d471378c3eb896077d811b7474a4ad19952935f2129ccf8c9b2e431321f51f1f",
+     "ef05eb8b85819dd950fa580182ba9929b9832d94d9e6a4cca278df1ed748193b",
+     "930b7c7389739c0e1e532d2fa6265f5dcaacead9dd9da30d9e9fc4c11927097d"
+    ],
+    "actions": [
+     "3c4560166dfc2aebfcf355ab43b4380f5b36a49315f72573ca541f6b358009f2",
+     "86a08b12dc0d128cc0dc12220c0e91ebea42a04bf87ffeabce208c40c6266b89",
+     "ec47caa35f029817ffca071b2f8d86b5d53cee5bd230538b10e2b802a11b8983",
+     "aeea2222460afca221117983837051d0d5e718a9e46d72ab5bb75527d5c9690e",
+     "c8959ccc30d08c68c5b1197b8f5057bf53e915edafe94f2ff3dccd78df2febb5",
+     "6526f31686305f8a2cef607b800dff0645af06dcfa7b0ffd01e9ba87df7e7d45",
+     "1809f4fbc99da00b19a7c2b5f9d1d2e84f5894a037e8b75659a2db1d7525eb7c",
+     "2678987d0a8ad630cd847fffbd44057cd208661b29100d98d2ff8c0f23e56784"
+    ],
+    "batch_seconds": {
+     "0": 0.00010689999908208847,
+     "1": 7.429998368024826e-05,
+     "3": 6.530003156512976e-05,
+     "4": 5.399982910603285e-06,
+     "5": 5.600042641162872e-06
+    }
+   }
+  },
+  {
+   "index": 6,
+   "spec": {
+    "id": "bottleneck-8870527",
+    "family": "bottleneck",
+    "grid": [
+     "WWWWOWW",
+     "W  W  W",
+     "W     P",
+     "W  B  P",
+     "X  W  W",
+     "W  W  W",
+     "WWWWWWW"
+    ],
+    "starts": [
+     [
+      2,
+      4
+     ],
+     [
+      1,
+      3
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "f9a2c4871ffcc261c3a8eef7e0e5f8e33cdaf84d6393de64bd034d0d427e2134"
+   },
+   "seeds": [
+    9015100,
+    9015101,
+    9015102,
+    9015103,
+    9015104,
+    9015105,
+    9015106,
+    9015107
+   ],
+   "eligible": true,
+   "option": 2,
+   "candidate": {
+    "orders": [
+     19,
+     19,
+     19,
+     19,
+     19,
+     19,
+     19,
+     19
+    ],
+    "first_five": [
+     "3cc673a5c42c4239d478d54ac32485bc4aa811ded322b5fdaa9c4f1d31d503ae",
+     "ac3ac3e81816bc2bc072d86c3c6f6b9785ad1ec63b9e02dda8ca63960d8676d6",
+     "78f61623a26eccf1bedef6febb9636baeea3a800dd87a6d13654021461e738fd",
+     "7dfa06d450dba009472956f970b2369459d3a15bce45375aa26b69a9b92c131c",
+     "f82bba9bf5209c842641e0a71c12d1197e7975dd2180673f5b495f96c09b240e",
+     "bc01f844885d922263c83c5740c004ab074b7007d625b7aa4686ea4547a890e0",
+     "c6654ae9063cc2ca747ad49875d05d534b33513f76ce434c1916554fadb0f657",
+     "b051c1fabd11e6a07d0cbbbe57bc3815541b040f33ee006a55d8e9d5f9af994e"
+    ],
+    "actions": [
+     "e1edeea1272f157708cd1a41f439384fd0ba46779b2baddec9caad3b15cc2433",
+     "959171a93fd340244ff92385f8af95934b70d52bad8c5ebfb2b5b060bc25b8c6",
+     "9f48390a0a67f8f798b9dae2e049a407907c9b228f55dda33b91bd185ddd2fd5",
+     "ffdf49e2aed26aed26c7020e0a3efb5f434341669b65efbc1c75ea89a49da655",
+     "a92f916a5f693e65e5bb569abeca1cfb738c543ebaba775da1b9264a769e59ad",
+     "24e75423b3c570da86b1ab3d2bd9df75f1f9cb638e7dfcafd643540acbe3318c",
+     "c0e3e92ab687dcb070c6f8b6bf09f10c7383860e500e47aa8fe8779ec15348ba",
+     "db8d3e2e658091973375a4981b9adb7d8f3143d15d4da79b6a9c70348522c114"
+    ],
+    "batch_seconds": {
+     "0": 0.7972349000046961,
+     "1": 0.19924240000545979,
+     "3": 0.18555900000501424,
+     "4": 1.1599971912801266e-05,
+     "5": 0.42101130000082776
+    }
+   },
+   "base": {
+    "orders": [
+     19,
+     19,
+     19,
+     19,
+     19,
+     19,
+     19,
+     19
+    ],
+    "first_five": [
+     "3cc673a5c42c4239d478d54ac32485bc4aa811ded322b5fdaa9c4f1d31d503ae",
+     "ac3ac3e81816bc2bc072d86c3c6f6b9785ad1ec63b9e02dda8ca63960d8676d6",
+     "78f61623a26eccf1bedef6febb9636baeea3a800dd87a6d13654021461e738fd",
+     "7dfa06d450dba009472956f970b2369459d3a15bce45375aa26b69a9b92c131c",
+     "f82bba9bf5209c842641e0a71c12d1197e7975dd2180673f5b495f96c09b240e",
+     "bc01f844885d922263c83c5740c004ab074b7007d625b7aa4686ea4547a890e0",
+     "c6654ae9063cc2ca747ad49875d05d534b33513f76ce434c1916554fadb0f657",
+     "b051c1fabd11e6a07d0cbbbe57bc3815541b040f33ee006a55d8e9d5f9af994e"
+    ],
+    "actions": [
+     "e1edeea1272f157708cd1a41f439384fd0ba46779b2baddec9caad3b15cc2433",
+     "959171a93fd340244ff92385f8af95934b70d52bad8c5ebfb2b5b060bc25b8c6",
+     "9f48390a0a67f8f798b9dae2e049a407907c9b228f55dda33b91bd185ddd2fd5",
+     "ffdf49e2aed26aed26c7020e0a3efb5f434341669b65efbc1c75ea89a49da655",
+     "a92f916a5f693e65e5bb569abeca1cfb738c543ebaba775da1b9264a769e59ad",
+     "24e75423b3c570da86b1ab3d2bd9df75f1f9cb638e7dfcafd643540acbe3318c",
+     "c0e3e92ab687dcb070c6f8b6bf09f10c7383860e500e47aa8fe8779ec15348ba",
+     "db8d3e2e658091973375a4981b9adb7d8f3143d15d4da79b6a9c70348522c114"
+    ],
+    "batch_seconds": {
+     "0": 0.00012429995695129037,
+     "1": 0.00011039996752515435,
+     "3": 8.19999841041863e-05,
+     "4": 6.89999433234334e-06,
+     "5": 7.199996616691351e-06
+    }
+   }
+  },
+  {
+   "index": 7,
+   "spec": {
+    "id": "multiroom-8870528",
+    "family": "multiroom",
+    "grid": [
+     "WWWWWWPWW",
+     "W  O W  W",
+     "W  W W  W",
+     "W  B W  W",
+     "W  W W  W",
+     "P       W",
+     "W  W W  X",
+     "W  W W  W",
+     "WWWWWWWWW"
+    ],
+    "starts": [
+     [
+      7,
+      4
+     ],
+     [
+      3,
+      5
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "3f71d5604874c86f6a7094df097cd70bf61e4f4f8937b429cbf5015dc0719253"
+   },
+   "seeds": [
+    9015200,
+    9015201,
+    9015202,
+    9015203,
+    9015204,
+    9015205,
+    9015206,
+    9015207
+   ],
+   "eligible": true,
+   "option": 0,
+   "candidate": {
+    "orders": [
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11
+    ],
+    "first_five": [
+     "6e042450b49e19bbb241d4b24d541cf0d547f4da4740be2c44b3ba9aa1982e83",
+     "33c8d9309b2f3904c3d9e2be5d89f7ef24e4f9ce628c008d067d11a5d460dfe7",
+     "f9d064f01d85b67ecdb0b04ead145149f9d83a41ec6eab8cfb89a840dbf1a788",
+     "4983e94b5cdce215869ce82d44c36a43f2d7fb684206cf7cc77a0f4f1fb4eb1b",
+     "10a5360152164117b8827f38eb499999be46768ca1e0f3af04cd6a967690ee3d",
+     "f2567b3bea06c705f1a4351f88d755d1c6fb7b1236fe5ad7969570043a984593",
+     "305a1e8384f3607fc5fb2a7bf17bcf13fbd51879727a60b76fd0e24717c0e1ad",
+     "423b5062f15db800c64a08eea86acbbe536e44ba6699593798c956446afcd9bf"
+    ],
+    "actions": [
+     "437783b79120266f9982c94387f0ca82b2a3c0af614319c0d80b3a1d3cf3eb88",
+     "231be3116e8339192d8cf34ca9f9627c2c24603626e01d83ab1b0320d357c8f8",
+     "519348d7729d02d9585d6f959d66813de950f2bed8321d112b1b83ba5b93cc48",
+     "c78b5309b94f9da014e85ff2ed8046ceff35777a8f01486b46a72a99eeedc283",
+     "136e2987e7bfef9e480404f6e951d016b61274657e3171d16a9bb2a7bc0a46e8",
+     "e1c967cbfbdc84b748a9a5671e49825acc7c034d1aabab11c7d2c5f3fd96dc80",
+     "38fc251df2a5405b054b6c1191383893c18d533a51d859a2482ee92c4d616fe3",
+     "4e082df274246b8ac541d9ec378d20bc0de4bf6c394faae342a456e9182e8c81"
+    ],
+    "batch_seconds": {
+     "0": 1.9345234999782406,
+     "1": 0.8489569000084884,
+     "3": 0.11459989997092634,
+     "4": 1.0300020221620798e-05,
+     "5": 0.9584381000022404
+    }
+   },
+   "base": {
+    "orders": [
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11
+    ],
+    "first_five": [
+     "6e042450b49e19bbb241d4b24d541cf0d547f4da4740be2c44b3ba9aa1982e83",
+     "33c8d9309b2f3904c3d9e2be5d89f7ef24e4f9ce628c008d067d11a5d460dfe7",
+     "f9d064f01d85b67ecdb0b04ead145149f9d83a41ec6eab8cfb89a840dbf1a788",
+     "4983e94b5cdce215869ce82d44c36a43f2d7fb684206cf7cc77a0f4f1fb4eb1b",
+     "10a5360152164117b8827f38eb499999be46768ca1e0f3af04cd6a967690ee3d",
+     "f2567b3bea06c705f1a4351f88d755d1c6fb7b1236fe5ad7969570043a984593",
+     "305a1e8384f3607fc5fb2a7bf17bcf13fbd51879727a60b76fd0e24717c0e1ad",
+     "423b5062f15db800c64a08eea86acbbe536e44ba6699593798c956446afcd9bf"
+    ],
+    "actions": [
+     "437783b79120266f9982c94387f0ca82b2a3c0af614319c0d80b3a1d3cf3eb88",
+     "231be3116e8339192d8cf34ca9f9627c2c24603626e01d83ab1b0320d357c8f8",
+     "519348d7729d02d9585d6f959d66813de950f2bed8321d112b1b83ba5b93cc48",
+     "c78b5309b94f9da014e85ff2ed8046ceff35777a8f01486b46a72a99eeedc283",
+     "136e2987e7bfef9e480404f6e951d016b61274657e3171d16a9bb2a7bc0a46e8",
+     "e1c967cbfbdc84b748a9a5671e49825acc7c034d1aabab11c7d2c5f3fd96dc80",
+     "38fc251df2a5405b054b6c1191383893c18d533a51d859a2482ee92c4d616fe3",
+     "4e082df274246b8ac541d9ec378d20bc0de4bf6c394faae342a456e9182e8c81"
+    ],
+    "batch_seconds": {
+     "0": 0.00012809998588636518,
+     "1": 7.740000728517771e-05,
+     "3": 6.849999772384763e-05,
+     "4": 5.700043402612209e-06,
+     "5": 5.499983672052622e-06
+    }
+   }
+  },
+  {
+   "index": 8,
+   "spec": {
+    "id": "open-8870529",
+    "family": "open",
+    "grid": [
+     "WWWPXWW",
+     "W     W",
+     "W     W",
+     "W     W",
+     "O     W",
+     "B     W",
+     "WWPWWWW"
+    ],
+    "starts": [
+     [
+      5,
+      5
+     ],
+     [
+      5,
+      1
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "064139464e1ff89cbe67ed2e322196bacc847d22caea69838f337eb52f391c15"
+   },
+   "seeds": [
+    9015300,
+    9015301,
+    9015302,
+    9015303,
+    9015304,
+    9015305,
+    9015306,
+    9015307
+   ],
+   "eligible": true,
+   "option": 3,
+   "candidate": {
+    "orders": [
+     17,
+     17,
+     17,
+     17,
+     17,
+     17,
+     17,
+     17
+    ],
+    "first_five": [
+     "580ba4d24eb67a5838c1113f51020755e6c69049188a7d6e525d21c0fd2b125f",
+     "1624454ee66516f0910d157252165809d56852e35dbeec3f87462728e91df485",
+     "c2a1381932b9300978b858b77dcb711136af1614c4db61a42093de6d5543f89f",
+     "4f836941cb63d568a5eef97519bac060d5b4625263208de7323bdf6d1f43e80c",
+     "852c9ef63ed5384070ca4876b7ae314191f14370b6f6c8acffde04261492fb1f",
+     "34b4e5f413960cc862bd8e416613729dce626887eb1ee7314a972b3e80ce5842",
+     "852c9ef63ed5384070ca4876b7ae314191f14370b6f6c8acffde04261492fb1f",
+     "766de0104b76eb29941bdff25c25d49290ef4b844b9dea6740a201c92a288caf"
+    ],
+    "actions": [
+     "9d2ea7e2dda2044062302c0b3a2a95a40f5bdbadf23c7d1a0c23582ec5195329",
+     "779409675ddf35f9ca3729505e80e83fb53bd50edbf918e60eaf771d3e695865",
+     "f50bb9b5764b4758ca9a8f5c6f8093f8385e9fd110bb39a8be8de3860f96d595",
+     "fd404d3a1d09cdf75bdb47c02ac0b1f7c4e570a52c28661c3608bbd2f37979a2",
+     "76af8dff02053a79d86a50fbb13443aa8b31d60d05a14083c41b15c837225e42",
+     "17e9acf8df5de4a006f317d2a665d89f1df160f3ddb8ad6ddab3a01d9cf48f23",
+     "76af8dff02053a79d86a50fbb13443aa8b31d60d05a14083c41b15c837225e42",
+     "a00537865e978546a897e2b76b83dfa346827dca7ed00323b68d74a692e7737e"
+    ],
+    "batch_seconds": {
+     "0": 0.6614121000166051,
+     "1": 0.4869851000257768,
+     "3": 0.14502470003208145,
+     "4": 1.3999990187585354e-05,
+     "5": 0.2411520999739878
+    }
+   },
+   "base": {
+    "orders": [
+     17,
+     17,
+     17,
+     17,
+     17,
+     17,
+     17,
+     17
+    ],
+    "first_five": [
+     "580ba4d24eb67a5838c1113f51020755e6c69049188a7d6e525d21c0fd2b125f",
+     "1624454ee66516f0910d157252165809d56852e35dbeec3f87462728e91df485",
+     "c2a1381932b9300978b858b77dcb711136af1614c4db61a42093de6d5543f89f",
+     "4f836941cb63d568a5eef97519bac060d5b4625263208de7323bdf6d1f43e80c",
+     "852c9ef63ed5384070ca4876b7ae314191f14370b6f6c8acffde04261492fb1f",
+     "34b4e5f413960cc862bd8e416613729dce626887eb1ee7314a972b3e80ce5842",
+     "852c9ef63ed5384070ca4876b7ae314191f14370b6f6c8acffde04261492fb1f",
+     "766de0104b76eb29941bdff25c25d49290ef4b844b9dea6740a201c92a288caf"
+    ],
+    "actions": [
+     "9d2ea7e2dda2044062302c0b3a2a95a40f5bdbadf23c7d1a0c23582ec5195329",
+     "779409675ddf35f9ca3729505e80e83fb53bd50edbf918e60eaf771d3e695865",
+     "f50bb9b5764b4758ca9a8f5c6f8093f8385e9fd110bb39a8be8de3860f96d595",
+     "fd404d3a1d09cdf75bdb47c02ac0b1f7c4e570a52c28661c3608bbd2f37979a2",
+     "76af8dff02053a79d86a50fbb13443aa8b31d60d05a14083c41b15c837225e42",
+     "17e9acf8df5de4a006f317d2a665d89f1df160f3ddb8ad6ddab3a01d9cf48f23",
+     "76af8dff02053a79d86a50fbb13443aa8b31d60d05a14083c41b15c837225e42",
+     "a00537865e978546a897e2b76b83dfa346827dca7ed00323b68d74a692e7737e"
+    ],
+    "batch_seconds": {
+     "0": 8.620001608505845e-05,
+     "1": 6.689998554065824e-05,
+     "3": 9.789998875930905e-05,
+     "4": 5.599984433501959e-06,
+     "5": 5.299982149153948e-06
+    }
+   }
+  },
+  {
+   "index": 9,
+   "spec": {
+    "id": "ring-8870530",
+    "family": "ring",
+    "grid": [
+     "WWWWWWOWW",
+     "W       X",
+     "W WWWWP P",
+     "W WWWWW W",
+     "W WWWWW W",
+     "W       W",
+     "WWWBWWWWW"
+    ],
+    "starts": [
+     [
+      4,
+      5
+     ],
+     [
+      1,
+      5
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "448ceec02dd90f5d8d94a62b7cc3b6b1e585f77d8db36b7ac4d7c27b10e43ec8"
+   },
+   "seeds": [
+    9015400,
+    9015401,
+    9015402,
+    9015403,
+    9015404,
+    9015405,
+    9015406,
+    9015407
+   ],
+   "eligible": true,
+   "option": 2,
+   "candidate": {
+    "orders": [
+     18,
+     18,
+     18,
+     18,
+     18,
+     18,
+     18,
+     18
+    ],
+    "first_five": [
+     "cfc0377b0f84d9ee9635bc6296a097ba4ecb4085cafba8c2163ab1b9d1c7dd5b",
+     "5a85e2b7c52058301883c68501de144588345d548570969faf0e291ee6db930a",
+     "3e41028002e617848ee5f2705da7871b67a05b260118a3be3b0786cc7983e05a",
+     "2b73c1c522e4c4a929a0aca141d28f5c5dcf92935e4d1f33f620b25bba1da24c",
+     "a0e739eebef2ed48166e405d638154eef199ecd5ca46d0b86a653708bb3c7b72",
+     "01026bc3ed1d1976e8d410353e25ecaa99430304eb33ab40412751f4497e9f13",
+     "176ef9c674f0b1e42c76ce2117a32091135db7c587a9d60a3267cb9cfc93f297",
+     "996a06ce5041e328d4534fac323ad37159525140188e3b3acf1ba143f13f5454"
+    ],
+    "actions": [
+     "a8a3c96c9098d8246331be2957eb83d6179d2171a071cc040cf2b65d55c0eb74",
+     "396120b529001ea80f93431a30278027cb7f3740db567c0cd1f4928a07da8f96",
+     "2635bd867f8031cc109ca80061f7952de8e65f59fc3558c6ec7c8767d735038a",
+     "b0d78fd9f266178d1d534bd765c5a63b5e0b6716da7d053dca91d0412904a6dd",
+     "20f2e53030a17062c72340d10970c99fdc65fdb09484536a1987df57a7fda17a",
+     "fdba3c6b2006c2373e8daca0fabe8a8ea571ef5e1ce3c1abe688f48c24fadeb6",
+     "e101b23c20416f0ee0502ac40afda796ae120c7dc0aec55f2fbc2b3e52324c81",
+     "39c9147d61fd3c59bdd85916e4d09ad31f3b3c0d1a9ea8c1845d914f54a5ecfb"
+    ],
+    "batch_seconds": {
+     "0": 0.7073443999979645,
+     "1": 0.6841005000169389,
+     "3": 0.27891140000429004,
+     "4": 9.100011084228754e-06,
+     "5": 0.75283800001489
+    }
+   },
+   "base": {
+    "orders": [
+     18,
+     18,
+     18,
+     18,
+     18,
+     18,
+     18,
+     18
+    ],
+    "first_five": [
+     "cfc0377b0f84d9ee9635bc6296a097ba4ecb4085cafba8c2163ab1b9d1c7dd5b",
+     "5a85e2b7c52058301883c68501de144588345d548570969faf0e291ee6db930a",
+     "3e41028002e617848ee5f2705da7871b67a05b260118a3be3b0786cc7983e05a",
+     "2b73c1c522e4c4a929a0aca141d28f5c5dcf92935e4d1f33f620b25bba1da24c",
+     "a0e739eebef2ed48166e405d638154eef199ecd5ca46d0b86a653708bb3c7b72",
+     "01026bc3ed1d1976e8d410353e25ecaa99430304eb33ab40412751f4497e9f13",
+     "176ef9c674f0b1e42c76ce2117a32091135db7c587a9d60a3267cb9cfc93f297",
+     "996a06ce5041e328d4534fac323ad37159525140188e3b3acf1ba143f13f5454"
+    ],
+    "actions": [
+     "a8a3c96c9098d8246331be2957eb83d6179d2171a071cc040cf2b65d55c0eb74",
+     "396120b529001ea80f93431a30278027cb7f3740db567c0cd1f4928a07da8f96",
+     "2635bd867f8031cc109ca80061f7952de8e65f59fc3558c6ec7c8767d735038a",
+     "b0d78fd9f266178d1d534bd765c5a63b5e0b6716da7d053dca91d0412904a6dd",
+     "20f2e53030a17062c72340d10970c99fdc65fdb09484536a1987df57a7fda17a",
+     "fdba3c6b2006c2373e8daca0fabe8a8ea571ef5e1ce3c1abe688f48c24fadeb6",
+     "e101b23c20416f0ee0502ac40afda796ae120c7dc0aec55f2fbc2b3e52324c81",
+     "39c9147d61fd3c59bdd85916e4d09ad31f3b3c0d1a9ea8c1845d914f54a5ecfb"
+    ],
+    "batch_seconds": {
+     "0": 0.00011139997513964772,
+     "1": 8.050003089010715e-05,
+     "3": 6.769999163225293e-05,
+     "4": 5.399982910603285e-06,
+     "5": 5.199981387704611e-06
+    }
+   }
+  },
+  {
+   "index": 10,
+   "spec": {
+    "id": "bottleneck-8870531",
+    "family": "bottleneck",
+    "grid": [
+     "WWWWWWWWW",
+     "W   W   W",
+     "X       W",
+     "W   W   P",
+     "W   W   W",
+     "W   W   B",
+     "W   W   W",
+     "W   O   W",
+     "WWWWWWPWW"
+    ],
+    "starts": [
+     [
+      7,
+      1
+     ],
+     [
+      1,
+      3
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "70357c5c1c2cc626235a77697466cd30f73910a873323f9f053db59ed49aa114"
+   },
+   "seeds": [
+    9015500,
+    9015501,
+    9015502,
+    9015503,
+    9015504,
+    9015505,
+    9015506,
+    9015507
+   ],
+   "eligible": true,
+   "option": 3,
+   "candidate": {
+    "orders": [
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15
+    ],
+    "first_five": [
+     "b88e153d38bd6bc2237af3d0617a8b80f1d8ef92c6ea549d8662c4c5fe2139f8",
+     "196a9706b4fcdc2d268dca29a73175d27adc842c2f83c0e9591c3803e4c870d8",
+     "340423df40ef45323e1c605f662fe77e2c1c53c41489663f6a2e0fce7dcc305a",
+     "2444c815f643ccf33f586f22b971432179887f5e2601d3fe9c46f0c23ee938b8",
+     "aa90f742062b4d7921e914e06c9892f883691668f8dc928a126b0fac45ab23e2",
+     "172e73e5f9efdd19ffa6a95474f8902022f0371ffdc1b88db7a657ceb359b713",
+     "a93c80f7368188c16fc2c1e065ace25eb1ee0f8c99e47db34cb6e99ae2e55471",
+     "efa51db661497ac8d67049eee51cea1e25e4adf02879c37d77c60fd28574ed40"
+    ],
+    "actions": [
+     "88ca2fd92ddcc6931325a357b5f5186b0ddfdc2757c8f2279f9389d5b96ac67e",
+     "bf2b545a9a637fd6803ce981125810c6f47e9a400eddea325133527f881d6be0",
+     "9fc5f7b39384de987a6314ab92ae1883938165fb15817de046fa93e222e610c6",
+     "5a45378d5f3a2a33a4376183ca2eb160738bc69ce04fe1a796960686c912c462",
+     "79fa3cc46fdf7f0459a2ecccae87c2408610b69cf9cec1af45aa5a93fcfa7980",
+     "4a6e7612b05306136c8b66f7df3752ed2cd58c244fb8316cd199b3ad5f4acf9c",
+     "63b3af882204bcae5c4e967c592cf5d451ba52c5f5686db30b265de768d22ed0",
+     "af55abb4623cf48336777a52009071e9b5046f92f6b68bf0c307b227fc637aec"
+    ],
+    "batch_seconds": {
+     "0": 1.2245747999986634,
+     "1": 0.4321083000395447,
+     "3": 0.23834569996688515,
+     "4": 1.0899966582655907e-05,
+     "5": 0.8306606000405736
+    }
+   },
+   "base": {
+    "orders": [
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15,
+     15
+    ],
+    "first_five": [
+     "b88e153d38bd6bc2237af3d0617a8b80f1d8ef92c6ea549d8662c4c5fe2139f8",
+     "196a9706b4fcdc2d268dca29a73175d27adc842c2f83c0e9591c3803e4c870d8",
+     "340423df40ef45323e1c605f662fe77e2c1c53c41489663f6a2e0fce7dcc305a",
+     "2444c815f643ccf33f586f22b971432179887f5e2601d3fe9c46f0c23ee938b8",
+     "aa90f742062b4d7921e914e06c9892f883691668f8dc928a126b0fac45ab23e2",
+     "172e73e5f9efdd19ffa6a95474f8902022f0371ffdc1b88db7a657ceb359b713",
+     "a93c80f7368188c16fc2c1e065ace25eb1ee0f8c99e47db34cb6e99ae2e55471",
+     "efa51db661497ac8d67049eee51cea1e25e4adf02879c37d77c60fd28574ed40"
+    ],
+    "actions": [
+     "88ca2fd92ddcc6931325a357b5f5186b0ddfdc2757c8f2279f9389d5b96ac67e",
+     "bf2b545a9a637fd6803ce981125810c6f47e9a400eddea325133527f881d6be0",
+     "9fc5f7b39384de987a6314ab92ae1883938165fb15817de046fa93e222e610c6",
+     "5a45378d5f3a2a33a4376183ca2eb160738bc69ce04fe1a796960686c912c462",
+     "79fa3cc46fdf7f0459a2ecccae87c2408610b69cf9cec1af45aa5a93fcfa7980",
+     "4a6e7612b05306136c8b66f7df3752ed2cd58c244fb8316cd199b3ad5f4acf9c",
+     "63b3af882204bcae5c4e967c592cf5d451ba52c5f5686db30b265de768d22ed0",
+     "af55abb4623cf48336777a52009071e9b5046f92f6b68bf0c307b227fc637aec"
+    ],
+    "batch_seconds": {
+     "0": 0.00011339999036863446,
+     "1": 7.660000119358301e-05,
+     "3": 6.930000381544232e-05,
+     "4": 5.600042641162872e-06,
+     "5": 5.199981387704611e-06
+    }
+   }
+  },
+  {
+   "index": 11,
+   "spec": {
+    "id": "multiroom-8870532",
+    "family": "multiroom",
+    "grid": [
+     "WWWWWBWWW",
+     "W  W    P",
+     "W  W P  W",
+     "X    W  W",
+     "W  W O  W",
+     "W  W W  W",
+     "W  W W  W",
+     "W  W W  W",
+     "WWWWWWWWW"
+    ],
+    "starts": [
+     [
+      1,
+      4
+     ],
+     [
+      6,
+      1
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "16fb5731ce4b49c24801756644df7de9730f137e0d1aa086af0bb195c78dba93"
+   },
+   "seeds": [
+    9015600,
+    9015601,
+    9015602,
+    9015603,
+    9015604,
+    9015605,
+    9015606,
+    9015607
+   ],
+   "eligible": true,
+   "option": 2,
+   "candidate": {
+    "orders": [
+     16,
+     17,
+     16,
+     16,
+     16,
+     17,
+     17,
+     16
+    ],
+    "first_five": [
+     "c23f73a9b019b0258855736478ec072d513e10ee93e86f66450b158a210813b1",
+     "8f71e0e56a0d52439dc8f4b6122688a97226477a2b45975551e6673d518050b4",
+     "cb5868063686315135b9b9014bcfead4821fa3e45b5c24db9f7cd1debee3649a",
+     "fe8cfb3fc75eff36ce3e4c3715f16861050da4bed26e3856c7072a0211e0b783",
+     "369c9cc74161e3a1ac9a4460921982b5920a779c2a3a32399c5e480c366de96d",
+     "ce2f2a810f7f6913fa5f5d1791b07afa722e1f2a116b43d64419496a4532cb1b",
+     "dadaa07dd13950652d16c633a32ff8cb9281d2f79750fac9d2e951585801acc2",
+     "095a0fc09373325ac4c9ca09e87bec23ca3ffdaf5bcafb26434d3d8a0b91fbe6"
+    ],
+    "actions": [
+     "2853ffdd75b3e368fa57916972a0430275c6ed264da3cb2cf357e7d55f5cc8cb",
+     "6e49b9bfd6b3b3a91d5c68a71c5d53dfbcc3e60eac63fd793b35a6c3160b56e7",
+     "39aa535a83553ef88ddc816e4895e58efd21492e3f1d21ee3059265843d5b520",
+     "73d4a1ae985dbf8254ee4d36f74fcc909f867dfe2601a17b242386e009f0f57a",
+     "a69aebae9b66ab317da1cd6370cdd960a7372b36a312ee04aa03f2db1fc509fb",
+     "437f207cc8ba68f20c6a679c525f468286e32ec78c0fd8b9bf896b7a2b291e79",
+     "8df8a98002c47ea27be77ac0ebffee50765a9ba071e266301cb901b15c465c90",
+     "22f1d783a71bef996e788aa64c69b8a10be99b1c800855fa54b9e669ceafdf57"
+    ],
+    "batch_seconds": {
+     "0": 0.8324931999668479,
+     "1": 0.8666468000155874,
+     "3": 0.2628784999833442,
+     "4": 8.200004231184721e-06,
+     "5": 1.012085800000932
+    }
+   },
+   "base": {
+    "orders": [
+     16,
+     16,
+     16,
+     16,
+     16,
+     17,
+     17,
+     16
+    ],
+    "first_five": [
+     "c23f73a9b019b0258855736478ec072d513e10ee93e86f66450b158a210813b1",
+     "8f71e0e56a0d52439dc8f4b6122688a97226477a2b45975551e6673d518050b4",
+     "cb5868063686315135b9b9014bcfead4821fa3e45b5c24db9f7cd1debee3649a",
+     "fe8cfb3fc75eff36ce3e4c3715f16861050da4bed26e3856c7072a0211e0b783",
+     "369c9cc74161e3a1ac9a4460921982b5920a779c2a3a32399c5e480c366de96d",
+     "ce2f2a810f7f6913fa5f5d1791b07afa722e1f2a116b43d64419496a4532cb1b",
+     "dadaa07dd13950652d16c633a32ff8cb9281d2f79750fac9d2e951585801acc2",
+     "095a0fc09373325ac4c9ca09e87bec23ca3ffdaf5bcafb26434d3d8a0b91fbe6"
+    ],
+    "actions": [
+     "2853ffdd75b3e368fa57916972a0430275c6ed264da3cb2cf357e7d55f5cc8cb",
+     "35895dc1cecf7cbb0e434ed89466d91e65924c78ebfa1376c8935d78c8b64b5e",
+     "39aa535a83553ef88ddc816e4895e58efd21492e3f1d21ee3059265843d5b520",
+     "73d4a1ae985dbf8254ee4d36f74fcc909f867dfe2601a17b242386e009f0f57a",
+     "a69aebae9b66ab317da1cd6370cdd960a7372b36a312ee04aa03f2db1fc509fb",
+     "437f207cc8ba68f20c6a679c525f468286e32ec78c0fd8b9bf896b7a2b291e79",
+     "8df8a98002c47ea27be77ac0ebffee50765a9ba071e266301cb901b15c465c90",
+     "22f1d783a71bef996e788aa64c69b8a10be99b1c800855fa54b9e669ceafdf57"
+    ],
+    "batch_seconds": {
+     "0": 0.00011309998808428645,
+     "1": 0.00010360003216192126,
+     "3": 7.120001828297973e-05,
+     "4": 5.300040356814861e-06,
+     "5": 4.8999791033566e-06
+    }
+   }
+  },
+  {
+   "index": 12,
+   "spec": {
+    "id": "open-8870533",
+    "family": "open",
+    "grid": [
+     "WWOWBWW",
+     "W     W",
+     "W     P",
+     "P     W",
+     "W     X",
+     "W     W",
+     "WWWWWWW"
+    ],
+    "starts": [
+     [
+      4,
+      1
+     ],
+     [
+      5,
+      4
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "b57f2a6568b148bae1592e1b7b5f00f07dbb08dbcb29e3cd3b84d68195c9d1f9"
+   },
+   "seeds": [
+    9015700,
+    9015701,
+    9015702,
+    9015703,
+    9015704,
+    9015705,
+    9015706,
+    9015707
+   ],
+   "eligible": true,
+   "option": 3,
+   "candidate": {
+    "orders": [
+     17,
+     17,
+     17,
+     17,
+     17,
+     17,
+     17,
+     17
+    ],
+    "first_five": [
+     "4e723d8f530a3d2891a5756f04329898b7f88c678fbf6be86e11da3899e4beb2",
+     "26d5440d74778508242dda9fa99c38195cfe2c6b13e139986c013077939dfcff",
+     "0aa3733e521e3ccad6785a79520979f4e4c23976cfbe6d6a739d803f33f4d5b3",
+     "aa003b3845d8ef46e2e2c443ef0761cf04794e75f60075dbe9b629800728d475",
+     "d827f409b981fd5b0e0373a4b3f3d2864c2e359e60899ce7bfc6c82b7ece6c5f",
+     "86084cfb8b751446a76cefb326bb2fa0a0b40fc7db97511f7ddebb3caca10eec",
+     "363dc28194227c9c524e56ec178b9e451ebd68a1cea32c5c213b662d70c6bd76",
+     "9f6cbe5b2ae6d3052926021aacdc63a5c4f4716424e05a52a65747cc5bcea647"
+    ],
+    "actions": [
+     "2ab17e53c26e76a8790f5f6e068c628b156f53465f32e5d170d2c6705b39b8b8",
+     "9f98714a294259046524eb42c2581e9e10591a1a1f7403f89c802e330ff7b778",
+     "8504f05f74ccc46899ec1dcc3ce25960a84277c8f4ed169f8d6fddba4783047a",
+     "aaa417f7bbc82f6a037be6846c9ff2b2c6009e4eddc80a92401c6aac00757376",
+     "037f4109ab079c70689db13aba6ea791ad0ac5c6a65364390a9ca93aeb898a65",
+     "f470adac9b5b4f5651bf8331064b0b8aa3540e3de8a19148beac03bd075170aa",
+     "5cd1662b69ed08fd91cda01bbf54700ffc24ec23c458bcf4d3f0f219adfdfe51",
+     "2acdec77ca63f433061977e2f27e8309859d1e217935e8f4f7bc3d9d125469c4"
+    ],
+    "batch_seconds": {
+     "0": 0.7791376000386663,
+     "1": 0.24141510005574673,
+     "3": 0.1769751000101678,
+     "4": 8.90000956133008e-06,
+     "5": 0.536561899993103
+    }
+   },
+   "base": {
+    "orders": [
+     17,
+     17,
+     17,
+     17,
+     17,
+     17,
+     17,
+     17
+    ],
+    "first_five": [
+     "4e723d8f530a3d2891a5756f04329898b7f88c678fbf6be86e11da3899e4beb2",
+     "26d5440d74778508242dda9fa99c38195cfe2c6b13e139986c013077939dfcff",
+     "0aa3733e521e3ccad6785a79520979f4e4c23976cfbe6d6a739d803f33f4d5b3",
+     "aa003b3845d8ef46e2e2c443ef0761cf04794e75f60075dbe9b629800728d475",
+     "d827f409b981fd5b0e0373a4b3f3d2864c2e359e60899ce7bfc6c82b7ece6c5f",
+     "86084cfb8b751446a76cefb326bb2fa0a0b40fc7db97511f7ddebb3caca10eec",
+     "363dc28194227c9c524e56ec178b9e451ebd68a1cea32c5c213b662d70c6bd76",
+     "9f6cbe5b2ae6d3052926021aacdc63a5c4f4716424e05a52a65747cc5bcea647"
+    ],
+    "actions": [
+     "2ab17e53c26e76a8790f5f6e068c628b156f53465f32e5d170d2c6705b39b8b8",
+     "9f98714a294259046524eb42c2581e9e10591a1a1f7403f89c802e330ff7b778",
+     "8504f05f74ccc46899ec1dcc3ce25960a84277c8f4ed169f8d6fddba4783047a",
+     "aaa417f7bbc82f6a037be6846c9ff2b2c6009e4eddc80a92401c6aac00757376",
+     "037f4109ab079c70689db13aba6ea791ad0ac5c6a65364390a9ca93aeb898a65",
+     "f470adac9b5b4f5651bf8331064b0b8aa3540e3de8a19148beac03bd075170aa",
+     "5cd1662b69ed08fd91cda01bbf54700ffc24ec23c458bcf4d3f0f219adfdfe51",
+     "2acdec77ca63f433061977e2f27e8309859d1e217935e8f4f7bc3d9d125469c4"
+    ],
+    "batch_seconds": {
+     "0": 9.940000018104911e-05,
+     "1": 6.749999010935426e-05,
+     "3": 5.6399963796138763e-05,
+     "4": 5.999987479299307e-06,
+     "5": 5.89998671784997e-06
+    }
+   }
+  },
+  {
+   "index": 13,
+   "spec": {
+    "id": "ring-8870534",
+    "family": "ring",
+    "grid": [
+     "WWWWWWW",
+     "P     W",
+     "W PWW W",
+     "W WWW W",
+     "W WWW W",
+     "W XWW W",
+     "W BOW W",
+     "W     W",
+     "WWWWWWW"
+    ],
+    "starts": [
+     [
+      1,
+      2
+     ],
+     [
+      3,
+      1
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "0b8ac1e3ea4f64eec636cef0c66c9df14027730a2942db75e4e04ce31267483f"
+   },
+   "seeds": [
+    9015800,
+    9015801,
+    9015802,
+    9015803,
+    9015804,
+    9015805,
+    9015806,
+    9015807
+   ],
+   "eligible": true,
+   "option": 4,
+   "candidate": {
+    "orders": [
+     9,
+     9,
+     9,
+     9,
+     9,
+     9,
+     9,
+     9
+    ],
+    "first_five": [
+     "49cde28221bd65fad1cd9db704881366dd198e3db2cd76c9c70798745bdd4dc2",
+     "6431bdcb4251ec17d2b54456e1827057cb1bc7693f0ef8ef2463682091b14456",
+     "6b4376656282242802e4b935da9b1a21261954582ccdfc564d0ae21557cc19c5",
+     "dae8706a33857d850bea2599b503308dffca5db0c13615813db030d7726212de",
+     "5f3a1bf65acc45a1ae6dadbdd5d930dbd8ac46e9bfc2c24ff5523e1924d738ec",
+     "27a15733ccf1d394aa35bb02a47d020e4846e8b8045802e032205ded1afb9fae",
+     "32dc8d69cb2e1137ab882c9c52565bea805723d2afe13a594d76b872dbea6b8d",
+     "76173b92dfa154e8a426504b2759a15d5b4c859c2c6bc6faa64cffe0f9350e5a"
+    ],
+    "actions": [
+     "07ba5ac58de90bdb42de338bbc65aaf7ee7709766aee4a532de20b5fcbf52470",
+     "28ee2d0546eea19d094745e9626bf8f2a3f468b6e21c38d0613eab12db1e6440",
+     "b8a947a55f18a75fa298f8b31ab6c8a3e41525d6071b321ddade81bd424ce7a0",
+     "1524b3efbb3f5e3df69aa82ea323bbeb2817a1f2c3c7bf91432ecf07d0eb49a8",
+     "c29d158ebd09983191e8f35ec5fc00cdd5ed33733ff2c4d6dc166ea59d65764e",
+     "cc647880c89daa8ca93c16e98fe31f2a8ed6261ad41b699e5dfd23e510768a2d",
+     "c5d318541c8c8b3c7d2c9774740b9bab639ebcb6de2c6963fc8532dc5bb49cda",
+     "9ee2761a689c9618bcc993387353b4c3b7ea9026a452906c33af1b1d59e2da50"
+    ],
+    "batch_seconds": {
+     "0": 0.6931942999945022,
+     "1": 0.08238239999627694,
+     "3": 0.053972700028680265,
+     "4": 1.3399985618889332e-05,
+     "5": 0.1268669000128284
+    }
+   },
+   "base": {
+    "orders": [
+     9,
+     9,
+     9,
+     9,
+     9,
+     9,
+     9,
+     9
+    ],
+    "first_five": [
+     "49cde28221bd65fad1cd9db704881366dd198e3db2cd76c9c70798745bdd4dc2",
+     "6431bdcb4251ec17d2b54456e1827057cb1bc7693f0ef8ef2463682091b14456",
+     "6b4376656282242802e4b935da9b1a21261954582ccdfc564d0ae21557cc19c5",
+     "dae8706a33857d850bea2599b503308dffca5db0c13615813db030d7726212de",
+     "5f3a1bf65acc45a1ae6dadbdd5d930dbd8ac46e9bfc2c24ff5523e1924d738ec",
+     "27a15733ccf1d394aa35bb02a47d020e4846e8b8045802e032205ded1afb9fae",
+     "32dc8d69cb2e1137ab882c9c52565bea805723d2afe13a594d76b872dbea6b8d",
+     "76173b92dfa154e8a426504b2759a15d5b4c859c2c6bc6faa64cffe0f9350e5a"
+    ],
+    "actions": [
+     "07ba5ac58de90bdb42de338bbc65aaf7ee7709766aee4a532de20b5fcbf52470",
+     "28ee2d0546eea19d094745e9626bf8f2a3f468b6e21c38d0613eab12db1e6440",
+     "b8a947a55f18a75fa298f8b31ab6c8a3e41525d6071b321ddade81bd424ce7a0",
+     "1524b3efbb3f5e3df69aa82ea323bbeb2817a1f2c3c7bf91432ecf07d0eb49a8",
+     "c29d158ebd09983191e8f35ec5fc00cdd5ed33733ff2c4d6dc166ea59d65764e",
+     "cc647880c89daa8ca93c16e98fe31f2a8ed6261ad41b699e5dfd23e510768a2d",
+     "c5d318541c8c8b3c7d2c9774740b9bab639ebcb6de2c6963fc8532dc5bb49cda",
+     "9ee2761a689c9618bcc993387353b4c3b7ea9026a452906c33af1b1d59e2da50"
+    ],
+    "batch_seconds": {
+     "0": 0.0001786999637261033,
+     "1": 0.00010579999070614576,
+     "3": 9.819999104365706e-05,
+     "4": 9.899958968162537e-06,
+     "5": 9.700015652924776e-06
+    }
+   }
+  },
+  {
+   "index": 14,
+   "spec": {
+    "id": "bottleneck-8870535",
+    "family": "bottleneck",
+    "grid": [
+     "WPWWWWW",
+     "W  O  B",
+     "W     W",
+     "W  W  X",
+     "W  W  W",
+     "P  W  W",
+     "WWWWWWW"
+    ],
+    "starts": [
+     [
+      2,
+      5
+     ],
+     [
+      1,
+      3
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "7c0bb487e45b67ecfee50dda513f3e55bbd6aa8779a11d92e3693dcc9734096d"
+   },
+   "seeds": [
+    9015900,
+    9015901,
+    9015902,
+    9015903,
+    9015904,
+    9015905,
+    9015906,
+    9015907
+   ],
+   "eligible": true,
+   "option": 2,
+   "candidate": {
+    "orders": [
+     16,
+     16,
+     16,
+     16,
+     16,
+     16,
+     16,
+     16
+    ],
+    "first_five": [
+     "20bac7502d47c9249eb21935cc4687b7b670abe988dd8e039058d7de00562d21",
+     "4b21d124a92de3cc05b0328019cdae31f00653d07a1e9479e5f494f6c3d1c4f7",
+     "d73dc6d33e4cdd7a5a1c84238847d7505bb390850a3cc3b124d17464252c9c10",
+     "4a329e5e43b57739adebbe69bd40942a198757c6404183fa050c0af413299896",
+     "6e7aef8cafc9a1c28264f79b20b99d4df4b474c9575303194ed102ab6631d12b",
+     "c5c93b816554295b288afeeadd3c532d20464e4e0f7a2793f226f2c098219391",
+     "cc0e6bc69e688bd93d29a2e7bf189c8247050112af3d0a0ef9e3bdfa3bac5690",
+     "189b09c59b3de4afc51455fafeb47169e5dd952de4c4d2e11053f605ebb41ceb"
+    ],
+    "actions": [
+     "45722a14a7b68e97fcee9b6094f9347cdc1e5c45687a003f4d4576b4fcb44569",
+     "de9f83cee96f4c5673d1cdd88970b70ea3514d77f9be21298b0de00489e01eaf",
+     "a6864afa1c29027003e9991d54888c5535bd68ea0bd1be17cdded41e750a80b7",
+     "417ab7950e8a9d04bc813a4fb5350e3768069ba48d0269dbb3ae5318f59c2ee1",
+     "1a709ce7345e49374332add9202b0ca4764e5c0825ca905f40169e81ac1cba10",
+     "e8e8a308241a5ae79be0007c73a4b7c4accfccefb728d761af347d86a16dfacf",
+     "5db82733460dabf17894f14a33ceda4f3d8f0da5378d5cd62dc8a8a81eca5235",
+     "c06ea2cbaf6014ebf784698004d9db4367e6e78da6a106b615621c8fcbf39b5f"
+    ],
+    "batch_seconds": {
+     "0": 0.8657949999906123,
+     "1": 0.8343993999878876,
+     "3": 0.23766290000639856,
+     "4": 9.100011084228754e-06,
+     "5": 0.8366280000191182
+    }
+   },
+   "base": {
+    "orders": [
+     16,
+     16,
+     16,
+     16,
+     16,
+     16,
+     16,
+     16
+    ],
+    "first_five": [
+     "20bac7502d47c9249eb21935cc4687b7b670abe988dd8e039058d7de00562d21",
+     "4b21d124a92de3cc05b0328019cdae31f00653d07a1e9479e5f494f6c3d1c4f7",
+     "d73dc6d33e4cdd7a5a1c84238847d7505bb390850a3cc3b124d17464252c9c10",
+     "4a329e5e43b57739adebbe69bd40942a198757c6404183fa050c0af413299896",
+     "6e7aef8cafc9a1c28264f79b20b99d4df4b474c9575303194ed102ab6631d12b",
+     "c5c93b816554295b288afeeadd3c532d20464e4e0f7a2793f226f2c098219391",
+     "cc0e6bc69e688bd93d29a2e7bf189c8247050112af3d0a0ef9e3bdfa3bac5690",
+     "189b09c59b3de4afc51455fafeb47169e5dd952de4c4d2e11053f605ebb41ceb"
+    ],
+    "actions": [
+     "45722a14a7b68e97fcee9b6094f9347cdc1e5c45687a003f4d4576b4fcb44569",
+     "de9f83cee96f4c5673d1cdd88970b70ea3514d77f9be21298b0de00489e01eaf",
+     "a6864afa1c29027003e9991d54888c5535bd68ea0bd1be17cdded41e750a80b7",
+     "417ab7950e8a9d04bc813a4fb5350e3768069ba48d0269dbb3ae5318f59c2ee1",
+     "1a709ce7345e49374332add9202b0ca4764e5c0825ca905f40169e81ac1cba10",
+     "e8e8a308241a5ae79be0007c73a4b7c4accfccefb728d761af347d86a16dfacf",
+     "5db82733460dabf17894f14a33ceda4f3d8f0da5378d5cd62dc8a8a81eca5235",
+     "c06ea2cbaf6014ebf784698004d9db4367e6e78da6a106b615621c8fcbf39b5f"
+    ],
+    "batch_seconds": {
+     "0": 0.00010830000974237919,
+     "1": 8.560001151636243e-05,
+     "3": 6.639998173341155e-05,
+     "4": 5.699985194951296e-06,
+     "5": 5.299982149153948e-06
+    }
+   }
+  },
+  {
+   "index": 15,
+   "spec": {
+    "id": "multiroom-8870536",
+    "family": "multiroom",
+    "grid": [
+     "WWWWWWWWW",
+     "W  W W  W",
+     "O  B    X",
+     "P  W P  W",
+     "W    W  W",
+     "W  W W  W",
+     "WWWWWWWWW"
+    ],
+    "starts": [
+     [
+      3,
+      4
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "80b94f1853ad7dc477ee111f7122fa64cc49f00c03623239c734779e5c03fc1b"
+   },
+   "seeds": [
+    9016000,
+    9016001,
+    9016002,
+    9016003,
+    9016004,
+    9016005,
+    9016006,
+    9016007
+   ],
+   "eligible": true,
+   "option": 0,
+   "candidate": {
+    "orders": [
+     17,
+     17,
+     17,
+     16,
+     17,
+     17,
+     17,
+     17
+    ],
+    "first_five": [
+     "da46d6f7942ddd0c8e279ac7684c31f8eb527c2803cb5a19f9065afac01c113e",
+     "57f27177d925305acaba5e843761b3375875c3403271cb69ce2552fb4a735569",
+     "dd0ade3a5d1cb46269fe4c8b7d667d5c0962544b0e61b8cff209b3ad2ad9ca20",
+     "7658eb8d43a147592747cc5af0e0ec0363304dc239a40f22a90407b2eef92a7d",
+     "e99029a2590c610e52726e389f80c7d46e7795741351f5b8e808ce12158654ea",
+     "03f5ed0fee2788393eeae26fef8cc05a0a7b7a5e5baffa8c09661e304e3d0813",
+     "92913ef6245ea86d88d41b0c104212f35ca71c52031cd8c5b2117d0012f15be8",
+     "1b4960b3f9dba0ce61b57356371f3e17bea530a4be0b444ef256f1d97ca9956b"
+    ],
+    "actions": [
+     "a5a530c33e19a3e0fbbce9eb222c27aaecf618a8f307e2928e482428779812e6",
+     "c7bb56c573d07855a1d602edc8246126f6cc1743cdbfbb8e32ab4942296c8beb",
+     "39d9a634c8b8484449fefe64ab2e37215f30fcc6672cd0a69fa17a35ec79d2b6",
+     "0def98b7d404677a0251e9d7d23cf394d014f9981ad37f0432c577bf3281e00e",
+     "a1e3d252b0f38da9664f1187d77548d6282502399f4856e6140296c2ccad421b",
+     "570d0e795feba37a75148889763f745892b2c69d0a03287877aaa1b93ff53dd7",
+     "3e8b35f6c516be7206ae4d89f30cb96553469639a0e71255d2a0d534eecab34c",
+     "efaa8761665d36c690109d765820e1f9d4e0dcb77b1dc2847913637ae28e49fe"
+    ],
+    "batch_seconds": {
+     "0": 1.030723100004252,
+     "1": 0.9503645999939181,
+     "3": 0.27342560002580285,
+     "4": 1.1899974197149277e-05,
+     "5": 0.9967243999708444
+    }
+   },
+   "base": {
+    "orders": [
+     17,
+     17,
+     17,
+     16,
+     17,
+     17,
+     17,
+     17
+    ],
+    "first_five": [
+     "da46d6f7942ddd0c8e279ac7684c31f8eb527c2803cb5a19f9065afac01c113e",
+     "57f27177d925305acaba5e843761b3375875c3403271cb69ce2552fb4a735569",
+     "dd0ade3a5d1cb46269fe4c8b7d667d5c0962544b0e61b8cff209b3ad2ad9ca20",
+     "7658eb8d43a147592747cc5af0e0ec0363304dc239a40f22a90407b2eef92a7d",
+     "e99029a2590c610e52726e389f80c7d46e7795741351f5b8e808ce12158654ea",
+     "03f5ed0fee2788393eeae26fef8cc05a0a7b7a5e5baffa8c09661e304e3d0813",
+     "92913ef6245ea86d88d41b0c104212f35ca71c52031cd8c5b2117d0012f15be8",
+     "1b4960b3f9dba0ce61b57356371f3e17bea530a4be0b444ef256f1d97ca9956b"
+    ],
+    "actions": [
+     "a5a530c33e19a3e0fbbce9eb222c27aaecf618a8f307e2928e482428779812e6",
+     "c7bb56c573d07855a1d602edc8246126f6cc1743cdbfbb8e32ab4942296c8beb",
+     "39d9a634c8b8484449fefe64ab2e37215f30fcc6672cd0a69fa17a35ec79d2b6",
+     "0def98b7d404677a0251e9d7d23cf394d014f9981ad37f0432c577bf3281e00e",
+     "a1e3d252b0f38da9664f1187d77548d6282502399f4856e6140296c2ccad421b",
+     "570d0e795feba37a75148889763f745892b2c69d0a03287877aaa1b93ff53dd7",
+     "3e8b35f6c516be7206ae4d89f30cb96553469639a0e71255d2a0d534eecab34c",
+     "efaa8761665d36c690109d765820e1f9d4e0dcb77b1dc2847913637ae28e49fe"
+    ],
+    "batch_seconds": {
+     "0": 9.619997581467032e-05,
+     "1": 8.709996473044157e-05,
+     "3": 7.609999738633633e-05,
+     "4": 5.199981387704611e-06,
+     "5": 5.099980626255274e-06
+    }
+   }
+  },
+  {
+   "index": 16,
+   "spec": {
+    "id": "open-8870537",
+    "family": "open",
+    "grid": [
+     "WWBWWWWPW",
+     "W       W",
+     "X       W",
+     "W       W",
+     "W       W",
+     "W       W",
+     "WPWWOWWWW"
+    ],
+    "starts": [
+     [
+      2,
+      2
+     ],
+     [
+      4,
+      4
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "ecd2095d3ec46ca9778cfd84d14e9725cc45b4a588ae81c66e784d55f0897d99"
+   },
+   "seeds": [
+    9016100,
+    9016101,
+    9016102,
+    9016103,
+    9016104,
+    9016105,
+    9016106,
+    9016107
+   ],
+   "eligible": true,
+   "option": 3,
+   "candidate": {
+    "orders": [
+     14,
+     14,
+     14,
+     14,
+     14,
+     14,
+     14,
+     14
+    ],
+    "first_five": [
+     "4268d88b80fbf208d41bc4d07c78ecde32e510073103d0527c7b76834426dc62",
+     "0b947abf8f643e76c4e1157416e1baf1850787612feacb0cb6d47d5bcd78e166",
+     "3bf941c3e638fa461949791299ca1c80851935c0f59a2c77aec939d360a5be41",
+     "090710c6b372c69d73cf82682cdf2e151c7b69d9462d99573f947a78d60ec9a1",
+     "afac307b97816c3d58f6b7c66cddf2d7de5efc2cd9d2a6fd9a2602f3a148f70c",
+     "af175fa50a19cbce2b07ee64325dfcd4d295e19eac71aba8b109858bc91b98d0",
+     "60e3bc6791aa3ef2b58ca70660f25d4b61455045a0ef0c294b7dbe2fdfd9bb3c",
+     "c5521c181639b617c62d0d1120e384804b385bb3c6d4ef69ef532dbae0dc9fb2"
+    ],
+    "actions": [
+     "dae635dabe5f43fc2d962ec996ba9b5bdec099f52411a8ca790b682dd93e37a0",
+     "9f1cd931e333aecf3e3430deddd79bfe0dd06a3db2ed2b4acee84b5c7c9ba508",
+     "30648ba84b39a91490b2082d221874e4cd5093a5f36a259d702814c3741bca57",
+     "8be834fffc4e46c1f12abc9846def7bec6ee8e5a5188385080388b1cf2f77ef0",
+     "aae26b1ccc4262a88da57bccfb192005bcdd5fd01ecdee262610b8f4979e9e18",
+     "9f47803fd282457ccf40ac8f66b4710b3da5f6f367ffe58e17dcab5917527bae",
+     "4f43c66e3bb5a8a9e6f87ae082a29bd3c711cc29c26436c3b44db0e6557a11e2",
+     "6412275dd234a52b00c45593b5992afc209f359eedc91015f6a4239294a1f3de"
+    ],
+    "batch_seconds": {
+     "0": 0.8029446000000462,
+     "1": 0.2648959999787621,
+     "3": 0.14082429994596168,
+     "4": 8.90000956133008e-06,
+     "5": 0.6506087000016123
+    }
+   },
+   "base": {
+    "orders": [
+     14,
+     14,
+     14,
+     14,
+     14,
+     14,
+     14,
+     14
+    ],
+    "first_five": [
+     "4268d88b80fbf208d41bc4d07c78ecde32e510073103d0527c7b76834426dc62",
+     "0b947abf8f643e76c4e1157416e1baf1850787612feacb0cb6d47d5bcd78e166",
+     "3bf941c3e638fa461949791299ca1c80851935c0f59a2c77aec939d360a5be41",
+     "090710c6b372c69d73cf82682cdf2e151c7b69d9462d99573f947a78d60ec9a1",
+     "afac307b97816c3d58f6b7c66cddf2d7de5efc2cd9d2a6fd9a2602f3a148f70c",
+     "af175fa50a19cbce2b07ee64325dfcd4d295e19eac71aba8b109858bc91b98d0",
+     "60e3bc6791aa3ef2b58ca70660f25d4b61455045a0ef0c294b7dbe2fdfd9bb3c",
+     "c5521c181639b617c62d0d1120e384804b385bb3c6d4ef69ef532dbae0dc9fb2"
+    ],
+    "actions": [
+     "dae635dabe5f43fc2d962ec996ba9b5bdec099f52411a8ca790b682dd93e37a0",
+     "9f1cd931e333aecf3e3430deddd79bfe0dd06a3db2ed2b4acee84b5c7c9ba508",
+     "30648ba84b39a91490b2082d221874e4cd5093a5f36a259d702814c3741bca57",
+     "8be834fffc4e46c1f12abc9846def7bec6ee8e5a5188385080388b1cf2f77ef0",
+     "aae26b1ccc4262a88da57bccfb192005bcdd5fd01ecdee262610b8f4979e9e18",
+     "9f47803fd282457ccf40ac8f66b4710b3da5f6f367ffe58e17dcab5917527bae",
+     "4f43c66e3bb5a8a9e6f87ae082a29bd3c711cc29c26436c3b44db0e6557a11e2",
+     "6412275dd234a52b00c45593b5992afc209f359eedc91015f6a4239294a1f3de"
+    ],
+    "batch_seconds": {
+     "0": 0.00015540001913905144,
+     "1": 0.0001197000383399427,
+     "3": 0.00010240002302452922,
+     "4": 9.700015652924776e-06,
+     "5": 9.400013368576765e-06
+    }
+   }
+  },
+  {
+   "index": 17,
+   "spec": {
+    "id": "ring-8870538",
+    "family": "ring",
+    "grid": [
+     "WWWWWWW",
+     "W     W",
+     "W WWO W",
+     "W WWW W",
+     "W PWW W",
+     "W PWW W",
+     "W WWW W",
+     "W     W",
+     "WWWBWXW"
+    ],
+    "starts": [
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      7
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "9a05278dcf5b247e9aeb489ccb74b7c1cd2ce7e8d6949c366b34c01591e30851"
+   },
+   "seeds": [
+    9016200,
+    9016201,
+    9016202,
+    9016203,
+    9016204,
+    9016205,
+    9016206,
+    9016207
+   ],
+   "eligible": true,
+   "option": 4,
+   "candidate": {
+    "orders": [
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10
+    ],
+    "first_five": [
+     "9e4295c6328207338514171ad581b7634f7305b2a4ae63bcf7efb47a77bdb348",
+     "ec677b25a875dfb7832514a7ff9f22ef4704bd34f152169bb2260fe151ea8463",
+     "01d448afd928065458cf670b60f5a594d735af0172c8d67f22a81680132681ca",
+     "b80f485545afca93429f0c478ef769041f0af9886dcb41aa3be0d4cb8b31fa0b",
+     "5b26b9be60f96caf63efb08b5548e0409a2c77d4533310dc9a685e5fa0eb7605",
+     "25c1bc37ad06e66a16344b49a21b46c45d5f265659360740f46fa8220acdba07",
+     "c6a75617f371026571e6bbb10b7b531362e0619e408573f2e158019621e5cafb",
+     "bf8fe21ebf09f716f9a8ae239196ea2613f642d472893239bdd566e76eefc792"
+    ],
+    "actions": [
+     "7f81bd1ed96b68ef8970f5d806b7d80e124fdc991afea612d621652805a8251b",
+     "98a73e305e7ff80c064fe58d9507cd3ee5024860b0debc4416a47c1a94944d10",
+     "2cdccdf90a77cf85d12c1852931b806f2e4ae6a3a0c5e0643ef306a1020650e3",
+     "71fbfed5c43fc6820b1acdc1f42bfe4ce363db6c7504bd4da85113d3adc37d5f",
+     "49d8f3085f649da7f1cd34c8f318057829ff132a54e4e4ba0f2994fe5e6343f7",
+     "a5efd6b6f033a7d7d067e0b52757d0b36991500c0aa23a1d2f45576092937ea9",
+     "22cd0ca775061923cf75bebd3871c7e26cb01d8c90e130e000e8100f588ffe41",
+     "043f3d11050571a29c39fbca834662a98360644143d3e458e4da9fbe058caf54"
+    ],
+    "batch_seconds": {
+     "0": 0.9576596000115387,
+     "1": 0.579033000045456,
+     "3": 0.1282636999967508,
+     "4": 1.3699987903237343e-05,
+     "5": 0.32544980000238866
+    }
+   },
+   "base": {
+    "orders": [
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10,
+     10
+    ],
+    "first_five": [
+     "9e4295c6328207338514171ad581b7634f7305b2a4ae63bcf7efb47a77bdb348",
+     "ec677b25a875dfb7832514a7ff9f22ef4704bd34f152169bb2260fe151ea8463",
+     "01d448afd928065458cf670b60f5a594d735af0172c8d67f22a81680132681ca",
+     "b80f485545afca93429f0c478ef769041f0af9886dcb41aa3be0d4cb8b31fa0b",
+     "5b26b9be60f96caf63efb08b5548e0409a2c77d4533310dc9a685e5fa0eb7605",
+     "25c1bc37ad06e66a16344b49a21b46c45d5f265659360740f46fa8220acdba07",
+     "c6a75617f371026571e6bbb10b7b531362e0619e408573f2e158019621e5cafb",
+     "bf8fe21ebf09f716f9a8ae239196ea2613f642d472893239bdd566e76eefc792"
+    ],
+    "actions": [
+     "7f81bd1ed96b68ef8970f5d806b7d80e124fdc991afea612d621652805a8251b",
+     "98a73e305e7ff80c064fe58d9507cd3ee5024860b0debc4416a47c1a94944d10",
+     "2cdccdf90a77cf85d12c1852931b806f2e4ae6a3a0c5e0643ef306a1020650e3",
+     "71fbfed5c43fc6820b1acdc1f42bfe4ce363db6c7504bd4da85113d3adc37d5f",
+     "49d8f3085f649da7f1cd34c8f318057829ff132a54e4e4ba0f2994fe5e6343f7",
+     "a5efd6b6f033a7d7d067e0b52757d0b36991500c0aa23a1d2f45576092937ea9",
+     "22cd0ca775061923cf75bebd3871c7e26cb01d8c90e130e000e8100f588ffe41",
+     "043f3d11050571a29c39fbca834662a98360644143d3e458e4da9fbe058caf54"
+    ],
+    "batch_seconds": {
+     "0": 0.00010920001659542322,
+     "1": 7.290003122761846e-05,
+     "3": 6.59999786876142e-05,
+     "4": 4.999979864805937e-06,
+     "5": 5.299982149153948e-06
+    }
+   }
+  },
+  {
+   "index": 18,
+   "spec": {
+    "id": "bottleneck-8870539",
+    "family": "bottleneck",
+    "grid": [
+     "WWBWPWW",
+     "W  W  W",
+     "W     W",
+     "W  W  O",
+     "W  P  W",
+     "W  W  X",
+     "WWWWWWW"
+    ],
+    "starts": [
+     [
+      4,
+      5
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "6a48e001cec9ef14cc68371771d38060df9abf3bbc7d517d125794107bf6419b"
+   },
+   "seeds": [
+    9016300,
+    9016301,
+    9016302,
+    9016303,
+    9016304,
+    9016305,
+    9016306,
+    9016307
+   ],
+   "eligible": true,
+   "option": 1,
+   "candidate": {
+    "orders": [
+     19,
+     19,
+     19,
+     19,
+     19,
+     19,
+     19,
+     19
+    ],
+    "first_five": [
+     "1b33ca7a320c0c7b98897b0ff5be3d58d11e9904b9b24c15dc8f8146feb6771f",
+     "e432672556eed2a42e0e5043871b69628586b27c269b4b79affb82e21be0f5e7",
+     "5ca313ba8b7a28d7d43dc3c55b340ec130074697df408476f1834a6ac98db400",
+     "6732ad509198be5553f25a2b56ac0f773a695b9b1ec0c1ca8e6bf4f2e4900f27",
+     "e10891133c76520d20299c51245dfd55702c10e34f14b4b514c8d5cdd76696de",
+     "26d9264e233770ca6472893eb79ced67873ac5edd79a921622806430c3a1b205",
+     "177c1c28e4af94564a021bb84639a45af4bde09a024c1c4ded349bb55397c358",
+     "d762346d440591401ed2c3f297c9a8b6fa2aec5036a486de4a594dec8170caf4"
+    ],
+    "actions": [
+     "35bc0038a16d6065670541f3eac1e13565fe000b26095d10211b6afbc906c703",
+     "ee4e6bd4b0242d075c5499d53b22b537bd4144d361ac99f732d5c0244caabed8",
+     "80c160bee140a54e8962bbbe68cbbde314a0e7e3df2b6b4689d70d2ac55c0381",
+     "14ad1aab953dadabf2e9638a18d8aeb333828090b830d84e17ad6b46affa926a",
+     "a130cb87b5d2ceef827a082254487f84e538c20220aa0be88d3f1bbce2f73b69",
+     "678abe6b3c5a48eca9da4972d3198fdf5388263eb1d724f031f26c4df9cedaeb",
+     "caf7846271c7514ee80501ea3deca78b5e54c534231d0627a757a13f86d339e6",
+     "964041329f08bbe3b832f801238cbaeddca7faa6c124cf97743940171ada21ea"
+    ],
+    "batch_seconds": {
+     "0": 0.5647881000186317,
+     "1": 0.9655905000399798,
+     "3": 0.24493129999609664,
+     "4": 1.5099998563528061e-05,
+     "5": 1.0160362999886274
+    }
+   },
+   "base": {
+    "orders": [
+     19,
+     19,
+     19,
+     19,
+     19,
+     19,
+     19,
+     19
+    ],
+    "first_five": [
+     "1b33ca7a320c0c7b98897b0ff5be3d58d11e9904b9b24c15dc8f8146feb6771f",
+     "e432672556eed2a42e0e5043871b69628586b27c269b4b79affb82e21be0f5e7",
+     "5ca313ba8b7a28d7d43dc3c55b340ec130074697df408476f1834a6ac98db400",
+     "6732ad509198be5553f25a2b56ac0f773a695b9b1ec0c1ca8e6bf4f2e4900f27",
+     "e10891133c76520d20299c51245dfd55702c10e34f14b4b514c8d5cdd76696de",
+     "26d9264e233770ca6472893eb79ced67873ac5edd79a921622806430c3a1b205",
+     "177c1c28e4af94564a021bb84639a45af4bde09a024c1c4ded349bb55397c358",
+     "d762346d440591401ed2c3f297c9a8b6fa2aec5036a486de4a594dec8170caf4"
+    ],
+    "actions": [
+     "35bc0038a16d6065670541f3eac1e13565fe000b26095d10211b6afbc906c703",
+     "ee4e6bd4b0242d075c5499d53b22b537bd4144d361ac99f732d5c0244caabed8",
+     "80c160bee140a54e8962bbbe68cbbde314a0e7e3df2b6b4689d70d2ac55c0381",
+     "14ad1aab953dadabf2e9638a18d8aeb333828090b830d84e17ad6b46affa926a",
+     "a130cb87b5d2ceef827a082254487f84e538c20220aa0be88d3f1bbce2f73b69",
+     "678abe6b3c5a48eca9da4972d3198fdf5388263eb1d724f031f26c4df9cedaeb",
+     "caf7846271c7514ee80501ea3deca78b5e54c534231d0627a757a13f86d339e6",
+     "964041329f08bbe3b832f801238cbaeddca7faa6c124cf97743940171ada21ea"
+    ],
+    "batch_seconds": {
+     "0": 8.640001760795712e-05,
+     "1": 6.809999467805028e-05,
+     "3": 6.0699996538460255e-05,
+     "4": 5.400041118264198e-06,
+     "5": 5.399982910603285e-06
+    }
+   }
+  },
+  {
+   "index": 19,
+   "spec": {
+    "id": "multiroom-8870540",
+    "family": "multiroom",
+    "grid": [
+     "WPWWWWWWW",
+     "W  W W  W",
+     "W  W W  W",
+     "W  W W  W",
+     "W  W W  P",
+     "W  W    W",
+     "O  W W  W",
+     "B    W  W",
+     "WXWWWWWWW"
+    ],
+    "starts": [
+     [
+      7,
+      4
+     ],
+     [
+      6,
+      5
+     ]
+    ],
+    "source": "generated",
+    "map_hash": "619c36d428bb0d059009f0118719baf6f769ffba4182db740b70dd87533372a2"
+   },
+   "seeds": [
+    9016400,
+    9016401,
+    9016402,
+    9016403,
+    9016404,
+    9016405,
+    9016406,
+    9016407
+   ],
+   "eligible": true,
+   "option": 0,
+   "candidate": {
+    "orders": [
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11
+    ],
+    "first_five": [
+     "2bde6d2478cac7e1ead94d47a0427ed469e433313d7fc8143afb47d936c451ed",
+     "d99c8a9f11191375d5f08c9405243a20cdd4f4de2e82ac644ce96bae9da2debc",
+     "cdc131436889aad05f51d0c5d583b3f3bcd00547247c9b351b70190c92b536f8",
+     "9f0ea3960e9b7ffa72eef84776d5992ca5e51e127ecca333b57d63f96c7124d6",
+     "5e050a7ccd500e15cae36f289bbb0930abfc07fa2680f029d8d6d74d4b7195e4",
+     "21af344ce5cb5a92dda9796e91b73715d13ab5e13f98ea0c6b1a486a05014a6b",
+     "1b9d8809d4bd6ed2182bfcb2004821331af13048172b9eb76fe1e5920276dfb2",
+     "514af3e6cd7b85a1a4c9be78729ea3f689e1178d16e9c0c286c8d52f096f0026"
+    ],
+    "actions": [
+     "e89e0818311b333ce85d0ffa373ce8bdf9de5c1d97c0534e834e5e339cc0f4e8",
+     "6879a4ca908c30c17f3a39fde4e82d660e8f0a5245a59bb552289e861ca541de",
+     "3201de19488551e37214dd5b404c3e77864fa963e920f794b50fd485dfda98ac",
+     "b773951265f3ca005841a6196cfbc65ec91c6519b8821bd299f9cf3a0d572393",
+     "38ec866ab65a2767e1938d4cd1e7c412be9151de9db58903e837477370b9e560",
+     "0f3834fc5a003f8cea26f86ed3da45a10734993521384785152bbe41fa6b69e5",
+     "32153dc2b13f8f81a796a81e9ace6893634277c175738fbdb02c4e20107a5521",
+     "7b4ea4253b8d08ee84783e6f636932ed6648b8566fb3c6ede8156d563d1279f8"
+    ],
+    "batch_seconds": {
+     "0": 1.8236747999908403,
+     "1": 0.42282680002972484,
+     "3": 0.1547048999927938,
+     "4": 1.0400020983070135e-05,
+     "5": 0.995682000007946
+    }
+   },
+   "base": {
+    "orders": [
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11
+    ],
+    "first_five": [
+     "2bde6d2478cac7e1ead94d47a0427ed469e433313d7fc8143afb47d936c451ed",
+     "d99c8a9f11191375d5f08c9405243a20cdd4f4de2e82ac644ce96bae9da2debc",
+     "cdc131436889aad05f51d0c5d583b3f3bcd00547247c9b351b70190c92b536f8",
+     "9f0ea3960e9b7ffa72eef84776d5992ca5e51e127ecca333b57d63f96c7124d6",
+     "5e050a7ccd500e15cae36f289bbb0930abfc07fa2680f029d8d6d74d4b7195e4",
+     "21af344ce5cb5a92dda9796e91b73715d13ab5e13f98ea0c6b1a486a05014a6b",
+     "1b9d8809d4bd6ed2182bfcb2004821331af13048172b9eb76fe1e5920276dfb2",
+     "514af3e6cd7b85a1a4c9be78729ea3f689e1178d16e9c0c286c8d52f096f0026"
+    ],
+    "actions": [
+     "e89e0818311b333ce85d0ffa373ce8bdf9de5c1d97c0534e834e5e339cc0f4e8",
+     "6879a4ca908c30c17f3a39fde4e82d660e8f0a5245a59bb552289e861ca541de",
+     "3201de19488551e37214dd5b404c3e77864fa963e920f794b50fd485dfda98ac",
+     "b773951265f3ca005841a6196cfbc65ec91c6519b8821bd299f9cf3a0d572393",
+     "38ec866ab65a2767e1938d4cd1e7c412be9151de9db58903e837477370b9e560",
+     "0f3834fc5a003f8cea26f86ed3da45a10734993521384785152bbe41fa6b69e5",
+     "32153dc2b13f8f81a796a81e9ace6893634277c175738fbdb02c4e20107a5521",
+     "7b4ea4253b8d08ee84783e6f636932ed6648b8566fb3c6ede8156d563d1279f8"
+    ],
+    "batch_seconds": {
+     "0": 0.00012049998622387648,
+     "1": 8.029997115954757e-05,
+     "3": 7.350003579631448e-05,
+     "4": 5.399982910603285e-06,
+     "5": 5.299982149153948e-06
+    }
+   }
+  }
+ ]
+}

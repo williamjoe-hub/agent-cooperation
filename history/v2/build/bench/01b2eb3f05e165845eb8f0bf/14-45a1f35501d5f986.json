@@ -1,0 +1,310 @@
+{
+  "signature": "01b2eb3f05e165845eb8f0bf09f516f3cb5875a6d26fe6b3a625c34ec81ae5a6",
+  "checksum": "0619792c51dc9890d622982a53a5dd8f984229f5889c14552e7c7304eaa2b777",
+  "record": {
+    "rows": [
+      {
+        "map": "bottleneck-7301",
+        "family": "bottleneck",
+        "split": "new",
+        "policy": "final",
+        "partner": "self",
+        "role": -1,
+        "option": null,
+        "flags": null,
+        "reused_from": null,
+        "env_seeds": [
+          80014000,
+          80014001,
+          80014002,
+          80014003
+        ],
+        "seeds0": [
+          80014100,
+          80014101,
+          80014102,
+          80014103
+        ],
+        "seeds1": [
+          80014200,
+          80014201,
+          80014202,
+          80014203
+        ],
+        "random_spawn": true,
+        "swap_starts": true,
+        "init_seconds": 0.04832289996556938,
+        "orders": [
+          15,
+          15,
+          15,
+          15
+        ],
+        "mean": 15.0,
+        "std": 0.0,
+        "zero_rate": 0.0,
+        "act_seconds": 0.44464539835462347,
+        "max_batch_seconds": 0.2936968000140041
+      },
+      {
+        "map": "bottleneck-7301",
+        "family": "bottleneck",
+        "split": "new",
+        "policy": "final",
+        "partner": "balanced",
+        "role": 0,
+        "option": null,
+        "flags": null,
+        "reused_from": null,
+        "env_seeds": [
+          80014000,
+          80014001,
+          80014002,
+          80014003
+        ],
+        "seeds0": [
+          80014100,
+          80014101,
+          80014102,
+          80014103
+        ],
+        "seeds1": [
+          80014200,
+          80014201,
+          80014202,
+          80014203
+        ],
+        "random_spawn": true,
+        "swap_starts": true,
+        "init_seconds": 0.04376189998583868,
+        "orders": [
+          14,
+          13,
+          14,
+          14
+        ],
+        "mean": 13.75,
+        "std": 0.4330127018922193,
+        "zero_rate": 0.0,
+        "act_seconds": 1.2923541004420258,
+        "max_batch_seconds": 0.13631239999085665
+      },
+      {
+        "map": "bottleneck-7301",
+        "family": "bottleneck",
+        "split": "new",
+        "policy": "final",
+        "partner": "balanced",
+        "role": 1,
+        "option": null,
+        "flags": null,
+        "reused_from": null,
+        "env_seeds": [
+          80014000,
+          80014001,
+          80014002,
+          80014003
+        ],
+        "seeds0": [
+          80014100,
+          80014101,
+          80014102,
+          80014103
+        ],
+        "seeds1": [
+          80014200,
+          80014201,
+          80014202,
+          80014203
+        ],
+        "random_spawn": true,
+        "swap_starts": true,
+        "init_seconds": 0.04695240000728518,
+        "orders": [
+          14,
+          14,
+          15,
+          14
+        ],
+        "mean": 14.25,
+        "std": 0.4330127018922193,
+        "zero_rate": 0.0,
+        "act_seconds": 0.924213900056202,
+        "max_batch_seconds": 0.18971400003647432
+      },
+      {
+        "map": "bottleneck-7301",
+        "family": "bottleneck",
+        "split": "new",
+        "policy": "final",
+        "partner": "delivery",
+        "role": 0,
+        "option": null,
+        "flags": null,
+        "reused_from": null,
+        "env_seeds": [
+          80014000,
+          80014001,
+          80014002,
+          80014003
+        ],
+        "seeds0": [
+          80014100,
+          80014101,
+          80014102,
+          80014103
+        ],
+        "seeds1": [
+          80014200,
+          80014201,
+          80014202,
+          80014203
+        ],
+        "random_spawn": true,
+        "swap_starts": true,
+        "init_seconds": 0.05450269998982549,
+        "orders": [
+          14,
+          13,
+          14,
+          14
+        ],
+        "mean": 13.75,
+        "std": 0.4330127018922193,
+        "zero_rate": 0.0,
+        "act_seconds": 0.8313313006074168,
+        "max_batch_seconds": 0.12079389998689294
+      },
+      {
+        "map": "bottleneck-7301",
+        "family": "bottleneck",
+        "split": "new",
+        "policy": "final",
+        "partner": "delivery",
+        "role": 1,
+        "option": null,
+        "flags": null,
+        "reused_from": null,
+        "env_seeds": [
+          80014000,
+          80014001,
+          80014002,
+          80014003
+        ],
+        "seeds0": [
+          80014100,
+          80014101,
+          80014102,
+          80014103
+        ],
+        "seeds1": [
+          80014200,
+          80014201,
+          80014202,
+          80014203
+        ],
+        "random_spawn": true,
+        "swap_starts": true,
+        "init_seconds": 0.045214699988719076,
+        "orders": [
+          14,
+          14,
+          14,
+          14
+        ],
+        "mean": 14.0,
+        "std": 0.0,
+        "zero_rate": 0.0,
+        "act_seconds": 0.5799772999016568,
+        "max_batch_seconds": 0.10988689999794587
+      },
+      {
+        "map": "bottleneck-7301",
+        "family": "bottleneck",
+        "split": "new",
+        "policy": "final",
+        "partner": "patient",
+        "role": 0,
+        "option": null,
+        "flags": null,
+        "reused_from": null,
+        "env_seeds": [
+          80014000,
+          80014001,
+          80014002,
+          80014003
+        ],
+        "seeds0": [
+          80014100,
+          80014101,
+          80014102,
+          80014103
+        ],
+        "seeds1": [
+          80014200,
+          80014201,
+          80014202,
+          80014203
+        ],
+        "random_spawn": true,
+        "swap_starts": true,
+        "init_seconds": 0.043539300037082285,
+        "orders": [
+          14,
+          13,
+          14,
+          14
+        ],
+        "mean": 13.75,
+        "std": 0.4330127018922193,
+        "zero_rate": 0.0,
+        "act_seconds": 1.1659366995445453,
+        "max_batch_seconds": 0.12594110000645742
+      },
+      {
+        "map": "bottleneck-7301",
+        "family": "bottleneck",
+        "split": "new",
+        "policy": "final",
+        "partner": "patient",
+        "role": 1,
+        "option": null,
+        "flags": null,
+        "reused_from": null,
+        "env_seeds": [
+          80014000,
+          80014001,
+          80014002,
+          80014003
+        ],
+        "seeds0": [
+          80014100,
+          80014101,
+          80014102,
+          80014103
+        ],
+        "seeds1": [
+          80014200,
+          80014201,
+          80014202,
+          80014203
+        ],
+        "random_spawn": true,
+        "swap_starts": true,
+        "init_seconds": 0.04376670002238825,
+        "orders": [
+          14,
+          14,
+          15,
+          14
+        ],
+        "mean": 14.25,
+        "std": 0.4330127018922193,
+        "zero_rate": 0.0,
+        "act_seconds": 0.7031047007767484,
+        "max_batch_seconds": 0.11942940001608804
+      }
+    ],
+    "worker_seconds": 13.986992899968755
+  }
+}

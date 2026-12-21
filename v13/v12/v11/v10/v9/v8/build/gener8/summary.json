@@ -1,0 +1,2011 @@
+{
+  "groups": {
+    "first": [
+      "intro",
+      "first",
+      "flow"
+    ],
+    "passage": [
+      "passage",
+      "testmode"
+    ],
+    "confirm": [
+      "confirm"
+    ],
+    "clear": [
+      "clear"
+    ],
+    "spread": [
+      "spread"
+    ],
+    "checkrelease": [
+      "checkrelease",
+      "pocket"
+    ],
+    "extra": [
+      "extra"
+    ]
+  },
+  "scores": {
+    "first": [
+      {
+        "family": "all",
+        "name": "all",
+        "mode": "driver",
+        "n": 64,
+        "old": 9.296875,
+        "new": 8.515625,
+        "net": -50,
+        "wins": 14,
+        "ties": 13,
+        "losses": 37,
+        "zero": [
+          1,
+          0
+        ]
+      },
+      {
+        "family": "all",
+        "name": "all",
+        "mode": "edge",
+        "n": 64,
+        "old": 9.296875,
+        "new": 9.296875,
+        "net": 0,
+        "wins": 19,
+        "ties": 26,
+        "losses": 19,
+        "zero": [
+          1,
+          1
+        ]
+      },
+      {
+        "family": "all",
+        "name": "all",
+        "mode": "flow",
+        "n": 64,
+        "old": 9.296875,
+        "new": 9.296875,
+        "net": 0,
+        "wins": 22,
+        "ties": 23,
+        "losses": 19,
+        "zero": [
+          1,
+          1
+        ]
+      },
+      {
+        "family": "all",
+        "name": "all",
+        "mode": "joint",
+        "n": 64,
+        "old": 9.296875,
+        "new": 8.8125,
+        "net": -31,
+        "wins": 13,
+        "ties": 24,
+        "losses": 27,
+        "zero": [
+          1,
+          1
+        ]
+      },
+      {
+        "family": "all",
+        "name": "all",
+        "mode": "solo",
+        "n": 64,
+        "old": 9.296875,
+        "new": 8.53125,
+        "net": -49,
+        "wins": 14,
+        "ties": 12,
+        "losses": 38,
+        "zero": [
+          1,
+          0
+        ]
+      },
+      {
+        "family": "all",
+        "name": "team",
+        "mode": "driver",
+        "n": 64,
+        "old": 9.296875,
+        "new": 8.515625,
+        "net": -50,
+        "wins": 14,
+        "ties": 13,
+        "losses": 37,
+        "zero": [
+          1,
+          0
+        ]
+      },
+      {
+        "family": "all",
+        "name": "team",
+        "mode": "edge",
+        "n": 64,
+        "old": 9.296875,
+        "new": 9.296875,
+        "net": 0,
+        "wins": 19,
+        "ties": 26,
+        "losses": 19,
+        "zero": [
+          1,
+          1
+        ]
+      },
+      {
+        "family": "all",
+        "name": "team",
+        "mode": "flow",
+        "n": 64,
+        "old": 9.296875,
+        "new": 9.296875,
+        "net": 0,
+        "wins": 22,
+        "ties": 23,
+        "losses": 19,
+        "zero": [
+          1,
+          1
+        ]
+      },
+      {
+        "family": "all",
+        "name": "team",
+        "mode": "joint",
+        "n": 64,
+        "old": 9.296875,
+        "new": 8.8125,
+        "net": -31,
+        "wins": 13,
+        "ties": 24,
+        "losses": 27,
+        "zero": [
+          1,
+          1
+        ]
+      },
+      {
+        "family": "all",
+        "name": "team",
+        "mode": "solo",
+        "n": 64,
+        "old": 9.296875,
+        "new": 8.53125,
+        "net": -49,
+        "wins": 14,
+        "ties": 12,
+        "losses": 38,
+        "zero": [
+          1,
+          0
+        ]
+      },
+      {
+        "family": "bottleneck",
+        "name": "all",
+        "mode": "driver",
+        "n": 16,
+        "old": 10.5625,
+        "new": 9.1875,
+        "net": -22,
+        "wins": 4,
+        "ties": 4,
+        "losses": 8,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "bottleneck",
+        "name": "all",
+        "mode": "edge",
+        "n": 16,
+        "old": 10.5625,
+        "new": 10.5,
+        "net": -1,
+        "wins": 6,
+        "ties": 5,
+        "losses": 5,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "bottleneck",
+        "name": "all",
+        "mode": "flow",
+        "n": 16,
+        "old": 10.5625,
+        "new": 10.5625,
+        "net": 0,
+        "wins": 7,
+        "ties": 4,
+        "losses": 5,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "bottleneck",
+        "name": "all",
+        "mode": "joint",
+        "n": 16,
+        "old": 10.5625,
+        "new": 10.125,
+        "net": -7,
+        "wins": 4,
+        "ties": 5,
+        "losses": 7,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "bottleneck",
+        "name": "all",
+        "mode": "solo",
+        "n": 16,
+        "old": 10.5625,
+        "new": 9.75,
+        "net": -13,
+        "wins": 3,
+        "ties": 3,
+        "losses": 10,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "bottleneck",
+        "name": "team",
+        "mode": "driver",
+        "n": 16,
+        "old": 10.5625,
+        "new": 9.1875,
+        "net": -22,
+        "wins": 4,
+        "ties": 4,
+        "losses": 8,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "bottleneck",
+        "name": "team",
+        "mode": "edge",
+        "n": 16,
+        "old": 10.5625,
+        "new": 10.5,
+        "net": -1,
+        "wins": 6,
+        "ties": 5,
+        "losses": 5,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "bottleneck",
+        "name": "team",
+        "mode": "flow",
+        "n": 16,
+        "old": 10.5625,
+        "new": 10.5625,
+        "net": 0,
+        "wins": 7,
+        "ties": 4,
+        "losses": 5,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "bottleneck",
+        "name": "team",
+        "mode": "joint",
+        "n": 16,
+        "old": 10.5625,
+        "new": 10.125,
+        "net": -7,
+        "wins": 4,
+        "ties": 5,
+        "losses": 7,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "bottleneck",
+        "name": "team",
+        "mode": "solo",
+        "n": 16,
+        "old": 10.5625,
+        "new": 9.75,
+        "net": -13,
+        "wins": 3,
+        "ties": 3,
+        "losses": 10,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "multiroom",
+        "name": "all",
+        "mode": "driver",
+        "n": 16,
+        "old": 6.5625,
+        "new": 6.1875,
+        "net": -6,
+        "wins": 4,
+        "ties": 1,
+        "losses": 11,
+        "zero": [
+          1,
+          0
+        ]
+      },
+      {
+        "family": "multiroom",
+        "name": "all",
+        "mode": "edge",
+        "n": 16,
+        "old": 6.5625,
+        "new": 6.875,
+        "net": 5,
+        "wins": 4,
+        "ties": 8,
+        "losses": 4,
+        "zero": [
+          1,
+          1
+        ]
+      },
+      {
+        "family": "multiroom",
+        "name": "all",
+        "mode": "flow",
+        "n": 16,
+        "old": 6.5625,
+        "new": 6.8125,
+        "net": 4,
+        "wins": 4,
+        "ties": 8,
+        "losses": 4,
+        "zero": [
+          1,
+          1
+        ]
+      },
+      {
+        "family": "multiroom",
+        "name": "all",
+        "mode": "joint",
+        "n": 16,
+        "old": 6.5625,
+        "new": 6.3125,
+        "net": -4,
+        "wins": 4,
+        "ties": 7,
+        "losses": 5,
+        "zero": [
+          1,
+          1
+        ]
+      },
+      {
+        "family": "multiroom",
+        "name": "all",
+        "mode": "solo",
+        "n": 16,
+        "old": 6.5625,
+        "new": 7.3125,
+        "net": 12,
+        "wins": 8,
+        "ties": 4,
+        "losses": 4,
+        "zero": [
+          1,
+          0
+        ]
+      },
+      {
+        "family": "multiroom",
+        "name": "team",
+        "mode": "driver",
+        "n": 16,
+        "old": 6.5625,
+        "new": 6.1875,
+        "net": -6,
+        "wins": 4,
+        "ties": 1,
+        "losses": 11,
+        "zero": [
+          1,
+          0
+        ]
+      },
+      {
+        "family": "multiroom",
+        "name": "team",
+        "mode": "edge",
+        "n": 16,
+        "old": 6.5625,
+        "new": 6.875,
+        "net": 5,
+        "wins": 4,
+        "ties": 8,
+        "losses": 4,
+        "zero": [
+          1,
+          1
+        ]
+      },
+      {
+        "family": "multiroom",
+        "name": "team",
+        "mode": "flow",
+        "n": 16,
+        "old": 6.5625,
+        "new": 6.8125,
+        "net": 4,
+        "wins": 4,
+        "ties": 8,
+        "losses": 4,
+        "zero": [
+          1,
+          1
+        ]
+      },
+      {
+        "family": "multiroom",
+        "name": "team",
+        "mode": "joint",
+        "n": 16,
+        "old": 6.5625,
+        "new": 6.3125,
+        "net": -4,
+        "wins": 4,
+        "ties": 7,
+        "losses": 5,
+        "zero": [
+          1,
+          1
+        ]
+      },
+      {
+        "family": "multiroom",
+        "name": "team",
+        "mode": "solo",
+        "n": 16,
+        "old": 6.5625,
+        "new": 7.3125,
+        "net": 12,
+        "wins": 8,
+        "ties": 4,
+        "losses": 4,
+        "zero": [
+          1,
+          0
+        ]
+      },
+      {
+        "family": "open",
+        "name": "all",
+        "mode": "driver",
+        "n": 16,
+        "old": 11.5,
+        "new": 10.75,
+        "net": -12,
+        "wins": 3,
+        "ties": 4,
+        "losses": 9,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "open",
+        "name": "all",
+        "mode": "edge",
+        "n": 16,
+        "old": 11.5,
+        "new": 11.6875,
+        "net": 3,
+        "wins": 6,
+        "ties": 6,
+        "losses": 4,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "open",
+        "name": "all",
+        "mode": "flow",
+        "n": 16,
+        "old": 11.5,
+        "new": 11.875,
+        "net": 6,
+        "wins": 7,
+        "ties": 7,
+        "losses": 2,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "open",
+        "name": "all",
+        "mode": "joint",
+        "n": 16,
+        "old": 11.5,
+        "new": 10.6875,
+        "net": -13,
+        "wins": 3,
+        "ties": 5,
+        "losses": 8,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "open",
+        "name": "all",
+        "mode": "solo",
+        "n": 16,
+        "old": 11.5,
+        "new": 8.875,
+        "net": -42,
+        "wins": 0,
+        "ties": 0,
+        "losses": 16,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "open",
+        "name": "team",
+        "mode": "driver",
+        "n": 16,
+        "old": 11.5,
+        "new": 10.75,
+        "net": -12,
+        "wins": 3,
+        "ties": 4,
+        "losses": 9,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "open",
+        "name": "team",
+        "mode": "edge",
+        "n": 16,
+        "old": 11.5,
+        "new": 11.6875,
+        "net": 3,
+        "wins": 6,
+        "ties": 6,
+        "losses": 4,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "open",
+        "name": "team",
+        "mode": "flow",
+        "n": 16,
+        "old": 11.5,
+        "new": 11.875,
+        "net": 6,
+        "wins": 7,
+        "ties": 7,
+        "losses": 2,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "open",
+        "name": "team",
+        "mode": "joint",
+        "n": 16,
+        "old": 11.5,
+        "new": 10.6875,
+        "net": -13,
+        "wins": 3,
+        "ties": 5,
+        "losses": 8,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "open",
+        "name": "team",
+        "mode": "solo",
+        "n": 16,
+        "old": 11.5,
+        "new": 8.875,
+        "net": -42,
+        "wins": 0,
+        "ties": 0,
+        "losses": 16,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "ring",
+        "name": "all",
+        "mode": "driver",
+        "n": 16,
+        "old": 8.5625,
+        "new": 7.9375,
+        "net": -10,
+        "wins": 3,
+        "ties": 4,
+        "losses": 9,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "ring",
+        "name": "all",
+        "mode": "edge",
+        "n": 16,
+        "old": 8.5625,
+        "new": 8.125,
+        "net": -7,
+        "wins": 3,
+        "ties": 7,
+        "losses": 6,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "ring",
+        "name": "all",
+        "mode": "flow",
+        "n": 16,
+        "old": 8.5625,
+        "new": 7.9375,
+        "net": -10,
+        "wins": 4,
+        "ties": 4,
+        "losses": 8,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "ring",
+        "name": "all",
+        "mode": "joint",
+        "n": 16,
+        "old": 8.5625,
+        "new": 8.125,
+        "net": -7,
+        "wins": 2,
+        "ties": 7,
+        "losses": 7,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "ring",
+        "name": "all",
+        "mode": "solo",
+        "n": 16,
+        "old": 8.5625,
+        "new": 8.1875,
+        "net": -6,
+        "wins": 3,
+        "ties": 5,
+        "losses": 8,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "ring",
+        "name": "team",
+        "mode": "driver",
+        "n": 16,
+        "old": 8.5625,
+        "new": 7.9375,
+        "net": -10,
+        "wins": 3,
+        "ties": 4,
+        "losses": 9,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "ring",
+        "name": "team",
+        "mode": "edge",
+        "n": 16,
+        "old": 8.5625,
+        "new": 8.125,
+        "net": -7,
+        "wins": 3,
+        "ties": 7,
+        "losses": 6,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "ring",
+        "name": "team",
+        "mode": "flow",
+        "n": 16,
+        "old": 8.5625,
+        "new": 7.9375,
+        "net": -10,
+        "wins": 4,
+        "ties": 4,
+        "losses": 8,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "ring",
+        "name": "team",
+        "mode": "joint",
+        "n": 16,
+        "old": 8.5625,
+        "new": 8.125,
+        "net": -7,
+        "wins": 2,
+        "ties": 7,
+        "losses": 7,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "ring",
+        "name": "team",
+        "mode": "solo",
+        "n": 16,
+        "old": 8.5625,
+        "new": 8.1875,
+        "net": -6,
+        "wins": 3,
+        "ties": 5,
+        "losses": 8,
+        "zero": [
+          0,
+          0
+        ]
+      }
+    ],
+    "passage": [
+      {
+        "family": "all",
+        "name": "all",
+        "mode": "mixed",
+        "n": 80,
+        "old": 8.4625,
+        "new": 8.175,
+        "net": -23,
+        "wins": 28,
+        "ties": 21,
+        "losses": 31,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "all",
+        "name": "all",
+        "mode": "short",
+        "n": 80,
+        "old": 8.4625,
+        "new": 8.4375,
+        "net": -2,
+        "wins": 20,
+        "ties": 37,
+        "losses": 23,
+        "zero": [
+          0,
+          1
+        ]
+      },
+      {
+        "family": "all",
+        "name": "all",
+        "mode": "solo",
+        "n": 80,
+        "old": 8.4625,
+        "new": 7.7875,
+        "net": -54,
+        "wins": 25,
+        "ties": 14,
+        "losses": 41,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "all",
+        "name": "all",
+        "mode": "wide",
+        "n": 80,
+        "old": 8.4625,
+        "new": 8.7125,
+        "net": 20,
+        "wins": 32,
+        "ties": 32,
+        "losses": 16,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "all",
+        "name": "neural",
+        "mode": "mixed",
+        "n": 40,
+        "old": 6.35,
+        "new": 6.475,
+        "net": 5,
+        "wins": 19,
+        "ties": 9,
+        "losses": 12,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "all",
+        "name": "neural",
+        "mode": "short",
+        "n": 40,
+        "old": 6.35,
+        "new": 6.4,
+        "net": 2,
+        "wins": 13,
+        "ties": 13,
+        "losses": 14,
+        "zero": [
+          0,
+          1
+        ]
+      },
+      {
+        "family": "all",
+        "name": "neural",
+        "mode": "solo",
+        "n": 40,
+        "old": 6.35,
+        "new": 6.4,
+        "net": 2,
+        "wins": 18,
+        "ties": 7,
+        "losses": 15,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "all",
+        "name": "neural",
+        "mode": "wide",
+        "n": 40,
+        "old": 6.35,
+        "new": 6.675,
+        "net": 13,
+        "wins": 23,
+        "ties": 6,
+        "losses": 11,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "all",
+        "name": "team",
+        "mode": "mixed",
+        "n": 40,
+        "old": 10.575,
+        "new": 9.875,
+        "net": -28,
+        "wins": 9,
+        "ties": 12,
+        "losses": 19,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "all",
+        "name": "team",
+        "mode": "short",
+        "n": 40,
+        "old": 10.575,
+        "new": 10.475,
+        "net": -4,
+        "wins": 7,
+        "ties": 24,
+        "losses": 9,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "all",
+        "name": "team",
+        "mode": "solo",
+        "n": 40,
+        "old": 10.575,
+        "new": 9.175,
+        "net": -56,
+        "wins": 7,
+        "ties": 7,
+        "losses": 26,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "all",
+        "name": "team",
+        "mode": "wide",
+        "n": 40,
+        "old": 10.575,
+        "new": 10.75,
+        "net": 7,
+        "wins": 9,
+        "ties": 26,
+        "losses": 5,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "multiroom",
+        "name": "all",
+        "mode": "mixed",
+        "n": 80,
+        "old": 8.4625,
+        "new": 8.175,
+        "net": -23,
+        "wins": 28,
+        "ties": 21,
+        "losses": 31,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "multiroom",
+        "name": "all",
+        "mode": "short",
+        "n": 80,
+        "old": 8.4625,
+        "new": 8.4375,
+        "net": -2,
+        "wins": 20,
+        "ties": 37,
+        "losses": 23,
+        "zero": [
+          0,
+          1
+        ]
+      },
+      {
+        "family": "multiroom",
+        "name": "all",
+        "mode": "solo",
+        "n": 80,
+        "old": 8.4625,
+        "new": 7.7875,
+        "net": -54,
+        "wins": 25,
+        "ties": 14,
+        "losses": 41,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "multiroom",
+        "name": "all",
+        "mode": "wide",
+        "n": 80,
+        "old": 8.4625,
+        "new": 8.7125,
+        "net": 20,
+        "wins": 32,
+        "ties": 32,
+        "losses": 16,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "multiroom",
+        "name": "neural",
+        "mode": "mixed",
+        "n": 40,
+        "old": 6.35,
+        "new": 6.475,
+        "net": 5,
+        "wins": 19,
+        "ties": 9,
+        "losses": 12,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "multiroom",
+        "name": "neural",
+        "mode": "short",
+        "n": 40,
+        "old": 6.35,
+        "new": 6.4,
+        "net": 2,
+        "wins": 13,
+        "ties": 13,
+        "losses": 14,
+        "zero": [
+          0,
+          1
+        ]
+      },
+      {
+        "family": "multiroom",
+        "name": "neural",
+        "mode": "solo",
+        "n": 40,
+        "old": 6.35,
+        "new": 6.4,
+        "net": 2,
+        "wins": 18,
+        "ties": 7,
+        "losses": 15,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "multiroom",
+        "name": "neural",
+        "mode": "wide",
+        "n": 40,
+        "old": 6.35,
+        "new": 6.675,
+        "net": 13,
+        "wins": 23,
+        "ties": 6,
+        "losses": 11,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "multiroom",
+        "name": "team",
+        "mode": "mixed",
+        "n": 40,
+        "old": 10.575,
+        "new": 9.875,
+        "net": -28,
+        "wins": 9,
+        "ties": 12,
+        "losses": 19,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "multiroom",
+        "name": "team",
+        "mode": "short",
+        "n": 40,
+        "old": 10.575,
+        "new": 10.475,
+        "net": -4,
+        "wins": 7,
+        "ties": 24,
+        "losses": 9,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "multiroom",
+        "name": "team",
+        "mode": "solo",
+        "n": 40,
+        "old": 10.575,
+        "new": 9.175,
+        "net": -56,
+        "wins": 7,
+        "ties": 7,
+        "losses": 26,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "multiroom",
+        "name": "team",
+        "mode": "wide",
+        "n": 40,
+        "old": 10.575,
+        "new": 10.75,
+        "net": 7,
+        "wins": 9,
+        "ties": 26,
+        "losses": 5,
+        "zero": [
+          0,
+          0
+        ]
+      }
+    ],
+    "confirm": [
+      {
+        "family": "all",
+        "name": "all",
+        "mode": "wide",
+        "n": 80,
+        "old": 7.0625,
+        "new": 7.1375,
+        "net": 6,
+        "wins": 18,
+        "ties": 43,
+        "losses": 19,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "all",
+        "name": "neural",
+        "mode": "wide",
+        "n": 40,
+        "old": 5.475,
+        "new": 5.7,
+        "net": 9,
+        "wins": 12,
+        "ties": 17,
+        "losses": 11,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "all",
+        "name": "team",
+        "mode": "wide",
+        "n": 40,
+        "old": 8.65,
+        "new": 8.575,
+        "net": -3,
+        "wins": 6,
+        "ties": 26,
+        "losses": 8,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "multiroom",
+        "name": "all",
+        "mode": "wide",
+        "n": 80,
+        "old": 7.0625,
+        "new": 7.1375,
+        "net": 6,
+        "wins": 18,
+        "ties": 43,
+        "losses": 19,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "multiroom",
+        "name": "neural",
+        "mode": "wide",
+        "n": 40,
+        "old": 5.475,
+        "new": 5.7,
+        "net": 9,
+        "wins": 12,
+        "ties": 17,
+        "losses": 11,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "multiroom",
+        "name": "team",
+        "mode": "wide",
+        "n": 40,
+        "old": 8.65,
+        "new": 8.575,
+        "net": -3,
+        "wins": 6,
+        "ties": 26,
+        "losses": 8,
+        "zero": [
+          0,
+          0
+        ]
+      }
+    ],
+    "clear": [
+      {
+        "family": "all",
+        "name": "all",
+        "mode": "flow",
+        "n": 64,
+        "old": 10.328125,
+        "new": 10.21875,
+        "net": -7,
+        "wins": 18,
+        "ties": 24,
+        "losses": 22,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "all",
+        "name": "neural",
+        "mode": "flow",
+        "n": 32,
+        "old": 8.5,
+        "new": 8.21875,
+        "net": -9,
+        "wins": 7,
+        "ties": 12,
+        "losses": 13,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "all",
+        "name": "team",
+        "mode": "flow",
+        "n": 32,
+        "old": 12.15625,
+        "new": 12.21875,
+        "net": 2,
+        "wins": 11,
+        "ties": 12,
+        "losses": 9,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "open",
+        "name": "all",
+        "mode": "flow",
+        "n": 64,
+        "old": 10.328125,
+        "new": 10.21875,
+        "net": -7,
+        "wins": 18,
+        "ties": 24,
+        "losses": 22,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "open",
+        "name": "neural",
+        "mode": "flow",
+        "n": 32,
+        "old": 8.5,
+        "new": 8.21875,
+        "net": -9,
+        "wins": 7,
+        "ties": 12,
+        "losses": 13,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "open",
+        "name": "team",
+        "mode": "flow",
+        "n": 32,
+        "old": 12.15625,
+        "new": 12.21875,
+        "net": 2,
+        "wins": 11,
+        "ties": 12,
+        "losses": 9,
+        "zero": [
+          0,
+          0
+        ]
+      }
+    ],
+    "spread": [
+      {
+        "family": "all",
+        "name": "all",
+        "mode": "wide",
+        "n": 144,
+        "old": 8.895833333333334,
+        "new": 8.75,
+        "net": -21,
+        "wins": 29,
+        "ties": 76,
+        "losses": 39,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "all",
+        "name": "neural",
+        "mode": "wide",
+        "n": 72,
+        "old": 7.5,
+        "new": 7.138888888888889,
+        "net": -26,
+        "wins": 16,
+        "ties": 26,
+        "losses": 30,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "all",
+        "name": "team",
+        "mode": "wide",
+        "n": 72,
+        "old": 10.291666666666666,
+        "new": 10.36111111111111,
+        "net": 5,
+        "wins": 13,
+        "ties": 50,
+        "losses": 9,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "bottleneck",
+        "name": "all",
+        "mode": "wide",
+        "n": 48,
+        "old": 9.666666666666666,
+        "new": 9.479166666666666,
+        "net": -9,
+        "wins": 10,
+        "ties": 23,
+        "losses": 15,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "bottleneck",
+        "name": "neural",
+        "mode": "wide",
+        "n": 24,
+        "old": 8.083333333333334,
+        "new": 7.416666666666667,
+        "net": -16,
+        "wins": 4,
+        "ties": 7,
+        "losses": 13,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "bottleneck",
+        "name": "team",
+        "mode": "wide",
+        "n": 24,
+        "old": 11.25,
+        "new": 11.541666666666666,
+        "net": 7,
+        "wins": 6,
+        "ties": 16,
+        "losses": 2,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "open",
+        "name": "all",
+        "mode": "wide",
+        "n": 48,
+        "old": 9.666666666666666,
+        "new": 9.520833333333334,
+        "net": -7,
+        "wins": 9,
+        "ties": 26,
+        "losses": 13,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "open",
+        "name": "neural",
+        "mode": "wide",
+        "n": 24,
+        "old": 8.5,
+        "new": 8.333333333333334,
+        "net": -4,
+        "wins": 6,
+        "ties": 9,
+        "losses": 9,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "open",
+        "name": "team",
+        "mode": "wide",
+        "n": 24,
+        "old": 10.833333333333334,
+        "new": 10.708333333333334,
+        "net": -3,
+        "wins": 3,
+        "ties": 17,
+        "losses": 4,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "ring",
+        "name": "all",
+        "mode": "wide",
+        "n": 48,
+        "old": 7.354166666666667,
+        "new": 7.25,
+        "net": -5,
+        "wins": 10,
+        "ties": 27,
+        "losses": 11,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "ring",
+        "name": "neural",
+        "mode": "wide",
+        "n": 24,
+        "old": 5.916666666666667,
+        "new": 5.666666666666667,
+        "net": -6,
+        "wins": 6,
+        "ties": 10,
+        "losses": 8,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "ring",
+        "name": "team",
+        "mode": "wide",
+        "n": 24,
+        "old": 8.791666666666666,
+        "new": 8.833333333333334,
+        "net": 1,
+        "wins": 4,
+        "ties": 17,
+        "losses": 3,
+        "zero": [
+          0,
+          0
+        ]
+      }
+    ],
+    "checkrelease": [
+      {
+        "family": "all",
+        "name": "all",
+        "mode": "pocket",
+        "n": 144,
+        "old": 6.618055555555555,
+        "new": 6.923611111111111,
+        "net": 44,
+        "wins": 39,
+        "ties": 82,
+        "losses": 23,
+        "zero": [
+          7,
+          4
+        ]
+      },
+      {
+        "family": "all",
+        "name": "all",
+        "mode": "release",
+        "n": 144,
+        "old": 6.618055555555555,
+        "new": 6.75,
+        "net": 19,
+        "wins": 31,
+        "ties": 93,
+        "losses": 20,
+        "zero": [
+          7,
+          6
+        ]
+      },
+      {
+        "family": "all",
+        "name": "neural",
+        "mode": "pocket",
+        "n": 48,
+        "old": 4.020833333333333,
+        "new": 4.583333333333333,
+        "net": 27,
+        "wins": 18,
+        "ties": 21,
+        "losses": 9,
+        "zero": [
+          3,
+          3
+        ]
+      },
+      {
+        "family": "all",
+        "name": "neural",
+        "mode": "release",
+        "n": 48,
+        "old": 4.020833333333333,
+        "new": 4.541666666666667,
+        "net": 25,
+        "wins": 18,
+        "ties": 23,
+        "losses": 7,
+        "zero": [
+          3,
+          3
+        ]
+      },
+      {
+        "family": "all",
+        "name": "rush",
+        "mode": "pocket",
+        "n": 48,
+        "old": 8.854166666666666,
+        "new": 9.229166666666666,
+        "net": 18,
+        "wins": 6,
+        "ties": 41,
+        "losses": 1,
+        "zero": [
+          2,
+          0
+        ]
+      },
+      {
+        "family": "all",
+        "name": "rush",
+        "mode": "release",
+        "n": 48,
+        "old": 8.854166666666666,
+        "new": 8.854166666666666,
+        "net": 0,
+        "wins": 0,
+        "ties": 48,
+        "losses": 0,
+        "zero": [
+          2,
+          2
+        ]
+      },
+      {
+        "family": "all",
+        "name": "team",
+        "mode": "pocket",
+        "n": 48,
+        "old": 6.979166666666667,
+        "new": 6.958333333333333,
+        "net": -1,
+        "wins": 15,
+        "ties": 20,
+        "losses": 13,
+        "zero": [
+          2,
+          1
+        ]
+      },
+      {
+        "family": "all",
+        "name": "team",
+        "mode": "release",
+        "n": 48,
+        "old": 6.979166666666667,
+        "new": 6.854166666666667,
+        "net": -6,
+        "wins": 13,
+        "ties": 22,
+        "losses": 13,
+        "zero": [
+          2,
+          1
+        ]
+      },
+      {
+        "family": "multiroom",
+        "name": "all",
+        "mode": "pocket",
+        "n": 144,
+        "old": 6.618055555555555,
+        "new": 6.923611111111111,
+        "net": 44,
+        "wins": 39,
+        "ties": 82,
+        "losses": 23,
+        "zero": [
+          7,
+          4
+        ]
+      },
+      {
+        "family": "multiroom",
+        "name": "all",
+        "mode": "release",
+        "n": 144,
+        "old": 6.618055555555555,
+        "new": 6.75,
+        "net": 19,
+        "wins": 31,
+        "ties": 93,
+        "losses": 20,
+        "zero": [
+          7,
+          6
+        ]
+      },
+      {
+        "family": "multiroom",
+        "name": "neural",
+        "mode": "pocket",
+        "n": 48,
+        "old": 4.020833333333333,
+        "new": 4.583333333333333,
+        "net": 27,
+        "wins": 18,
+        "ties": 21,
+        "losses": 9,
+        "zero": [
+          3,
+          3
+        ]
+      },
+      {
+        "family": "multiroom",
+        "name": "neural",
+        "mode": "release",
+        "n": 48,
+        "old": 4.020833333333333,
+        "new": 4.541666666666667,
+        "net": 25,
+        "wins": 18,
+        "ties": 23,
+        "losses": 7,
+        "zero": [
+          3,
+          3
+        ]
+      },
+      {
+        "family": "multiroom",
+        "name": "rush",
+        "mode": "pocket",
+        "n": 48,
+        "old": 8.854166666666666,
+        "new": 9.229166666666666,
+        "net": 18,
+        "wins": 6,
+        "ties": 41,
+        "losses": 1,
+        "zero": [
+          2,
+          0
+        ]
+      },
+      {
+        "family": "multiroom",
+        "name": "rush",
+        "mode": "release",
+        "n": 48,
+        "old": 8.854166666666666,
+        "new": 8.854166666666666,
+        "net": 0,
+        "wins": 0,
+        "ties": 48,
+        "losses": 0,
+        "zero": [
+          2,
+          2
+        ]
+      },
+      {
+        "family": "multiroom",
+        "name": "team",
+        "mode": "pocket",
+        "n": 48,
+        "old": 6.979166666666667,
+        "new": 6.958333333333333,
+        "net": -1,
+        "wins": 15,
+        "ties": 20,
+        "losses": 13,
+        "zero": [
+          2,
+          1
+        ]
+      },
+      {
+        "family": "multiroom",
+        "name": "team",
+        "mode": "release",
+        "n": 48,
+        "old": 6.979166666666667,
+        "new": 6.854166666666667,
+        "net": -6,
+        "wins": 13,
+        "ties": 22,
+        "losses": 13,
+        "zero": [
+          2,
+          1
+        ]
+      }
+    ],
+    "extra": [
+      {
+        "family": "all",
+        "name": "all",
+        "mode": "pocket",
+        "n": 96,
+        "old": 7.541666666666667,
+        "new": 7.75,
+        "net": 20,
+        "wins": 32,
+        "ties": 46,
+        "losses": 18,
+        "zero": [
+          2,
+          1
+        ]
+      },
+      {
+        "family": "all",
+        "name": "neural",
+        "mode": "pocket",
+        "n": 32,
+        "old": 4.34375,
+        "new": 4.75,
+        "net": 13,
+        "wins": 16,
+        "ties": 8,
+        "losses": 8,
+        "zero": [
+          2,
+          1
+        ]
+      },
+      {
+        "family": "all",
+        "name": "rush",
+        "mode": "pocket",
+        "n": 32,
+        "old": 10.875,
+        "new": 10.53125,
+        "net": -11,
+        "wins": 0,
+        "ties": 28,
+        "losses": 4,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "all",
+        "name": "team",
+        "mode": "pocket",
+        "n": 32,
+        "old": 7.40625,
+        "new": 7.96875,
+        "net": 18,
+        "wins": 16,
+        "ties": 10,
+        "losses": 6,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "multiroom",
+        "name": "all",
+        "mode": "pocket",
+        "n": 96,
+        "old": 7.541666666666667,
+        "new": 7.75,
+        "net": 20,
+        "wins": 32,
+        "ties": 46,
+        "losses": 18,
+        "zero": [
+          2,
+          1
+        ]
+      },
+      {
+        "family": "multiroom",
+        "name": "neural",
+        "mode": "pocket",
+        "n": 32,
+        "old": 4.34375,
+        "new": 4.75,
+        "net": 13,
+        "wins": 16,
+        "ties": 8,
+        "losses": 8,
+        "zero": [
+          2,
+          1
+        ]
+      },
+      {
+        "family": "multiroom",
+        "name": "rush",
+        "mode": "pocket",
+        "n": 32,
+        "old": 10.875,
+        "new": 10.53125,
+        "net": -11,
+        "wins": 0,
+        "ties": 28,
+        "losses": 4,
+        "zero": [
+          0,
+          0
+        ]
+      },
+      {
+        "family": "multiroom",
+        "name": "team",
+        "mode": "pocket",
+        "n": 32,
+        "old": 7.40625,
+        "new": 7.96875,
+        "net": 18,
+        "wins": 16,
+        "ties": 10,
+        "losses": 6,
+        "zero": [
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "episodes": 2080,
+  "sha256": {
+    "collect.py": "e5d2925f5363a53c2a7af52a2172874957e1a97436925a0029115196000a71f0",
+    "compare.py": "faf4c8fec456b2c79747fc3c443aa437b4e389e75cef3954e8e4d3e1ac1d082f",
+    "corridor.py": "80b7f705d47071eae1dbfbef0ca66918d7fb2833e145bf67a2d977a15f410773",
+    "forecast.py": "39121a8ee8aa65b0f4b2ae2ce92da15989be763b767bcd7059ab68339f641ede",
+    "generated.py": "97860f47dfd9b1586a021a5ea5ee24afa6496b316a0c639a1d15c76692024fa1",
+    "mobility.py": "77d4e167b17df23ed820d327406a1e18d07034311a561747e5cae8cecb96e69b",
+    "passage8.py": "abe4c3d4a3ebf49d1e22a5baaf4a230be5ea291fc3c91d6507fc2edc56aa754a",
+    "probe.py": "4cb7a89c59ddaa2f317c6cc22b3dac80b8fe714c98f437cb23a790e7736abe04",
+    "stats.py": "b8a82581d7d8cbe37898f2305e09266d547582477a8c4a47e9541f48fcb19e80",
+    "trace.py": "45ad6a5d03c466ebeb8ca14e8678e3a43fb56f61a67842e2c3901b89171b026a",
+    "trials.json": "90f3c70595147cbf0c7fccbe295b4525af1b7fa197746fa272e9ff7f0982c81c"
+  }
+}

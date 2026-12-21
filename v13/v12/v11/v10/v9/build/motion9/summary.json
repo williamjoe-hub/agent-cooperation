@@ -1,0 +1,987 @@
+{
+  "early": {
+    "all": {
+      "maps": 10,
+      "episodes": 120,
+      "base": 1007,
+      "candidate": 948,
+      "wins": 34,
+      "losses": 53,
+      "delta": -59,
+      "mean": -0.49167,
+      "map_se": 0.24262
+    },
+    "bottleneck": {
+      "maps": 5,
+      "episodes": 60,
+      "base": 552,
+      "candidate": 530,
+      "wins": 16,
+      "losses": 26,
+      "delta": -22,
+      "mean": -0.36667,
+      "map_se": 0.23805
+    },
+    "multiroom": {
+      "maps": 5,
+      "episodes": 60,
+      "base": 455,
+      "candidate": 418,
+      "wins": 18,
+      "losses": 27,
+      "delta": -37,
+      "mean": -0.61667,
+      "map_se": 0.44768
+    },
+    "neural": {
+      "maps": 10,
+      "episodes": 40,
+      "base": 233,
+      "candidate": 232,
+      "wins": 15,
+      "losses": 14,
+      "delta": -1,
+      "mean": -0.025,
+      "map_se": 0.3505
+    },
+    "plain": {
+      "maps": 10,
+      "episodes": 40,
+      "base": 370,
+      "candidate": 338,
+      "wins": 8,
+      "losses": 18,
+      "delta": -32,
+      "mean": -0.8,
+      "map_se": 0.51478
+    },
+    "team": {
+      "maps": 10,
+      "episodes": 40,
+      "base": 404,
+      "candidate": 378,
+      "wins": 11,
+      "losses": 21,
+      "delta": -26,
+      "mean": -0.65,
+      "map_se": 0.26926
+    }
+  },
+  "late": {
+    "all": {
+      "maps": 10,
+      "episodes": 120,
+      "base": 1007,
+      "candidate": 978,
+      "wins": 28,
+      "losses": 38,
+      "delta": -29,
+      "mean": -0.24167,
+      "map_se": 0.22888
+    },
+    "bottleneck": {
+      "maps": 5,
+      "episodes": 60,
+      "base": 552,
+      "candidate": 554,
+      "wins": 15,
+      "losses": 16,
+      "delta": 2,
+      "mean": 0.03333,
+      "map_se": 0.15046
+    },
+    "multiroom": {
+      "maps": 5,
+      "episodes": 60,
+      "base": 455,
+      "candidate": 424,
+      "wins": 13,
+      "losses": 22,
+      "delta": -31,
+      "mean": -0.51667,
+      "map_se": 0.41866
+    },
+    "neural": {
+      "maps": 10,
+      "episodes": 40,
+      "base": 233,
+      "candidate": 233,
+      "wins": 13,
+      "losses": 14,
+      "delta": 0,
+      "mean": 0.0,
+      "map_se": 0.24438
+    },
+    "plain": {
+      "maps": 10,
+      "episodes": 40,
+      "base": 370,
+      "candidate": 350,
+      "wins": 8,
+      "losses": 15,
+      "delta": -20,
+      "mean": -0.5,
+      "map_se": 0.37454
+    },
+    "team": {
+      "maps": 10,
+      "episodes": 40,
+      "base": 404,
+      "candidate": 395,
+      "wins": 7,
+      "losses": 9,
+      "delta": -9,
+      "mean": -0.225,
+      "map_se": 0.19878
+    }
+  },
+  "delay": {
+    "all": {
+      "maps": 12,
+      "episodes": 144,
+      "base": 1236,
+      "candidate": 1205,
+      "wins": 16,
+      "losses": 20,
+      "delta": -31,
+      "mean": -0.21528,
+      "map_se": 0.10584
+    },
+    "bottleneck": {
+      "maps": 6,
+      "episodes": 72,
+      "base": 659,
+      "candidate": 657,
+      "wins": 5,
+      "losses": 6,
+      "delta": -2,
+      "mean": -0.02778,
+      "map_se": 0.01757
+    },
+    "multiroom": {
+      "maps": 6,
+      "episodes": 72,
+      "base": 577,
+      "candidate": 548,
+      "wins": 11,
+      "losses": 14,
+      "delta": -29,
+      "mean": -0.40278,
+      "map_se": 0.18686
+    },
+    "neural": {
+      "maps": 12,
+      "episodes": 48,
+      "base": 295,
+      "candidate": 300,
+      "wins": 10,
+      "losses": 7,
+      "delta": 5,
+      "mean": 0.10417,
+      "map_se": 0.15829
+    },
+    "plain": {
+      "maps": 12,
+      "episodes": 48,
+      "base": 439,
+      "candidate": 412,
+      "wins": 4,
+      "losses": 8,
+      "delta": -27,
+      "mean": -0.5625,
+      "map_se": 0.39663
+    },
+    "team": {
+      "maps": 12,
+      "episodes": 48,
+      "base": 502,
+      "candidate": 493,
+      "wins": 2,
+      "losses": 5,
+      "delta": -9,
+      "mean": -0.1875,
+      "map_se": 0.12357
+    }
+  },
+  "jam": {
+    "all": {
+      "maps": 12,
+      "episodes": 144,
+      "base": 1236,
+      "candidate": 1203,
+      "wins": 37,
+      "losses": 36,
+      "delta": -33,
+      "mean": -0.22917,
+      "map_se": 0.14691
+    },
+    "bottleneck": {
+      "maps": 6,
+      "episodes": 72,
+      "base": 659,
+      "candidate": 659,
+      "wins": 19,
+      "losses": 13,
+      "delta": 0,
+      "mean": 0.0,
+      "map_se": 0.14593
+    },
+    "multiroom": {
+      "maps": 6,
+      "episodes": 72,
+      "base": 577,
+      "candidate": 544,
+      "wins": 18,
+      "losses": 23,
+      "delta": -33,
+      "mean": -0.45833,
+      "map_se": 0.22948
+    },
+    "neural": {
+      "maps": 12,
+      "episodes": 48,
+      "base": 295,
+      "candidate": 307,
+      "wins": 17,
+      "losses": 10,
+      "delta": 12,
+      "mean": 0.25,
+      "map_se": 0.17134
+    },
+    "plain": {
+      "maps": 12,
+      "episodes": 48,
+      "base": 439,
+      "candidate": 411,
+      "wins": 12,
+      "losses": 13,
+      "delta": -28,
+      "mean": -0.58333,
+      "map_se": 0.44523
+    },
+    "team": {
+      "maps": 12,
+      "episodes": 48,
+      "base": 502,
+      "candidate": 485,
+      "wins": 8,
+      "losses": 13,
+      "delta": -17,
+      "mean": -0.35417,
+      "map_se": 0.18064
+    }
+  },
+  "smart": {
+    "all": {
+      "maps": 16,
+      "episodes": 192,
+      "base": 1574,
+      "candidate": 1520,
+      "wins": 22,
+      "losses": 40,
+      "delta": -54,
+      "mean": -0.28125,
+      "map_se": 0.11125
+    },
+    "bottleneck": {
+      "maps": 8,
+      "episodes": 96,
+      "base": 857,
+      "candidate": 843,
+      "wins": 8,
+      "losses": 15,
+      "delta": -14,
+      "mean": -0.14583,
+      "map_se": 0.07345
+    },
+    "multiroom": {
+      "maps": 8,
+      "episodes": 96,
+      "base": 717,
+      "candidate": 677,
+      "wins": 14,
+      "losses": 25,
+      "delta": -40,
+      "mean": -0.41667,
+      "map_se": 0.20594
+    },
+    "neural": {
+      "maps": 16,
+      "episodes": 64,
+      "base": 379,
+      "candidate": 378,
+      "wins": 18,
+      "losses": 19,
+      "delta": -1,
+      "mean": -0.01562,
+      "map_se": 0.15219
+    },
+    "plain": {
+      "maps": 16,
+      "episodes": 64,
+      "base": 560,
+      "candidate": 524,
+      "wins": 3,
+      "losses": 14,
+      "delta": -36,
+      "mean": -0.5625,
+      "map_se": 0.38222
+    },
+    "team": {
+      "maps": 16,
+      "episodes": 64,
+      "base": 635,
+      "candidate": 618,
+      "wins": 1,
+      "losses": 7,
+      "delta": -17,
+      "mean": -0.26562,
+      "map_se": 0.21222
+    }
+  },
+  "hot": {
+    "all": {
+      "maps": 16,
+      "episodes": 192,
+      "base": 1574,
+      "candidate": 1552,
+      "wins": 30,
+      "losses": 37,
+      "delta": -22,
+      "mean": -0.11458,
+      "map_se": 0.10259
+    },
+    "bottleneck": {
+      "maps": 8,
+      "episodes": 96,
+      "base": 857,
+      "candidate": 839,
+      "wins": 11,
+      "losses": 17,
+      "delta": -18,
+      "mean": -0.1875,
+      "map_se": 0.12275
+    },
+    "multiroom": {
+      "maps": 8,
+      "episodes": 96,
+      "base": 717,
+      "candidate": 713,
+      "wins": 19,
+      "losses": 20,
+      "delta": -4,
+      "mean": -0.04167,
+      "map_se": 0.16888
+    },
+    "neural": {
+      "maps": 16,
+      "episodes": 64,
+      "base": 379,
+      "candidate": 379,
+      "wins": 16,
+      "losses": 17,
+      "delta": 0,
+      "mean": 0.0,
+      "map_se": 0.21651
+    },
+    "plain": {
+      "maps": 16,
+      "episodes": 64,
+      "base": 560,
+      "candidate": 558,
+      "wins": 9,
+      "losses": 12,
+      "delta": -2,
+      "mean": -0.03125,
+      "map_se": 0.13085
+    },
+    "team": {
+      "maps": 16,
+      "episodes": 64,
+      "base": 635,
+      "candidate": 615,
+      "wins": 5,
+      "losses": 8,
+      "delta": -20,
+      "mean": -0.3125,
+      "map_se": 0.17897
+    }
+  },
+  "signal": {
+    "all": {
+      "maps": 12,
+      "episodes": 144,
+      "base": 1236,
+      "candidate": 1224,
+      "wins": 24,
+      "losses": 37,
+      "delta": -12,
+      "mean": -0.08333,
+      "map_se": 0.12729
+    },
+    "bottleneck": {
+      "maps": 6,
+      "episodes": 72,
+      "base": 659,
+      "candidate": 671,
+      "wins": 16,
+      "losses": 15,
+      "delta": 12,
+      "mean": 0.16667,
+      "map_se": 0.13608
+    },
+    "multiroom": {
+      "maps": 6,
+      "episodes": 72,
+      "base": 577,
+      "candidate": 553,
+      "wins": 8,
+      "losses": 22,
+      "delta": -24,
+      "mean": -0.33333,
+      "map_se": 0.16667
+    },
+    "neural": {
+      "maps": 12,
+      "episodes": 48,
+      "base": 295,
+      "candidate": 293,
+      "wins": 13,
+      "losses": 16,
+      "delta": -2,
+      "mean": -0.04167,
+      "map_se": 0.25345
+    },
+    "plain": {
+      "maps": 12,
+      "episodes": 48,
+      "base": 439,
+      "candidate": 433,
+      "wins": 7,
+      "losses": 13,
+      "delta": -6,
+      "mean": -0.125,
+      "map_se": 0.20061
+    },
+    "team": {
+      "maps": 12,
+      "episodes": 48,
+      "base": 502,
+      "candidate": 498,
+      "wins": 4,
+      "losses": 8,
+      "delta": -4,
+      "mean": -0.08333,
+      "map_se": 0.19053
+    }
+  },
+  "swap": {
+    "all": {
+      "maps": 12,
+      "episodes": 144,
+      "base": 1236,
+      "candidate": 1243,
+      "wins": 29,
+      "losses": 30,
+      "delta": 7,
+      "mean": 0.04861,
+      "map_se": 0.05753
+    },
+    "bottleneck": {
+      "maps": 6,
+      "episodes": 72,
+      "base": 659,
+      "candidate": 668,
+      "wins": 16,
+      "losses": 11,
+      "delta": 9,
+      "mean": 0.125,
+      "map_se": 0.08539
+    },
+    "multiroom": {
+      "maps": 6,
+      "episodes": 72,
+      "base": 577,
+      "candidate": 575,
+      "wins": 13,
+      "losses": 19,
+      "delta": -2,
+      "mean": -0.02778,
+      "map_se": 0.07027
+    },
+    "neural": {
+      "maps": 12,
+      "episodes": 48,
+      "base": 295,
+      "candidate": 317,
+      "wins": 18,
+      "losses": 12,
+      "delta": 22,
+      "mean": 0.45833,
+      "map_se": 0.21283
+    },
+    "plain": {
+      "maps": 12,
+      "episodes": 48,
+      "base": 439,
+      "candidate": 438,
+      "wins": 9,
+      "losses": 11,
+      "delta": -1,
+      "mean": -0.02083,
+      "map_se": 0.1726
+    },
+    "team": {
+      "maps": 12,
+      "episodes": 48,
+      "base": 502,
+      "candidate": 488,
+      "wins": 2,
+      "losses": 7,
+      "delta": -14,
+      "mean": -0.29167,
+      "map_se": 0.15335
+    }
+  },
+  "fit": {
+    "all": {
+      "maps": 14,
+      "episodes": 84,
+      "base": 699,
+      "candidate": 705,
+      "wins": 14,
+      "losses": 7,
+      "delta": 6,
+      "mean": 0.07143,
+      "map_se": 0.09683
+    },
+    "bottleneck": {
+      "maps": 7,
+      "episodes": 42,
+      "base": 404,
+      "candidate": 400,
+      "wins": 2,
+      "losses": 4,
+      "delta": -4,
+      "mean": -0.09524,
+      "map_se": 0.04956
+    },
+    "multiroom": {
+      "maps": 7,
+      "episodes": 42,
+      "base": 295,
+      "candidate": 305,
+      "wins": 12,
+      "losses": 3,
+      "delta": 10,
+      "mean": 0.2381,
+      "map_se": 0.17003
+    },
+    "neural": {
+      "maps": 14,
+      "episodes": 28,
+      "base": 185,
+      "candidate": 190,
+      "wins": 8,
+      "losses": 3,
+      "delta": 5,
+      "mean": 0.17857,
+      "map_se": 0.17857
+    },
+    "plain": {
+      "maps": 14,
+      "episodes": 28,
+      "base": 241,
+      "candidate": 242,
+      "wins": 5,
+      "losses": 3,
+      "delta": 1,
+      "mean": 0.03571,
+      "map_se": 0.16125
+    },
+    "team": {
+      "maps": 14,
+      "episodes": 28,
+      "base": 273,
+      "candidate": 273,
+      "wins": 1,
+      "losses": 1,
+      "delta": 0,
+      "mean": 0.0,
+      "map_se": 0.05241
+    }
+  },
+  "fit2": {
+    "all": {
+      "maps": 14,
+      "episodes": 84,
+      "base": 699,
+      "candidate": 704,
+      "wins": 8,
+      "losses": 6,
+      "delta": 5,
+      "mean": 0.05952,
+      "map_se": 0.06677
+    },
+    "bottleneck": {
+      "maps": 7,
+      "episodes": 42,
+      "base": 404,
+      "candidate": 401,
+      "wins": 0,
+      "losses": 3,
+      "delta": -3,
+      "mean": -0.07143,
+      "map_se": 0.04956
+    },
+    "multiroom": {
+      "maps": 7,
+      "episodes": 42,
+      "base": 295,
+      "candidate": 303,
+      "wins": 8,
+      "losses": 3,
+      "delta": 8,
+      "mean": 0.19048,
+      "map_se": 0.10559
+    },
+    "neural": {
+      "maps": 14,
+      "episodes": 28,
+      "base": 185,
+      "candidate": 191,
+      "wins": 6,
+      "losses": 4,
+      "delta": 6,
+      "mean": 0.21429,
+      "map_se": 0.1941
+    },
+    "plain": {
+      "maps": 14,
+      "episodes": 28,
+      "base": 241,
+      "candidate": 240,
+      "wins": 2,
+      "losses": 2,
+      "delta": -1,
+      "mean": -0.03571,
+      "map_se": 0.09756
+    },
+    "team": {
+      "maps": 14,
+      "episodes": 28,
+      "base": 273,
+      "candidate": 273,
+      "wins": 0,
+      "losses": 0,
+      "delta": 0,
+      "mean": 0,
+      "map_se": 0.0
+    }
+  },
+  "prod": {
+    "all": {
+      "maps": 20,
+      "episodes": 240,
+      "base": 1953,
+      "candidate": 1939,
+      "wins": 18,
+      "losses": 31,
+      "delta": -14,
+      "mean": -0.05833,
+      "map_se": 0.03478
+    },
+    "bottleneck": {
+      "maps": 10,
+      "episodes": 120,
+      "base": 1091,
+      "candidate": 1080,
+      "wins": 4,
+      "losses": 13,
+      "delta": -11,
+      "mean": -0.09167,
+      "map_se": 0.04556
+    },
+    "direct": {
+      "maps": 20,
+      "episodes": 40,
+      "base": 297,
+      "candidate": 298,
+      "wins": 7,
+      "losses": 7,
+      "delta": 1,
+      "mean": 0.025,
+      "map_se": 0.09917
+    },
+    "multiroom": {
+      "maps": 10,
+      "episodes": 120,
+      "base": 862,
+      "candidate": 859,
+      "wins": 14,
+      "losses": 18,
+      "delta": -3,
+      "mean": -0.025,
+      "map_se": 0.05278
+    },
+    "neural": {
+      "maps": 20,
+      "episodes": 40,
+      "base": 242,
+      "candidate": 238,
+      "wins": 5,
+      "losses": 11,
+      "delta": -4,
+      "mean": -0.1,
+      "map_se": 0.1386
+    },
+    "plain": {
+      "maps": 20,
+      "episodes": 40,
+      "base": 310,
+      "candidate": 301,
+      "wins": 2,
+      "losses": 9,
+      "delta": -9,
+      "mean": -0.225,
+      "map_se": 0.08488
+    },
+    "rush": {
+      "maps": 20,
+      "episodes": 40,
+      "base": 405,
+      "candidate": 405,
+      "wins": 0,
+      "losses": 0,
+      "delta": 0,
+      "mean": 0,
+      "map_se": 0.0
+    },
+    "shared": {
+      "maps": 20,
+      "episodes": 40,
+      "base": 341,
+      "candidate": 337,
+      "wins": 1,
+      "losses": 3,
+      "delta": -4,
+      "mean": -0.1,
+      "map_se": 0.10638
+    },
+    "team": {
+      "maps": 20,
+      "episodes": 40,
+      "base": 358,
+      "candidate": 360,
+      "wins": 3,
+      "losses": 1,
+      "delta": 2,
+      "mean": 0.05,
+      "map_se": 0.03441
+    }
+  },
+  "complex": {
+    "all": {
+      "maps": 30,
+      "episodes": 240,
+      "base": 1750,
+      "candidate": 1765,
+      "wins": 33,
+      "losses": 29,
+      "delta": 15,
+      "mean": 0.0625,
+      "map_se": 0.06192
+    },
+    "direct": {
+      "maps": 30,
+      "episodes": 60,
+      "base": 429,
+      "candidate": 441,
+      "wins": 10,
+      "losses": 6,
+      "delta": 12,
+      "mean": 0.2,
+      "map_se": 0.16189
+    },
+    "multiroom": {
+      "maps": 30,
+      "episodes": 240,
+      "base": 1750,
+      "candidate": 1765,
+      "wins": 33,
+      "losses": 29,
+      "delta": 15,
+      "mean": 0.0625,
+      "map_se": 0.06192
+    },
+    "neural": {
+      "maps": 30,
+      "episodes": 60,
+      "base": 340,
+      "candidate": 344,
+      "wins": 13,
+      "losses": 11,
+      "delta": 4,
+      "mean": 0.06667,
+      "map_se": 0.16034
+    },
+    "plain": {
+      "maps": 30,
+      "episodes": 60,
+      "base": 476,
+      "candidate": 470,
+      "wins": 5,
+      "losses": 10,
+      "delta": -6,
+      "mean": -0.1,
+      "map_se": 0.08776
+    },
+    "team": {
+      "maps": 30,
+      "episodes": 60,
+      "base": 505,
+      "candidate": 510,
+      "wins": 5,
+      "losses": 2,
+      "delta": 5,
+      "mean": 0.08333,
+      "map_se": 0.0638
+    }
+  },
+  "confirm": {
+    "all": {
+      "maps": 18,
+      "episodes": 144,
+      "base": 1157,
+      "candidate": 1167,
+      "wins": 18,
+      "losses": 11,
+      "delta": 10,
+      "mean": 0.06944,
+      "map_se": 0.06082
+    },
+    "direct": {
+      "maps": 18,
+      "episodes": 36,
+      "base": 284,
+      "candidate": 287,
+      "wins": 6,
+      "losses": 3,
+      "delta": 3,
+      "mean": 0.08333,
+      "map_se": 0.08333
+    },
+    "multiroom": {
+      "maps": 18,
+      "episodes": 144,
+      "base": 1157,
+      "candidate": 1167,
+      "wins": 18,
+      "losses": 11,
+      "delta": 10,
+      "mean": 0.06944,
+      "map_se": 0.06082
+    },
+    "neural": {
+      "maps": 18,
+      "episodes": 36,
+      "base": 225,
+      "candidate": 233,
+      "wins": 8,
+      "losses": 4,
+      "delta": 8,
+      "mean": 0.22222,
+      "map_se": 0.19055
+    },
+    "plain": {
+      "maps": 18,
+      "episodes": 36,
+      "base": 309,
+      "candidate": 305,
+      "wins": 1,
+      "losses": 4,
+      "delta": -4,
+      "mean": -0.11111,
+      "map_se": 0.06462
+    },
+    "team": {
+      "maps": 18,
+      "episodes": 36,
+      "base": 339,
+      "candidate": 342,
+      "wins": 3,
+      "losses": 0,
+      "delta": 3,
+      "mean": 0.08333,
+      "map_se": 0.04519
+    }
+  },
+  "extra": {
+    "all": {
+      "maps": 12,
+      "episodes": 96,
+      "base": 593,
+      "candidate": 598,
+      "wins": 15,
+      "losses": 18,
+      "delta": 5,
+      "mean": 0.05208,
+      "map_se": 0.12915
+    },
+    "direct": {
+      "maps": 12,
+      "episodes": 24,
+      "base": 145,
+      "candidate": 154,
+      "wins": 4,
+      "losses": 3,
+      "delta": 9,
+      "mean": 0.375,
+      "map_se": 0.38986
+    },
+    "multiroom": {
+      "maps": 12,
+      "episodes": 96,
+      "base": 593,
+      "candidate": 598,
+      "wins": 15,
+      "losses": 18,
+      "delta": 5,
+      "mean": 0.05208,
+      "map_se": 0.12915
+    },
+    "neural": {
+      "maps": 12,
+      "episodes": 24,
+      "base": 115,
+      "candidate": 111,
+      "wins": 5,
+      "losses": 7,
+      "delta": -4,
+      "mean": -0.16667,
+      "map_se": 0.27753
+    },
+    "plain": {
+      "maps": 12,
+      "episodes": 24,
+      "base": 167,
+      "candidate": 165,
+      "wins": 4,
+      "losses": 6,
+      "delta": -2,
+      "mean": -0.08333,
+      "map_se": 0.20257
+    },
+    "team": {
+      "maps": 12,
+      "episodes": 24,
+      "base": 166,
+      "candidate": 168,
+      "wins": 2,
+      "losses": 2,
+      "delta": 2,
+      "mean": 0.08333,
+      "map_se": 0.14865
+    }
+  }
+}

@@ -1,0 +1,12817 @@
+{
+ "config": {
+  "name": "close",
+  "partners": [
+   "team",
+   "neural",
+   "direct",
+   "plain"
+  ],
+  "seed": 183027,
+  "gen": 819034,
+  "n": 3,
+  "workers": 7
+ },
+ "rows": [
+  {
+   "map": "cramped_room",
+   "partner": "team",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    183027,
+    183029,
+    183031
+   ],
+   "orders": [
+    12,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "cramped_room",
+   "partner": "team",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    183027,
+    183029,
+    183031
+   ],
+   "orders": [
+    12,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "cramped_room",
+   "partner": "team",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    183027,
+    183029,
+    183031
+   ],
+   "orders": [
+    12,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "cramped_room",
+   "partner": "team",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    183027,
+    183029,
+    183031
+   ],
+   "orders": [
+    12,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "cramped_room",
+   "partner": "team",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    183027,
+    183029,
+    183031
+   ],
+   "orders": [
+    12,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "cramped_room",
+   "partner": "team",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    183028,
+    183030,
+    183032
+   ],
+   "orders": [
+    12,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "cramped_room",
+   "partner": "team",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    183028,
+    183030,
+    183032
+   ],
+   "orders": [
+    12,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "cramped_room",
+   "partner": "team",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    183028,
+    183030,
+    183032
+   ],
+   "orders": [
+    12,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "cramped_room",
+   "partner": "team",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    183028,
+    183030,
+    183032
+   ],
+   "orders": [
+    12,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "cramped_room",
+   "partner": "team",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    183028,
+    183030,
+    183032
+   ],
+   "orders": [
+    12,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "cramped_room",
+   "partner": "neural",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    183027,
+    183029,
+    183031
+   ],
+   "orders": [
+    12,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "cramped_room",
+   "partner": "neural",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    183027,
+    183029,
+    183031
+   ],
+   "orders": [
+    12,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "cramped_room",
+   "partner": "neural",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    183027,
+    183029,
+    183031
+   ],
+   "orders": [
+    12,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "cramped_room",
+   "partner": "neural",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    183027,
+    183029,
+    183031
+   ],
+   "orders": [
+    12,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "cramped_room",
+   "partner": "neural",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    183027,
+    183029,
+    183031
+   ],
+   "orders": [
+    12,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "cramped_room",
+   "partner": "neural",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    183028,
+    183030,
+    183032
+   ],
+   "orders": [
+    12,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "cramped_room",
+   "partner": "neural",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    183028,
+    183030,
+    183032
+   ],
+   "orders": [
+    12,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "cramped_room",
+   "partner": "neural",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    183028,
+    183030,
+    183032
+   ],
+   "orders": [
+    12,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "cramped_room",
+   "partner": "neural",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    183028,
+    183030,
+    183032
+   ],
+   "orders": [
+    12,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "cramped_room",
+   "partner": "neural",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    183028,
+    183030,
+    183032
+   ],
+   "orders": [
+    12,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "cramped_room",
+   "partner": "direct",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    183027,
+    183029,
+    183031
+   ],
+   "orders": [
+    11,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "cramped_room",
+   "partner": "direct",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    183027,
+    183029,
+    183031
+   ],
+   "orders": [
+    11,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "cramped_room",
+   "partner": "direct",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    183027,
+    183029,
+    183031
+   ],
+   "orders": [
+    11,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "cramped_room",
+   "partner": "direct",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    183027,
+    183029,
+    183031
+   ],
+   "orders": [
+    11,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "cramped_room",
+   "partner": "direct",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    183027,
+    183029,
+    183031
+   ],
+   "orders": [
+    11,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "cramped_room",
+   "partner": "direct",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    183028,
+    183030,
+    183032
+   ],
+   "orders": [
+    7,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "cramped_room",
+   "partner": "direct",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    183028,
+    183030,
+    183032
+   ],
+   "orders": [
+    7,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "cramped_room",
+   "partner": "direct",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    183028,
+    183030,
+    183032
+   ],
+   "orders": [
+    7,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "cramped_room",
+   "partner": "direct",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    183028,
+    183030,
+    183032
+   ],
+   "orders": [
+    7,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "cramped_room",
+   "partner": "direct",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    183028,
+    183030,
+    183032
+   ],
+   "orders": [
+    7,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "cramped_room",
+   "partner": "plain",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    183027,
+    183029,
+    183031
+   ],
+   "orders": [
+    12,
+    9,
+    12
+   ]
+  },
+  {
+   "map": "cramped_room",
+   "partner": "plain",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    183027,
+    183029,
+    183031
+   ],
+   "orders": [
+    12,
+    9,
+    12
+   ]
+  },
+  {
+   "map": "cramped_room",
+   "partner": "plain",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    183027,
+    183029,
+    183031
+   ],
+   "orders": [
+    12,
+    9,
+    12
+   ]
+  },
+  {
+   "map": "cramped_room",
+   "partner": "plain",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    183027,
+    183029,
+    183031
+   ],
+   "orders": [
+    12,
+    9,
+    12
+   ]
+  },
+  {
+   "map": "cramped_room",
+   "partner": "plain",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    183027,
+    183029,
+    183031
+   ],
+   "orders": [
+    12,
+    9,
+    12
+   ]
+  },
+  {
+   "map": "cramped_room",
+   "partner": "plain",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    183028,
+    183030,
+    183032
+   ],
+   "orders": [
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "map": "cramped_room",
+   "partner": "plain",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    183028,
+    183030,
+    183032
+   ],
+   "orders": [
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "map": "cramped_room",
+   "partner": "plain",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    183028,
+    183030,
+    183032
+   ],
+   "orders": [
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "map": "cramped_room",
+   "partner": "plain",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    183028,
+    183030,
+    183032
+   ],
+   "orders": [
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "map": "cramped_room",
+   "partner": "plain",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    183028,
+    183030,
+    183032
+   ],
+   "orders": [
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "map": "coord_ring",
+   "partner": "team",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    183327,
+    183329,
+    183331
+   ],
+   "orders": [
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "map": "coord_ring",
+   "partner": "team",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    183327,
+    183329,
+    183331
+   ],
+   "orders": [
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "map": "coord_ring",
+   "partner": "team",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    183327,
+    183329,
+    183331
+   ],
+   "orders": [
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "map": "coord_ring",
+   "partner": "team",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    183327,
+    183329,
+    183331
+   ],
+   "orders": [
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "map": "coord_ring",
+   "partner": "team",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    183327,
+    183329,
+    183331
+   ],
+   "orders": [
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "map": "coord_ring",
+   "partner": "team",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    183328,
+    183330,
+    183332
+   ],
+   "orders": [
+    14,
+    13,
+    14
+   ]
+  },
+  {
+   "map": "coord_ring",
+   "partner": "team",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    183328,
+    183330,
+    183332
+   ],
+   "orders": [
+    14,
+    13,
+    14
+   ]
+  },
+  {
+   "map": "coord_ring",
+   "partner": "team",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    183328,
+    183330,
+    183332
+   ],
+   "orders": [
+    14,
+    13,
+    14
+   ]
+  },
+  {
+   "map": "coord_ring",
+   "partner": "team",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    183328,
+    183330,
+    183332
+   ],
+   "orders": [
+    14,
+    14,
+    14
+   ]
+  },
+  {
+   "map": "coord_ring",
+   "partner": "team",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    183328,
+    183330,
+    183332
+   ],
+   "orders": [
+    14,
+    13,
+    14
+   ]
+  },
+  {
+   "map": "coord_ring",
+   "partner": "neural",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    183327,
+    183329,
+    183331
+   ],
+   "orders": [
+    14,
+    12,
+    13
+   ]
+  },
+  {
+   "map": "coord_ring",
+   "partner": "neural",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    183327,
+    183329,
+    183331
+   ],
+   "orders": [
+    14,
+    12,
+    13
+   ]
+  },
+  {
+   "map": "coord_ring",
+   "partner": "neural",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    183327,
+    183329,
+    183331
+   ],
+   "orders": [
+    13,
+    12,
+    13
+   ]
+  },
+  {
+   "map": "coord_ring",
+   "partner": "neural",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    183327,
+    183329,
+    183331
+   ],
+   "orders": [
+    13,
+    12,
+    13
+   ]
+  },
+  {
+   "map": "coord_ring",
+   "partner": "neural",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    183327,
+    183329,
+    183331
+   ],
+   "orders": [
+    14,
+    12,
+    13
+   ]
+  },
+  {
+   "map": "coord_ring",
+   "partner": "neural",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    183328,
+    183330,
+    183332
+   ],
+   "orders": [
+    13,
+    10,
+    11
+   ]
+  },
+  {
+   "map": "coord_ring",
+   "partner": "neural",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    183328,
+    183330,
+    183332
+   ],
+   "orders": [
+    13,
+    10,
+    11
+   ]
+  },
+  {
+   "map": "coord_ring",
+   "partner": "neural",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    183328,
+    183330,
+    183332
+   ],
+   "orders": [
+    13,
+    10,
+    11
+   ]
+  },
+  {
+   "map": "coord_ring",
+   "partner": "neural",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    183328,
+    183330,
+    183332
+   ],
+   "orders": [
+    13,
+    11,
+    11
+   ]
+  },
+  {
+   "map": "coord_ring",
+   "partner": "neural",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    183328,
+    183330,
+    183332
+   ],
+   "orders": [
+    13,
+    10,
+    11
+   ]
+  },
+  {
+   "map": "coord_ring",
+   "partner": "direct",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    183327,
+    183329,
+    183331
+   ],
+   "orders": [
+    13,
+    13,
+    12
+   ]
+  },
+  {
+   "map": "coord_ring",
+   "partner": "direct",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    183327,
+    183329,
+    183331
+   ],
+   "orders": [
+    13,
+    13,
+    13
+   ]
+  },
+  {
+   "map": "coord_ring",
+   "partner": "direct",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    183327,
+    183329,
+    183331
+   ],
+   "orders": [
+    13,
+    13,
+    13
+   ]
+  },
+  {
+   "map": "coord_ring",
+   "partner": "direct",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    183327,
+    183329,
+    183331
+   ],
+   "orders": [
+    13,
+    12,
+    13
+   ]
+  },
+  {
+   "map": "coord_ring",
+   "partner": "direct",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    183327,
+    183329,
+    183331
+   ],
+   "orders": [
+    13,
+    13,
+    13
+   ]
+  },
+  {
+   "map": "coord_ring",
+   "partner": "direct",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    183328,
+    183330,
+    183332
+   ],
+   "orders": [
+    11,
+    13,
+    12
+   ]
+  },
+  {
+   "map": "coord_ring",
+   "partner": "direct",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    183328,
+    183330,
+    183332
+   ],
+   "orders": [
+    11,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "coord_ring",
+   "partner": "direct",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    183328,
+    183330,
+    183332
+   ],
+   "orders": [
+    11,
+    13,
+    12
+   ]
+  },
+  {
+   "map": "coord_ring",
+   "partner": "direct",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    183328,
+    183330,
+    183332
+   ],
+   "orders": [
+    11,
+    13,
+    13
+   ]
+  },
+  {
+   "map": "coord_ring",
+   "partner": "direct",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    183328,
+    183330,
+    183332
+   ],
+   "orders": [
+    11,
+    13,
+    12
+   ]
+  },
+  {
+   "map": "coord_ring",
+   "partner": "plain",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    183327,
+    183329,
+    183331
+   ],
+   "orders": [
+    14,
+    11,
+    13
+   ]
+  },
+  {
+   "map": "coord_ring",
+   "partner": "plain",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    183327,
+    183329,
+    183331
+   ],
+   "orders": [
+    14,
+    11,
+    13
+   ]
+  },
+  {
+   "map": "coord_ring",
+   "partner": "plain",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    183327,
+    183329,
+    183331
+   ],
+   "orders": [
+    14,
+    11,
+    13
+   ]
+  },
+  {
+   "map": "coord_ring",
+   "partner": "plain",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    183327,
+    183329,
+    183331
+   ],
+   "orders": [
+    14,
+    11,
+    13
+   ]
+  },
+  {
+   "map": "coord_ring",
+   "partner": "plain",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    183327,
+    183329,
+    183331
+   ],
+   "orders": [
+    14,
+    11,
+    13
+   ]
+  },
+  {
+   "map": "coord_ring",
+   "partner": "plain",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    183328,
+    183330,
+    183332
+   ],
+   "orders": [
+    13,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "coord_ring",
+   "partner": "plain",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    183328,
+    183330,
+    183332
+   ],
+   "orders": [
+    13,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "coord_ring",
+   "partner": "plain",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    183328,
+    183330,
+    183332
+   ],
+   "orders": [
+    13,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "coord_ring",
+   "partner": "plain",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    183328,
+    183330,
+    183332
+   ],
+   "orders": [
+    13,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "coord_ring",
+   "partner": "plain",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    183328,
+    183330,
+    183332
+   ],
+   "orders": [
+    13,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "asymm_advantages",
+   "partner": "team",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    183927,
+    183929,
+    183931
+   ],
+   "orders": [
+    16,
+    17,
+    17
+   ]
+  },
+  {
+   "map": "asymm_advantages",
+   "partner": "team",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    183927,
+    183929,
+    183931
+   ],
+   "orders": [
+    16,
+    17,
+    17
+   ]
+  },
+  {
+   "map": "asymm_advantages",
+   "partner": "team",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    183927,
+    183929,
+    183931
+   ],
+   "orders": [
+    16,
+    17,
+    17
+   ]
+  },
+  {
+   "map": "asymm_advantages",
+   "partner": "team",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    183927,
+    183929,
+    183931
+   ],
+   "orders": [
+    16,
+    17,
+    17
+   ]
+  },
+  {
+   "map": "asymm_advantages",
+   "partner": "team",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    183927,
+    183929,
+    183931
+   ],
+   "orders": [
+    16,
+    17,
+    17
+   ]
+  },
+  {
+   "map": "asymm_advantages",
+   "partner": "team",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    183928,
+    183930,
+    183932
+   ],
+   "orders": [
+    19,
+    18,
+    17
+   ]
+  },
+  {
+   "map": "asymm_advantages",
+   "partner": "team",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    183928,
+    183930,
+    183932
+   ],
+   "orders": [
+    19,
+    18,
+    17
+   ]
+  },
+  {
+   "map": "asymm_advantages",
+   "partner": "team",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    183928,
+    183930,
+    183932
+   ],
+   "orders": [
+    19,
+    18,
+    17
+   ]
+  },
+  {
+   "map": "asymm_advantages",
+   "partner": "team",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    183928,
+    183930,
+    183932
+   ],
+   "orders": [
+    19,
+    18,
+    17
+   ]
+  },
+  {
+   "map": "asymm_advantages",
+   "partner": "team",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    183928,
+    183930,
+    183932
+   ],
+   "orders": [
+    19,
+    18,
+    17
+   ]
+  },
+  {
+   "map": "asymm_advantages",
+   "partner": "neural",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    183927,
+    183929,
+    183931
+   ],
+   "orders": [
+    17,
+    18,
+    17
+   ]
+  },
+  {
+   "map": "asymm_advantages",
+   "partner": "neural",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    183927,
+    183929,
+    183931
+   ],
+   "orders": [
+    17,
+    18,
+    17
+   ]
+  },
+  {
+   "map": "asymm_advantages",
+   "partner": "neural",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    183927,
+    183929,
+    183931
+   ],
+   "orders": [
+    17,
+    19,
+    17
+   ]
+  },
+  {
+   "map": "asymm_advantages",
+   "partner": "neural",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    183927,
+    183929,
+    183931
+   ],
+   "orders": [
+    17,
+    19,
+    17
+   ]
+  },
+  {
+   "map": "asymm_advantages",
+   "partner": "neural",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    183927,
+    183929,
+    183931
+   ],
+   "orders": [
+    17,
+    19,
+    17
+   ]
+  },
+  {
+   "map": "asymm_advantages",
+   "partner": "neural",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    183928,
+    183930,
+    183932
+   ],
+   "orders": [
+    21,
+    20,
+    19
+   ]
+  },
+  {
+   "map": "asymm_advantages",
+   "partner": "neural",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    183928,
+    183930,
+    183932
+   ],
+   "orders": [
+    21,
+    20,
+    19
+   ]
+  },
+  {
+   "map": "asymm_advantages",
+   "partner": "neural",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    183928,
+    183930,
+    183932
+   ],
+   "orders": [
+    21,
+    20,
+    19
+   ]
+  },
+  {
+   "map": "asymm_advantages",
+   "partner": "neural",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    183928,
+    183930,
+    183932
+   ],
+   "orders": [
+    21,
+    20,
+    19
+   ]
+  },
+  {
+   "map": "asymm_advantages",
+   "partner": "neural",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    183928,
+    183930,
+    183932
+   ],
+   "orders": [
+    21,
+    20,
+    19
+   ]
+  },
+  {
+   "map": "asymm_advantages",
+   "partner": "direct",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    183927,
+    183929,
+    183931
+   ],
+   "orders": [
+    17,
+    19,
+    17
+   ]
+  },
+  {
+   "map": "asymm_advantages",
+   "partner": "direct",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    183927,
+    183929,
+    183931
+   ],
+   "orders": [
+    17,
+    19,
+    17
+   ]
+  },
+  {
+   "map": "asymm_advantages",
+   "partner": "direct",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    183927,
+    183929,
+    183931
+   ],
+   "orders": [
+    17,
+    19,
+    17
+   ]
+  },
+  {
+   "map": "asymm_advantages",
+   "partner": "direct",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    183927,
+    183929,
+    183931
+   ],
+   "orders": [
+    17,
+    19,
+    17
+   ]
+  },
+  {
+   "map": "asymm_advantages",
+   "partner": "direct",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    183927,
+    183929,
+    183931
+   ],
+   "orders": [
+    17,
+    19,
+    17
+   ]
+  },
+  {
+   "map": "asymm_advantages",
+   "partner": "direct",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    183928,
+    183930,
+    183932
+   ],
+   "orders": [
+    18,
+    17,
+    19
+   ]
+  },
+  {
+   "map": "asymm_advantages",
+   "partner": "direct",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    183928,
+    183930,
+    183932
+   ],
+   "orders": [
+    18,
+    17,
+    19
+   ]
+  },
+  {
+   "map": "asymm_advantages",
+   "partner": "direct",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    183928,
+    183930,
+    183932
+   ],
+   "orders": [
+    18,
+    17,
+    19
+   ]
+  },
+  {
+   "map": "asymm_advantages",
+   "partner": "direct",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    183928,
+    183930,
+    183932
+   ],
+   "orders": [
+    18,
+    17,
+    18
+   ]
+  },
+  {
+   "map": "asymm_advantages",
+   "partner": "direct",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    183928,
+    183930,
+    183932
+   ],
+   "orders": [
+    18,
+    17,
+    19
+   ]
+  },
+  {
+   "map": "asymm_advantages",
+   "partner": "plain",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    183927,
+    183929,
+    183931
+   ],
+   "orders": [
+    19,
+    19,
+    16
+   ]
+  },
+  {
+   "map": "asymm_advantages",
+   "partner": "plain",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    183927,
+    183929,
+    183931
+   ],
+   "orders": [
+    19,
+    19,
+    16
+   ]
+  },
+  {
+   "map": "asymm_advantages",
+   "partner": "plain",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    183927,
+    183929,
+    183931
+   ],
+   "orders": [
+    19,
+    19,
+    16
+   ]
+  },
+  {
+   "map": "asymm_advantages",
+   "partner": "plain",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    183927,
+    183929,
+    183931
+   ],
+   "orders": [
+    19,
+    19,
+    16
+   ]
+  },
+  {
+   "map": "asymm_advantages",
+   "partner": "plain",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    183927,
+    183929,
+    183931
+   ],
+   "orders": [
+    19,
+    19,
+    16
+   ]
+  },
+  {
+   "map": "asymm_advantages",
+   "partner": "plain",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    183928,
+    183930,
+    183932
+   ],
+   "orders": [
+    18,
+    18,
+    17
+   ]
+  },
+  {
+   "map": "asymm_advantages",
+   "partner": "plain",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    183928,
+    183930,
+    183932
+   ],
+   "orders": [
+    18,
+    19,
+    17
+   ]
+  },
+  {
+   "map": "asymm_advantages",
+   "partner": "plain",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    183928,
+    183930,
+    183932
+   ],
+   "orders": [
+    18,
+    19,
+    17
+   ]
+  },
+  {
+   "map": "asymm_advantages",
+   "partner": "plain",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    183928,
+    183930,
+    183932
+   ],
+   "orders": [
+    18,
+    19,
+    17
+   ]
+  },
+  {
+   "map": "asymm_advantages",
+   "partner": "plain",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    183928,
+    183930,
+    183932
+   ],
+   "orders": [
+    18,
+    19,
+    17
+   ]
+  },
+  {
+   "map": "counter_circuit",
+   "partner": "team",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    184227,
+    184229,
+    184231
+   ],
+   "orders": [
+    9,
+    9,
+    8
+   ]
+  },
+  {
+   "map": "counter_circuit",
+   "partner": "team",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    184227,
+    184229,
+    184231
+   ],
+   "orders": [
+    9,
+    9,
+    8
+   ]
+  },
+  {
+   "map": "counter_circuit",
+   "partner": "team",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    184227,
+    184229,
+    184231
+   ],
+   "orders": [
+    9,
+    9,
+    8
+   ]
+  },
+  {
+   "map": "counter_circuit",
+   "partner": "team",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    184227,
+    184229,
+    184231
+   ],
+   "orders": [
+    9,
+    9,
+    8
+   ]
+  },
+  {
+   "map": "counter_circuit",
+   "partner": "team",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    184227,
+    184229,
+    184231
+   ],
+   "orders": [
+    9,
+    9,
+    8
+   ]
+  },
+  {
+   "map": "counter_circuit",
+   "partner": "team",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    184228,
+    184230,
+    184232
+   ],
+   "orders": [
+    10,
+    7,
+    8
+   ]
+  },
+  {
+   "map": "counter_circuit",
+   "partner": "team",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    184228,
+    184230,
+    184232
+   ],
+   "orders": [
+    10,
+    7,
+    9
+   ]
+  },
+  {
+   "map": "counter_circuit",
+   "partner": "team",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    184228,
+    184230,
+    184232
+   ],
+   "orders": [
+    10,
+    7,
+    8
+   ]
+  },
+  {
+   "map": "counter_circuit",
+   "partner": "team",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    184228,
+    184230,
+    184232
+   ],
+   "orders": [
+    10,
+    7,
+    9
+   ]
+  },
+  {
+   "map": "counter_circuit",
+   "partner": "team",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    184228,
+    184230,
+    184232
+   ],
+   "orders": [
+    10,
+    7,
+    8
+   ]
+  },
+  {
+   "map": "counter_circuit",
+   "partner": "neural",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    184227,
+    184229,
+    184231
+   ],
+   "orders": [
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "map": "counter_circuit",
+   "partner": "neural",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    184227,
+    184229,
+    184231
+   ],
+   "orders": [
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "map": "counter_circuit",
+   "partner": "neural",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    184227,
+    184229,
+    184231
+   ],
+   "orders": [
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "map": "counter_circuit",
+   "partner": "neural",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    184227,
+    184229,
+    184231
+   ],
+   "orders": [
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "map": "counter_circuit",
+   "partner": "neural",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    184227,
+    184229,
+    184231
+   ],
+   "orders": [
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "map": "counter_circuit",
+   "partner": "neural",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    184228,
+    184230,
+    184232
+   ],
+   "orders": [
+    6,
+    7,
+    7
+   ]
+  },
+  {
+   "map": "counter_circuit",
+   "partner": "neural",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    184228,
+    184230,
+    184232
+   ],
+   "orders": [
+    6,
+    7,
+    7
+   ]
+  },
+  {
+   "map": "counter_circuit",
+   "partner": "neural",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    184228,
+    184230,
+    184232
+   ],
+   "orders": [
+    6,
+    7,
+    7
+   ]
+  },
+  {
+   "map": "counter_circuit",
+   "partner": "neural",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    184228,
+    184230,
+    184232
+   ],
+   "orders": [
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "map": "counter_circuit",
+   "partner": "neural",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    184228,
+    184230,
+    184232
+   ],
+   "orders": [
+    6,
+    7,
+    7
+   ]
+  },
+  {
+   "map": "counter_circuit",
+   "partner": "direct",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    184227,
+    184229,
+    184231
+   ],
+   "orders": [
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "map": "counter_circuit",
+   "partner": "direct",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    184227,
+    184229,
+    184231
+   ],
+   "orders": [
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "map": "counter_circuit",
+   "partner": "direct",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    184227,
+    184229,
+    184231
+   ],
+   "orders": [
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "map": "counter_circuit",
+   "partner": "direct",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    184227,
+    184229,
+    184231
+   ],
+   "orders": [
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "map": "counter_circuit",
+   "partner": "direct",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    184227,
+    184229,
+    184231
+   ],
+   "orders": [
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "map": "counter_circuit",
+   "partner": "direct",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    184228,
+    184230,
+    184232
+   ],
+   "orders": [
+    8,
+    9,
+    7
+   ]
+  },
+  {
+   "map": "counter_circuit",
+   "partner": "direct",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    184228,
+    184230,
+    184232
+   ],
+   "orders": [
+    8,
+    9,
+    7
+   ]
+  },
+  {
+   "map": "counter_circuit",
+   "partner": "direct",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    184228,
+    184230,
+    184232
+   ],
+   "orders": [
+    8,
+    9,
+    7
+   ]
+  },
+  {
+   "map": "counter_circuit",
+   "partner": "direct",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    184228,
+    184230,
+    184232
+   ],
+   "orders": [
+    9,
+    9,
+    7
+   ]
+  },
+  {
+   "map": "counter_circuit",
+   "partner": "direct",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    184228,
+    184230,
+    184232
+   ],
+   "orders": [
+    8,
+    9,
+    7
+   ]
+  },
+  {
+   "map": "counter_circuit",
+   "partner": "plain",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    184227,
+    184229,
+    184231
+   ],
+   "orders": [
+    7,
+    9,
+    7
+   ]
+  },
+  {
+   "map": "counter_circuit",
+   "partner": "plain",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    184227,
+    184229,
+    184231
+   ],
+   "orders": [
+    7,
+    9,
+    7
+   ]
+  },
+  {
+   "map": "counter_circuit",
+   "partner": "plain",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    184227,
+    184229,
+    184231
+   ],
+   "orders": [
+    7,
+    9,
+    7
+   ]
+  },
+  {
+   "map": "counter_circuit",
+   "partner": "plain",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    184227,
+    184229,
+    184231
+   ],
+   "orders": [
+    7,
+    9,
+    7
+   ]
+  },
+  {
+   "map": "counter_circuit",
+   "partner": "plain",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    184227,
+    184229,
+    184231
+   ],
+   "orders": [
+    7,
+    9,
+    7
+   ]
+  },
+  {
+   "map": "counter_circuit",
+   "partner": "plain",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    184228,
+    184230,
+    184232
+   ],
+   "orders": [
+    8,
+    8,
+    7
+   ]
+  },
+  {
+   "map": "counter_circuit",
+   "partner": "plain",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    184228,
+    184230,
+    184232
+   ],
+   "orders": [
+    8,
+    8,
+    7
+   ]
+  },
+  {
+   "map": "counter_circuit",
+   "partner": "plain",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    184228,
+    184230,
+    184232
+   ],
+   "orders": [
+    8,
+    8,
+    7
+   ]
+  },
+  {
+   "map": "counter_circuit",
+   "partner": "plain",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    184228,
+    184230,
+    184232
+   ],
+   "orders": [
+    8,
+    8,
+    7
+   ]
+  },
+  {
+   "map": "counter_circuit",
+   "partner": "plain",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    184228,
+    184230,
+    184232
+   ],
+   "orders": [
+    8,
+    8,
+    7
+   ]
+  },
+  {
+   "map": "known-open",
+   "partner": "team",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    184527,
+    184529,
+    184531
+   ],
+   "orders": [
+    9,
+    9,
+    10
+   ]
+  },
+  {
+   "map": "known-open",
+   "partner": "team",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    184527,
+    184529,
+    184531
+   ],
+   "orders": [
+    9,
+    9,
+    10
+   ]
+  },
+  {
+   "map": "known-open",
+   "partner": "team",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    184527,
+    184529,
+    184531
+   ],
+   "orders": [
+    9,
+    9,
+    10
+   ]
+  },
+  {
+   "map": "known-open",
+   "partner": "team",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    184527,
+    184529,
+    184531
+   ],
+   "orders": [
+    9,
+    9,
+    10
+   ]
+  },
+  {
+   "map": "known-open",
+   "partner": "team",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    184527,
+    184529,
+    184531
+   ],
+   "orders": [
+    9,
+    9,
+    10
+   ]
+  },
+  {
+   "map": "known-open",
+   "partner": "team",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    184528,
+    184530,
+    184532
+   ],
+   "orders": [
+    9,
+    10,
+    10
+   ]
+  },
+  {
+   "map": "known-open",
+   "partner": "team",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    184528,
+    184530,
+    184532
+   ],
+   "orders": [
+    9,
+    10,
+    10
+   ]
+  },
+  {
+   "map": "known-open",
+   "partner": "team",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    184528,
+    184530,
+    184532
+   ],
+   "orders": [
+    9,
+    10,
+    10
+   ]
+  },
+  {
+   "map": "known-open",
+   "partner": "team",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    184528,
+    184530,
+    184532
+   ],
+   "orders": [
+    9,
+    10,
+    10
+   ]
+  },
+  {
+   "map": "known-open",
+   "partner": "team",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    184528,
+    184530,
+    184532
+   ],
+   "orders": [
+    9,
+    10,
+    10
+   ]
+  },
+  {
+   "map": "known-open",
+   "partner": "neural",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    184527,
+    184529,
+    184531
+   ],
+   "orders": [
+    10,
+    9,
+    10
+   ]
+  },
+  {
+   "map": "known-open",
+   "partner": "neural",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    184527,
+    184529,
+    184531
+   ],
+   "orders": [
+    10,
+    9,
+    10
+   ]
+  },
+  {
+   "map": "known-open",
+   "partner": "neural",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    184527,
+    184529,
+    184531
+   ],
+   "orders": [
+    10,
+    9,
+    10
+   ]
+  },
+  {
+   "map": "known-open",
+   "partner": "neural",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    184527,
+    184529,
+    184531
+   ],
+   "orders": [
+    10,
+    9,
+    10
+   ]
+  },
+  {
+   "map": "known-open",
+   "partner": "neural",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    184527,
+    184529,
+    184531
+   ],
+   "orders": [
+    10,
+    9,
+    10
+   ]
+  },
+  {
+   "map": "known-open",
+   "partner": "neural",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    184528,
+    184530,
+    184532
+   ],
+   "orders": [
+    10,
+    10,
+    9
+   ]
+  },
+  {
+   "map": "known-open",
+   "partner": "neural",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    184528,
+    184530,
+    184532
+   ],
+   "orders": [
+    10,
+    10,
+    9
+   ]
+  },
+  {
+   "map": "known-open",
+   "partner": "neural",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    184528,
+    184530,
+    184532
+   ],
+   "orders": [
+    10,
+    10,
+    9
+   ]
+  },
+  {
+   "map": "known-open",
+   "partner": "neural",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    184528,
+    184530,
+    184532
+   ],
+   "orders": [
+    10,
+    9,
+    9
+   ]
+  },
+  {
+   "map": "known-open",
+   "partner": "neural",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    184528,
+    184530,
+    184532
+   ],
+   "orders": [
+    10,
+    10,
+    9
+   ]
+  },
+  {
+   "map": "known-open",
+   "partner": "direct",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    184527,
+    184529,
+    184531
+   ],
+   "orders": [
+    10,
+    10,
+    9
+   ]
+  },
+  {
+   "map": "known-open",
+   "partner": "direct",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    184527,
+    184529,
+    184531
+   ],
+   "orders": [
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "map": "known-open",
+   "partner": "direct",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    184527,
+    184529,
+    184531
+   ],
+   "orders": [
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "map": "known-open",
+   "partner": "direct",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    184527,
+    184529,
+    184531
+   ],
+   "orders": [
+    9,
+    10,
+    10
+   ]
+  },
+  {
+   "map": "known-open",
+   "partner": "direct",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    184527,
+    184529,
+    184531
+   ],
+   "orders": [
+    10,
+    10,
+    9
+   ]
+  },
+  {
+   "map": "known-open",
+   "partner": "direct",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    184528,
+    184530,
+    184532
+   ],
+   "orders": [
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "map": "known-open",
+   "partner": "direct",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    184528,
+    184530,
+    184532
+   ],
+   "orders": [
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "map": "known-open",
+   "partner": "direct",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    184528,
+    184530,
+    184532
+   ],
+   "orders": [
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "map": "known-open",
+   "partner": "direct",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    184528,
+    184530,
+    184532
+   ],
+   "orders": [
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "map": "known-open",
+   "partner": "direct",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    184528,
+    184530,
+    184532
+   ],
+   "orders": [
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "map": "known-open",
+   "partner": "plain",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    184527,
+    184529,
+    184531
+   ],
+   "orders": [
+    10,
+    10,
+    9
+   ]
+  },
+  {
+   "map": "known-open",
+   "partner": "plain",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    184527,
+    184529,
+    184531
+   ],
+   "orders": [
+    10,
+    10,
+    9
+   ]
+  },
+  {
+   "map": "known-open",
+   "partner": "plain",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    184527,
+    184529,
+    184531
+   ],
+   "orders": [
+    10,
+    10,
+    9
+   ]
+  },
+  {
+   "map": "known-open",
+   "partner": "plain",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    184527,
+    184529,
+    184531
+   ],
+   "orders": [
+    10,
+    10,
+    9
+   ]
+  },
+  {
+   "map": "known-open",
+   "partner": "plain",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    184527,
+    184529,
+    184531
+   ],
+   "orders": [
+    10,
+    10,
+    9
+   ]
+  },
+  {
+   "map": "known-open",
+   "partner": "plain",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    184528,
+    184530,
+    184532
+   ],
+   "orders": [
+    9,
+    10,
+    10
+   ]
+  },
+  {
+   "map": "known-open",
+   "partner": "plain",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    184528,
+    184530,
+    184532
+   ],
+   "orders": [
+    10,
+    9,
+    10
+   ]
+  },
+  {
+   "map": "known-open",
+   "partner": "plain",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    184528,
+    184530,
+    184532
+   ],
+   "orders": [
+    9,
+    10,
+    10
+   ]
+  },
+  {
+   "map": "known-open",
+   "partner": "plain",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    184528,
+    184530,
+    184532
+   ],
+   "orders": [
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "map": "known-open",
+   "partner": "plain",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    184528,
+    184530,
+    184532
+   ],
+   "orders": [
+    9,
+    10,
+    10
+   ]
+  },
+  {
+   "map": "known-ring",
+   "partner": "team",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    184827,
+    184829,
+    184831
+   ],
+   "orders": [
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "map": "known-ring",
+   "partner": "team",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    184827,
+    184829,
+    184831
+   ],
+   "orders": [
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "map": "known-ring",
+   "partner": "team",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    184827,
+    184829,
+    184831
+   ],
+   "orders": [
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "map": "known-ring",
+   "partner": "team",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    184827,
+    184829,
+    184831
+   ],
+   "orders": [
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "map": "known-ring",
+   "partner": "team",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    184827,
+    184829,
+    184831
+   ],
+   "orders": [
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "map": "known-ring",
+   "partner": "team",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    184828,
+    184830,
+    184832
+   ],
+   "orders": [
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "map": "known-ring",
+   "partner": "team",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    184828,
+    184830,
+    184832
+   ],
+   "orders": [
+    9,
+    8,
+    11
+   ]
+  },
+  {
+   "map": "known-ring",
+   "partner": "team",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    184828,
+    184830,
+    184832
+   ],
+   "orders": [
+    9,
+    8,
+    11
+   ]
+  },
+  {
+   "map": "known-ring",
+   "partner": "team",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    184828,
+    184830,
+    184832
+   ],
+   "orders": [
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "map": "known-ring",
+   "partner": "team",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    184828,
+    184830,
+    184832
+   ],
+   "orders": [
+    9,
+    9,
+    11
+   ]
+  },
+  {
+   "map": "known-ring",
+   "partner": "neural",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    184827,
+    184829,
+    184831
+   ],
+   "orders": [
+    8,
+    8,
+    10
+   ]
+  },
+  {
+   "map": "known-ring",
+   "partner": "neural",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    184827,
+    184829,
+    184831
+   ],
+   "orders": [
+    8,
+    8,
+    10
+   ]
+  },
+  {
+   "map": "known-ring",
+   "partner": "neural",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    184827,
+    184829,
+    184831
+   ],
+   "orders": [
+    8,
+    8,
+    10
+   ]
+  },
+  {
+   "map": "known-ring",
+   "partner": "neural",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    184827,
+    184829,
+    184831
+   ],
+   "orders": [
+    8,
+    8,
+    10
+   ]
+  },
+  {
+   "map": "known-ring",
+   "partner": "neural",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    184827,
+    184829,
+    184831
+   ],
+   "orders": [
+    8,
+    8,
+    10
+   ]
+  },
+  {
+   "map": "known-ring",
+   "partner": "neural",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    184828,
+    184830,
+    184832
+   ],
+   "orders": [
+    11,
+    11,
+    9
+   ]
+  },
+  {
+   "map": "known-ring",
+   "partner": "neural",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    184828,
+    184830,
+    184832
+   ],
+   "orders": [
+    11,
+    11,
+    9
+   ]
+  },
+  {
+   "map": "known-ring",
+   "partner": "neural",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    184828,
+    184830,
+    184832
+   ],
+   "orders": [
+    11,
+    11,
+    9
+   ]
+  },
+  {
+   "map": "known-ring",
+   "partner": "neural",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    184828,
+    184830,
+    184832
+   ],
+   "orders": [
+    11,
+    10,
+    9
+   ]
+  },
+  {
+   "map": "known-ring",
+   "partner": "neural",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    184828,
+    184830,
+    184832
+   ],
+   "orders": [
+    11,
+    11,
+    9
+   ]
+  },
+  {
+   "map": "known-ring",
+   "partner": "direct",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    184827,
+    184829,
+    184831
+   ],
+   "orders": [
+    9,
+    10,
+    8
+   ]
+  },
+  {
+   "map": "known-ring",
+   "partner": "direct",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    184827,
+    184829,
+    184831
+   ],
+   "orders": [
+    9,
+    10,
+    8
+   ]
+  },
+  {
+   "map": "known-ring",
+   "partner": "direct",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    184827,
+    184829,
+    184831
+   ],
+   "orders": [
+    9,
+    10,
+    8
+   ]
+  },
+  {
+   "map": "known-ring",
+   "partner": "direct",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    184827,
+    184829,
+    184831
+   ],
+   "orders": [
+    9,
+    10,
+    8
+   ]
+  },
+  {
+   "map": "known-ring",
+   "partner": "direct",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    184827,
+    184829,
+    184831
+   ],
+   "orders": [
+    9,
+    10,
+    8
+   ]
+  },
+  {
+   "map": "known-ring",
+   "partner": "direct",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    184828,
+    184830,
+    184832
+   ],
+   "orders": [
+    10,
+    10,
+    11
+   ]
+  },
+  {
+   "map": "known-ring",
+   "partner": "direct",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    184828,
+    184830,
+    184832
+   ],
+   "orders": [
+    11,
+    10,
+    11
+   ]
+  },
+  {
+   "map": "known-ring",
+   "partner": "direct",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    184828,
+    184830,
+    184832
+   ],
+   "orders": [
+    10,
+    10,
+    11
+   ]
+  },
+  {
+   "map": "known-ring",
+   "partner": "direct",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    184828,
+    184830,
+    184832
+   ],
+   "orders": [
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "map": "known-ring",
+   "partner": "direct",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    184828,
+    184830,
+    184832
+   ],
+   "orders": [
+    10,
+    10,
+    11
+   ]
+  },
+  {
+   "map": "known-ring",
+   "partner": "plain",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    184827,
+    184829,
+    184831
+   ],
+   "orders": [
+    10,
+    8,
+    10
+   ]
+  },
+  {
+   "map": "known-ring",
+   "partner": "plain",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    184827,
+    184829,
+    184831
+   ],
+   "orders": [
+    10,
+    8,
+    10
+   ]
+  },
+  {
+   "map": "known-ring",
+   "partner": "plain",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    184827,
+    184829,
+    184831
+   ],
+   "orders": [
+    10,
+    8,
+    10
+   ]
+  },
+  {
+   "map": "known-ring",
+   "partner": "plain",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    184827,
+    184829,
+    184831
+   ],
+   "orders": [
+    10,
+    8,
+    10
+   ]
+  },
+  {
+   "map": "known-ring",
+   "partner": "plain",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    184827,
+    184829,
+    184831
+   ],
+   "orders": [
+    10,
+    8,
+    10
+   ]
+  },
+  {
+   "map": "known-ring",
+   "partner": "plain",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    184828,
+    184830,
+    184832
+   ],
+   "orders": [
+    9,
+    8,
+    9
+   ]
+  },
+  {
+   "map": "known-ring",
+   "partner": "plain",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    184828,
+    184830,
+    184832
+   ],
+   "orders": [
+    9,
+    8,
+    9
+   ]
+  },
+  {
+   "map": "known-ring",
+   "partner": "plain",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    184828,
+    184830,
+    184832
+   ],
+   "orders": [
+    9,
+    8,
+    9
+   ]
+  },
+  {
+   "map": "known-ring",
+   "partner": "plain",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    184828,
+    184830,
+    184832
+   ],
+   "orders": [
+    9,
+    8,
+    9
+   ]
+  },
+  {
+   "map": "known-ring",
+   "partner": "plain",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    184828,
+    184830,
+    184832
+   ],
+   "orders": [
+    9,
+    8,
+    9
+   ]
+  },
+  {
+   "map": "known-bottleneck",
+   "partner": "team",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    185127,
+    185129,
+    185131
+   ],
+   "orders": [
+    11,
+    10,
+    10
+   ]
+  },
+  {
+   "map": "known-bottleneck",
+   "partner": "team",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    185127,
+    185129,
+    185131
+   ],
+   "orders": [
+    11,
+    10,
+    11
+   ]
+  },
+  {
+   "map": "known-bottleneck",
+   "partner": "team",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    185127,
+    185129,
+    185131
+   ],
+   "orders": [
+    11,
+    10,
+    11
+   ]
+  },
+  {
+   "map": "known-bottleneck",
+   "partner": "team",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    185127,
+    185129,
+    185131
+   ],
+   "orders": [
+    11,
+    10,
+    11
+   ]
+  },
+  {
+   "map": "known-bottleneck",
+   "partner": "team",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    185127,
+    185129,
+    185131
+   ],
+   "orders": [
+    11,
+    10,
+    10
+   ]
+  },
+  {
+   "map": "known-bottleneck",
+   "partner": "team",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    185128,
+    185130,
+    185132
+   ],
+   "orders": [
+    10,
+    10,
+    11
+   ]
+  },
+  {
+   "map": "known-bottleneck",
+   "partner": "team",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    185128,
+    185130,
+    185132
+   ],
+   "orders": [
+    10,
+    10,
+    11
+   ]
+  },
+  {
+   "map": "known-bottleneck",
+   "partner": "team",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    185128,
+    185130,
+    185132
+   ],
+   "orders": [
+    10,
+    10,
+    11
+   ]
+  },
+  {
+   "map": "known-bottleneck",
+   "partner": "team",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    185128,
+    185130,
+    185132
+   ],
+   "orders": [
+    10,
+    10,
+    11
+   ]
+  },
+  {
+   "map": "known-bottleneck",
+   "partner": "team",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    185128,
+    185130,
+    185132
+   ],
+   "orders": [
+    10,
+    10,
+    11
+   ]
+  },
+  {
+   "map": "known-bottleneck",
+   "partner": "neural",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    185127,
+    185129,
+    185131
+   ],
+   "orders": [
+    11,
+    8,
+    11
+   ]
+  },
+  {
+   "map": "known-bottleneck",
+   "partner": "neural",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    185127,
+    185129,
+    185131
+   ],
+   "orders": [
+    11,
+    8,
+    11
+   ]
+  },
+  {
+   "map": "known-bottleneck",
+   "partner": "neural",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    185127,
+    185129,
+    185131
+   ],
+   "orders": [
+    11,
+    8,
+    11
+   ]
+  },
+  {
+   "map": "known-bottleneck",
+   "partner": "neural",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    185127,
+    185129,
+    185131
+   ],
+   "orders": [
+    11,
+    8,
+    10
+   ]
+  },
+  {
+   "map": "known-bottleneck",
+   "partner": "neural",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    185127,
+    185129,
+    185131
+   ],
+   "orders": [
+    11,
+    8,
+    11
+   ]
+  },
+  {
+   "map": "known-bottleneck",
+   "partner": "neural",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    185128,
+    185130,
+    185132
+   ],
+   "orders": [
+    11,
+    11,
+    11
+   ]
+  },
+  {
+   "map": "known-bottleneck",
+   "partner": "neural",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    185128,
+    185130,
+    185132
+   ],
+   "orders": [
+    10,
+    11,
+    11
+   ]
+  },
+  {
+   "map": "known-bottleneck",
+   "partner": "neural",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    185128,
+    185130,
+    185132
+   ],
+   "orders": [
+    10,
+    11,
+    11
+   ]
+  },
+  {
+   "map": "known-bottleneck",
+   "partner": "neural",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    185128,
+    185130,
+    185132
+   ],
+   "orders": [
+    10,
+    11,
+    11
+   ]
+  },
+  {
+   "map": "known-bottleneck",
+   "partner": "neural",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    185128,
+    185130,
+    185132
+   ],
+   "orders": [
+    11,
+    11,
+    11
+   ]
+  },
+  {
+   "map": "known-bottleneck",
+   "partner": "direct",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    185127,
+    185129,
+    185131
+   ],
+   "orders": [
+    11,
+    11,
+    10
+   ]
+  },
+  {
+   "map": "known-bottleneck",
+   "partner": "direct",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    185127,
+    185129,
+    185131
+   ],
+   "orders": [
+    11,
+    11,
+    10
+   ]
+  },
+  {
+   "map": "known-bottleneck",
+   "partner": "direct",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    185127,
+    185129,
+    185131
+   ],
+   "orders": [
+    11,
+    11,
+    10
+   ]
+  },
+  {
+   "map": "known-bottleneck",
+   "partner": "direct",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    185127,
+    185129,
+    185131
+   ],
+   "orders": [
+    10,
+    11,
+    10
+   ]
+  },
+  {
+   "map": "known-bottleneck",
+   "partner": "direct",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    185127,
+    185129,
+    185131
+   ],
+   "orders": [
+    11,
+    11,
+    10
+   ]
+  },
+  {
+   "map": "known-bottleneck",
+   "partner": "direct",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    185128,
+    185130,
+    185132
+   ],
+   "orders": [
+    11,
+    10,
+    10
+   ]
+  },
+  {
+   "map": "known-bottleneck",
+   "partner": "direct",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    185128,
+    185130,
+    185132
+   ],
+   "orders": [
+    11,
+    11,
+    10
+   ]
+  },
+  {
+   "map": "known-bottleneck",
+   "partner": "direct",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    185128,
+    185130,
+    185132
+   ],
+   "orders": [
+    10,
+    11,
+    10
+   ]
+  },
+  {
+   "map": "known-bottleneck",
+   "partner": "direct",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    185128,
+    185130,
+    185132
+   ],
+   "orders": [
+    10,
+    11,
+    10
+   ]
+  },
+  {
+   "map": "known-bottleneck",
+   "partner": "direct",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    185128,
+    185130,
+    185132
+   ],
+   "orders": [
+    11,
+    10,
+    10
+   ]
+  },
+  {
+   "map": "known-bottleneck",
+   "partner": "plain",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    185127,
+    185129,
+    185131
+   ],
+   "orders": [
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "map": "known-bottleneck",
+   "partner": "plain",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    185127,
+    185129,
+    185131
+   ],
+   "orders": [
+    10,
+    10,
+    9
+   ]
+  },
+  {
+   "map": "known-bottleneck",
+   "partner": "plain",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    185127,
+    185129,
+    185131
+   ],
+   "orders": [
+    11,
+    10,
+    9
+   ]
+  },
+  {
+   "map": "known-bottleneck",
+   "partner": "plain",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    185127,
+    185129,
+    185131
+   ],
+   "orders": [
+    11,
+    10,
+    9
+   ]
+  },
+  {
+   "map": "known-bottleneck",
+   "partner": "plain",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    185127,
+    185129,
+    185131
+   ],
+   "orders": [
+    10,
+    10,
+    9
+   ]
+  },
+  {
+   "map": "known-bottleneck",
+   "partner": "plain",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    185128,
+    185130,
+    185132
+   ],
+   "orders": [
+    8,
+    9,
+    9
+   ]
+  },
+  {
+   "map": "known-bottleneck",
+   "partner": "plain",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    185128,
+    185130,
+    185132
+   ],
+   "orders": [
+    9,
+    9,
+    9
+   ]
+  },
+  {
+   "map": "known-bottleneck",
+   "partner": "plain",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    185128,
+    185130,
+    185132
+   ],
+   "orders": [
+    8,
+    9,
+    9
+   ]
+  },
+  {
+   "map": "known-bottleneck",
+   "partner": "plain",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    185128,
+    185130,
+    185132
+   ],
+   "orders": [
+    8,
+    8,
+    9
+   ]
+  },
+  {
+   "map": "known-bottleneck",
+   "partner": "plain",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    185128,
+    185130,
+    185132
+   ],
+   "orders": [
+    8,
+    9,
+    9
+   ]
+  },
+  {
+   "map": "known-multiroom",
+   "partner": "team",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    185727,
+    185729,
+    185731
+   ],
+   "orders": [
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "map": "known-multiroom",
+   "partner": "team",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    185727,
+    185729,
+    185731
+   ],
+   "orders": [
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "map": "known-multiroom",
+   "partner": "team",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    185727,
+    185729,
+    185731
+   ],
+   "orders": [
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "map": "known-multiroom",
+   "partner": "team",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    185727,
+    185729,
+    185731
+   ],
+   "orders": [
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "map": "known-multiroom",
+   "partner": "team",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    185727,
+    185729,
+    185731
+   ],
+   "orders": [
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "map": "known-multiroom",
+   "partner": "team",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    185728,
+    185730,
+    185732
+   ],
+   "orders": [
+    6,
+    7,
+    6
+   ]
+  },
+  {
+   "map": "known-multiroom",
+   "partner": "team",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    185728,
+    185730,
+    185732
+   ],
+   "orders": [
+    6,
+    7,
+    6
+   ]
+  },
+  {
+   "map": "known-multiroom",
+   "partner": "team",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    185728,
+    185730,
+    185732
+   ],
+   "orders": [
+    6,
+    7,
+    6
+   ]
+  },
+  {
+   "map": "known-multiroom",
+   "partner": "team",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    185728,
+    185730,
+    185732
+   ],
+   "orders": [
+    6,
+    7,
+    6
+   ]
+  },
+  {
+   "map": "known-multiroom",
+   "partner": "team",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    185728,
+    185730,
+    185732
+   ],
+   "orders": [
+    6,
+    7,
+    6
+   ]
+  },
+  {
+   "map": "known-multiroom",
+   "partner": "neural",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    185727,
+    185729,
+    185731
+   ],
+   "orders": [
+    5,
+    3,
+    5
+   ]
+  },
+  {
+   "map": "known-multiroom",
+   "partner": "neural",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    185727,
+    185729,
+    185731
+   ],
+   "orders": [
+    5,
+    3,
+    5
+   ]
+  },
+  {
+   "map": "known-multiroom",
+   "partner": "neural",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    185727,
+    185729,
+    185731
+   ],
+   "orders": [
+    5,
+    3,
+    5
+   ]
+  },
+  {
+   "map": "known-multiroom",
+   "partner": "neural",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    185727,
+    185729,
+    185731
+   ],
+   "orders": [
+    5,
+    3,
+    5
+   ]
+  },
+  {
+   "map": "known-multiroom",
+   "partner": "neural",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    185727,
+    185729,
+    185731
+   ],
+   "orders": [
+    5,
+    3,
+    5
+   ]
+  },
+  {
+   "map": "known-multiroom",
+   "partner": "neural",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    185728,
+    185730,
+    185732
+   ],
+   "orders": [
+    4,
+    5,
+    4
+   ]
+  },
+  {
+   "map": "known-multiroom",
+   "partner": "neural",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    185728,
+    185730,
+    185732
+   ],
+   "orders": [
+    4,
+    5,
+    4
+   ]
+  },
+  {
+   "map": "known-multiroom",
+   "partner": "neural",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    185728,
+    185730,
+    185732
+   ],
+   "orders": [
+    4,
+    5,
+    4
+   ]
+  },
+  {
+   "map": "known-multiroom",
+   "partner": "neural",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    185728,
+    185730,
+    185732
+   ],
+   "orders": [
+    4,
+    5,
+    4
+   ]
+  },
+  {
+   "map": "known-multiroom",
+   "partner": "neural",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    185728,
+    185730,
+    185732
+   ],
+   "orders": [
+    4,
+    5,
+    4
+   ]
+  },
+  {
+   "map": "known-multiroom",
+   "partner": "direct",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    185727,
+    185729,
+    185731
+   ],
+   "orders": [
+    6,
+    5,
+    6
+   ]
+  },
+  {
+   "map": "known-multiroom",
+   "partner": "direct",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    185727,
+    185729,
+    185731
+   ],
+   "orders": [
+    6,
+    5,
+    6
+   ]
+  },
+  {
+   "map": "known-multiroom",
+   "partner": "direct",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    185727,
+    185729,
+    185731
+   ],
+   "orders": [
+    6,
+    5,
+    6
+   ]
+  },
+  {
+   "map": "known-multiroom",
+   "partner": "direct",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    185727,
+    185729,
+    185731
+   ],
+   "orders": [
+    6,
+    5,
+    6
+   ]
+  },
+  {
+   "map": "known-multiroom",
+   "partner": "direct",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    185727,
+    185729,
+    185731
+   ],
+   "orders": [
+    6,
+    5,
+    6
+   ]
+  },
+  {
+   "map": "known-multiroom",
+   "partner": "direct",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    185728,
+    185730,
+    185732
+   ],
+   "orders": [
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "map": "known-multiroom",
+   "partner": "direct",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    185728,
+    185730,
+    185732
+   ],
+   "orders": [
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "map": "known-multiroom",
+   "partner": "direct",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    185728,
+    185730,
+    185732
+   ],
+   "orders": [
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "map": "known-multiroom",
+   "partner": "direct",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    185728,
+    185730,
+    185732
+   ],
+   "orders": [
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "map": "known-multiroom",
+   "partner": "direct",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    185728,
+    185730,
+    185732
+   ],
+   "orders": [
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "map": "known-multiroom",
+   "partner": "plain",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    185727,
+    185729,
+    185731
+   ],
+   "orders": [
+    6,
+    7,
+    5
+   ]
+  },
+  {
+   "map": "known-multiroom",
+   "partner": "plain",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    185727,
+    185729,
+    185731
+   ],
+   "orders": [
+    6,
+    7,
+    5
+   ]
+  },
+  {
+   "map": "known-multiroom",
+   "partner": "plain",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    185727,
+    185729,
+    185731
+   ],
+   "orders": [
+    6,
+    7,
+    5
+   ]
+  },
+  {
+   "map": "known-multiroom",
+   "partner": "plain",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    185727,
+    185729,
+    185731
+   ],
+   "orders": [
+    6,
+    7,
+    5
+   ]
+  },
+  {
+   "map": "known-multiroom",
+   "partner": "plain",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    185727,
+    185729,
+    185731
+   ],
+   "orders": [
+    6,
+    7,
+    5
+   ]
+  },
+  {
+   "map": "known-multiroom",
+   "partner": "plain",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    185728,
+    185730,
+    185732
+   ],
+   "orders": [
+    7,
+    6,
+    7
+   ]
+  },
+  {
+   "map": "known-multiroom",
+   "partner": "plain",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    185728,
+    185730,
+    185732
+   ],
+   "orders": [
+    7,
+    6,
+    7
+   ]
+  },
+  {
+   "map": "known-multiroom",
+   "partner": "plain",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    185728,
+    185730,
+    185732
+   ],
+   "orders": [
+    7,
+    6,
+    7
+   ]
+  },
+  {
+   "map": "known-multiroom",
+   "partner": "plain",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    185728,
+    185730,
+    185732
+   ],
+   "orders": [
+    7,
+    6,
+    7
+   ]
+  },
+  {
+   "map": "known-multiroom",
+   "partner": "plain",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    185728,
+    185730,
+    185732
+   ],
+   "orders": [
+    7,
+    6,
+    7
+   ]
+  },
+  {
+   "map": "open-819034",
+   "partner": "team",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    186027,
+    186029,
+    186031
+   ],
+   "orders": [
+    9,
+    11,
+    11
+   ]
+  },
+  {
+   "map": "open-819034",
+   "partner": "team",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    186027,
+    186029,
+    186031
+   ],
+   "orders": [
+    9,
+    11,
+    11
+   ]
+  },
+  {
+   "map": "open-819034",
+   "partner": "team",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    186027,
+    186029,
+    186031
+   ],
+   "orders": [
+    9,
+    11,
+    11
+   ]
+  },
+  {
+   "map": "open-819034",
+   "partner": "team",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    186027,
+    186029,
+    186031
+   ],
+   "orders": [
+    10,
+    11,
+    11
+   ]
+  },
+  {
+   "map": "open-819034",
+   "partner": "team",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    186027,
+    186029,
+    186031
+   ],
+   "orders": [
+    9,
+    11,
+    11
+   ]
+  },
+  {
+   "map": "open-819034",
+   "partner": "team",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    186028,
+    186030,
+    186032
+   ],
+   "orders": [
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "map": "open-819034",
+   "partner": "team",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    186028,
+    186030,
+    186032
+   ],
+   "orders": [
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "map": "open-819034",
+   "partner": "team",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    186028,
+    186030,
+    186032
+   ],
+   "orders": [
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "map": "open-819034",
+   "partner": "team",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    186028,
+    186030,
+    186032
+   ],
+   "orders": [
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "map": "open-819034",
+   "partner": "team",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    186028,
+    186030,
+    186032
+   ],
+   "orders": [
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "map": "open-819034",
+   "partner": "neural",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    186027,
+    186029,
+    186031
+   ],
+   "orders": [
+    7,
+    9,
+    9
+   ]
+  },
+  {
+   "map": "open-819034",
+   "partner": "neural",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    186027,
+    186029,
+    186031
+   ],
+   "orders": [
+    8,
+    9,
+    9
+   ]
+  },
+  {
+   "map": "open-819034",
+   "partner": "neural",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    186027,
+    186029,
+    186031
+   ],
+   "orders": [
+    8,
+    9,
+    9
+   ]
+  },
+  {
+   "map": "open-819034",
+   "partner": "neural",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    186027,
+    186029,
+    186031
+   ],
+   "orders": [
+    8,
+    9,
+    9
+   ]
+  },
+  {
+   "map": "open-819034",
+   "partner": "neural",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    186027,
+    186029,
+    186031
+   ],
+   "orders": [
+    7,
+    9,
+    9
+   ]
+  },
+  {
+   "map": "open-819034",
+   "partner": "neural",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    186028,
+    186030,
+    186032
+   ],
+   "orders": [
+    9,
+    6,
+    10
+   ]
+  },
+  {
+   "map": "open-819034",
+   "partner": "neural",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    186028,
+    186030,
+    186032
+   ],
+   "orders": [
+    9,
+    7,
+    10
+   ]
+  },
+  {
+   "map": "open-819034",
+   "partner": "neural",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    186028,
+    186030,
+    186032
+   ],
+   "orders": [
+    9,
+    7,
+    10
+   ]
+  },
+  {
+   "map": "open-819034",
+   "partner": "neural",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    186028,
+    186030,
+    186032
+   ],
+   "orders": [
+    9,
+    7,
+    10
+   ]
+  },
+  {
+   "map": "open-819034",
+   "partner": "neural",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    186028,
+    186030,
+    186032
+   ],
+   "orders": [
+    9,
+    6,
+    10
+   ]
+  },
+  {
+   "map": "open-819034",
+   "partner": "direct",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    186027,
+    186029,
+    186031
+   ],
+   "orders": [
+    9,
+    9,
+    9
+   ]
+  },
+  {
+   "map": "open-819034",
+   "partner": "direct",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    186027,
+    186029,
+    186031
+   ],
+   "orders": [
+    9,
+    9,
+    9
+   ]
+  },
+  {
+   "map": "open-819034",
+   "partner": "direct",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    186027,
+    186029,
+    186031
+   ],
+   "orders": [
+    9,
+    9,
+    9
+   ]
+  },
+  {
+   "map": "open-819034",
+   "partner": "direct",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    186027,
+    186029,
+    186031
+   ],
+   "orders": [
+    10,
+    10,
+    9
+   ]
+  },
+  {
+   "map": "open-819034",
+   "partner": "direct",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    186027,
+    186029,
+    186031
+   ],
+   "orders": [
+    9,
+    9,
+    9
+   ]
+  },
+  {
+   "map": "open-819034",
+   "partner": "direct",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    186028,
+    186030,
+    186032
+   ],
+   "orders": [
+    10,
+    10,
+    9
+   ]
+  },
+  {
+   "map": "open-819034",
+   "partner": "direct",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    186028,
+    186030,
+    186032
+   ],
+   "orders": [
+    10,
+    10,
+    9
+   ]
+  },
+  {
+   "map": "open-819034",
+   "partner": "direct",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    186028,
+    186030,
+    186032
+   ],
+   "orders": [
+    10,
+    10,
+    9
+   ]
+  },
+  {
+   "map": "open-819034",
+   "partner": "direct",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    186028,
+    186030,
+    186032
+   ],
+   "orders": [
+    10,
+    10,
+    9
+   ]
+  },
+  {
+   "map": "open-819034",
+   "partner": "direct",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    186028,
+    186030,
+    186032
+   ],
+   "orders": [
+    10,
+    10,
+    9
+   ]
+  },
+  {
+   "map": "open-819034",
+   "partner": "plain",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    186027,
+    186029,
+    186031
+   ],
+   "orders": [
+    9,
+    10,
+    9
+   ]
+  },
+  {
+   "map": "open-819034",
+   "partner": "plain",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    186027,
+    186029,
+    186031
+   ],
+   "orders": [
+    9,
+    10,
+    9
+   ]
+  },
+  {
+   "map": "open-819034",
+   "partner": "plain",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    186027,
+    186029,
+    186031
+   ],
+   "orders": [
+    9,
+    10,
+    9
+   ]
+  },
+  {
+   "map": "open-819034",
+   "partner": "plain",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    186027,
+    186029,
+    186031
+   ],
+   "orders": [
+    9,
+    10,
+    9
+   ]
+  },
+  {
+   "map": "open-819034",
+   "partner": "plain",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    186027,
+    186029,
+    186031
+   ],
+   "orders": [
+    9,
+    10,
+    9
+   ]
+  },
+  {
+   "map": "open-819034",
+   "partner": "plain",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    186028,
+    186030,
+    186032
+   ],
+   "orders": [
+    10,
+    10,
+    11
+   ]
+  },
+  {
+   "map": "open-819034",
+   "partner": "plain",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    186028,
+    186030,
+    186032
+   ],
+   "orders": [
+    10,
+    10,
+    11
+   ]
+  },
+  {
+   "map": "open-819034",
+   "partner": "plain",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    186028,
+    186030,
+    186032
+   ],
+   "orders": [
+    10,
+    10,
+    11
+   ]
+  },
+  {
+   "map": "open-819034",
+   "partner": "plain",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    186028,
+    186030,
+    186032
+   ],
+   "orders": [
+    10,
+    10,
+    11
+   ]
+  },
+  {
+   "map": "open-819034",
+   "partner": "plain",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    186028,
+    186030,
+    186032
+   ],
+   "orders": [
+    10,
+    10,
+    11
+   ]
+  },
+  {
+   "map": "ring-819034",
+   "partner": "team",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    186327,
+    186329,
+    186331
+   ],
+   "orders": [
+    10,
+    14,
+    13
+   ]
+  },
+  {
+   "map": "ring-819034",
+   "partner": "team",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    186327,
+    186329,
+    186331
+   ],
+   "orders": [
+    10,
+    14,
+    13
+   ]
+  },
+  {
+   "map": "ring-819034",
+   "partner": "team",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    186327,
+    186329,
+    186331
+   ],
+   "orders": [
+    10,
+    14,
+    13
+   ]
+  },
+  {
+   "map": "ring-819034",
+   "partner": "team",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    186327,
+    186329,
+    186331
+   ],
+   "orders": [
+    10,
+    14,
+    13
+   ]
+  },
+  {
+   "map": "ring-819034",
+   "partner": "team",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    186327,
+    186329,
+    186331
+   ],
+   "orders": [
+    10,
+    14,
+    13
+   ]
+  },
+  {
+   "map": "ring-819034",
+   "partner": "team",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    186328,
+    186330,
+    186332
+   ],
+   "orders": [
+    13,
+    11,
+    10
+   ]
+  },
+  {
+   "map": "ring-819034",
+   "partner": "team",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    186328,
+    186330,
+    186332
+   ],
+   "orders": [
+    13,
+    11,
+    10
+   ]
+  },
+  {
+   "map": "ring-819034",
+   "partner": "team",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    186328,
+    186330,
+    186332
+   ],
+   "orders": [
+    13,
+    11,
+    10
+   ]
+  },
+  {
+   "map": "ring-819034",
+   "partner": "team",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    186328,
+    186330,
+    186332
+   ],
+   "orders": [
+    13,
+    12,
+    9
+   ]
+  },
+  {
+   "map": "ring-819034",
+   "partner": "team",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    186328,
+    186330,
+    186332
+   ],
+   "orders": [
+    13,
+    11,
+    10
+   ]
+  },
+  {
+   "map": "ring-819034",
+   "partner": "neural",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    186327,
+    186329,
+    186331
+   ],
+   "orders": [
+    8,
+    6,
+    9
+   ]
+  },
+  {
+   "map": "ring-819034",
+   "partner": "neural",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    186327,
+    186329,
+    186331
+   ],
+   "orders": [
+    8,
+    6,
+    9
+   ]
+  },
+  {
+   "map": "ring-819034",
+   "partner": "neural",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    186327,
+    186329,
+    186331
+   ],
+   "orders": [
+    8,
+    6,
+    9
+   ]
+  },
+  {
+   "map": "ring-819034",
+   "partner": "neural",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    186327,
+    186329,
+    186331
+   ],
+   "orders": [
+    9,
+    6,
+    9
+   ]
+  },
+  {
+   "map": "ring-819034",
+   "partner": "neural",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    186327,
+    186329,
+    186331
+   ],
+   "orders": [
+    8,
+    6,
+    9
+   ]
+  },
+  {
+   "map": "ring-819034",
+   "partner": "neural",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    186328,
+    186330,
+    186332
+   ],
+   "orders": [
+    8,
+    7,
+    7
+   ]
+  },
+  {
+   "map": "ring-819034",
+   "partner": "neural",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    186328,
+    186330,
+    186332
+   ],
+   "orders": [
+    8,
+    7,
+    7
+   ]
+  },
+  {
+   "map": "ring-819034",
+   "partner": "neural",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    186328,
+    186330,
+    186332
+   ],
+   "orders": [
+    8,
+    7,
+    7
+   ]
+  },
+  {
+   "map": "ring-819034",
+   "partner": "neural",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    186328,
+    186330,
+    186332
+   ],
+   "orders": [
+    8,
+    7,
+    7
+   ]
+  },
+  {
+   "map": "ring-819034",
+   "partner": "neural",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    186328,
+    186330,
+    186332
+   ],
+   "orders": [
+    8,
+    7,
+    7
+   ]
+  },
+  {
+   "map": "ring-819034",
+   "partner": "direct",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    186327,
+    186329,
+    186331
+   ],
+   "orders": [
+    10,
+    11,
+    10
+   ]
+  },
+  {
+   "map": "ring-819034",
+   "partner": "direct",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    186327,
+    186329,
+    186331
+   ],
+   "orders": [
+    10,
+    11,
+    10
+   ]
+  },
+  {
+   "map": "ring-819034",
+   "partner": "direct",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    186327,
+    186329,
+    186331
+   ],
+   "orders": [
+    10,
+    11,
+    10
+   ]
+  },
+  {
+   "map": "ring-819034",
+   "partner": "direct",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    186327,
+    186329,
+    186331
+   ],
+   "orders": [
+    10,
+    11,
+    10
+   ]
+  },
+  {
+   "map": "ring-819034",
+   "partner": "direct",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    186327,
+    186329,
+    186331
+   ],
+   "orders": [
+    9,
+    11,
+    10
+   ]
+  },
+  {
+   "map": "ring-819034",
+   "partner": "direct",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    186328,
+    186330,
+    186332
+   ],
+   "orders": [
+    9,
+    11,
+    9
+   ]
+  },
+  {
+   "map": "ring-819034",
+   "partner": "direct",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    186328,
+    186330,
+    186332
+   ],
+   "orders": [
+    9,
+    11,
+    9
+   ]
+  },
+  {
+   "map": "ring-819034",
+   "partner": "direct",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    186328,
+    186330,
+    186332
+   ],
+   "orders": [
+    9,
+    11,
+    9
+   ]
+  },
+  {
+   "map": "ring-819034",
+   "partner": "direct",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    186328,
+    186330,
+    186332
+   ],
+   "orders": [
+    9,
+    11,
+    9
+   ]
+  },
+  {
+   "map": "ring-819034",
+   "partner": "direct",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    186328,
+    186330,
+    186332
+   ],
+   "orders": [
+    9,
+    11,
+    9
+   ]
+  },
+  {
+   "map": "ring-819034",
+   "partner": "plain",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    186327,
+    186329,
+    186331
+   ],
+   "orders": [
+    7,
+    10,
+    8
+   ]
+  },
+  {
+   "map": "ring-819034",
+   "partner": "plain",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    186327,
+    186329,
+    186331
+   ],
+   "orders": [
+    7,
+    10,
+    8
+   ]
+  },
+  {
+   "map": "ring-819034",
+   "partner": "plain",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    186327,
+    186329,
+    186331
+   ],
+   "orders": [
+    7,
+    10,
+    8
+   ]
+  },
+  {
+   "map": "ring-819034",
+   "partner": "plain",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    186327,
+    186329,
+    186331
+   ],
+   "orders": [
+    8,
+    10,
+    8
+   ]
+  },
+  {
+   "map": "ring-819034",
+   "partner": "plain",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    186327,
+    186329,
+    186331
+   ],
+   "orders": [
+    7,
+    10,
+    8
+   ]
+  },
+  {
+   "map": "ring-819034",
+   "partner": "plain",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    186328,
+    186330,
+    186332
+   ],
+   "orders": [
+    8,
+    9,
+    7
+   ]
+  },
+  {
+   "map": "ring-819034",
+   "partner": "plain",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    186328,
+    186330,
+    186332
+   ],
+   "orders": [
+    8,
+    9,
+    7
+   ]
+  },
+  {
+   "map": "ring-819034",
+   "partner": "plain",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    186328,
+    186330,
+    186332
+   ],
+   "orders": [
+    8,
+    9,
+    7
+   ]
+  },
+  {
+   "map": "ring-819034",
+   "partner": "plain",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    186328,
+    186330,
+    186332
+   ],
+   "orders": [
+    8,
+    9,
+    7
+   ]
+  },
+  {
+   "map": "ring-819034",
+   "partner": "plain",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    186328,
+    186330,
+    186332
+   ],
+   "orders": [
+    8,
+    9,
+    7
+   ]
+  },
+  {
+   "map": "bottleneck-819034",
+   "partner": "team",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    186627,
+    186629,
+    186631
+   ],
+   "orders": [
+    7,
+    6,
+    7
+   ]
+  },
+  {
+   "map": "bottleneck-819034",
+   "partner": "team",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    186627,
+    186629,
+    186631
+   ],
+   "orders": [
+    7,
+    6,
+    7
+   ]
+  },
+  {
+   "map": "bottleneck-819034",
+   "partner": "team",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    186627,
+    186629,
+    186631
+   ],
+   "orders": [
+    7,
+    6,
+    7
+   ]
+  },
+  {
+   "map": "bottleneck-819034",
+   "partner": "team",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    186627,
+    186629,
+    186631
+   ],
+   "orders": [
+    7,
+    6,
+    7
+   ]
+  },
+  {
+   "map": "bottleneck-819034",
+   "partner": "team",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    186627,
+    186629,
+    186631
+   ],
+   "orders": [
+    7,
+    6,
+    7
+   ]
+  },
+  {
+   "map": "bottleneck-819034",
+   "partner": "team",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    186628,
+    186630,
+    186632
+   ],
+   "orders": [
+    6,
+    6,
+    9
+   ]
+  },
+  {
+   "map": "bottleneck-819034",
+   "partner": "team",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    186628,
+    186630,
+    186632
+   ],
+   "orders": [
+    5,
+    6,
+    9
+   ]
+  },
+  {
+   "map": "bottleneck-819034",
+   "partner": "team",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    186628,
+    186630,
+    186632
+   ],
+   "orders": [
+    5,
+    6,
+    9
+   ]
+  },
+  {
+   "map": "bottleneck-819034",
+   "partner": "team",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    186628,
+    186630,
+    186632
+   ],
+   "orders": [
+    5,
+    6,
+    9
+   ]
+  },
+  {
+   "map": "bottleneck-819034",
+   "partner": "team",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    186628,
+    186630,
+    186632
+   ],
+   "orders": [
+    6,
+    6,
+    9
+   ]
+  },
+  {
+   "map": "bottleneck-819034",
+   "partner": "neural",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    186627,
+    186629,
+    186631
+   ],
+   "orders": [
+    5,
+    3,
+    4
+   ]
+  },
+  {
+   "map": "bottleneck-819034",
+   "partner": "neural",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    186627,
+    186629,
+    186631
+   ],
+   "orders": [
+    5,
+    3,
+    4
+   ]
+  },
+  {
+   "map": "bottleneck-819034",
+   "partner": "neural",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    186627,
+    186629,
+    186631
+   ],
+   "orders": [
+    5,
+    3,
+    4
+   ]
+  },
+  {
+   "map": "bottleneck-819034",
+   "partner": "neural",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    186627,
+    186629,
+    186631
+   ],
+   "orders": [
+    5,
+    3,
+    4
+   ]
+  },
+  {
+   "map": "bottleneck-819034",
+   "partner": "neural",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    186627,
+    186629,
+    186631
+   ],
+   "orders": [
+    5,
+    3,
+    4
+   ]
+  },
+  {
+   "map": "bottleneck-819034",
+   "partner": "neural",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    186628,
+    186630,
+    186632
+   ],
+   "orders": [
+    5,
+    2,
+    3
+   ]
+  },
+  {
+   "map": "bottleneck-819034",
+   "partner": "neural",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    186628,
+    186630,
+    186632
+   ],
+   "orders": [
+    5,
+    2,
+    3
+   ]
+  },
+  {
+   "map": "bottleneck-819034",
+   "partner": "neural",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    186628,
+    186630,
+    186632
+   ],
+   "orders": [
+    5,
+    2,
+    3
+   ]
+  },
+  {
+   "map": "bottleneck-819034",
+   "partner": "neural",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    186628,
+    186630,
+    186632
+   ],
+   "orders": [
+    5,
+    2,
+    3
+   ]
+  },
+  {
+   "map": "bottleneck-819034",
+   "partner": "neural",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    186628,
+    186630,
+    186632
+   ],
+   "orders": [
+    5,
+    2,
+    3
+   ]
+  },
+  {
+   "map": "bottleneck-819034",
+   "partner": "direct",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    186627,
+    186629,
+    186631
+   ],
+   "orders": [
+    6,
+    5,
+    7
+   ]
+  },
+  {
+   "map": "bottleneck-819034",
+   "partner": "direct",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    186627,
+    186629,
+    186631
+   ],
+   "orders": [
+    6,
+    5,
+    7
+   ]
+  },
+  {
+   "map": "bottleneck-819034",
+   "partner": "direct",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    186627,
+    186629,
+    186631
+   ],
+   "orders": [
+    6,
+    5,
+    7
+   ]
+  },
+  {
+   "map": "bottleneck-819034",
+   "partner": "direct",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    186627,
+    186629,
+    186631
+   ],
+   "orders": [
+    6,
+    5,
+    7
+   ]
+  },
+  {
+   "map": "bottleneck-819034",
+   "partner": "direct",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    186627,
+    186629,
+    186631
+   ],
+   "orders": [
+    6,
+    5,
+    7
+   ]
+  },
+  {
+   "map": "bottleneck-819034",
+   "partner": "direct",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    186628,
+    186630,
+    186632
+   ],
+   "orders": [
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "map": "bottleneck-819034",
+   "partner": "direct",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    186628,
+    186630,
+    186632
+   ],
+   "orders": [
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "map": "bottleneck-819034",
+   "partner": "direct",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    186628,
+    186630,
+    186632
+   ],
+   "orders": [
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "map": "bottleneck-819034",
+   "partner": "direct",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    186628,
+    186630,
+    186632
+   ],
+   "orders": [
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "map": "bottleneck-819034",
+   "partner": "direct",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    186628,
+    186630,
+    186632
+   ],
+   "orders": [
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "map": "bottleneck-819034",
+   "partner": "plain",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    186627,
+    186629,
+    186631
+   ],
+   "orders": [
+    5,
+    2,
+    6
+   ]
+  },
+  {
+   "map": "bottleneck-819034",
+   "partner": "plain",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    186627,
+    186629,
+    186631
+   ],
+   "orders": [
+    5,
+    2,
+    6
+   ]
+  },
+  {
+   "map": "bottleneck-819034",
+   "partner": "plain",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    186627,
+    186629,
+    186631
+   ],
+   "orders": [
+    5,
+    2,
+    6
+   ]
+  },
+  {
+   "map": "bottleneck-819034",
+   "partner": "plain",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    186627,
+    186629,
+    186631
+   ],
+   "orders": [
+    5,
+    2,
+    6
+   ]
+  },
+  {
+   "map": "bottleneck-819034",
+   "partner": "plain",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    186627,
+    186629,
+    186631
+   ],
+   "orders": [
+    5,
+    2,
+    6
+   ]
+  },
+  {
+   "map": "bottleneck-819034",
+   "partner": "plain",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    186628,
+    186630,
+    186632
+   ],
+   "orders": [
+    5,
+    6,
+    6
+   ]
+  },
+  {
+   "map": "bottleneck-819034",
+   "partner": "plain",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    186628,
+    186630,
+    186632
+   ],
+   "orders": [
+    5,
+    6,
+    6
+   ]
+  },
+  {
+   "map": "bottleneck-819034",
+   "partner": "plain",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    186628,
+    186630,
+    186632
+   ],
+   "orders": [
+    5,
+    6,
+    6
+   ]
+  },
+  {
+   "map": "bottleneck-819034",
+   "partner": "plain",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    186628,
+    186630,
+    186632
+   ],
+   "orders": [
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "map": "bottleneck-819034",
+   "partner": "plain",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    186628,
+    186630,
+    186632
+   ],
+   "orders": [
+    5,
+    6,
+    6
+   ]
+  },
+  {
+   "map": "multiroom-819034",
+   "partner": "team",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    186927,
+    186929,
+    186931
+   ],
+   "orders": [
+    0,
+    3,
+    9
+   ]
+  },
+  {
+   "map": "multiroom-819034",
+   "partner": "team",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    186927,
+    186929,
+    186931
+   ],
+   "orders": [
+    0,
+    3,
+    9
+   ]
+  },
+  {
+   "map": "multiroom-819034",
+   "partner": "team",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    186927,
+    186929,
+    186931
+   ],
+   "orders": [
+    0,
+    3,
+    9
+   ]
+  },
+  {
+   "map": "multiroom-819034",
+   "partner": "team",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    186927,
+    186929,
+    186931
+   ],
+   "orders": [
+    0,
+    3,
+    9
+   ]
+  },
+  {
+   "map": "multiroom-819034",
+   "partner": "team",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    186927,
+    186929,
+    186931
+   ],
+   "orders": [
+    0,
+    3,
+    9
+   ]
+  },
+  {
+   "map": "multiroom-819034",
+   "partner": "team",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    186928,
+    186930,
+    186932
+   ],
+   "orders": [
+    6,
+    15,
+    6
+   ]
+  },
+  {
+   "map": "multiroom-819034",
+   "partner": "team",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    186928,
+    186930,
+    186932
+   ],
+   "orders": [
+    6,
+    14,
+    6
+   ]
+  },
+  {
+   "map": "multiroom-819034",
+   "partner": "team",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    186928,
+    186930,
+    186932
+   ],
+   "orders": [
+    6,
+    14,
+    6
+   ]
+  },
+  {
+   "map": "multiroom-819034",
+   "partner": "team",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    186928,
+    186930,
+    186932
+   ],
+   "orders": [
+    6,
+    14,
+    6
+   ]
+  },
+  {
+   "map": "multiroom-819034",
+   "partner": "team",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    186928,
+    186930,
+    186932
+   ],
+   "orders": [
+    6,
+    15,
+    6
+   ]
+  },
+  {
+   "map": "multiroom-819034",
+   "partner": "neural",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    186927,
+    186929,
+    186931
+   ],
+   "orders": [
+    9,
+    6,
+    9
+   ]
+  },
+  {
+   "map": "multiroom-819034",
+   "partner": "neural",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    186927,
+    186929,
+    186931
+   ],
+   "orders": [
+    9,
+    6,
+    9
+   ]
+  },
+  {
+   "map": "multiroom-819034",
+   "partner": "neural",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    186927,
+    186929,
+    186931
+   ],
+   "orders": [
+    9,
+    6,
+    9
+   ]
+  },
+  {
+   "map": "multiroom-819034",
+   "partner": "neural",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    186927,
+    186929,
+    186931
+   ],
+   "orders": [
+    9,
+    6,
+    9
+   ]
+  },
+  {
+   "map": "multiroom-819034",
+   "partner": "neural",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    186927,
+    186929,
+    186931
+   ],
+   "orders": [
+    9,
+    6,
+    9
+   ]
+  },
+  {
+   "map": "multiroom-819034",
+   "partner": "neural",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    186928,
+    186930,
+    186932
+   ],
+   "orders": [
+    8,
+    3,
+    9
+   ]
+  },
+  {
+   "map": "multiroom-819034",
+   "partner": "neural",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    186928,
+    186930,
+    186932
+   ],
+   "orders": [
+    8,
+    3,
+    9
+   ]
+  },
+  {
+   "map": "multiroom-819034",
+   "partner": "neural",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    186928,
+    186930,
+    186932
+   ],
+   "orders": [
+    8,
+    3,
+    9
+   ]
+  },
+  {
+   "map": "multiroom-819034",
+   "partner": "neural",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    186928,
+    186930,
+    186932
+   ],
+   "orders": [
+    8,
+    3,
+    9
+   ]
+  },
+  {
+   "map": "multiroom-819034",
+   "partner": "neural",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    186928,
+    186930,
+    186932
+   ],
+   "orders": [
+    8,
+    3,
+    9
+   ]
+  },
+  {
+   "map": "multiroom-819034",
+   "partner": "direct",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    186927,
+    186929,
+    186931
+   ],
+   "orders": [
+    0,
+    6,
+    6
+   ]
+  },
+  {
+   "map": "multiroom-819034",
+   "partner": "direct",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    186927,
+    186929,
+    186931
+   ],
+   "orders": [
+    0,
+    5,
+    7
+   ]
+  },
+  {
+   "map": "multiroom-819034",
+   "partner": "direct",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    186927,
+    186929,
+    186931
+   ],
+   "orders": [
+    0,
+    5,
+    7
+   ]
+  },
+  {
+   "map": "multiroom-819034",
+   "partner": "direct",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    186927,
+    186929,
+    186931
+   ],
+   "orders": [
+    0,
+    6,
+    7
+   ]
+  },
+  {
+   "map": "multiroom-819034",
+   "partner": "direct",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    186927,
+    186929,
+    186931
+   ],
+   "orders": [
+    0,
+    6,
+    6
+   ]
+  },
+  {
+   "map": "multiroom-819034",
+   "partner": "direct",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    186928,
+    186930,
+    186932
+   ],
+   "orders": [
+    7,
+    2,
+    6
+   ]
+  },
+  {
+   "map": "multiroom-819034",
+   "partner": "direct",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    186928,
+    186930,
+    186932
+   ],
+   "orders": [
+    7,
+    2,
+    6
+   ]
+  },
+  {
+   "map": "multiroom-819034",
+   "partner": "direct",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    186928,
+    186930,
+    186932
+   ],
+   "orders": [
+    7,
+    2,
+    6
+   ]
+  },
+  {
+   "map": "multiroom-819034",
+   "partner": "direct",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    186928,
+    186930,
+    186932
+   ],
+   "orders": [
+    8,
+    2,
+    6
+   ]
+  },
+  {
+   "map": "multiroom-819034",
+   "partner": "direct",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    186928,
+    186930,
+    186932
+   ],
+   "orders": [
+    7,
+    2,
+    6
+   ]
+  },
+  {
+   "map": "multiroom-819034",
+   "partner": "plain",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    186927,
+    186929,
+    186931
+   ],
+   "orders": [
+    4,
+    2,
+    8
+   ]
+  },
+  {
+   "map": "multiroom-819034",
+   "partner": "plain",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    186927,
+    186929,
+    186931
+   ],
+   "orders": [
+    4,
+    2,
+    8
+   ]
+  },
+  {
+   "map": "multiroom-819034",
+   "partner": "plain",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    186927,
+    186929,
+    186931
+   ],
+   "orders": [
+    4,
+    2,
+    8
+   ]
+  },
+  {
+   "map": "multiroom-819034",
+   "partner": "plain",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    186927,
+    186929,
+    186931
+   ],
+   "orders": [
+    4,
+    2,
+    8
+   ]
+  },
+  {
+   "map": "multiroom-819034",
+   "partner": "plain",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    186927,
+    186929,
+    186931
+   ],
+   "orders": [
+    4,
+    2,
+    8
+   ]
+  },
+  {
+   "map": "multiroom-819034",
+   "partner": "plain",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    186928,
+    186930,
+    186932
+   ],
+   "orders": [
+    8,
+    7,
+    6
+   ]
+  },
+  {
+   "map": "multiroom-819034",
+   "partner": "plain",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    186928,
+    186930,
+    186932
+   ],
+   "orders": [
+    8,
+    7,
+    6
+   ]
+  },
+  {
+   "map": "multiroom-819034",
+   "partner": "plain",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    186928,
+    186930,
+    186932
+   ],
+   "orders": [
+    8,
+    7,
+    6
+   ]
+  },
+  {
+   "map": "multiroom-819034",
+   "partner": "plain",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    186928,
+    186930,
+    186932
+   ],
+   "orders": [
+    8,
+    7,
+    6
+   ]
+  },
+  {
+   "map": "multiroom-819034",
+   "partner": "plain",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    186928,
+    186930,
+    186932
+   ],
+   "orders": [
+    8,
+    7,
+    6
+   ]
+  },
+  {
+   "map": "open-819035",
+   "partner": "team",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    187227,
+    187229,
+    187231
+   ],
+   "orders": [
+    14,
+    14,
+    16
+   ]
+  },
+  {
+   "map": "open-819035",
+   "partner": "team",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    187227,
+    187229,
+    187231
+   ],
+   "orders": [
+    14,
+    14,
+    16
+   ]
+  },
+  {
+   "map": "open-819035",
+   "partner": "team",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    187227,
+    187229,
+    187231
+   ],
+   "orders": [
+    14,
+    14,
+    16
+   ]
+  },
+  {
+   "map": "open-819035",
+   "partner": "team",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    187227,
+    187229,
+    187231
+   ],
+   "orders": [
+    13,
+    14,
+    16
+   ]
+  },
+  {
+   "map": "open-819035",
+   "partner": "team",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    187227,
+    187229,
+    187231
+   ],
+   "orders": [
+    14,
+    14,
+    16
+   ]
+  },
+  {
+   "map": "open-819035",
+   "partner": "team",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    187228,
+    187230,
+    187232
+   ],
+   "orders": [
+    16,
+    16,
+    16
+   ]
+  },
+  {
+   "map": "open-819035",
+   "partner": "team",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    187228,
+    187230,
+    187232
+   ],
+   "orders": [
+    16,
+    16,
+    16
+   ]
+  },
+  {
+   "map": "open-819035",
+   "partner": "team",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    187228,
+    187230,
+    187232
+   ],
+   "orders": [
+    16,
+    16,
+    16
+   ]
+  },
+  {
+   "map": "open-819035",
+   "partner": "team",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    187228,
+    187230,
+    187232
+   ],
+   "orders": [
+    16,
+    16,
+    16
+   ]
+  },
+  {
+   "map": "open-819035",
+   "partner": "team",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    187228,
+    187230,
+    187232
+   ],
+   "orders": [
+    16,
+    16,
+    16
+   ]
+  },
+  {
+   "map": "open-819035",
+   "partner": "neural",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    187227,
+    187229,
+    187231
+   ],
+   "orders": [
+    13,
+    13,
+    15
+   ]
+  },
+  {
+   "map": "open-819035",
+   "partner": "neural",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    187227,
+    187229,
+    187231
+   ],
+   "orders": [
+    13,
+    13,
+    15
+   ]
+  },
+  {
+   "map": "open-819035",
+   "partner": "neural",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    187227,
+    187229,
+    187231
+   ],
+   "orders": [
+    13,
+    13,
+    15
+   ]
+  },
+  {
+   "map": "open-819035",
+   "partner": "neural",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    187227,
+    187229,
+    187231
+   ],
+   "orders": [
+    13,
+    13,
+    15
+   ]
+  },
+  {
+   "map": "open-819035",
+   "partner": "neural",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    187227,
+    187229,
+    187231
+   ],
+   "orders": [
+    13,
+    13,
+    15
+   ]
+  },
+  {
+   "map": "open-819035",
+   "partner": "neural",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    187228,
+    187230,
+    187232
+   ],
+   "orders": [
+    14,
+    12,
+    6
+   ]
+  },
+  {
+   "map": "open-819035",
+   "partner": "neural",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    187228,
+    187230,
+    187232
+   ],
+   "orders": [
+    14,
+    12,
+    7
+   ]
+  },
+  {
+   "map": "open-819035",
+   "partner": "neural",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    187228,
+    187230,
+    187232
+   ],
+   "orders": [
+    14,
+    12,
+    6
+   ]
+  },
+  {
+   "map": "open-819035",
+   "partner": "neural",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    187228,
+    187230,
+    187232
+   ],
+   "orders": [
+    14,
+    12,
+    7
+   ]
+  },
+  {
+   "map": "open-819035",
+   "partner": "neural",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    187228,
+    187230,
+    187232
+   ],
+   "orders": [
+    14,
+    12,
+    6
+   ]
+  },
+  {
+   "map": "open-819035",
+   "partner": "direct",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    187227,
+    187229,
+    187231
+   ],
+   "orders": [
+    14,
+    15,
+    15
+   ]
+  },
+  {
+   "map": "open-819035",
+   "partner": "direct",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    187227,
+    187229,
+    187231
+   ],
+   "orders": [
+    14,
+    15,
+    14
+   ]
+  },
+  {
+   "map": "open-819035",
+   "partner": "direct",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    187227,
+    187229,
+    187231
+   ],
+   "orders": [
+    14,
+    15,
+    14
+   ]
+  },
+  {
+   "map": "open-819035",
+   "partner": "direct",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    187227,
+    187229,
+    187231
+   ],
+   "orders": [
+    14,
+    15,
+    14
+   ]
+  },
+  {
+   "map": "open-819035",
+   "partner": "direct",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    187227,
+    187229,
+    187231
+   ],
+   "orders": [
+    14,
+    15,
+    15
+   ]
+  },
+  {
+   "map": "open-819035",
+   "partner": "direct",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    187228,
+    187230,
+    187232
+   ],
+   "orders": [
+    15,
+    16,
+    15
+   ]
+  },
+  {
+   "map": "open-819035",
+   "partner": "direct",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    187228,
+    187230,
+    187232
+   ],
+   "orders": [
+    15,
+    16,
+    15
+   ]
+  },
+  {
+   "map": "open-819035",
+   "partner": "direct",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    187228,
+    187230,
+    187232
+   ],
+   "orders": [
+    15,
+    16,
+    15
+   ]
+  },
+  {
+   "map": "open-819035",
+   "partner": "direct",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    187228,
+    187230,
+    187232
+   ],
+   "orders": [
+    14,
+    16,
+    14
+   ]
+  },
+  {
+   "map": "open-819035",
+   "partner": "direct",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    187228,
+    187230,
+    187232
+   ],
+   "orders": [
+    15,
+    16,
+    15
+   ]
+  },
+  {
+   "map": "open-819035",
+   "partner": "plain",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    187227,
+    187229,
+    187231
+   ],
+   "orders": [
+    13,
+    12,
+    13
+   ]
+  },
+  {
+   "map": "open-819035",
+   "partner": "plain",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    187227,
+    187229,
+    187231
+   ],
+   "orders": [
+    13,
+    12,
+    13
+   ]
+  },
+  {
+   "map": "open-819035",
+   "partner": "plain",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    187227,
+    187229,
+    187231
+   ],
+   "orders": [
+    13,
+    12,
+    13
+   ]
+  },
+  {
+   "map": "open-819035",
+   "partner": "plain",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    187227,
+    187229,
+    187231
+   ],
+   "orders": [
+    13,
+    12,
+    13
+   ]
+  },
+  {
+   "map": "open-819035",
+   "partner": "plain",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    187227,
+    187229,
+    187231
+   ],
+   "orders": [
+    13,
+    12,
+    13
+   ]
+  },
+  {
+   "map": "open-819035",
+   "partner": "plain",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    187228,
+    187230,
+    187232
+   ],
+   "orders": [
+    16,
+    17,
+    14
+   ]
+  },
+  {
+   "map": "open-819035",
+   "partner": "plain",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    187228,
+    187230,
+    187232
+   ],
+   "orders": [
+    16,
+    17,
+    14
+   ]
+  },
+  {
+   "map": "open-819035",
+   "partner": "plain",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    187228,
+    187230,
+    187232
+   ],
+   "orders": [
+    16,
+    17,
+    14
+   ]
+  },
+  {
+   "map": "open-819035",
+   "partner": "plain",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    187228,
+    187230,
+    187232
+   ],
+   "orders": [
+    16,
+    17,
+    14
+   ]
+  },
+  {
+   "map": "open-819035",
+   "partner": "plain",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    187228,
+    187230,
+    187232
+   ],
+   "orders": [
+    16,
+    17,
+    14
+   ]
+  },
+  {
+   "map": "ring-819035",
+   "partner": "team",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    187527,
+    187529,
+    187531
+   ],
+   "orders": [
+    8,
+    9,
+    8
+   ]
+  },
+  {
+   "map": "ring-819035",
+   "partner": "team",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    187527,
+    187529,
+    187531
+   ],
+   "orders": [
+    8,
+    9,
+    8
+   ]
+  },
+  {
+   "map": "ring-819035",
+   "partner": "team",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    187527,
+    187529,
+    187531
+   ],
+   "orders": [
+    8,
+    9,
+    8
+   ]
+  },
+  {
+   "map": "ring-819035",
+   "partner": "team",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    187527,
+    187529,
+    187531
+   ],
+   "orders": [
+    8,
+    9,
+    8
+   ]
+  },
+  {
+   "map": "ring-819035",
+   "partner": "team",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    187527,
+    187529,
+    187531
+   ],
+   "orders": [
+    8,
+    9,
+    8
+   ]
+  },
+  {
+   "map": "ring-819035",
+   "partner": "team",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    187528,
+    187530,
+    187532
+   ],
+   "orders": [
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "map": "ring-819035",
+   "partner": "team",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    187528,
+    187530,
+    187532
+   ],
+   "orders": [
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "map": "ring-819035",
+   "partner": "team",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    187528,
+    187530,
+    187532
+   ],
+   "orders": [
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "map": "ring-819035",
+   "partner": "team",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    187528,
+    187530,
+    187532
+   ],
+   "orders": [
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "map": "ring-819035",
+   "partner": "team",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    187528,
+    187530,
+    187532
+   ],
+   "orders": [
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "map": "ring-819035",
+   "partner": "neural",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    187527,
+    187529,
+    187531
+   ],
+   "orders": [
+    7,
+    7,
+    8
+   ]
+  },
+  {
+   "map": "ring-819035",
+   "partner": "neural",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    187527,
+    187529,
+    187531
+   ],
+   "orders": [
+    7,
+    7,
+    8
+   ]
+  },
+  {
+   "map": "ring-819035",
+   "partner": "neural",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    187527,
+    187529,
+    187531
+   ],
+   "orders": [
+    7,
+    7,
+    8
+   ]
+  },
+  {
+   "map": "ring-819035",
+   "partner": "neural",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    187527,
+    187529,
+    187531
+   ],
+   "orders": [
+    7,
+    7,
+    8
+   ]
+  },
+  {
+   "map": "ring-819035",
+   "partner": "neural",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    187527,
+    187529,
+    187531
+   ],
+   "orders": [
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "map": "ring-819035",
+   "partner": "neural",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    187528,
+    187530,
+    187532
+   ],
+   "orders": [
+    7,
+    6,
+    7
+   ]
+  },
+  {
+   "map": "ring-819035",
+   "partner": "neural",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    187528,
+    187530,
+    187532
+   ],
+   "orders": [
+    7,
+    6,
+    7
+   ]
+  },
+  {
+   "map": "ring-819035",
+   "partner": "neural",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    187528,
+    187530,
+    187532
+   ],
+   "orders": [
+    7,
+    6,
+    8
+   ]
+  },
+  {
+   "map": "ring-819035",
+   "partner": "neural",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    187528,
+    187530,
+    187532
+   ],
+   "orders": [
+    7,
+    6,
+    8
+   ]
+  },
+  {
+   "map": "ring-819035",
+   "partner": "neural",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    187528,
+    187530,
+    187532
+   ],
+   "orders": [
+    7,
+    6,
+    7
+   ]
+  },
+  {
+   "map": "ring-819035",
+   "partner": "direct",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    187527,
+    187529,
+    187531
+   ],
+   "orders": [
+    7,
+    8,
+    8
+   ]
+  },
+  {
+   "map": "ring-819035",
+   "partner": "direct",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    187527,
+    187529,
+    187531
+   ],
+   "orders": [
+    7,
+    8,
+    7
+   ]
+  },
+  {
+   "map": "ring-819035",
+   "partner": "direct",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    187527,
+    187529,
+    187531
+   ],
+   "orders": [
+    7,
+    8,
+    8
+   ]
+  },
+  {
+   "map": "ring-819035",
+   "partner": "direct",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    187527,
+    187529,
+    187531
+   ],
+   "orders": [
+    7,
+    8,
+    8
+   ]
+  },
+  {
+   "map": "ring-819035",
+   "partner": "direct",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    187527,
+    187529,
+    187531
+   ],
+   "orders": [
+    7,
+    8,
+    8
+   ]
+  },
+  {
+   "map": "ring-819035",
+   "partner": "direct",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    187528,
+    187530,
+    187532
+   ],
+   "orders": [
+    7,
+    8,
+    6
+   ]
+  },
+  {
+   "map": "ring-819035",
+   "partner": "direct",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    187528,
+    187530,
+    187532
+   ],
+   "orders": [
+    7,
+    8,
+    6
+   ]
+  },
+  {
+   "map": "ring-819035",
+   "partner": "direct",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    187528,
+    187530,
+    187532
+   ],
+   "orders": [
+    7,
+    8,
+    6
+   ]
+  },
+  {
+   "map": "ring-819035",
+   "partner": "direct",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    187528,
+    187530,
+    187532
+   ],
+   "orders": [
+    7,
+    8,
+    6
+   ]
+  },
+  {
+   "map": "ring-819035",
+   "partner": "direct",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    187528,
+    187530,
+    187532
+   ],
+   "orders": [
+    7,
+    8,
+    6
+   ]
+  },
+  {
+   "map": "ring-819035",
+   "partner": "plain",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    187527,
+    187529,
+    187531
+   ],
+   "orders": [
+    6,
+    6,
+    8
+   ]
+  },
+  {
+   "map": "ring-819035",
+   "partner": "plain",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    187527,
+    187529,
+    187531
+   ],
+   "orders": [
+    6,
+    6,
+    8
+   ]
+  },
+  {
+   "map": "ring-819035",
+   "partner": "plain",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    187527,
+    187529,
+    187531
+   ],
+   "orders": [
+    6,
+    6,
+    8
+   ]
+  },
+  {
+   "map": "ring-819035",
+   "partner": "plain",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    187527,
+    187529,
+    187531
+   ],
+   "orders": [
+    6,
+    6,
+    8
+   ]
+  },
+  {
+   "map": "ring-819035",
+   "partner": "plain",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    187527,
+    187529,
+    187531
+   ],
+   "orders": [
+    6,
+    6,
+    8
+   ]
+  },
+  {
+   "map": "ring-819035",
+   "partner": "plain",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    187528,
+    187530,
+    187532
+   ],
+   "orders": [
+    7,
+    5,
+    7
+   ]
+  },
+  {
+   "map": "ring-819035",
+   "partner": "plain",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    187528,
+    187530,
+    187532
+   ],
+   "orders": [
+    7,
+    6,
+    7
+   ]
+  },
+  {
+   "map": "ring-819035",
+   "partner": "plain",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    187528,
+    187530,
+    187532
+   ],
+   "orders": [
+    7,
+    6,
+    8
+   ]
+  },
+  {
+   "map": "ring-819035",
+   "partner": "plain",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    187528,
+    187530,
+    187532
+   ],
+   "orders": [
+    7,
+    6,
+    8
+   ]
+  },
+  {
+   "map": "ring-819035",
+   "partner": "plain",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    187528,
+    187530,
+    187532
+   ],
+   "orders": [
+    7,
+    5,
+    7
+   ]
+  },
+  {
+   "map": "bottleneck-819035",
+   "partner": "team",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    187827,
+    187829,
+    187831
+   ],
+   "orders": [
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "map": "bottleneck-819035",
+   "partner": "team",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    187827,
+    187829,
+    187831
+   ],
+   "orders": [
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "map": "bottleneck-819035",
+   "partner": "team",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    187827,
+    187829,
+    187831
+   ],
+   "orders": [
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "map": "bottleneck-819035",
+   "partner": "team",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    187827,
+    187829,
+    187831
+   ],
+   "orders": [
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "map": "bottleneck-819035",
+   "partner": "team",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    187827,
+    187829,
+    187831
+   ],
+   "orders": [
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "map": "bottleneck-819035",
+   "partner": "team",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    187828,
+    187830,
+    187832
+   ],
+   "orders": [
+    11,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "bottleneck-819035",
+   "partner": "team",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    187828,
+    187830,
+    187832
+   ],
+   "orders": [
+    11,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "bottleneck-819035",
+   "partner": "team",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    187828,
+    187830,
+    187832
+   ],
+   "orders": [
+    11,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "bottleneck-819035",
+   "partner": "team",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    187828,
+    187830,
+    187832
+   ],
+   "orders": [
+    11,
+    11,
+    12
+   ]
+  },
+  {
+   "map": "bottleneck-819035",
+   "partner": "team",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    187828,
+    187830,
+    187832
+   ],
+   "orders": [
+    11,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "bottleneck-819035",
+   "partner": "neural",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    187827,
+    187829,
+    187831
+   ],
+   "orders": [
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "map": "bottleneck-819035",
+   "partner": "neural",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    187827,
+    187829,
+    187831
+   ],
+   "orders": [
+    8,
+    8,
+    9
+   ]
+  },
+  {
+   "map": "bottleneck-819035",
+   "partner": "neural",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    187827,
+    187829,
+    187831
+   ],
+   "orders": [
+    8,
+    8,
+    9
+   ]
+  },
+  {
+   "map": "bottleneck-819035",
+   "partner": "neural",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    187827,
+    187829,
+    187831
+   ],
+   "orders": [
+    9,
+    8,
+    9
+   ]
+  },
+  {
+   "map": "bottleneck-819035",
+   "partner": "neural",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    187827,
+    187829,
+    187831
+   ],
+   "orders": [
+    8,
+    8,
+    9
+   ]
+  },
+  {
+   "map": "bottleneck-819035",
+   "partner": "neural",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    187828,
+    187830,
+    187832
+   ],
+   "orders": [
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "map": "bottleneck-819035",
+   "partner": "neural",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    187828,
+    187830,
+    187832
+   ],
+   "orders": [
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "map": "bottleneck-819035",
+   "partner": "neural",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    187828,
+    187830,
+    187832
+   ],
+   "orders": [
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "map": "bottleneck-819035",
+   "partner": "neural",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    187828,
+    187830,
+    187832
+   ],
+   "orders": [
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "map": "bottleneck-819035",
+   "partner": "neural",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    187828,
+    187830,
+    187832
+   ],
+   "orders": [
+    8,
+    8,
+    7
+   ]
+  },
+  {
+   "map": "bottleneck-819035",
+   "partner": "direct",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    187827,
+    187829,
+    187831
+   ],
+   "orders": [
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "map": "bottleneck-819035",
+   "partner": "direct",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    187827,
+    187829,
+    187831
+   ],
+   "orders": [
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "map": "bottleneck-819035",
+   "partner": "direct",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    187827,
+    187829,
+    187831
+   ],
+   "orders": [
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "map": "bottleneck-819035",
+   "partner": "direct",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    187827,
+    187829,
+    187831
+   ],
+   "orders": [
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "map": "bottleneck-819035",
+   "partner": "direct",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    187827,
+    187829,
+    187831
+   ],
+   "orders": [
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "map": "bottleneck-819035",
+   "partner": "direct",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    187828,
+    187830,
+    187832
+   ],
+   "orders": [
+    11,
+    10,
+    10
+   ]
+  },
+  {
+   "map": "bottleneck-819035",
+   "partner": "direct",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    187828,
+    187830,
+    187832
+   ],
+   "orders": [
+    11,
+    10,
+    10
+   ]
+  },
+  {
+   "map": "bottleneck-819035",
+   "partner": "direct",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    187828,
+    187830,
+    187832
+   ],
+   "orders": [
+    11,
+    10,
+    10
+   ]
+  },
+  {
+   "map": "bottleneck-819035",
+   "partner": "direct",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    187828,
+    187830,
+    187832
+   ],
+   "orders": [
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "map": "bottleneck-819035",
+   "partner": "direct",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    187828,
+    187830,
+    187832
+   ],
+   "orders": [
+    11,
+    10,
+    9
+   ]
+  },
+  {
+   "map": "bottleneck-819035",
+   "partner": "plain",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    187827,
+    187829,
+    187831
+   ],
+   "orders": [
+    7,
+    12,
+    10
+   ]
+  },
+  {
+   "map": "bottleneck-819035",
+   "partner": "plain",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    187827,
+    187829,
+    187831
+   ],
+   "orders": [
+    7,
+    12,
+    9
+   ]
+  },
+  {
+   "map": "bottleneck-819035",
+   "partner": "plain",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    187827,
+    187829,
+    187831
+   ],
+   "orders": [
+    7,
+    12,
+    9
+   ]
+  },
+  {
+   "map": "bottleneck-819035",
+   "partner": "plain",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    187827,
+    187829,
+    187831
+   ],
+   "orders": [
+    7,
+    12,
+    9
+   ]
+  },
+  {
+   "map": "bottleneck-819035",
+   "partner": "plain",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    187827,
+    187829,
+    187831
+   ],
+   "orders": [
+    7,
+    12,
+    10
+   ]
+  },
+  {
+   "map": "bottleneck-819035",
+   "partner": "plain",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    187828,
+    187830,
+    187832
+   ],
+   "orders": [
+    10,
+    10,
+    12
+   ]
+  },
+  {
+   "map": "bottleneck-819035",
+   "partner": "plain",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    187828,
+    187830,
+    187832
+   ],
+   "orders": [
+    10,
+    10,
+    12
+   ]
+  },
+  {
+   "map": "bottleneck-819035",
+   "partner": "plain",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    187828,
+    187830,
+    187832
+   ],
+   "orders": [
+    10,
+    10,
+    12
+   ]
+  },
+  {
+   "map": "bottleneck-819035",
+   "partner": "plain",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    187828,
+    187830,
+    187832
+   ],
+   "orders": [
+    10,
+    10,
+    12
+   ]
+  },
+  {
+   "map": "bottleneck-819035",
+   "partner": "plain",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    187828,
+    187830,
+    187832
+   ],
+   "orders": [
+    10,
+    10,
+    12
+   ]
+  },
+  {
+   "map": "multiroom-819035",
+   "partner": "team",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    188127,
+    188129,
+    188131
+   ],
+   "orders": [
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "map": "multiroom-819035",
+   "partner": "team",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    188127,
+    188129,
+    188131
+   ],
+   "orders": [
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "map": "multiroom-819035",
+   "partner": "team",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    188127,
+    188129,
+    188131
+   ],
+   "orders": [
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "map": "multiroom-819035",
+   "partner": "team",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    188127,
+    188129,
+    188131
+   ],
+   "orders": [
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "map": "multiroom-819035",
+   "partner": "team",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    188127,
+    188129,
+    188131
+   ],
+   "orders": [
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "map": "multiroom-819035",
+   "partner": "team",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    188128,
+    188130,
+    188132
+   ],
+   "orders": [
+    8,
+    7,
+    9
+   ]
+  },
+  {
+   "map": "multiroom-819035",
+   "partner": "team",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    188128,
+    188130,
+    188132
+   ],
+   "orders": [
+    8,
+    7,
+    9
+   ]
+  },
+  {
+   "map": "multiroom-819035",
+   "partner": "team",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    188128,
+    188130,
+    188132
+   ],
+   "orders": [
+    8,
+    7,
+    9
+   ]
+  },
+  {
+   "map": "multiroom-819035",
+   "partner": "team",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    188128,
+    188130,
+    188132
+   ],
+   "orders": [
+    8,
+    7,
+    9
+   ]
+  },
+  {
+   "map": "multiroom-819035",
+   "partner": "team",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    188128,
+    188130,
+    188132
+   ],
+   "orders": [
+    8,
+    7,
+    9
+   ]
+  },
+  {
+   "map": "multiroom-819035",
+   "partner": "neural",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    188127,
+    188129,
+    188131
+   ],
+   "orders": [
+    6,
+    4,
+    4
+   ]
+  },
+  {
+   "map": "multiroom-819035",
+   "partner": "neural",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    188127,
+    188129,
+    188131
+   ],
+   "orders": [
+    6,
+    4,
+    4
+   ]
+  },
+  {
+   "map": "multiroom-819035",
+   "partner": "neural",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    188127,
+    188129,
+    188131
+   ],
+   "orders": [
+    6,
+    4,
+    4
+   ]
+  },
+  {
+   "map": "multiroom-819035",
+   "partner": "neural",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    188127,
+    188129,
+    188131
+   ],
+   "orders": [
+    6,
+    4,
+    4
+   ]
+  },
+  {
+   "map": "multiroom-819035",
+   "partner": "neural",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    188127,
+    188129,
+    188131
+   ],
+   "orders": [
+    6,
+    4,
+    4
+   ]
+  },
+  {
+   "map": "multiroom-819035",
+   "partner": "neural",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    188128,
+    188130,
+    188132
+   ],
+   "orders": [
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "map": "multiroom-819035",
+   "partner": "neural",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    188128,
+    188130,
+    188132
+   ],
+   "orders": [
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "map": "multiroom-819035",
+   "partner": "neural",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    188128,
+    188130,
+    188132
+   ],
+   "orders": [
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "map": "multiroom-819035",
+   "partner": "neural",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    188128,
+    188130,
+    188132
+   ],
+   "orders": [
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "map": "multiroom-819035",
+   "partner": "neural",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    188128,
+    188130,
+    188132
+   ],
+   "orders": [
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "map": "multiroom-819035",
+   "partner": "direct",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    188127,
+    188129,
+    188131
+   ],
+   "orders": [
+    6,
+    6,
+    7
+   ]
+  },
+  {
+   "map": "multiroom-819035",
+   "partner": "direct",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    188127,
+    188129,
+    188131
+   ],
+   "orders": [
+    6,
+    6,
+    7
+   ]
+  },
+  {
+   "map": "multiroom-819035",
+   "partner": "direct",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    188127,
+    188129,
+    188131
+   ],
+   "orders": [
+    6,
+    6,
+    7
+   ]
+  },
+  {
+   "map": "multiroom-819035",
+   "partner": "direct",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    188127,
+    188129,
+    188131
+   ],
+   "orders": [
+    6,
+    6,
+    7
+   ]
+  },
+  {
+   "map": "multiroom-819035",
+   "partner": "direct",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    188127,
+    188129,
+    188131
+   ],
+   "orders": [
+    6,
+    6,
+    7
+   ]
+  },
+  {
+   "map": "multiroom-819035",
+   "partner": "direct",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    188128,
+    188130,
+    188132
+   ],
+   "orders": [
+    7,
+    4,
+    7
+   ]
+  },
+  {
+   "map": "multiroom-819035",
+   "partner": "direct",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    188128,
+    188130,
+    188132
+   ],
+   "orders": [
+    7,
+    4,
+    7
+   ]
+  },
+  {
+   "map": "multiroom-819035",
+   "partner": "direct",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    188128,
+    188130,
+    188132
+   ],
+   "orders": [
+    7,
+    4,
+    7
+   ]
+  },
+  {
+   "map": "multiroom-819035",
+   "partner": "direct",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    188128,
+    188130,
+    188132
+   ],
+   "orders": [
+    8,
+    4,
+    7
+   ]
+  },
+  {
+   "map": "multiroom-819035",
+   "partner": "direct",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    188128,
+    188130,
+    188132
+   ],
+   "orders": [
+    7,
+    4,
+    7
+   ]
+  },
+  {
+   "map": "multiroom-819035",
+   "partner": "plain",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    188127,
+    188129,
+    188131
+   ],
+   "orders": [
+    6,
+    7,
+    6
+   ]
+  },
+  {
+   "map": "multiroom-819035",
+   "partner": "plain",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    188127,
+    188129,
+    188131
+   ],
+   "orders": [
+    6,
+    7,
+    6
+   ]
+  },
+  {
+   "map": "multiroom-819035",
+   "partner": "plain",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    188127,
+    188129,
+    188131
+   ],
+   "orders": [
+    6,
+    7,
+    6
+   ]
+  },
+  {
+   "map": "multiroom-819035",
+   "partner": "plain",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    188127,
+    188129,
+    188131
+   ],
+   "orders": [
+    6,
+    7,
+    6
+   ]
+  },
+  {
+   "map": "multiroom-819035",
+   "partner": "plain",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    188127,
+    188129,
+    188131
+   ],
+   "orders": [
+    6,
+    7,
+    6
+   ]
+  },
+  {
+   "map": "multiroom-819035",
+   "partner": "plain",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    188128,
+    188130,
+    188132
+   ],
+   "orders": [
+    6,
+    8,
+    5
+   ]
+  },
+  {
+   "map": "multiroom-819035",
+   "partner": "plain",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    188128,
+    188130,
+    188132
+   ],
+   "orders": [
+    6,
+    8,
+    5
+   ]
+  },
+  {
+   "map": "multiroom-819035",
+   "partner": "plain",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    188128,
+    188130,
+    188132
+   ],
+   "orders": [
+    6,
+    8,
+    5
+   ]
+  },
+  {
+   "map": "multiroom-819035",
+   "partner": "plain",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    188128,
+    188130,
+    188132
+   ],
+   "orders": [
+    6,
+    8,
+    5
+   ]
+  },
+  {
+   "map": "multiroom-819035",
+   "partner": "plain",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    188128,
+    188130,
+    188132
+   ],
+   "orders": [
+    6,
+    8,
+    5
+   ]
+  },
+  {
+   "map": "open-819036",
+   "partner": "team",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    188427,
+    188429,
+    188431
+   ],
+   "orders": [
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "map": "open-819036",
+   "partner": "team",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    188427,
+    188429,
+    188431
+   ],
+   "orders": [
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "map": "open-819036",
+   "partner": "team",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    188427,
+    188429,
+    188431
+   ],
+   "orders": [
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "map": "open-819036",
+   "partner": "team",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    188427,
+    188429,
+    188431
+   ],
+   "orders": [
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "map": "open-819036",
+   "partner": "team",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    188427,
+    188429,
+    188431
+   ],
+   "orders": [
+    12,
+    11,
+    12
+   ]
+  },
+  {
+   "map": "open-819036",
+   "partner": "team",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    188428,
+    188430,
+    188432
+   ],
+   "orders": [
+    12,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "open-819036",
+   "partner": "team",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    188428,
+    188430,
+    188432
+   ],
+   "orders": [
+    12,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "open-819036",
+   "partner": "team",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    188428,
+    188430,
+    188432
+   ],
+   "orders": [
+    12,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "open-819036",
+   "partner": "team",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    188428,
+    188430,
+    188432
+   ],
+   "orders": [
+    12,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "open-819036",
+   "partner": "team",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    188428,
+    188430,
+    188432
+   ],
+   "orders": [
+    12,
+    12,
+    12
+   ]
+  },
+  {
+   "map": "open-819036",
+   "partner": "neural",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    188427,
+    188429,
+    188431
+   ],
+   "orders": [
+    10,
+    10,
+    11
+   ]
+  },
+  {
+   "map": "open-819036",
+   "partner": "neural",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    188427,
+    188429,
+    188431
+   ],
+   "orders": [
+    10,
+    10,
+    11
+   ]
+  },
+  {
+   "map": "open-819036",
+   "partner": "neural",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    188427,
+    188429,
+    188431
+   ],
+   "orders": [
+    10,
+    10,
+    11
+   ]
+  },
+  {
+   "map": "open-819036",
+   "partner": "neural",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    188427,
+    188429,
+    188431
+   ],
+   "orders": [
+    10,
+    10,
+    11
+   ]
+  },
+  {
+   "map": "open-819036",
+   "partner": "neural",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    188427,
+    188429,
+    188431
+   ],
+   "orders": [
+    10,
+    10,
+    11
+   ]
+  },
+  {
+   "map": "open-819036",
+   "partner": "neural",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    188428,
+    188430,
+    188432
+   ],
+   "orders": [
+    9,
+    11,
+    9
+   ]
+  },
+  {
+   "map": "open-819036",
+   "partner": "neural",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    188428,
+    188430,
+    188432
+   ],
+   "orders": [
+    10,
+    12,
+    9
+   ]
+  },
+  {
+   "map": "open-819036",
+   "partner": "neural",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    188428,
+    188430,
+    188432
+   ],
+   "orders": [
+    10,
+    12,
+    9
+   ]
+  },
+  {
+   "map": "open-819036",
+   "partner": "neural",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    188428,
+    188430,
+    188432
+   ],
+   "orders": [
+    10,
+    12,
+    10
+   ]
+  },
+  {
+   "map": "open-819036",
+   "partner": "neural",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    188428,
+    188430,
+    188432
+   ],
+   "orders": [
+    10,
+    11,
+    9
+   ]
+  },
+  {
+   "map": "open-819036",
+   "partner": "direct",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    188427,
+    188429,
+    188431
+   ],
+   "orders": [
+    10,
+    11,
+    11
+   ]
+  },
+  {
+   "map": "open-819036",
+   "partner": "direct",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    188427,
+    188429,
+    188431
+   ],
+   "orders": [
+    10,
+    11,
+    11
+   ]
+  },
+  {
+   "map": "open-819036",
+   "partner": "direct",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    188427,
+    188429,
+    188431
+   ],
+   "orders": [
+    10,
+    11,
+    11
+   ]
+  },
+  {
+   "map": "open-819036",
+   "partner": "direct",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    188427,
+    188429,
+    188431
+   ],
+   "orders": [
+    10,
+    11,
+    11
+   ]
+  },
+  {
+   "map": "open-819036",
+   "partner": "direct",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    188427,
+    188429,
+    188431
+   ],
+   "orders": [
+    10,
+    11,
+    11
+   ]
+  },
+  {
+   "map": "open-819036",
+   "partner": "direct",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    188428,
+    188430,
+    188432
+   ],
+   "orders": [
+    10,
+    11,
+    11
+   ]
+  },
+  {
+   "map": "open-819036",
+   "partner": "direct",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    188428,
+    188430,
+    188432
+   ],
+   "orders": [
+    10,
+    11,
+    11
+   ]
+  },
+  {
+   "map": "open-819036",
+   "partner": "direct",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    188428,
+    188430,
+    188432
+   ],
+   "orders": [
+    10,
+    11,
+    11
+   ]
+  },
+  {
+   "map": "open-819036",
+   "partner": "direct",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    188428,
+    188430,
+    188432
+   ],
+   "orders": [
+    10,
+    11,
+    11
+   ]
+  },
+  {
+   "map": "open-819036",
+   "partner": "direct",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    188428,
+    188430,
+    188432
+   ],
+   "orders": [
+    10,
+    11,
+    11
+   ]
+  },
+  {
+   "map": "open-819036",
+   "partner": "plain",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    188427,
+    188429,
+    188431
+   ],
+   "orders": [
+    10,
+    9,
+    9
+   ]
+  },
+  {
+   "map": "open-819036",
+   "partner": "plain",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    188427,
+    188429,
+    188431
+   ],
+   "orders": [
+    10,
+    9,
+    9
+   ]
+  },
+  {
+   "map": "open-819036",
+   "partner": "plain",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    188427,
+    188429,
+    188431
+   ],
+   "orders": [
+    10,
+    9,
+    9
+   ]
+  },
+  {
+   "map": "open-819036",
+   "partner": "plain",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    188427,
+    188429,
+    188431
+   ],
+   "orders": [
+    10,
+    9,
+    9
+   ]
+  },
+  {
+   "map": "open-819036",
+   "partner": "plain",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    188427,
+    188429,
+    188431
+   ],
+   "orders": [
+    10,
+    9,
+    9
+   ]
+  },
+  {
+   "map": "open-819036",
+   "partner": "plain",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    188428,
+    188430,
+    188432
+   ],
+   "orders": [
+    9,
+    11,
+    5
+   ]
+  },
+  {
+   "map": "open-819036",
+   "partner": "plain",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    188428,
+    188430,
+    188432
+   ],
+   "orders": [
+    9,
+    11,
+    6
+   ]
+  },
+  {
+   "map": "open-819036",
+   "partner": "plain",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    188428,
+    188430,
+    188432
+   ],
+   "orders": [
+    9,
+    11,
+    7
+   ]
+  },
+  {
+   "map": "open-819036",
+   "partner": "plain",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    188428,
+    188430,
+    188432
+   ],
+   "orders": [
+    9,
+    11,
+    7
+   ]
+  },
+  {
+   "map": "open-819036",
+   "partner": "plain",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    188428,
+    188430,
+    188432
+   ],
+   "orders": [
+    9,
+    11,
+    5
+   ]
+  },
+  {
+   "map": "ring-819036",
+   "partner": "team",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    188727,
+    188729,
+    188731
+   ],
+   "orders": [
+    11,
+    9,
+    9
+   ]
+  },
+  {
+   "map": "ring-819036",
+   "partner": "team",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    188727,
+    188729,
+    188731
+   ],
+   "orders": [
+    11,
+    9,
+    9
+   ]
+  },
+  {
+   "map": "ring-819036",
+   "partner": "team",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    188727,
+    188729,
+    188731
+   ],
+   "orders": [
+    11,
+    9,
+    9
+   ]
+  },
+  {
+   "map": "ring-819036",
+   "partner": "team",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    188727,
+    188729,
+    188731
+   ],
+   "orders": [
+    10,
+    9,
+    9
+   ]
+  },
+  {
+   "map": "ring-819036",
+   "partner": "team",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    188727,
+    188729,
+    188731
+   ],
+   "orders": [
+    11,
+    9,
+    9
+   ]
+  },
+  {
+   "map": "ring-819036",
+   "partner": "team",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    188728,
+    188730,
+    188732
+   ],
+   "orders": [
+    10,
+    9,
+    9
+   ]
+  },
+  {
+   "map": "ring-819036",
+   "partner": "team",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    188728,
+    188730,
+    188732
+   ],
+   "orders": [
+    10,
+    9,
+    9
+   ]
+  },
+  {
+   "map": "ring-819036",
+   "partner": "team",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    188728,
+    188730,
+    188732
+   ],
+   "orders": [
+    10,
+    9,
+    9
+   ]
+  },
+  {
+   "map": "ring-819036",
+   "partner": "team",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    188728,
+    188730,
+    188732
+   ],
+   "orders": [
+    10,
+    9,
+    9
+   ]
+  },
+  {
+   "map": "ring-819036",
+   "partner": "team",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    188728,
+    188730,
+    188732
+   ],
+   "orders": [
+    10,
+    9,
+    9
+   ]
+  },
+  {
+   "map": "ring-819036",
+   "partner": "neural",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    188727,
+    188729,
+    188731
+   ],
+   "orders": [
+    5,
+    4,
+    5
+   ]
+  },
+  {
+   "map": "ring-819036",
+   "partner": "neural",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    188727,
+    188729,
+    188731
+   ],
+   "orders": [
+    5,
+    4,
+    5
+   ]
+  },
+  {
+   "map": "ring-819036",
+   "partner": "neural",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    188727,
+    188729,
+    188731
+   ],
+   "orders": [
+    5,
+    4,
+    5
+   ]
+  },
+  {
+   "map": "ring-819036",
+   "partner": "neural",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    188727,
+    188729,
+    188731
+   ],
+   "orders": [
+    5,
+    4,
+    5
+   ]
+  },
+  {
+   "map": "ring-819036",
+   "partner": "neural",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    188727,
+    188729,
+    188731
+   ],
+   "orders": [
+    5,
+    4,
+    5
+   ]
+  },
+  {
+   "map": "ring-819036",
+   "partner": "neural",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    188728,
+    188730,
+    188732
+   ],
+   "orders": [
+    6,
+    6,
+    4
+   ]
+  },
+  {
+   "map": "ring-819036",
+   "partner": "neural",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    188728,
+    188730,
+    188732
+   ],
+   "orders": [
+    6,
+    6,
+    4
+   ]
+  },
+  {
+   "map": "ring-819036",
+   "partner": "neural",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    188728,
+    188730,
+    188732
+   ],
+   "orders": [
+    6,
+    6,
+    4
+   ]
+  },
+  {
+   "map": "ring-819036",
+   "partner": "neural",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    188728,
+    188730,
+    188732
+   ],
+   "orders": [
+    6,
+    6,
+    4
+   ]
+  },
+  {
+   "map": "ring-819036",
+   "partner": "neural",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    188728,
+    188730,
+    188732
+   ],
+   "orders": [
+    6,
+    6,
+    4
+   ]
+  },
+  {
+   "map": "ring-819036",
+   "partner": "direct",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    188727,
+    188729,
+    188731
+   ],
+   "orders": [
+    5,
+    9,
+    9
+   ]
+  },
+  {
+   "map": "ring-819036",
+   "partner": "direct",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    188727,
+    188729,
+    188731
+   ],
+   "orders": [
+    5,
+    9,
+    9
+   ]
+  },
+  {
+   "map": "ring-819036",
+   "partner": "direct",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    188727,
+    188729,
+    188731
+   ],
+   "orders": [
+    6,
+    9,
+    9
+   ]
+  },
+  {
+   "map": "ring-819036",
+   "partner": "direct",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    188727,
+    188729,
+    188731
+   ],
+   "orders": [
+    6,
+    9,
+    7
+   ]
+  },
+  {
+   "map": "ring-819036",
+   "partner": "direct",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    188727,
+    188729,
+    188731
+   ],
+   "orders": [
+    5,
+    9,
+    9
+   ]
+  },
+  {
+   "map": "ring-819036",
+   "partner": "direct",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    188728,
+    188730,
+    188732
+   ],
+   "orders": [
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "map": "ring-819036",
+   "partner": "direct",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    188728,
+    188730,
+    188732
+   ],
+   "orders": [
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "map": "ring-819036",
+   "partner": "direct",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    188728,
+    188730,
+    188732
+   ],
+   "orders": [
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "map": "ring-819036",
+   "partner": "direct",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    188728,
+    188730,
+    188732
+   ],
+   "orders": [
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "map": "ring-819036",
+   "partner": "direct",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    188728,
+    188730,
+    188732
+   ],
+   "orders": [
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "map": "ring-819036",
+   "partner": "plain",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    188727,
+    188729,
+    188731
+   ],
+   "orders": [
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "map": "ring-819036",
+   "partner": "plain",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    188727,
+    188729,
+    188731
+   ],
+   "orders": [
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "map": "ring-819036",
+   "partner": "plain",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    188727,
+    188729,
+    188731
+   ],
+   "orders": [
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "map": "ring-819036",
+   "partner": "plain",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    188727,
+    188729,
+    188731
+   ],
+   "orders": [
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "map": "ring-819036",
+   "partner": "plain",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    188727,
+    188729,
+    188731
+   ],
+   "orders": [
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "map": "ring-819036",
+   "partner": "plain",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    188728,
+    188730,
+    188732
+   ],
+   "orders": [
+    7,
+    8,
+    7
+   ]
+  },
+  {
+   "map": "ring-819036",
+   "partner": "plain",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    188728,
+    188730,
+    188732
+   ],
+   "orders": [
+    7,
+    8,
+    7
+   ]
+  },
+  {
+   "map": "ring-819036",
+   "partner": "plain",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    188728,
+    188730,
+    188732
+   ],
+   "orders": [
+    7,
+    8,
+    7
+   ]
+  },
+  {
+   "map": "ring-819036",
+   "partner": "plain",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    188728,
+    188730,
+    188732
+   ],
+   "orders": [
+    7,
+    9,
+    7
+   ]
+  },
+  {
+   "map": "ring-819036",
+   "partner": "plain",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    188728,
+    188730,
+    188732
+   ],
+   "orders": [
+    7,
+    8,
+    7
+   ]
+  },
+  {
+   "map": "bottleneck-819036",
+   "partner": "team",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    189027,
+    189029,
+    189031
+   ],
+   "orders": [
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "map": "bottleneck-819036",
+   "partner": "team",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    189027,
+    189029,
+    189031
+   ],
+   "orders": [
+    7,
+    8,
+    7
+   ]
+  },
+  {
+   "map": "bottleneck-819036",
+   "partner": "team",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    189027,
+    189029,
+    189031
+   ],
+   "orders": [
+    7,
+    8,
+    7
+   ]
+  },
+  {
+   "map": "bottleneck-819036",
+   "partner": "team",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    189027,
+    189029,
+    189031
+   ],
+   "orders": [
+    7,
+    8,
+    7
+   ]
+  },
+  {
+   "map": "bottleneck-819036",
+   "partner": "team",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    189027,
+    189029,
+    189031
+   ],
+   "orders": [
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "map": "bottleneck-819036",
+   "partner": "team",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    189028,
+    189030,
+    189032
+   ],
+   "orders": [
+    7,
+    5,
+    7
+   ]
+  },
+  {
+   "map": "bottleneck-819036",
+   "partner": "team",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    189028,
+    189030,
+    189032
+   ],
+   "orders": [
+    7,
+    6,
+    7
+   ]
+  },
+  {
+   "map": "bottleneck-819036",
+   "partner": "team",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    189028,
+    189030,
+    189032
+   ],
+   "orders": [
+    7,
+    6,
+    7
+   ]
+  },
+  {
+   "map": "bottleneck-819036",
+   "partner": "team",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    189028,
+    189030,
+    189032
+   ],
+   "orders": [
+    7,
+    6,
+    7
+   ]
+  },
+  {
+   "map": "bottleneck-819036",
+   "partner": "team",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    189028,
+    189030,
+    189032
+   ],
+   "orders": [
+    7,
+    5,
+    7
+   ]
+  },
+  {
+   "map": "bottleneck-819036",
+   "partner": "neural",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    189027,
+    189029,
+    189031
+   ],
+   "orders": [
+    7,
+    6,
+    7
+   ]
+  },
+  {
+   "map": "bottleneck-819036",
+   "partner": "neural",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    189027,
+    189029,
+    189031
+   ],
+   "orders": [
+    7,
+    6,
+    7
+   ]
+  },
+  {
+   "map": "bottleneck-819036",
+   "partner": "neural",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    189027,
+    189029,
+    189031
+   ],
+   "orders": [
+    7,
+    6,
+    7
+   ]
+  },
+  {
+   "map": "bottleneck-819036",
+   "partner": "neural",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    189027,
+    189029,
+    189031
+   ],
+   "orders": [
+    7,
+    6,
+    7
+   ]
+  },
+  {
+   "map": "bottleneck-819036",
+   "partner": "neural",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    189027,
+    189029,
+    189031
+   ],
+   "orders": [
+    7,
+    6,
+    7
+   ]
+  },
+  {
+   "map": "bottleneck-819036",
+   "partner": "neural",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    189028,
+    189030,
+    189032
+   ],
+   "orders": [
+    7,
+    6,
+    1
+   ]
+  },
+  {
+   "map": "bottleneck-819036",
+   "partner": "neural",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    189028,
+    189030,
+    189032
+   ],
+   "orders": [
+    7,
+    6,
+    1
+   ]
+  },
+  {
+   "map": "bottleneck-819036",
+   "partner": "neural",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    189028,
+    189030,
+    189032
+   ],
+   "orders": [
+    7,
+    6,
+    1
+   ]
+  },
+  {
+   "map": "bottleneck-819036",
+   "partner": "neural",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    189028,
+    189030,
+    189032
+   ],
+   "orders": [
+    7,
+    6,
+    1
+   ]
+  },
+  {
+   "map": "bottleneck-819036",
+   "partner": "neural",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    189028,
+    189030,
+    189032
+   ],
+   "orders": [
+    7,
+    6,
+    1
+   ]
+  },
+  {
+   "map": "bottleneck-819036",
+   "partner": "direct",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    189027,
+    189029,
+    189031
+   ],
+   "orders": [
+    8,
+    1,
+    7
+   ]
+  },
+  {
+   "map": "bottleneck-819036",
+   "partner": "direct",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    189027,
+    189029,
+    189031
+   ],
+   "orders": [
+    8,
+    1,
+    7
+   ]
+  },
+  {
+   "map": "bottleneck-819036",
+   "partner": "direct",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    189027,
+    189029,
+    189031
+   ],
+   "orders": [
+    8,
+    1,
+    7
+   ]
+  },
+  {
+   "map": "bottleneck-819036",
+   "partner": "direct",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    189027,
+    189029,
+    189031
+   ],
+   "orders": [
+    8,
+    1,
+    7
+   ]
+  },
+  {
+   "map": "bottleneck-819036",
+   "partner": "direct",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    189027,
+    189029,
+    189031
+   ],
+   "orders": [
+    8,
+    1,
+    7
+   ]
+  },
+  {
+   "map": "bottleneck-819036",
+   "partner": "direct",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    189028,
+    189030,
+    189032
+   ],
+   "orders": [
+    3,
+    8,
+    6
+   ]
+  },
+  {
+   "map": "bottleneck-819036",
+   "partner": "direct",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    189028,
+    189030,
+    189032
+   ],
+   "orders": [
+    3,
+    8,
+    6
+   ]
+  },
+  {
+   "map": "bottleneck-819036",
+   "partner": "direct",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    189028,
+    189030,
+    189032
+   ],
+   "orders": [
+    3,
+    8,
+    6
+   ]
+  },
+  {
+   "map": "bottleneck-819036",
+   "partner": "direct",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    189028,
+    189030,
+    189032
+   ],
+   "orders": [
+    3,
+    7,
+    6
+   ]
+  },
+  {
+   "map": "bottleneck-819036",
+   "partner": "direct",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    189028,
+    189030,
+    189032
+   ],
+   "orders": [
+    3,
+    8,
+    6
+   ]
+  },
+  {
+   "map": "bottleneck-819036",
+   "partner": "plain",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    189027,
+    189029,
+    189031
+   ],
+   "orders": [
+    9,
+    7,
+    4
+   ]
+  },
+  {
+   "map": "bottleneck-819036",
+   "partner": "plain",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    189027,
+    189029,
+    189031
+   ],
+   "orders": [
+    9,
+    6,
+    4
+   ]
+  },
+  {
+   "map": "bottleneck-819036",
+   "partner": "plain",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    189027,
+    189029,
+    189031
+   ],
+   "orders": [
+    9,
+    6,
+    4
+   ]
+  },
+  {
+   "map": "bottleneck-819036",
+   "partner": "plain",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    189027,
+    189029,
+    189031
+   ],
+   "orders": [
+    9,
+    6,
+    4
+   ]
+  },
+  {
+   "map": "bottleneck-819036",
+   "partner": "plain",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    189027,
+    189029,
+    189031
+   ],
+   "orders": [
+    9,
+    7,
+    4
+   ]
+  },
+  {
+   "map": "bottleneck-819036",
+   "partner": "plain",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    189028,
+    189030,
+    189032
+   ],
+   "orders": [
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "map": "bottleneck-819036",
+   "partner": "plain",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    189028,
+    189030,
+    189032
+   ],
+   "orders": [
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "map": "bottleneck-819036",
+   "partner": "plain",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    189028,
+    189030,
+    189032
+   ],
+   "orders": [
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "map": "bottleneck-819036",
+   "partner": "plain",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    189028,
+    189030,
+    189032
+   ],
+   "orders": [
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "map": "bottleneck-819036",
+   "partner": "plain",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    189028,
+    189030,
+    189032
+   ],
+   "orders": [
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "map": "multiroom-819036",
+   "partner": "team",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    189327,
+    189329,
+    189331
+   ],
+   "orders": [
+    11,
+    11,
+    10
+   ]
+  },
+  {
+   "map": "multiroom-819036",
+   "partner": "team",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    189327,
+    189329,
+    189331
+   ],
+   "orders": [
+    11,
+    11,
+    10
+   ]
+  },
+  {
+   "map": "multiroom-819036",
+   "partner": "team",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    189327,
+    189329,
+    189331
+   ],
+   "orders": [
+    11,
+    11,
+    10
+   ]
+  },
+  {
+   "map": "multiroom-819036",
+   "partner": "team",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    189327,
+    189329,
+    189331
+   ],
+   "orders": [
+    11,
+    11,
+    10
+   ]
+  },
+  {
+   "map": "multiroom-819036",
+   "partner": "team",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    189327,
+    189329,
+    189331
+   ],
+   "orders": [
+    11,
+    11,
+    10
+   ]
+  },
+  {
+   "map": "multiroom-819036",
+   "partner": "team",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    189328,
+    189330,
+    189332
+   ],
+   "orders": [
+    10,
+    11,
+    11
+   ]
+  },
+  {
+   "map": "multiroom-819036",
+   "partner": "team",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    189328,
+    189330,
+    189332
+   ],
+   "orders": [
+    10,
+    11,
+    11
+   ]
+  },
+  {
+   "map": "multiroom-819036",
+   "partner": "team",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    189328,
+    189330,
+    189332
+   ],
+   "orders": [
+    10,
+    11,
+    11
+   ]
+  },
+  {
+   "map": "multiroom-819036",
+   "partner": "team",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    189328,
+    189330,
+    189332
+   ],
+   "orders": [
+    10,
+    11,
+    11
+   ]
+  },
+  {
+   "map": "multiroom-819036",
+   "partner": "team",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    189328,
+    189330,
+    189332
+   ],
+   "orders": [
+    10,
+    11,
+    11
+   ]
+  },
+  {
+   "map": "multiroom-819036",
+   "partner": "neural",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    189327,
+    189329,
+    189331
+   ],
+   "orders": [
+    5,
+    3,
+    5
+   ]
+  },
+  {
+   "map": "multiroom-819036",
+   "partner": "neural",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    189327,
+    189329,
+    189331
+   ],
+   "orders": [
+    5,
+    3,
+    5
+   ]
+  },
+  {
+   "map": "multiroom-819036",
+   "partner": "neural",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    189327,
+    189329,
+    189331
+   ],
+   "orders": [
+    5,
+    3,
+    5
+   ]
+  },
+  {
+   "map": "multiroom-819036",
+   "partner": "neural",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    189327,
+    189329,
+    189331
+   ],
+   "orders": [
+    5,
+    3,
+    5
+   ]
+  },
+  {
+   "map": "multiroom-819036",
+   "partner": "neural",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    189327,
+    189329,
+    189331
+   ],
+   "orders": [
+    5,
+    3,
+    5
+   ]
+  },
+  {
+   "map": "multiroom-819036",
+   "partner": "neural",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    189328,
+    189330,
+    189332
+   ],
+   "orders": [
+    5,
+    4,
+    3
+   ]
+  },
+  {
+   "map": "multiroom-819036",
+   "partner": "neural",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    189328,
+    189330,
+    189332
+   ],
+   "orders": [
+    5,
+    4,
+    3
+   ]
+  },
+  {
+   "map": "multiroom-819036",
+   "partner": "neural",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    189328,
+    189330,
+    189332
+   ],
+   "orders": [
+    5,
+    4,
+    3
+   ]
+  },
+  {
+   "map": "multiroom-819036",
+   "partner": "neural",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    189328,
+    189330,
+    189332
+   ],
+   "orders": [
+    5,
+    4,
+    3
+   ]
+  },
+  {
+   "map": "multiroom-819036",
+   "partner": "neural",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    189328,
+    189330,
+    189332
+   ],
+   "orders": [
+    5,
+    4,
+    3
+   ]
+  },
+  {
+   "map": "multiroom-819036",
+   "partner": "direct",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    189327,
+    189329,
+    189331
+   ],
+   "orders": [
+    7,
+    8,
+    11
+   ]
+  },
+  {
+   "map": "multiroom-819036",
+   "partner": "direct",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    189327,
+    189329,
+    189331
+   ],
+   "orders": [
+    7,
+    8,
+    12
+   ]
+  },
+  {
+   "map": "multiroom-819036",
+   "partner": "direct",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    189327,
+    189329,
+    189331
+   ],
+   "orders": [
+    7,
+    8,
+    11
+   ]
+  },
+  {
+   "map": "multiroom-819036",
+   "partner": "direct",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    189327,
+    189329,
+    189331
+   ],
+   "orders": [
+    7,
+    8,
+    12
+   ]
+  },
+  {
+   "map": "multiroom-819036",
+   "partner": "direct",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    189327,
+    189329,
+    189331
+   ],
+   "orders": [
+    7,
+    8,
+    11
+   ]
+  },
+  {
+   "map": "multiroom-819036",
+   "partner": "direct",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    189328,
+    189330,
+    189332
+   ],
+   "orders": [
+    9,
+    9,
+    9
+   ]
+  },
+  {
+   "map": "multiroom-819036",
+   "partner": "direct",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    189328,
+    189330,
+    189332
+   ],
+   "orders": [
+    9,
+    9,
+    9
+   ]
+  },
+  {
+   "map": "multiroom-819036",
+   "partner": "direct",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    189328,
+    189330,
+    189332
+   ],
+   "orders": [
+    9,
+    9,
+    9
+   ]
+  },
+  {
+   "map": "multiroom-819036",
+   "partner": "direct",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    189328,
+    189330,
+    189332
+   ],
+   "orders": [
+    9,
+    9,
+    9
+   ]
+  },
+  {
+   "map": "multiroom-819036",
+   "partner": "direct",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    189328,
+    189330,
+    189332
+   ],
+   "orders": [
+    9,
+    9,
+    9
+   ]
+  },
+  {
+   "map": "multiroom-819036",
+   "partner": "plain",
+   "role": 0,
+   "mode": 0,
+   "seeds": [
+    189327,
+    189329,
+    189331
+   ],
+   "orders": [
+    9,
+    10,
+    9
+   ]
+  },
+  {
+   "map": "multiroom-819036",
+   "partner": "plain",
+   "role": 0,
+   "mode": 1,
+   "seeds": [
+    189327,
+    189329,
+    189331
+   ],
+   "orders": [
+    9,
+    10,
+    9
+   ]
+  },
+  {
+   "map": "multiroom-819036",
+   "partner": "plain",
+   "role": 0,
+   "mode": 2,
+   "seeds": [
+    189327,
+    189329,
+    189331
+   ],
+   "orders": [
+    9,
+    10,
+    9
+   ]
+  },
+  {
+   "map": "multiroom-819036",
+   "partner": "plain",
+   "role": 0,
+   "mode": 3,
+   "seeds": [
+    189327,
+    189329,
+    189331
+   ],
+   "orders": [
+    9,
+    10,
+    9
+   ]
+  },
+  {
+   "map": "multiroom-819036",
+   "partner": "plain",
+   "role": 0,
+   "mode": 4,
+   "seeds": [
+    189327,
+    189329,
+    189331
+   ],
+   "orders": [
+    9,
+    10,
+    9
+   ]
+  },
+  {
+   "map": "multiroom-819036",
+   "partner": "plain",
+   "role": 1,
+   "mode": 0,
+   "seeds": [
+    189328,
+    189330,
+    189332
+   ],
+   "orders": [
+    8,
+    8,
+    11
+   ]
+  },
+  {
+   "map": "multiroom-819036",
+   "partner": "plain",
+   "role": 1,
+   "mode": 1,
+   "seeds": [
+    189328,
+    189330,
+    189332
+   ],
+   "orders": [
+    8,
+    8,
+    11
+   ]
+  },
+  {
+   "map": "multiroom-819036",
+   "partner": "plain",
+   "role": 1,
+   "mode": 2,
+   "seeds": [
+    189328,
+    189330,
+    189332
+   ],
+   "orders": [
+    8,
+    9,
+    11
+   ]
+  },
+  {
+   "map": "multiroom-819036",
+   "partner": "plain",
+   "role": 1,
+   "mode": 3,
+   "seeds": [
+    189328,
+    189330,
+    189332
+   ],
+   "orders": [
+    7,
+    9,
+    11
+   ]
+  },
+  {
+   "map": "multiroom-819036",
+   "partner": "plain",
+   "role": 1,
+   "mode": 4,
+   "seeds": [
+    189328,
+    189330,
+    189332
+   ],
+   "orders": [
+    8,
+    8,
+    11
+   ]
+  }
+ ]
+}

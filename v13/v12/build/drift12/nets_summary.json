@@ -1,0 +1,138 @@
+{
+ "versions": [
+  9,
+  11
+ ],
+ "stats": {
+  "all": {
+   "n": 252,
+   "sums": [
+    1695,
+    1804
+   ],
+   "wins": 83,
+   "losses": 52,
+   "net": 109
+  },
+  "map 1": {
+   "n": 36,
+   "sums": [
+    170,
+    153
+   ],
+   "wins": 14,
+   "losses": 15,
+   "net": -17
+  },
+  "map 3": {
+   "n": 36,
+   "sums": [
+    658,
+    681
+   ],
+   "wins": 16,
+   "losses": 11,
+   "net": 23
+  },
+  "map 4": {
+   "n": 36,
+   "sums": [
+    9,
+    9
+   ],
+   "wins": 0,
+   "losses": 0,
+   "net": 0
+  },
+  "map 5": {
+   "n": 36,
+   "sums": [
+    307,
+    348
+   ],
+   "wins": 20,
+   "losses": 8,
+   "net": 41
+  },
+  "map 6": {
+   "n": 36,
+   "sums": [
+    266,
+    269
+   ],
+   "wins": 4,
+   "losses": 1,
+   "net": 3
+  },
+  "map 7": {
+   "n": 36,
+   "sums": [
+    182,
+    221
+   ],
+   "wins": 20,
+   "losses": 13,
+   "net": 39
+  },
+  "map 9": {
+   "n": 36,
+   "sums": [
+    103,
+    123
+   ],
+   "wins": 9,
+   "losses": 4,
+   "net": 20
+  },
+  "partner broad": {
+   "n": 84,
+   "sums": [
+    617,
+    605
+   ],
+   "wins": 21,
+   "losses": 23,
+   "net": -12
+  },
+  "partner decisive": {
+   "n": 84,
+   "sums": [
+    526,
+    600
+   ],
+   "wins": 30,
+   "losses": 14,
+   "net": 74
+  },
+  "partner fixed": {
+   "n": 84,
+   "sums": [
+    552,
+    599
+   ],
+   "wins": 32,
+   "losses": 15,
+   "net": 47
+  },
+  "role 0": {
+   "n": 126,
+   "sums": [
+    852,
+    908
+   ],
+   "wins": 46,
+   "losses": 23,
+   "net": 56
+  },
+  "role 1": {
+   "n": 126,
+   "sums": [
+    843,
+    896
+   ],
+   "wins": 37,
+   "losses": 29,
+   "net": 53
+  }
+ }
+}

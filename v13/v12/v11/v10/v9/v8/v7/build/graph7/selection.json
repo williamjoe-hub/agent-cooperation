@@ -1,0 +1,123 @@
+{
+  "picked": {
+    "7": "smooth",
+    "9": "safe",
+    "4": "safe",
+    "2": "safe",
+    "6": "safe"
+  },
+  "gains": {
+    "smooth": {
+      "9": {
+        "balanced": 0.4,
+        "delivery": -0.2,
+        "patient": 0,
+        "rush": -0.6
+      },
+      "7": {
+        "balanced": 0.2,
+        "delivery": 0.3,
+        "patient": 0.1,
+        "rush": 0.4
+      },
+      "8": {
+        "balanced": -0.1,
+        "delivery": 0.1,
+        "patient": 0,
+        "rush": -1.6
+      },
+      "4": {
+        "balanced": -0.1,
+        "delivery": 0.1,
+        "patient": 0.1,
+        "rush": 0
+      },
+      "3": {
+        "balanced": 0,
+        "delivery": 0,
+        "patient": 0.2,
+        "rush": 0
+      },
+      "1": {
+        "balanced": 0.1,
+        "delivery": 0,
+        "patient": 0,
+        "rush": -0.1
+      },
+      "2": {
+        "balanced": 0,
+        "delivery": -0.2,
+        "patient": 0,
+        "rush": 0.1
+      },
+      "6": {
+        "balanced": -0.1,
+        "delivery": -0.1,
+        "patient": 0,
+        "rush": 0
+      },
+      "5": {
+        "balanced": 0,
+        "delivery": -0.3,
+        "patient": -0.1,
+        "rush": -0.1
+      },
+      "0": {
+        "balanced": 0.1,
+        "delivery": 0.1,
+        "patient": 0,
+        "rush": 0.1
+      }
+    },
+    "safe": {
+      "7": {
+        "balanced": 0.125,
+        "delivery": 0.125,
+        "patient": 0,
+        "rush": 0
+      },
+      "9": {
+        "balanced": 0,
+        "delivery": 0.375,
+        "patient": -0.125,
+        "rush": 0.375
+      },
+      "8": {
+        "balanced": -0.25,
+        "delivery": 0,
+        "patient": 0.125,
+        "rush": 0.125
+      },
+      "4": {
+        "balanced": 0,
+        "delivery": 0.125,
+        "patient": 0,
+        "rush": 0.375
+      },
+      "3": {
+        "balanced": 0.25,
+        "delivery": 0,
+        "patient": -0.25,
+        "rush": -0.625
+      },
+      "2": {
+        "balanced": 0.25,
+        "delivery": 0.125,
+        "patient": 0,
+        "rush": 0.375
+      },
+      "1": {
+        "balanced": -0.125,
+        "delivery": 0.25,
+        "patient": -0.25,
+        "rush": -0.125
+      },
+      "6": {
+        "balanced": 0.25,
+        "delivery": 0.375,
+        "patient": 0.125,
+        "rush": 0
+      }
+    }
+  }
+}

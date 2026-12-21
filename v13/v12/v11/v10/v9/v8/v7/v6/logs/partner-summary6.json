@@ -1,0 +1,765 @@
+{
+  "groups": {
+    "all": {
+      "pairs": 2560,
+      "v5": 9.583203125,
+      "v6": 9.574609375,
+      "delta": -0.00859375,
+      "net": -22,
+      "wins": 175,
+      "ties": 2216,
+      "losses": 169,
+      "zero": [
+        30,
+        30
+      ]
+    },
+    "public": {
+      "pairs": 1280,
+      "v5": 11.47109375,
+      "v6": 11.47109375,
+      "delta": 0.0,
+      "net": 0,
+      "wins": 68,
+      "ties": 1151,
+      "losses": 61,
+      "zero": [
+        0,
+        0
+      ]
+    },
+    "rush": {
+      "pairs": 320,
+      "v5": 12.621875,
+      "v6": 12.646875,
+      "delta": 0.025,
+      "net": 8,
+      "wins": 13,
+      "ties": 300,
+      "losses": 7,
+      "zero": [
+        0,
+        0
+      ]
+    },
+    "role0": {
+      "pairs": 1280,
+      "v5": 9.53359375,
+      "v6": 9.525,
+      "delta": -0.00859375,
+      "net": -11,
+      "wins": 93,
+      "ties": 1094,
+      "losses": 93,
+      "zero": [
+        13,
+        13
+      ]
+    },
+    "open": {
+      "pairs": 512,
+      "v5": 10.18359375,
+      "v6": 10.18359375,
+      "delta": 0.0,
+      "net": 0,
+      "wins": 0,
+      "ties": 512,
+      "losses": 0,
+      "zero": [
+        1,
+        1
+      ]
+    },
+    "layout/cramped_room": {
+      "pairs": 128,
+      "v5": 11.3984375,
+      "v6": 11.3984375,
+      "delta": 0.0,
+      "net": 0,
+      "wins": 0,
+      "ties": 128,
+      "losses": 0,
+      "zero": [
+        0,
+        0
+      ]
+    },
+    "role1": {
+      "pairs": 1280,
+      "v5": 9.6328125,
+      "v6": 9.62421875,
+      "delta": -0.00859375,
+      "net": -11,
+      "wins": 82,
+      "ties": 1122,
+      "losses": 76,
+      "zero": [
+        17,
+        17
+      ]
+    },
+    "team": {
+      "pairs": 640,
+      "v5": 10.0109375,
+      "v6": 9.9921875,
+      "delta": -0.01875,
+      "net": -12,
+      "wins": 35,
+      "ties": 564,
+      "losses": 41,
+      "zero": [
+        0,
+        0
+      ]
+    },
+    "hold": {
+      "pairs": 640,
+      "v5": 10.9515625,
+      "v6": 10.953125,
+      "delta": 0.0015625,
+      "net": 1,
+      "wins": 15,
+      "ties": 614,
+      "losses": 11,
+      "zero": [
+        0,
+        0
+      ]
+    },
+    "ring": {
+      "pairs": 640,
+      "v5": 9.1578125,
+      "v6": 9.1546875,
+      "delta": -0.003125,
+      "net": -2,
+      "wins": 122,
+      "ties": 407,
+      "losses": 111,
+      "zero": [
+        0,
+        0
+      ]
+    },
+    "layout/coord_ring": {
+      "pairs": 128,
+      "v5": 13.03125,
+      "v6": 13.03125,
+      "delta": 0.0,
+      "net": 0,
+      "wins": 0,
+      "ties": 128,
+      "losses": 0,
+      "zero": [
+        0,
+        0
+      ]
+    },
+    "handoff": {
+      "pairs": 640,
+      "v5": 11.115625,
+      "v6": 11.1171875,
+      "delta": 0.0015625,
+      "net": 1,
+      "wins": 2,
+      "ties": 637,
+      "losses": 1,
+      "zero": [
+        23,
+        23
+      ]
+    },
+    "layout/forced_coord": {
+      "pairs": 128,
+      "v5": 14.421875,
+      "v6": 14.421875,
+      "delta": 0.0,
+      "net": 0,
+      "wins": 0,
+      "ties": 128,
+      "losses": 0,
+      "zero": [
+        0,
+        0
+      ]
+    },
+    "layout/asymm_advantages": {
+      "pairs": 128,
+      "v5": 19.3359375,
+      "v6": 19.3359375,
+      "delta": 0.0,
+      "net": 0,
+      "wins": 0,
+      "ties": 128,
+      "losses": 0,
+      "zero": [
+        0,
+        0
+      ]
+    },
+    "layout/counter_circuit": {
+      "pairs": 128,
+      "v5": 9.7578125,
+      "v6": 9.7578125,
+      "delta": 0.0,
+      "net": 0,
+      "wins": 30,
+      "ties": 73,
+      "losses": 25,
+      "zero": [
+        0,
+        0
+      ]
+    },
+    "layout/known-open": {
+      "pairs": 128,
+      "v5": 9.6640625,
+      "v6": 9.6640625,
+      "delta": 0.0,
+      "net": 0,
+      "wins": 0,
+      "ties": 128,
+      "losses": 0,
+      "zero": [
+        0,
+        0
+      ]
+    },
+    "layout/known-ring": {
+      "pairs": 128,
+      "v5": 11.1875,
+      "v6": 11.15625,
+      "delta": -0.03125,
+      "net": -4,
+      "wins": 31,
+      "ties": 66,
+      "losses": 31,
+      "zero": [
+        0,
+        0
+      ]
+    },
+    "bottleneck": {
+      "pairs": 384,
+      "v5": 9.505208333333334,
+      "v6": 9.450520833333334,
+      "delta": -0.0546875,
+      "net": -21,
+      "wins": 51,
+      "ties": 276,
+      "losses": 57,
+      "zero": [
+        0,
+        0
+      ]
+    },
+    "layout/known-bottleneck": {
+      "pairs": 128,
+      "v5": 10.7421875,
+      "v6": 10.765625,
+      "delta": 0.0234375,
+      "net": 3,
+      "wins": 5,
+      "ties": 119,
+      "losses": 4,
+      "zero": [
+        0,
+        0
+      ]
+    },
+    "layout/known-handoff": {
+      "pairs": 128,
+      "v5": 7.84375,
+      "v6": 7.8515625,
+      "delta": 0.0078125,
+      "net": 1,
+      "wins": 2,
+      "ties": 125,
+      "losses": 1,
+      "zero": [
+        0,
+        0
+      ]
+    },
+    "multiroom": {
+      "pairs": 384,
+      "v5": 7.015625,
+      "v6": 7.015625,
+      "delta": 0.0,
+      "net": 0,
+      "wins": 0,
+      "ties": 384,
+      "losses": 0,
+      "zero": [
+        6,
+        6
+      ]
+    },
+    "layout/known-multiroom": {
+      "pairs": 128,
+      "v5": 7.328125,
+      "v6": 7.328125,
+      "delta": 0.0,
+      "net": 0,
+      "wins": 0,
+      "ties": 128,
+      "losses": 0,
+      "zero": [
+        0,
+        0
+      ]
+    },
+    "new": {
+      "pairs": 1280,
+      "v5": 7.6953125,
+      "v6": 7.678125,
+      "delta": -0.0171875,
+      "net": -22,
+      "wins": 107,
+      "ties": 1065,
+      "losses": 108,
+      "zero": [
+        30,
+        30
+      ]
+    },
+    "layout/open-64401": {
+      "pairs": 64,
+      "v5": 10.53125,
+      "v6": 10.53125,
+      "delta": 0.0,
+      "net": 0,
+      "wins": 0,
+      "ties": 64,
+      "losses": 0,
+      "zero": [
+        0,
+        0
+      ]
+    },
+    "layout/open-64402": {
+      "pairs": 64,
+      "v5": 10.6875,
+      "v6": 10.6875,
+      "delta": 0.0,
+      "net": 0,
+      "wins": 0,
+      "ties": 64,
+      "losses": 0,
+      "zero": [
+        0,
+        0
+      ]
+    },
+    "layout/ring-64401": {
+      "pairs": 64,
+      "v5": 5.390625,
+      "v6": 5.265625,
+      "delta": -0.125,
+      "net": -8,
+      "wins": 5,
+      "ties": 50,
+      "losses": 9,
+      "zero": [
+        0,
+        0
+      ]
+    },
+    "layout/ring-64402": {
+      "pairs": 64,
+      "v5": 9.234375,
+      "v6": 9.203125,
+      "delta": -0.03125,
+      "net": -2,
+      "wins": 4,
+      "ties": 55,
+      "losses": 5,
+      "zero": [
+        0,
+        0
+      ]
+    },
+    "layout/bottleneck-64401": {
+      "pairs": 64,
+      "v5": 10.296875,
+      "v6": 10.40625,
+      "delta": 0.109375,
+      "net": 7,
+      "wins": 6,
+      "ties": 56,
+      "losses": 2,
+      "zero": [
+        0,
+        0
+      ]
+    },
+    "layout/bottleneck-64402": {
+      "pairs": 64,
+      "v5": 9.21875,
+      "v6": 9.109375,
+      "delta": -0.109375,
+      "net": -7,
+      "wins": 1,
+      "ties": 56,
+      "losses": 7,
+      "zero": [
+        0,
+        0
+      ]
+    },
+    "layout/handoff-64401": {
+      "pairs": 64,
+      "v5": 9.671875,
+      "v6": 9.671875,
+      "delta": 0.0,
+      "net": 0,
+      "wins": 0,
+      "ties": 64,
+      "losses": 0,
+      "zero": [
+        0,
+        0
+      ]
+    },
+    "layout/handoff-64402": {
+      "pairs": 64,
+      "v5": 8.75,
+      "v6": 8.75,
+      "delta": 0.0,
+      "net": 0,
+      "wins": 0,
+      "ties": 64,
+      "losses": 0,
+      "zero": [
+        0,
+        0
+      ]
+    },
+    "layout/multiroom-64401": {
+      "pairs": 64,
+      "v5": 7.625,
+      "v6": 7.625,
+      "delta": 0.0,
+      "net": 0,
+      "wins": 0,
+      "ties": 64,
+      "losses": 0,
+      "zero": [
+        0,
+        0
+      ]
+    },
+    "layout/multiroom-64402": {
+      "pairs": 64,
+      "v5": 12.484375,
+      "v6": 12.484375,
+      "delta": 0.0,
+      "net": 0,
+      "wins": 0,
+      "ties": 64,
+      "losses": 0,
+      "zero": [
+        0,
+        0
+      ]
+    },
+    "neural": {
+      "pairs": 960,
+      "v5": 7.372916666666667,
+      "v6": 7.353125,
+      "delta": -0.019791666666666666,
+      "net": -19,
+      "wins": 112,
+      "ties": 738,
+      "losses": 110,
+      "zero": [
+        30,
+        30
+      ]
+    },
+    "layout/open-38201": {
+      "pairs": 32,
+      "v5": 7.5625,
+      "v6": 7.5625,
+      "delta": 0.0,
+      "net": 0,
+      "wins": 0,
+      "ties": 32,
+      "losses": 0,
+      "zero": [
+        1,
+        1
+      ]
+    },
+    "layout/open-38202": {
+      "pairs": 32,
+      "v5": 7.875,
+      "v6": 7.875,
+      "delta": 0.0,
+      "net": 0,
+      "wins": 0,
+      "ties": 32,
+      "losses": 0,
+      "zero": [
+        0,
+        0
+      ]
+    },
+    "layout/ring-38201": {
+      "pairs": 32,
+      "v5": 2.5625,
+      "v6": 2.4375,
+      "delta": -0.125,
+      "net": -4,
+      "wins": 10,
+      "ties": 14,
+      "losses": 8,
+      "zero": [
+        0,
+        0
+      ]
+    },
+    "layout/ring-38202": {
+      "pairs": 32,
+      "v5": 3.59375,
+      "v6": 4.125,
+      "delta": 0.53125,
+      "net": 17,
+      "wins": 17,
+      "ties": 9,
+      "losses": 6,
+      "zero": [
+        0,
+        0
+      ]
+    },
+    "layout/bottleneck-38201": {
+      "pairs": 32,
+      "v5": 9.40625,
+      "v6": 8.59375,
+      "delta": -0.8125,
+      "net": -26,
+      "wins": 8,
+      "ties": 7,
+      "losses": 17,
+      "zero": [
+        0,
+        0
+      ]
+    },
+    "layout/bottleneck-38202": {
+      "pairs": 32,
+      "v5": 6.46875,
+      "v6": 6.6875,
+      "delta": 0.21875,
+      "net": 7,
+      "wins": 13,
+      "ties": 12,
+      "losses": 7,
+      "zero": [
+        0,
+        0
+      ]
+    },
+    "layout/handoff-38201": {
+      "pairs": 32,
+      "v5": 7.25,
+      "v6": 7.25,
+      "delta": 0.0,
+      "net": 0,
+      "wins": 0,
+      "ties": 32,
+      "losses": 0,
+      "zero": [
+        0,
+        0
+      ]
+    },
+    "layout/handoff-38202": {
+      "pairs": 32,
+      "v5": 5.34375,
+      "v6": 5.34375,
+      "delta": 0.0,
+      "net": 0,
+      "wins": 0,
+      "ties": 32,
+      "losses": 0,
+      "zero": [
+        2,
+        2
+      ]
+    },
+    "layout/multiroom-38201": {
+      "pairs": 32,
+      "v5": 4.59375,
+      "v6": 4.59375,
+      "delta": 0.0,
+      "net": 0,
+      "wins": 0,
+      "ties": 32,
+      "losses": 0,
+      "zero": [
+        0,
+        0
+      ]
+    },
+    "layout/multiroom-38202": {
+      "pairs": 32,
+      "v5": 3.46875,
+      "v6": 3.46875,
+      "delta": 0.0,
+      "net": 0,
+      "wins": 0,
+      "ties": 32,
+      "losses": 0,
+      "zero": [
+        1,
+        1
+      ]
+    },
+    "layout/open-44001": {
+      "pairs": 32,
+      "v5": 10.53125,
+      "v6": 10.53125,
+      "delta": 0.0,
+      "net": 0,
+      "wins": 0,
+      "ties": 32,
+      "losses": 0,
+      "zero": [
+        0,
+        0
+      ]
+    },
+    "layout/open-44002": {
+      "pairs": 32,
+      "v5": 10.28125,
+      "v6": 10.28125,
+      "delta": 0.0,
+      "net": 0,
+      "wins": 0,
+      "ties": 32,
+      "losses": 0,
+      "zero": [
+        0,
+        0
+      ]
+    },
+    "layout/ring-44001": {
+      "pairs": 32,
+      "v5": 6.90625,
+      "v6": 7.34375,
+      "delta": 0.4375,
+      "net": 14,
+      "wins": 16,
+      "ties": 8,
+      "losses": 8,
+      "zero": [
+        0,
+        0
+      ]
+    },
+    "layout/ring-44002": {
+      "pairs": 32,
+      "v5": 4.9375,
+      "v6": 4.46875,
+      "delta": -0.46875,
+      "net": -15,
+      "wins": 9,
+      "ties": 4,
+      "losses": 19,
+      "zero": [
+        0,
+        0
+      ]
+    },
+    "layout/bottleneck-44001": {
+      "pairs": 32,
+      "v5": 9.15625,
+      "v6": 9.15625,
+      "delta": 0.0,
+      "net": 0,
+      "wins": 7,
+      "ties": 17,
+      "losses": 8,
+      "zero": [
+        0,
+        0
+      ]
+    },
+    "layout/bottleneck-44002": {
+      "pairs": 32,
+      "v5": 7.03125,
+      "v6": 6.875,
+      "delta": -0.15625,
+      "net": -5,
+      "wins": 11,
+      "ties": 9,
+      "losses": 12,
+      "zero": [
+        0,
+        0
+      ]
+    },
+    "layout/handoff-44001": {
+      "pairs": 32,
+      "v5": 4.15625,
+      "v6": 4.15625,
+      "delta": 0.0,
+      "net": 0,
+      "wins": 0,
+      "ties": 32,
+      "losses": 0,
+      "zero": [
+        10,
+        10
+      ]
+    },
+    "layout/handoff-44002": {
+      "pairs": 32,
+      "v5": 2.3125,
+      "v6": 2.3125,
+      "delta": 0.0,
+      "net": 0,
+      "wins": 0,
+      "ties": 32,
+      "losses": 0,
+      "zero": [
+        11,
+        11
+      ]
+    },
+    "layout/multiroom-44001": {
+      "pairs": 32,
+      "v5": 5.125,
+      "v6": 5.125,
+      "delta": 0.0,
+      "net": 0,
+      "wins": 0,
+      "ties": 32,
+      "losses": 0,
+      "zero": [
+        0,
+        0
+      ]
+    },
+    "layout/multiroom-44002": {
+      "pairs": 32,
+      "v5": 1.46875,
+      "v6": 1.46875,
+      "delta": 0.0,
+      "net": 0,
+      "wins": 0,
+      "ties": 32,
+      "losses": 0,
+      "zero": [
+        5,
+        5
+      ]
+    }
+  },
+  "sources": {
+    "zoo-v5": "f9df14493973c687b7b983e8e8d7a31ec1cc79061e5582d9347b6a4b07b842fc",
+    "zoo-v6": "36d9e1dfc8fa600482536946a7d8aedd6a1b88f4098907ebfbab9ee3b199d777",
+    "legacy6": "de3267d3e05006b352bc5f4314818753131dea714811d35c763bf1a7741dd7ef"
+  }
+}

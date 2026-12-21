@@ -1,0 +1,521 @@
+{
+  "index": 2,
+  "group": "new",
+  "stats": [
+    {
+      "limit": -1,
+      "n": 16,
+      "mean": 10.75,
+      "zero": 0,
+      "wins": 0,
+      "losses": 0,
+      "hi": 12,
+      "hi_losses": 0,
+      "changed": 0
+    },
+    {
+      "limit": 0,
+      "n": 16,
+      "mean": 10.75,
+      "zero": 0,
+      "wins": 0,
+      "losses": 0,
+      "hi": 12,
+      "hi_losses": 0,
+      "changed": 1
+    },
+    {
+      "limit": 8,
+      "n": 16,
+      "mean": 10.5625,
+      "zero": 0,
+      "wins": 0,
+      "losses": 1,
+      "hi": 12,
+      "hi_losses": 1,
+      "changed": 3
+    }
+  ],
+  "rows": [
+    {
+      "map": "forced_coord",
+      "group": "new",
+      "idx": 0,
+      "role": 0,
+      "env": 98002000,
+      "initial": [
+        47,
+        33,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        4,
+        4,
+        4
+      ],
+      "triggers": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "map": "forced_coord",
+      "group": "new",
+      "idx": 1,
+      "role": 1,
+      "env": 98002001,
+      "initial": [
+        35,
+        46,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        12,
+        12,
+        12
+      ],
+      "triggers": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "map": "forced_coord",
+      "group": "new",
+      "idx": 2,
+      "role": 0,
+      "env": 98002002,
+      "initial": [
+        46,
+        35,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        14,
+        14,
+        14
+      ],
+      "triggers": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "map": "forced_coord",
+      "group": "new",
+      "idx": 3,
+      "role": 1,
+      "env": 98002003,
+      "initial": [
+        32,
+        47,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        14,
+        14,
+        14
+      ],
+      "triggers": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "map": "forced_coord",
+      "group": "new",
+      "idx": 4,
+      "role": 0,
+      "env": 98002004,
+      "initial": [
+        47,
+        34,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        14,
+        14,
+        14
+      ],
+      "triggers": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "map": "forced_coord",
+      "group": "new",
+      "idx": 5,
+      "role": 1,
+      "env": 98002005,
+      "initial": [
+        35,
+        47,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        1,
+        1,
+        1
+      ],
+      "triggers": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "map": "forced_coord",
+      "group": "new",
+      "idx": 6,
+      "role": 0,
+      "env": 98002006,
+      "initial": [
+        47,
+        33,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        13,
+        13,
+        13
+      ],
+      "triggers": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "map": "forced_coord",
+      "group": "new",
+      "idx": 7,
+      "role": 1,
+      "env": 98002007,
+      "initial": [
+        32,
+        44,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        14,
+        14,
+        14
+      ],
+      "triggers": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "map": "forced_coord",
+      "group": "new",
+      "idx": 8,
+      "role": 0,
+      "env": 98002008,
+      "initial": [
+        44,
+        34,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        11,
+        11,
+        8
+      ],
+      "triggers": [
+        [],
+        [],
+        [
+          256,
+          257,
+          258
+        ]
+      ]
+    },
+    {
+      "map": "forced_coord",
+      "group": "new",
+      "idx": 9,
+      "role": 1,
+      "env": 98002009,
+      "initial": [
+        32,
+        47,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        13,
+        13,
+        13
+      ],
+      "triggers": [
+        [],
+        [
+          386,
+          387,
+          388,
+          389
+        ],
+        [
+          386,
+          387,
+          388,
+          389
+        ]
+      ]
+    },
+    {
+      "map": "forced_coord",
+      "group": "new",
+      "idx": 10,
+      "role": 0,
+      "env": 98002010,
+      "initial": [
+        45,
+        33,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        3,
+        3,
+        3
+      ],
+      "triggers": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "map": "forced_coord",
+      "group": "new",
+      "idx": 11,
+      "role": 1,
+      "env": 98002011,
+      "initial": [
+        32,
+        46,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        14,
+        14,
+        14
+      ],
+      "triggers": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "map": "forced_coord",
+      "group": "new",
+      "idx": 12,
+      "role": 0,
+      "env": 98002012,
+      "initial": [
+        46,
+        35,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        15,
+        15,
+        15
+      ],
+      "triggers": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "map": "forced_coord",
+      "group": "new",
+      "idx": 13,
+      "role": 1,
+      "env": 98002013,
+      "initial": [
+        34,
+        45,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        2,
+        2,
+        2
+      ],
+      "triggers": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "map": "forced_coord",
+      "group": "new",
+      "idx": 14,
+      "role": 0,
+      "env": 98002014,
+      "initial": [
+        47,
+        32,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        14,
+        14,
+        14
+      ],
+      "triggers": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "map": "forced_coord",
+      "group": "new",
+      "idx": 15,
+      "role": 1,
+      "env": 98002015,
+      "initial": [
+        33,
+        44,
+        1,
+        1,
+        [
+          23,
+          23
+        ],
+        []
+      ],
+      "reference": null,
+      "orders": [
+        14,
+        14,
+        14
+      ],
+      "triggers": [
+        [],
+        [],
+        [
+          397
+        ]
+      ]
+    }
+  ]
+}

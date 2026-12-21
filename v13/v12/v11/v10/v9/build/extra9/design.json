@@ -1,0 +1,545 @@
+{
+ "training": "6dfcce88c2507e8f45957ee4a155fa9b1ddaf3b5106750ae3b513ac0c47bbb69",
+ "maps": [
+  {
+   "id": "cramped_room",
+   "family": "open",
+   "grid": [
+    "WWPWW",
+    "O   O",
+    "W   W",
+    "WBWXW"
+   ],
+   "starts": [
+    [
+     1,
+     1
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "source": "classic",
+   "map_hash": "22dcb05b37a99b1bc445b5647b69209302c9e7e6f1c5e3397ce8bcb4e6d8ee69",
+   "split": "public"
+  },
+  {
+   "id": "coord_ring",
+   "family": "ring",
+   "grid": [
+    "WWWPW",
+    "W   P",
+    "B W W",
+    "O   W",
+    "WOXWW"
+   ],
+   "starts": [
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "source": "classic",
+   "map_hash": "30c467191412aca335f6eed74728e5da9bfae66a1c59f580537943ae8ea2b140",
+   "split": "public"
+  },
+  {
+   "id": "forced_coord",
+   "family": "handoff",
+   "grid": [
+    "WWWPW",
+    "O W P",
+    "O W W",
+    "B W W",
+    "WWWXW"
+   ],
+   "starts": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "source": "classic",
+   "map_hash": "22d30a966a6ab6115f4225f5989409649163423031108ade9118d0f54e85bc04",
+   "split": "public"
+  },
+  {
+   "id": "asymm_advantages",
+   "family": "handoff",
+   "grid": [
+    "WWWWWWWWW",
+    "O WXWOW X",
+    "W   P   W",
+    "W   P   W",
+    "WWWBWBWWW"
+   ],
+   "starts": [
+    [
+     2,
+     3
+    ],
+    [
+     5,
+     3
+    ]
+   ],
+   "source": "classic",
+   "map_hash": "b04d29a5152a94a16064c960f5eb53b8148936a2d560e87165337cfd56782b45",
+   "split": "public"
+  },
+  {
+   "id": "counter_circuit",
+   "family": "ring",
+   "grid": [
+    "WWWPPWWW",
+    "W      W",
+    "B WWWW X",
+    "W      W",
+    "WWWOOWWW"
+   ],
+   "starts": [
+    [
+     2,
+     1
+    ],
+    [
+     6,
+     3
+    ]
+   ],
+   "source": "classic",
+   "map_hash": "69aed4177f01d568b4286577c8d6d25d72b84f6994ad8854f7ab508868e232eb",
+   "split": "public"
+  },
+  {
+   "id": "known-open",
+   "family": "open",
+   "grid": [
+    "WPXWWWWWW",
+    "W       O",
+    "W       W",
+    "W       W",
+    "W       W",
+    "W       B",
+    "WWWWWPWWW"
+   ],
+   "starts": [
+    [
+     3,
+     2
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "78bc467b14470f7aa5f89f52cd8ca7dd64487cee57f54d5d2c64640e21175569",
+   "split": "public"
+  },
+  {
+   "id": "known-ring",
+   "family": "ring",
+   "grid": [
+    "WWWWWWW",
+    "W     W",
+    "W PWW W",
+    "W WWW W",
+    "O WWP W",
+    "W     W",
+    "WBWXWWW"
+   ],
+   "starts": [
+    [
+     4,
+     1
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "131bbc305060a4445097fe1892016977194299820278e1935f24daeb2739e4d5",
+   "split": "public"
+  },
+  {
+   "id": "known-bottleneck",
+   "family": "bottleneck",
+   "grid": [
+    "WWWWWWWPW",
+    "W   P   W",
+    "O       W",
+    "W   W   W",
+    "W   W   W",
+    "B   W   W",
+    "WWWWWXWWW"
+   ],
+   "starts": [
+    [
+     3,
+     1
+    ],
+    [
+     5,
+     5
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "0f5e0f05cc4838a75b8b7abb8531fcffe42ede7090bf54e21c77cfbab29b918a",
+   "split": "public"
+  },
+  {
+   "id": "known-handoff",
+   "family": "handoff",
+   "grid": [
+    "WWWWWWPXW",
+    "B   W   W",
+    "W   W   W",
+    "W   W   W",
+    "W   W   W",
+    "O   W   W",
+    "W   W   W",
+    "W   W   W",
+    "WWWWWWPWW"
+   ],
+   "starts": [
+    [
+     2,
+     4
+    ],
+    [
+     6,
+     1
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "dd22b5f9bc2450846bb9c79733120a02bb31e3c2587d60c9cac4fbaf23866772",
+   "split": "public"
+  },
+  {
+   "id": "known-multiroom",
+   "family": "multiroom",
+   "grid": [
+    "WWWWWWPWW",
+    "O  W W  X",
+    "W  W W  W",
+    "W  W P  W",
+    "W  W W  W",
+    "W       W",
+    "WWWWWWWBW"
+   ],
+   "starts": [
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     3
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "6c6a0dc039b2be1294c8697ef430766e08cc228a5ac4ae795fc31c7427dbf001",
+   "split": "public"
+  },
+  {
+   "id": "open-8640713",
+   "family": "open",
+   "grid": [
+    "WWWPXWWBW",
+    "W       W",
+    "P       W",
+    "W       W",
+    "W       W",
+    "W       W",
+    "WWWWWWOWW"
+   ],
+   "starts": [
+    [
+     7,
+     1
+    ],
+    [
+     4,
+     4
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "cb44a80dbfc7485c7f03b3e7fba52710415b36c0beefe4c8b693c0f08e599509",
+   "split": "new"
+  },
+  {
+   "id": "open-8640714",
+   "family": "open",
+   "grid": [
+    "WWWWWWWWW",
+    "O       X",
+    "P       P",
+    "W       W",
+    "W       W",
+    "W       W",
+    "WWWWWWWBW"
+   ],
+   "starts": [
+    [
+     3,
+     2
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "2e4e84eb5b1bb88093edc81c58779588e0cd268e9e3cda20b0502c5fffcdcf6a",
+   "split": "new"
+  },
+  {
+   "id": "ring-8640713",
+   "family": "ring",
+   "grid": [
+    "WOWWWWWWW",
+    "W       B",
+    "W WPWPW W",
+    "W WWWWW W",
+    "W WWWWW W",
+    "W       W",
+    "WWWWWXWWW"
+   ],
+   "starts": [
+    [
+     1,
+     1
+    ],
+    [
+     7,
+     3
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "50cd93459a7c3f06fc894235f26c273f0cb62181b5483b92eaf1912e0a262c72",
+   "split": "new"
+  },
+  {
+   "id": "ring-8640714",
+   "family": "ring",
+   "grid": [
+    "WPWWWWPWW",
+    "W       W",
+    "W WWWWW O",
+    "W WWWWW W",
+    "W WWWWW W",
+    "X       W",
+    "WWBWWWWWW"
+   ],
+   "starts": [
+    [
+     4,
+     1
+    ],
+    [
+     7,
+     4
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "48ad5b0d078dcc7c6003425816a6dfe87eefd80694ac212529f9ee1c4cf5554d",
+   "split": "new"
+  },
+  {
+   "id": "bottleneck-8640713",
+   "family": "bottleneck",
+   "grid": [
+    "WWPWWWWWW",
+    "O   W   W",
+    "W   W   X",
+    "W   W   W",
+    "W   W   P",
+    "W       B",
+    "WWWWWWWWW"
+   ],
+   "starts": [
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "c7bce32e5d727959230244a1fd9b3eeb8acd995279e4465fb73e8b739c1ba5f3",
+   "split": "new"
+  },
+  {
+   "id": "bottleneck-8640714",
+   "family": "bottleneck",
+   "grid": [
+    "WBWWWWWPW",
+    "W   W   W",
+    "W   W   W",
+    "W       W",
+    "W   X   W",
+    "W   W   W",
+    "WWOWWWWPW"
+   ],
+   "starts": [
+    [
+     2,
+     2
+    ],
+    [
+     7,
+     1
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "f57a03b73ef5fa71678a58ebe2df7a22d48ea40152672cb0c7626844a38092ce",
+   "split": "new"
+  },
+  {
+   "id": "handoff-8640713",
+   "family": "handoff",
+   "grid": [
+    "WWWWWWWXW",
+    "W   W   W",
+    "O   W   W",
+    "W   W   W",
+    "W   W   W",
+    "B   W   W",
+    "WWWWWPPWW"
+   ],
+   "starts": [
+    [
+     1,
+     3
+    ],
+    [
+     6,
+     3
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "7d173688d84c17931464f86e86fe3225a4e58fbf41e4f8bf4643cbf09810dbcb",
+   "split": "new"
+  },
+  {
+   "id": "handoff-8640714",
+   "family": "handoff",
+   "grid": [
+    "WBWWWWWPW",
+    "W   W   P",
+    "W   W   W",
+    "W   W   W",
+    "O   W   W",
+    "W   W   W",
+    "WWWWWWWXW"
+   ],
+   "starts": [
+    [
+     1,
+     2
+    ],
+    [
+     7,
+     1
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "3174413f903d8f79776cc805cf03c035ea90f21e9f9e8231dbb186e26c6c27c0",
+   "split": "new"
+  },
+  {
+   "id": "multiroom-8640713",
+   "family": "multiroom",
+   "grid": [
+    "WWWWWWWBW",
+    "W  W W  P",
+    "W  W W  X",
+    "W  W    W",
+    "W  W W  W",
+    "W    P  W",
+    "WWWOWWWWW"
+   ],
+   "starts": [
+    [
+     7,
+     5
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "d36a362ea8cdb2cbf6c297dc6d69721c951410de5df4c97481495bbba9b35f31",
+   "split": "new"
+  },
+  {
+   "id": "multiroom-8640714",
+   "family": "multiroom",
+   "grid": [
+    "WPWWWWWWW",
+    "P  W W  W",
+    "W  W W  W",
+    "W    W  W",
+    "W  O X  W",
+    "B  W    W",
+    "WWWWWWWWW"
+   ],
+   "starts": [
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     3
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "9a0fc4b9b808e8da5bde4e89c8bcf5a62164e092ec5a17c48e963cde0a6bb587",
+   "split": "new"
+  }
+ ],
+ "partners": {
+  "porter": "947671ec132a298712c8e9d063f52f64feac319b8fc225a841e8acf808976dd8",
+  "weave": "9c9d55d91ae58a4e31ff72e1c32bd7a7564dab8215d209265748c165ad2be342",
+  "spark": "a7505ecf6999786b64f43c4a438dfb2cd4a0f7666304b13bc6f0734a658f67a3"
+ },
+ "base": "ae8727991075847d04bd094c8af6c8866d5ab63d9423ba27aaaaf3d30efff260",
+ "origins": [
+  6115521,
+  6115522
+ ],
+ "evaluation": [
+  8640713,
+  8640714
+ ],
+ "metadata": {
+  "porter": "57888c75911e186417e3ae3a44b491fc403f773cd8365890b629add37b51c6cf",
+  "weave": "dfbc96a523dd3c4c80b607dba263ab87c9831cb5fcb6eab23762025e36599fd7",
+  "spark": "5833e1f98a9b10bb958e45478d4f23eced4bdcd9a355f187398ff15ff390cd76"
+ },
+ "public_peers": [
+  "porter",
+  "weave",
+  "spark"
+ ],
+ "new_peers": [
+  "weave",
+  "spark"
+ ],
+ "evaluation_seed": 73561
+}

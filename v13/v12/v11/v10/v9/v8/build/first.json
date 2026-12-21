@@ -1,0 +1,1689 @@
+{
+ "config": {
+  "tag": "first",
+  "maps": [
+   9,
+   7,
+   6,
+   4,
+   1,
+   5,
+   0
+  ],
+  "partners": [
+   "team",
+   "neural"
+  ],
+  "n": 4,
+  "workers": 4,
+  "modes": [
+   0,
+   2,
+   5
+  ],
+  "offset": 9388100,
+  "profile": -1
+ },
+ "script": "c83329315c9f62f02eab9a19e1bc8a8436c2e58b4e5df268cc32069b91aef720",
+ "results": [
+  {
+   "idx": 9,
+   "model": "5376ab86102f8672611c12e865f7f633ce77c52694d057f90750494dcce3eced",
+   "profile": 1,
+   "n": 4,
+   "offset": 9388100,
+   "rows": [
+    {
+     "name": "team",
+     "role": 0,
+     "mode": 0,
+     "orders": [
+      7,
+      7,
+      7,
+      5
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 3.335878799960483
+    },
+    {
+     "name": "team",
+     "role": 0,
+     "mode": 2,
+     "orders": [
+      7,
+      7,
+      9,
+      7
+     ],
+     "accepted": [
+      224,
+      362,
+      354,
+      325
+     ],
+     "seconds": 1.0840094999875873
+    },
+    {
+     "name": "team",
+     "role": 0,
+     "mode": 5,
+     "orders": [
+      7,
+      7,
+      7,
+      7
+     ],
+     "accepted": [
+      280,
+      248,
+      282,
+      184
+     ],
+     "seconds": 2.4801333000068553
+    },
+    {
+     "name": "team",
+     "role": 1,
+     "mode": 0,
+     "orders": [
+      8,
+      7,
+      8,
+      7
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 3.9951830999925733
+    },
+    {
+     "name": "team",
+     "role": 1,
+     "mode": 2,
+     "orders": [
+      8,
+      7,
+      8,
+      7
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 1.6753805999760516
+    },
+    {
+     "name": "team",
+     "role": 1,
+     "mode": 5,
+     "orders": [
+      8,
+      7,
+      8,
+      7
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 0.22242190001998097
+    },
+    {
+     "name": "neural",
+     "role": 0,
+     "mode": 0,
+     "orders": [
+      5,
+      2,
+      6,
+      3
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 1.6569899000460282
+    },
+    {
+     "name": "neural",
+     "role": 0,
+     "mode": 2,
+     "orders": [
+      3,
+      5,
+      3,
+      4
+     ],
+     "accepted": [
+      196,
+      107,
+      89,
+      163
+     ],
+     "seconds": 0.7616027999902144
+    },
+    {
+     "name": "neural",
+     "role": 0,
+     "mode": 5,
+     "orders": [
+      3,
+      5,
+      4,
+      4
+     ],
+     "accepted": [
+      53,
+      84,
+      51,
+      87
+     ],
+     "seconds": 1.1833056000177749
+    },
+    {
+     "name": "neural",
+     "role": 1,
+     "mode": 0,
+     "orders": [
+      4,
+      4,
+      4,
+      3
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 2.254613299970515
+    },
+    {
+     "name": "neural",
+     "role": 1,
+     "mode": 2,
+     "orders": [
+      4,
+      4,
+      4,
+      3
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 0.9106022999621928
+    },
+    {
+     "name": "neural",
+     "role": 1,
+     "mode": 5,
+     "orders": [
+      4,
+      4,
+      4,
+      3
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 0.2209407999762334
+    }
+   ],
+   "delta": {
+    "team": [
+     0,
+     4,
+     2
+    ],
+    "neural": [
+     0,
+     -1,
+     0
+    ]
+   }
+  },
+  {
+   "idx": 7,
+   "model": "ceebed1247bbb989f3030b58347faae9daf4016b51a2af941d219f0b62298d7f",
+   "profile": 0,
+   "n": 4,
+   "offset": 9388100,
+   "rows": [
+    {
+     "name": "team",
+     "role": 0,
+     "mode": 0,
+     "orders": [
+      11,
+      10,
+      10,
+      11
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 1.4721575999865308
+    },
+    {
+     "name": "team",
+     "role": 0,
+     "mode": 2,
+     "orders": [
+      11,
+      10,
+      11,
+      11
+     ],
+     "accepted": [
+      355,
+      351,
+      364,
+      367
+     ],
+     "seconds": 0.5804591000196524
+    },
+    {
+     "name": "team",
+     "role": 0,
+     "mode": 5,
+     "orders": [
+      10,
+      11,
+      10,
+      10
+     ],
+     "accepted": [
+      273,
+      290,
+      272,
+      240
+     ],
+     "seconds": 1.3001366999815218
+    },
+    {
+     "name": "team",
+     "role": 1,
+     "mode": 0,
+     "orders": [
+      10,
+      11,
+      11,
+      11
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 1.4113566000014544
+    },
+    {
+     "name": "team",
+     "role": 1,
+     "mode": 2,
+     "orders": [
+      10,
+      11,
+      11,
+      11
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 1.4197122000041418
+    },
+    {
+     "name": "team",
+     "role": 1,
+     "mode": 5,
+     "orders": [
+      10,
+      11,
+      11,
+      11
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 0.22188160003861412
+    },
+    {
+     "name": "neural",
+     "role": 0,
+     "mode": 0,
+     "orders": [
+      11,
+      10,
+      9,
+      9
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 1.9594301999895833
+    },
+    {
+     "name": "neural",
+     "role": 0,
+     "mode": 2,
+     "orders": [
+      9,
+      10,
+      9,
+      9
+     ],
+     "accepted": [
+      334,
+      289,
+      290,
+      293
+     ],
+     "seconds": 1.2958026999840513
+    },
+    {
+     "name": "neural",
+     "role": 0,
+     "mode": 5,
+     "orders": [
+      10,
+      8,
+      10,
+      9
+     ],
+     "accepted": [
+      209,
+      181,
+      186,
+      129
+     ],
+     "seconds": 1.911356099997647
+    },
+    {
+     "name": "neural",
+     "role": 1,
+     "mode": 0,
+     "orders": [
+      11,
+      10,
+      10,
+      11
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 1.7148509999969974
+    },
+    {
+     "name": "neural",
+     "role": 1,
+     "mode": 2,
+     "orders": [
+      11,
+      10,
+      10,
+      11
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 1.1351696000201628
+    },
+    {
+     "name": "neural",
+     "role": 1,
+     "mode": 5,
+     "orders": [
+      11,
+      10,
+      10,
+      11
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 0.17701310000848025
+    }
+   ],
+   "delta": {
+    "team": [
+     0,
+     1,
+     -1
+    ],
+    "neural": [
+     0,
+     -2,
+     -2
+    ]
+   }
+  },
+  {
+   "idx": 6,
+   "model": "2c4f800915e4a05db972cf50414a1f93d00dabccbfa52597817590a24ac051ce",
+   "profile": 0,
+   "n": 4,
+   "offset": 9388100,
+   "rows": [
+    {
+     "name": "team",
+     "role": 0,
+     "mode": 0,
+     "orders": [
+      9,
+      10,
+      10,
+      10
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 1.2945121999946423
+    },
+    {
+     "name": "team",
+     "role": 0,
+     "mode": 2,
+     "orders": [
+      9,
+      10,
+      9,
+      10
+     ],
+     "accepted": [
+      259,
+      323,
+      224,
+      306
+     ],
+     "seconds": 0.6407913999864832
+    },
+    {
+     "name": "team",
+     "role": 0,
+     "mode": 5,
+     "orders": [
+      9,
+      11,
+      10,
+      8
+     ],
+     "accepted": [
+      183,
+      265,
+      241,
+      199
+     ],
+     "seconds": 0.8937648999853991
+    },
+    {
+     "name": "team",
+     "role": 1,
+     "mode": 0,
+     "orders": [
+      10,
+      9,
+      11,
+      11
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 1.6257357000140473
+    },
+    {
+     "name": "team",
+     "role": 1,
+     "mode": 2,
+     "orders": [
+      10,
+      9,
+      11,
+      11
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 1.448902900039684
+    },
+    {
+     "name": "team",
+     "role": 1,
+     "mode": 5,
+     "orders": [
+      10,
+      9,
+      11,
+      11
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 0.23893859999952838
+    },
+    {
+     "name": "neural",
+     "role": 0,
+     "mode": 0,
+     "orders": [
+      9,
+      7,
+      10,
+      11
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 1.3754001999623142
+    },
+    {
+     "name": "neural",
+     "role": 0,
+     "mode": 2,
+     "orders": [
+      8,
+      9,
+      8,
+      9
+     ],
+     "accepted": [
+      333,
+      227,
+      224,
+      313
+     ],
+     "seconds": 0.7459947999450378
+    },
+    {
+     "name": "neural",
+     "role": 0,
+     "mode": 5,
+     "orders": [
+      8,
+      8,
+      7,
+      11
+     ],
+     "accepted": [
+      87,
+      76,
+      97,
+      224
+     ],
+     "seconds": 1.1981277999584563
+    },
+    {
+     "name": "neural",
+     "role": 1,
+     "mode": 0,
+     "orders": [
+      9,
+      8,
+      9,
+      10
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 1.955328899959568
+    },
+    {
+     "name": "neural",
+     "role": 1,
+     "mode": 2,
+     "orders": [
+      9,
+      8,
+      9,
+      10
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 1.0816029999987222
+    },
+    {
+     "name": "neural",
+     "role": 1,
+     "mode": 5,
+     "orders": [
+      9,
+      8,
+      9,
+      10
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 0.21516910003265366
+    }
+   ],
+   "delta": {
+    "team": [
+     0,
+     -1,
+     -1
+    ],
+    "neural": [
+     0,
+     -3,
+     -3
+    ]
+   }
+  },
+  {
+   "idx": 4,
+   "model": "d0ae861259eba5c668103894a39368a459b4e2dcc01285c2d3671ef97ae9271b",
+   "profile": 4,
+   "n": 4,
+   "offset": 9388100,
+   "rows": [
+    {
+     "name": "team",
+     "role": 0,
+     "mode": 0,
+     "orders": [
+      10,
+      9,
+      7,
+      9
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 3.372171700000763
+    },
+    {
+     "name": "team",
+     "role": 0,
+     "mode": 2,
+     "orders": [
+      7,
+      6,
+      7,
+      6
+     ],
+     "accepted": [
+      49,
+      120,
+      218,
+      120
+     ],
+     "seconds": 1.1551809000084177
+    },
+    {
+     "name": "team",
+     "role": 0,
+     "mode": 5,
+     "orders": [
+      9,
+      9,
+      7,
+      8
+     ],
+     "accepted": [
+      203,
+      220,
+      154,
+      117
+     ],
+     "seconds": 1.9244572999887168
+    },
+    {
+     "name": "team",
+     "role": 1,
+     "mode": 0,
+     "orders": [
+      8,
+      9,
+      9,
+      9
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 3.7865372999804094
+    },
+    {
+     "name": "team",
+     "role": 1,
+     "mode": 2,
+     "orders": [
+      8,
+      9,
+      9,
+      9
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 1.3742359000025317
+    },
+    {
+     "name": "team",
+     "role": 1,
+     "mode": 5,
+     "orders": [
+      8,
+      9,
+      9,
+      9
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 0.2488951000268571
+    },
+    {
+     "name": "neural",
+     "role": 0,
+     "mode": 0,
+     "orders": [
+      6,
+      8,
+      7,
+      7
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 2.142555699974764
+    },
+    {
+     "name": "neural",
+     "role": 0,
+     "mode": 2,
+     "orders": [
+      7,
+      7,
+      7,
+      7
+     ],
+     "accepted": [
+      35,
+      167,
+      95,
+      154
+     ],
+     "seconds": 1.1575841999729164
+    },
+    {
+     "name": "neural",
+     "role": 0,
+     "mode": 5,
+     "orders": [
+      6,
+      5,
+      7,
+      6
+     ],
+     "accepted": [
+      63,
+      69,
+      82,
+      12
+     ],
+     "seconds": 1.3021915999706835
+    },
+    {
+     "name": "neural",
+     "role": 1,
+     "mode": 0,
+     "orders": [
+      8,
+      8,
+      7,
+      8
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 2.4194736999925226
+    },
+    {
+     "name": "neural",
+     "role": 1,
+     "mode": 2,
+     "orders": [
+      8,
+      8,
+      7,
+      8
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 1.0851508000050671
+    },
+    {
+     "name": "neural",
+     "role": 1,
+     "mode": 5,
+     "orders": [
+      8,
+      8,
+      7,
+      8
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 0.2010644000256434
+    }
+   ],
+   "delta": {
+    "team": [
+     0,
+     -9,
+     -2
+    ],
+    "neural": [
+     0,
+     0,
+     -4
+    ]
+   }
+  },
+  {
+   "idx": 1,
+   "model": "51f8011c3978d35d0ecaac0e97c5bd8c43adf7e18038608488390c56e33d4ad8",
+   "profile": 5,
+   "n": 4,
+   "offset": 9388100,
+   "rows": [
+    {
+     "name": "team",
+     "role": 0,
+     "mode": 0,
+     "orders": [
+      12,
+      14,
+      13,
+      13
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 1.9125032000010833
+    },
+    {
+     "name": "team",
+     "role": 0,
+     "mode": 2,
+     "orders": [
+      13,
+      13,
+      14,
+      14
+     ],
+     "accepted": [
+      349,
+      352,
+      369,
+      224
+     ],
+     "seconds": 0.4893359999987297
+    },
+    {
+     "name": "team",
+     "role": 0,
+     "mode": 5,
+     "orders": [
+      14,
+      13,
+      13,
+      13
+     ],
+     "accepted": [
+      278,
+      273,
+      296,
+      127
+     ],
+     "seconds": 0.8122517000301741
+    },
+    {
+     "name": "team",
+     "role": 1,
+     "mode": 0,
+     "orders": [
+      14,
+      14,
+      14,
+      14
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 1.3175241999560967
+    },
+    {
+     "name": "team",
+     "role": 1,
+     "mode": 2,
+     "orders": [
+      14,
+      14,
+      14,
+      14
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 1.2732421000255272
+    },
+    {
+     "name": "team",
+     "role": 1,
+     "mode": 5,
+     "orders": [
+      14,
+      14,
+      14,
+      14
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 0.22114219999639317
+    },
+    {
+     "name": "neural",
+     "role": 0,
+     "mode": 0,
+     "orders": [
+      14,
+      12,
+      11,
+      12
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 1.6353422999964096
+    },
+    {
+     "name": "neural",
+     "role": 0,
+     "mode": 2,
+     "orders": [
+      12,
+      11,
+      11,
+      11
+     ],
+     "accepted": [
+      333,
+      298,
+      306,
+      267
+     ],
+     "seconds": 0.5423082000343129
+    },
+    {
+     "name": "neural",
+     "role": 0,
+     "mode": 5,
+     "orders": [
+      12,
+      12,
+      12,
+      11
+     ],
+     "accepted": [
+      189,
+      240,
+      235,
+      201
+     ],
+     "seconds": 1.3426959000062197
+    },
+    {
+     "name": "neural",
+     "role": 1,
+     "mode": 0,
+     "orders": [
+      13,
+      12,
+      13,
+      11
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 1.6667453999980353
+    },
+    {
+     "name": "neural",
+     "role": 1,
+     "mode": 2,
+     "orders": [
+      13,
+      12,
+      13,
+      11
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 1.1587046000058763
+    },
+    {
+     "name": "neural",
+     "role": 1,
+     "mode": 5,
+     "orders": [
+      13,
+      12,
+      13,
+      11
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 0.20266450004419312
+    }
+   ],
+   "delta": {
+    "team": [
+     0,
+     2,
+     1
+    ],
+    "neural": [
+     0,
+     -4,
+     -2
+    ]
+   }
+  },
+  {
+   "idx": 5,
+   "model": "07ae0c752e65a7d40325c39c44d9d73f21bd85f2c9fa0073b14963fcadadc0cd",
+   "profile": 3,
+   "n": 4,
+   "offset": 9388100,
+   "rows": [
+    {
+     "name": "team",
+     "role": 0,
+     "mode": 0,
+     "orders": [
+      10,
+      10,
+      10,
+      10
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 0.899750699987635
+    },
+    {
+     "name": "team",
+     "role": 0,
+     "mode": 2,
+     "orders": [
+      9,
+      10,
+      10,
+      10
+     ],
+     "accepted": [
+      334,
+      360,
+      373,
+      364
+     ],
+     "seconds": 0.5070845000445843
+    },
+    {
+     "name": "team",
+     "role": 0,
+     "mode": 5,
+     "orders": [
+      10,
+      10,
+      10,
+      10
+     ],
+     "accepted": [
+      344,
+      277,
+      331,
+      295
+     ],
+     "seconds": 0.6550146999652497
+    },
+    {
+     "name": "team",
+     "role": 1,
+     "mode": 0,
+     "orders": [
+      10,
+      9,
+      10,
+      10
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 0.8993622999987565
+    },
+    {
+     "name": "team",
+     "role": 1,
+     "mode": 2,
+     "orders": [
+      10,
+      9,
+      10,
+      10
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 1.565197799995076
+    },
+    {
+     "name": "team",
+     "role": 1,
+     "mode": 5,
+     "orders": [
+      10,
+      9,
+      10,
+      10
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 0.40069119998952374
+    },
+    {
+     "name": "neural",
+     "role": 0,
+     "mode": 0,
+     "orders": [
+      10,
+      10,
+      10,
+      10
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 0.5344052000436932
+    },
+    {
+     "name": "neural",
+     "role": 0,
+     "mode": 2,
+     "orders": [
+      9,
+      9,
+      9,
+      10
+     ],
+     "accepted": [
+      326,
+      350,
+      261,
+      327
+     ],
+     "seconds": 0.8912195999873802
+    },
+    {
+     "name": "neural",
+     "role": 0,
+     "mode": 5,
+     "orders": [
+      9,
+      9,
+      9,
+      10
+     ],
+     "accepted": [
+      237,
+      267,
+      286,
+      270
+     ],
+     "seconds": 0.44824509997852147
+    },
+    {
+     "name": "neural",
+     "role": 1,
+     "mode": 0,
+     "orders": [
+      10,
+      9,
+      10,
+      9
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 1.045882900012657
+    },
+    {
+     "name": "neural",
+     "role": 1,
+     "mode": 2,
+     "orders": [
+      10,
+      9,
+      10,
+      9
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 1.636540099978447
+    },
+    {
+     "name": "neural",
+     "role": 1,
+     "mode": 5,
+     "orders": [
+      10,
+      9,
+      10,
+      9
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 0.38314879999961704
+    }
+   ],
+   "delta": {
+    "team": [
+     0,
+     -1,
+     0
+    ],
+    "neural": [
+     0,
+     -3,
+     -3
+    ]
+   }
+  },
+  {
+   "idx": 0,
+   "model": "035a520c465fa783a47cc98f1961c990afb4215ca9614053f65da4bb5aac54b3",
+   "profile": 2,
+   "n": 4,
+   "offset": 9388100,
+   "rows": [
+    {
+     "name": "team",
+     "role": 0,
+     "mode": 0,
+     "orders": [
+      12,
+      12,
+      12,
+      12
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 1.1057053999975324
+    },
+    {
+     "name": "team",
+     "role": 0,
+     "mode": 2,
+     "orders": [
+      12,
+      12,
+      12,
+      12
+     ],
+     "accepted": [
+      328,
+      355,
+      320,
+      338
+     ],
+     "seconds": 0.5153108999948017
+    },
+    {
+     "name": "team",
+     "role": 0,
+     "mode": 5,
+     "orders": [
+      11,
+      11,
+      12,
+      11
+     ],
+     "accepted": [
+      323,
+      274,
+      240,
+      307
+     ],
+     "seconds": 0.3346087000099942
+    },
+    {
+     "name": "team",
+     "role": 1,
+     "mode": 0,
+     "orders": [
+      12,
+      12,
+      12,
+      12
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 1.0140312999719754
+    },
+    {
+     "name": "team",
+     "role": 1,
+     "mode": 2,
+     "orders": [
+      12,
+      12,
+      12,
+      12
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 1.2292598999920301
+    },
+    {
+     "name": "team",
+     "role": 1,
+     "mode": 5,
+     "orders": [
+      12,
+      12,
+      12,
+      12
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 0.2828095000004396
+    },
+    {
+     "name": "neural",
+     "role": 0,
+     "mode": 0,
+     "orders": [
+      12,
+      12,
+      12,
+      12
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 0.6873565000132658
+    },
+    {
+     "name": "neural",
+     "role": 0,
+     "mode": 2,
+     "orders": [
+      12,
+      11,
+      11,
+      11
+     ],
+     "accepted": [
+      373,
+      327,
+      355,
+      313
+     ],
+     "seconds": 0.5338722000014968
+    },
+    {
+     "name": "neural",
+     "role": 0,
+     "mode": 5,
+     "orders": [
+      11,
+      12,
+      11,
+      12
+     ],
+     "accepted": [
+      316,
+      357,
+      252,
+      169
+     ],
+     "seconds": 0.6568378999945708
+    },
+    {
+     "name": "neural",
+     "role": 1,
+     "mode": 0,
+     "orders": [
+      12,
+      12,
+      12,
+      12
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 1.1708757000160404
+    },
+    {
+     "name": "neural",
+     "role": 1,
+     "mode": 2,
+     "orders": [
+      12,
+      12,
+      12,
+      12
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 1.0662496999721043
+    },
+    {
+     "name": "neural",
+     "role": 1,
+     "mode": 5,
+     "orders": [
+      12,
+      12,
+      12,
+      12
+     ],
+     "accepted": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "seconds": 0.2432734000030905
+    }
+   ],
+   "delta": {
+    "team": [
+     0,
+     0,
+     -3
+    ],
+    "neural": [
+     0,
+     -3,
+     -2
+    ]
+   }
+  }
+ ]
+}
