@@ -1,0 +1,7 @@
+# Source, weights and logs are verified by SHA-256. Keep original bytes on all platforms.
+* -text
+*.zip binary
+*.npz binary
+*.gz binary
+*.raw binary
+
