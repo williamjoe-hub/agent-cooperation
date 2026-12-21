@@ -6,6 +6,7 @@
 
 | 任务 | 入口 |
 | --- | --- |
+| 离线对比决策 | 克隆后用浏览器打开 [index.html](index.html)，选择五组对局之一，逐步查看双方行动。用 `python -E -B tools/export_replays.py` 重新生成已核验的回放数据。 |
 | 调整智能体的决策 | [推理入口](src/submission.py) · [策略切换](src/switch14.py) · [特征和网络](src/chef14.py) · [双人规划](src/replan14.py) |
 | 训练和导出模型 | [PPO](build/ppo14.cpp) · [训练脚本](build/train14.py) · [权重与训练轨迹](build/train) · [集成脚本](build/integrate14.py) |
 | 核对实验 | [配对统计](logs/summary.json) · [压力测试](build/validation) · [跨版本对照](logs/history.json) |

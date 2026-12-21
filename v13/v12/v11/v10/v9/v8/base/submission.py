@@ -1,0 +1,133 @@
+"""A cooperative schedule with a closed-loop best response to a different teammate."""
+
+from pathlib import Path
+import numpy as np
+
+from coord import load_library, connect
+from core import kitchen, choose
+from dynamics import step, encode
+from exact import Team
+from robust import STATIC
+from responder import Responder, load_values
+from context_policy import read_tables
+
+
+def yield_ingredient(k, z, i):
+    """Find an in-lane counter that an approaching partner can reach after we back up."""
+    own, other = z[i] // 4, z[1 - i] // 4
+    offsets = (-k.w, k.w, 1, -1)
+    for a, d in enumerate(offsets):
+        if other - own == d or other - own == 2 * d:
+            if other - own == 2 * d:
+                # Hold the middle cell as soon as the other cook gives way.
+                return a if own + d in k.floor else None
+            if own - d not in k.floor:
+                return a
+            for face, delta in enumerate(offsets):
+                if own + delta in k.counters and own + delta not in dict(z[5]):
+                    return 5 if z[i] % 4 == face else face
+    return None
+
+
+class Episode:
+    def __init__(self, agent, obs):
+        self.k = kitchen(obs)
+        self.role = agent.role
+        self.option = choose(self.k.vector, agent.base)
+        d2 = np.square(agent.response["features"] - self.k.vector).sum(axis=1)
+        weights = 1 / (1.0e-7 + d2) ** 2
+        scores = weights @ agent.response["value"][:, self.role, :]
+        self.response = Responder(
+            int(np.argmax(scores)),
+            self.role,
+            self.k,
+            agent.table.get(tuple(map(tuple, obs["objects"]))),
+        )
+        self.team = Team(self.option)
+        self.response.variants = agent.variants.get(tuple(map(tuple, obs["objects"])))
+        self.response.original = self.response.table
+        self.response.align = tuple(map(tuple, obs["objects"])) in agent.aligned
+        self.active = True
+        self.stalled = 0
+        self.previous = None
+        self.exchange = []
+        self.expected = None
+        self.plan = None
+        entries = agent.library.get(tuple(map(tuple, obs["objects"])))
+        if entries and obs["step"] == 0:
+            self.plan = connect(self.k, encode(self.k, obs), entries)
+
+    def act(self, obs):
+        z = encode(self.k, obs)
+        if self.expected is not None and self.expected != z:
+            self.active = False
+        if not self.active:
+            i = self.role
+            if self.previous == z[2:]:
+                self.stalled += 1
+            else:
+                self.stalled = 0
+            self.previous = z[2:]
+            if self.exchange:
+                if z[i + 2] == 1 and z[3 - i] == 1:
+                    self.response.reset_motion()
+                    return self.exchange.pop()
+                self.exchange.clear()
+            if (
+                self.stalled >= 15
+                and not (self.response.special and self.response.generic.mode == STATIC)
+                and z[i + 2] == 3
+                and z[3 - i] == 1
+                and not self.k.bridge
+                and min(z[4]) > 20
+            ):
+                a = yield_ingredient(self.k, z, i)
+                if a is not None:
+                    self.response.reset_motion()
+
+                    if a == 5:
+                        toward = (-self.k.w, self.k.w, 1, -1).index(
+                            z[1 - i] // 4 - z[i] // 4
+                        )
+                        self.exchange = [4] * 5 + [toward ^ 1]
+                    return a
+            return self.response.policy(z, obs["remaining"])
+        t = obs["step"]
+        if self.plan:
+            pair = self.plan[t] if t < len(self.plan) else (4, 4)
+        else:
+            pair = self.team.pair(obs)
+        self.expected, _ = step(self.k, z, *pair)
+        return pair[self.role]
+
+
+class Agent:
+    def __init__(self, artifact_dir):
+        root = Path(artifact_dir)
+        with np.load(root / "alignment.npz", allow_pickle=False) as menus:
+            self.aligned = {tuple(map(tuple, menus[key].tolist())) for key in menus.files}
+        self.variants = read_tables(root / "special6.npz")
+        tables = load_values(root / "values.npz")
+        with np.load(root / "gate.npz", allow_pickle=False) as selector:
+            self.table = {
+                g: table
+                for (g, table), on in zip(tables.items(), selector["enabled"])
+                if on
+            }
+        self.library = load_library(root / "skills.npz")
+        with np.load(root / "model.npz", allow_pickle=False) as weights:
+            self.base = dict(weights)
+        with np.load(root / "response.npz", allow_pickle=False) as weights:
+            self.response = dict(weights)
+
+    def reset(self, episode_seeds, role):
+        self.role = role
+        self.sessions = [None for _ in episode_seeds]
+
+    def act_batch(self, observations):
+        actions = []
+        for i, obs in enumerate(observations):
+            if self.sessions[i] is None:
+                self.sessions[i] = Episode(self, obs)
+            actions.append(int(self.sessions[i].act(obs)))
+        return actions
