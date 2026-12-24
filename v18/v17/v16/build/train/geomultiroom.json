@@ -1,0 +1,72 @@
+{
+ "trainee": "multiroom",
+ "config": {
+  "group": 1,
+  "tag": "geo",
+  "maps": [
+   "open",
+   "ring",
+   "bottleneck",
+   "multiroom"
+  ],
+  "seed": 961570,
+  "batch": 16,
+  "epochs": 2,
+  "workers": 10,
+  "cycles": 5200,
+  "every": 1300,
+  "init": null,
+  "compile": false
+ },
+ "pool": [
+  "team",
+  "coop",
+  "clerk",
+  "moss"
+ ],
+ "seed": 1145569,
+ "source": [
+  "80f0a1a73273de212b18f86e3a7a1325be43501261b8041f5ccaee181aa3825f",
+  "a265dd32d597ee43a570c51966da96865c1c4530c0d3d4595ac02ece642ed3b9",
+  "23835e61643b1417db8f0c12a4df35a93b2ec7f96a73fd9fc2a8b6be0ac86aa9",
+  "d656de4516463089b90a9c9dbb16ad51f5bb7e91786627564a682d9533148293"
+ ],
+ "inputs": "8a4abaf70a2d423c3758eb79cd61d0c3f550a38ae364d84eb2b1ccd962f0d8b0",
+ "trace": [
+  [
+   0.0,
+   0.0,
+   0.0,
+   6.375,
+   0.061565
+  ],
+  [
+   1300.0,
+   8320000.0,
+   5.7976,
+   2.9375,
+   60.2266
+  ],
+  [
+   2600.0,
+   16640000.0,
+   5.98038,
+   4.77083,
+   120.198
+  ],
+  [
+   3900.0,
+   24960000.0,
+   6.2325,
+   8.625,
+   177.206
+  ],
+  [
+   5200.0,
+   33280000.0,
+   6.56779,
+   8.10417,
+   221.736
+  ]
+ ]
+}

@@ -101,9 +101,11 @@ def graph(k,mode,cap):
                 heappush(frontier,(rank,h,r,child))
             waitlist.append((i,child,n,path,flip))
         if not used:waitlist.append((i,z,0,(),False))
+    missing={}
     end=len(ids)
     for i,z,n,path,flip in waitlist:
         j=ids.get(z,end)
+        if j==end:missing[len(links)]=z
         links.append((j,n,path,flip))
         targets.append((i,j,n,len(path) or 900))
     first=np.asarray(ptr)
@@ -113,7 +115,8 @@ def graph(k,mode,cap):
     hints=r!=0
     index=np.arange(len(links),dtype=np.int32)
     times=[np.zeros(n,dtype=np.int32)]
-    choice=[None]
+    class Policy(list):pass
+    choice=Policy([None]);choice.ptr=ptr;choice.missing=missing
     # Minimum time to each remaining order count on the retained graph.
     for meal in range(1,32):
         T=np.full(n,10000,np.int32)

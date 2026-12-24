@@ -1,0 +1,63 @@
+{
+ "archive": "a3146a3befe5a0b936afe33f948882a2c55d479a0ce033ab2ff68cc882134192",
+ "script": "47003e8d1064b533b3d9f2d153ce593e0cfab2f4890ca5109ae8b338eb9a2f42",
+ "limits": {
+  "load": 30.0,
+  "batch": 5.0,
+  "condition": 120.0
+ },
+ "result": {
+  "logical_cpu": 29,
+  "peak_working_set_mib": 491.9921875,
+  "peak_pagefile_mib": 483.6171875,
+  "calls": 400,
+  "wall": {
+   "load": 0.4832622999965679,
+   "batch": 1.779270400002133,
+   "step": 151,
+   "role": 1,
+   "condition": 64.43409689987311
+  },
+  "cpu": {
+   "load": 0.359375,
+   "batch": 1.71875,
+   "step": 151,
+   "role": 1,
+   "condition": 61.59375
+  },
+  "suite": "src-fresh",
+  "source_sha256": "81147cf9a36c31f3b7762085aecf3d399367129a06154b424a6ec4c1750549ea",
+  "keys": [
+   "act_seconds",
+   "max_batch_seconds"
+  ],
+  "map": "multiroom-8926172",
+  "role": 1,
+  "partner": "coral",
+  "steps": 400,
+  "orders": [
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   9,
+   7,
+   7,
+   8,
+   7,
+   7,
+   6,
+   7,
+   7,
+   7
+  ],
+  "orders_verified": true,
+  "original_seconds": {
+   "act_seconds": 85.67217590013752,
+   "max_batch_seconds": 1.7844045999809168
+  },
+  "alerts": []
+ }
+}

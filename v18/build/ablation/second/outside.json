@@ -1,0 +1,92 @@
+{
+ "all": {
+  "n": 480,
+  "orders": [
+   4217,
+   4207
+  ],
+  "mean": -0.020833333333333332,
+  "gain": -10,
+  "wins": 49,
+  "losses": 66,
+  "zeros": [
+   2,
+   2
+  ]
+ },
+ "open": {
+  "n": 96,
+  "orders": [
+   977,
+   977
+  ],
+  "mean": 0.0,
+  "gain": 0,
+  "wins": 0,
+  "losses": 0,
+  "zeros": [
+   0,
+   0
+  ]
+ },
+ "ring": {
+  "n": 96,
+  "orders": [
+   800,
+   791
+  ],
+  "mean": -0.09375,
+  "gain": -9,
+  "wins": 26,
+  "losses": 32,
+  "zeros": [
+   0,
+   0
+  ]
+ },
+ "bottleneck": {
+  "n": 96,
+  "orders": [
+   842,
+   842
+  ],
+  "mean": 0.0,
+  "gain": 0,
+  "wins": 0,
+  "losses": 0,
+  "zeros": [
+   0,
+   0
+  ]
+ },
+ "handoff": {
+  "n": 96,
+  "orders": [
+   801,
+   801
+  ],
+  "mean": 0.0,
+  "gain": 0,
+  "wins": 0,
+  "losses": 0,
+  "zeros": [
+   2,
+   2
+  ]
+ },
+ "multiroom": {
+  "n": 96,
+  "orders": [
+   797,
+   796
+  ],
+  "mean": -0.010416666666666666,
+  "gain": -1,
+  "wins": 23,
+  "losses": 34,
+  "zeros": [
+   0,
+   0
+  ]
+ }
+}

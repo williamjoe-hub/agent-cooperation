@@ -112,6 +112,7 @@ def intent(k, z, i, mode):
 
 class Planner(Cross):
     @staticmethod
+    @lru_cache(24576)
     def walk(k, i, style, stage, state, g, limit):
         path = []
         count = 0

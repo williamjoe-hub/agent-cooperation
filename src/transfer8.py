@@ -173,7 +173,8 @@ def graph(k, cap, relay):
     both = twice.any()
     index = np.arange(len(links), dtype=np.int32)
     times = [np.zeros(n, dtype=np.int32)]
-    choice = [None]
+    class Policy(list):pass
+    choice=Policy([None]);choice.ptr=ptr
     for meal in range(1, 32):
         T = np.full(n, 10000, np.int32)
         stop = times[-1][dst[hints]]

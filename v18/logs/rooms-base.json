@@ -1,0 +1,804 @@
+{
+ "archive": "a3146a3befe5a0b936afe33f948882a2c55d479a0ce033ab2ff68cc882134192",
+ "script": "6bc3d499ed3f2d91823ad78a3b803ce43b4a7433a15dac2bdb5756a312781434",
+ "maps": [
+  {
+   "id": "multiroom-5293863",
+   "family": "multiroom",
+   "grid": [
+    "WWWWWWOWW",
+    "W  W W  W",
+    "W  W P  P",
+    "W  W W  W",
+    "W  W B  W",
+    "W  W    W",
+    "W  X W  W",
+    "W    W  W",
+    "WWWWWWWWW"
+   ],
+   "starts": [
+    [
+     7,
+     5
+    ],
+    [
+     6,
+     3
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "52b42ed1c1f9dca1f221514a40c5e9f55187e2c7254a1fe0c9c1ce9d81045e6a"
+  },
+  {
+   "id": "multiroom-5293864",
+   "family": "multiroom",
+   "grid": [
+    "WWWWWBXWW",
+    "W  W    O",
+    "W  W W  W",
+    "W  W W  W",
+    "W    W  P",
+    "W  W W  W",
+    "WWWWWWPWW"
+   ],
+   "starts": [
+    [
+     6,
+     3
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "3a4a9bdf8a7547ab5ef518682648f0fde476766c16efec850ae586cf5e630138"
+  },
+  {
+   "id": "multiroom-5293865",
+   "family": "multiroom",
+   "grid": [
+    "WPWWWWWWW",
+    "X  W W  W",
+    "W    W  W",
+    "P  W    W",
+    "W  W W  W",
+    "W  O B  W",
+    "WWWWWWWWW"
+   ],
+   "starts": [
+    [
+     6,
+     1
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "f8289e5247c98a5c0fbf4f3ffbf00ff88f12b998eba03622f5b72cbf9c9b9912"
+  },
+  {
+   "id": "multiroom-5293866",
+   "family": "multiroom",
+   "grid": [
+    "WWWWWWOWW",
+    "W  W P  W",
+    "W  W P  W",
+    "W  W    B",
+    "W  W W  W",
+    "W    W  X",
+    "W  W W  W",
+    "W  W W  W",
+    "WWWWWWWWW"
+   ],
+   "starts": [
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "288ee8e08c3e5c967379c256b9abd3ca624e7c685a4a2e5d819fe24f53f11ee0"
+  },
+  {
+   "id": "multiroom-5293867",
+   "family": "multiroom",
+   "grid": [
+    "WWWWPWWWW",
+    "W  O P  W",
+    "W  W X  W",
+    "W    W  W",
+    "W  W    W",
+    "W  W W  B",
+    "WWWWWWWWW"
+   ],
+   "starts": [
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "7267db548607a3a9f9c05dbb913edf961768ca0a3b59a6eabdb69d073d2cb447"
+  },
+  {
+   "id": "multiroom-5293868",
+   "family": "multiroom",
+   "grid": [
+    "WWWWXWPBW",
+    "W  W W  W",
+    "P  O W  W",
+    "W    W  W",
+    "W  W    W",
+    "W  W W  W",
+    "W  W W  W",
+    "W  W W  W",
+    "WWWWWWWWW"
+   ],
+   "starts": [
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "f3c9384359930df898898729e361342a60bf2bbb4310bb936acb3d42cbf26ae1"
+  },
+  {
+   "id": "multiroom-5293869",
+   "family": "multiroom",
+   "grid": [
+    "WOWWWXWWW",
+    "B  W    W",
+    "W  W W  W",
+    "W  W W  W",
+    "W  W W  P",
+    "W    W  W",
+    "WWWWWWPWW"
+   ],
+   "starts": [
+    [
+     6,
+     2
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "a087d9b3b6b78fd0f3e8b586948da58d17605e53bc62c2bb48a55da18f04fcd5"
+  },
+  {
+   "id": "multiroom-5293870",
+   "family": "multiroom",
+   "grid": [
+    "WWWWWWWWW",
+    "W  W W  W",
+    "B  O X  W",
+    "W  W W  P",
+    "W       P",
+    "W  W W  W",
+    "WWWWWWWWW"
+   ],
+   "starts": [
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "14f62b225d26157c04b364923d1ab0fa30f3531965056bf0e721c8660dcb981f"
+  },
+  {
+   "id": "multiroom-5293871",
+   "family": "multiroom",
+   "grid": [
+    "WWWWWWWWW",
+    "W  W B  W",
+    "W  O    W",
+    "W  W W  P",
+    "W  W W  W",
+    "W    X  W",
+    "WWPWWWWWW"
+   ],
+   "starts": [
+    [
+     7,
+     2
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "bab78f8ee81ae25b66ef8753efc2f8f7baee9b9699b7ff0ceeda5c66fb1dd25e"
+  },
+  {
+   "id": "multiroom-5293872",
+   "family": "multiroom",
+   "grid": [
+    "WWBWWWWWW",
+    "W  W W  W",
+    "W  W W  P",
+    "W  W    P",
+    "W    W  W",
+    "W  W W  O",
+    "WWWWWWWXW"
+   ],
+   "starts": [
+    [
+     4,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "7d1dcb7b6e83c4b79ae55c2eca2cc289b9c1dcef8a01faa696b7c37956ffa182"
+  },
+  {
+   "id": "multiroom-5293873",
+   "family": "multiroom",
+   "grid": [
+    "WWWWPWWWW",
+    "W  W P  W",
+    "W  X W  W",
+    "W  W W  W",
+    "W  W    W",
+    "W  W W  W",
+    "W    W  W",
+    "W  W W  W",
+    "WBWWWWOWW"
+   ],
+   "starts": [
+    [
+     7,
+     6
+    ],
+    [
+     6,
+     4
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "7104538647b1a8b7be57ddb10c99e77ee904cd70b8ea9319019ecd7f413425f7"
+  },
+  {
+   "id": "multiroom-5293874",
+   "family": "multiroom",
+   "grid": [
+    "WWWWWWWWW",
+    "W  W W  P",
+    "W  W W  P",
+    "W  W    W",
+    "X  O W  W",
+    "W    W  W",
+    "W  W W  W",
+    "W  W W  W",
+    "WBWWWWWWW"
+   ],
+   "starts": [
+    [
+     2,
+     7
+    ],
+    [
+     7,
+     3
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "4c62ad29d0c695b00e5e16be5a5c96da996a74553ad4abe37fde6083a7b1da85"
+  },
+  {
+   "id": "multiroom-5293875",
+   "family": "multiroom",
+   "grid": [
+    "WWPWWWWWW",
+    "W  W W  W",
+    "W  W W  W",
+    "W  W    P",
+    "W  X W  O",
+    "W    W  W",
+    "WWWWWWBWW"
+   ],
+   "starts": [
+    [
+     2,
+     3
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "208efed1a399049ce3b272227c1cfa776f4242bc9805edc95c0113f0fa4d1480"
+  },
+  {
+   "id": "multiroom-5293876",
+   "family": "multiroom",
+   "grid": [
+    "WWWWWWWWW",
+    "W  W W  W",
+    "P  W W  W",
+    "W  X W  W",
+    "W       W",
+    "W  W W  B",
+    "WOWWWWPWW"
+   ],
+   "starts": [
+    [
+     5,
+     4
+    ],
+    [
+     7,
+     1
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "8ac9d05737acceee902c8712b9c517958fc36686773a869ee76b409ff187debf"
+  },
+  {
+   "id": "multiroom-5293877",
+   "family": "multiroom",
+   "grid": [
+    "WPWWWWWWW",
+    "W    W  W",
+    "W  W    B",
+    "O  W W  X",
+    "W  W W  W",
+    "W  W W  W",
+    "WWPWWWWWW"
+   ],
+   "starts": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "b7e5ec87e2155361fe6b659955fbd3dc694f8bcf225f4f1ccb82c5857a39def6"
+  },
+  {
+   "id": "multiroom-5293878",
+   "family": "multiroom",
+   "grid": [
+    "WWWWWWPWW",
+    "W  W W  W",
+    "W    W  W",
+    "W  W W  W",
+    "P  W W  W",
+    "O  X W  W",
+    "W  W B  W",
+    "W  W    W",
+    "WWWWWWWWW"
+   ],
+   "starts": [
+    [
+     4,
+     6
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "b4d7144f23fcf848c36cdf63e3ec0632671c9923a177fbfc7b9dc37ccb9af43e"
+  }
+ ],
+ "rows": [
+  {
+   "map": "multiroom-5293863",
+   "family": "multiroom",
+   "peer": "indigo",
+   "seed": 1583713,
+   "counts": [
+    [
+     9,
+     7,
+     7,
+     10,
+     9,
+     8
+    ],
+    [
+     9,
+     8,
+     8,
+     9,
+     8,
+     5
+    ]
+   ]
+  },
+  {
+   "map": "multiroom-5293864",
+   "family": "multiroom",
+   "peer": "pine",
+   "seed": 1583754,
+   "counts": [
+    [
+     11,
+     12,
+     10,
+     11,
+     12,
+     11
+    ],
+    [
+     12,
+     12,
+     11,
+     12,
+     12,
+     11
+    ]
+   ]
+  },
+  {
+   "map": "multiroom-5293865",
+   "family": "multiroom",
+   "peer": "sous",
+   "seed": 1583795,
+   "counts": [
+    [
+     9,
+     9,
+     9,
+     10,
+     11,
+     8
+    ],
+    [
+     8,
+     9,
+     10,
+     10,
+     10,
+     11
+    ]
+   ]
+  },
+  {
+   "map": "multiroom-5293866",
+   "family": "multiroom",
+   "peer": "scout",
+   "seed": 1583836,
+   "counts": [
+    [
+     19,
+     20,
+     19,
+     19,
+     20,
+     20
+    ],
+    [
+     18,
+     20,
+     19,
+     20,
+     20,
+     20
+    ]
+   ]
+  },
+  {
+   "map": "multiroom-5293867",
+   "family": "multiroom",
+   "peer": "olive",
+   "seed": 1583877,
+   "counts": [
+    [
+     3,
+     7,
+     0,
+     3,
+     9,
+     10
+    ],
+    [
+     1,
+     3,
+     5,
+     1,
+     7,
+     3
+    ]
+   ]
+  },
+  {
+   "map": "multiroom-5293868",
+   "family": "multiroom",
+   "peer": "flint",
+   "seed": 1583918,
+   "counts": [
+    [
+     8,
+     8,
+     2,
+     8,
+     6,
+     8
+    ],
+    [
+     8,
+     8,
+     9,
+     8,
+     9,
+     8
+    ]
+   ]
+  },
+  {
+   "map": "multiroom-5293869",
+   "family": "multiroom",
+   "peer": "oak",
+   "seed": 1583959,
+   "counts": [
+    [
+     3,
+     0,
+     4,
+     3,
+     3,
+     3
+    ],
+    [
+     2,
+     4,
+     3,
+     2,
+     3,
+     4
+    ]
+   ]
+  },
+  {
+   "map": "multiroom-5293870",
+   "family": "multiroom",
+   "peer": "drift",
+   "seed": 1584000,
+   "counts": [
+    [
+     7,
+     7,
+     7,
+     6,
+     6,
+     5
+    ],
+    [
+     8,
+     8,
+     8,
+     7,
+     8,
+     7
+    ]
+   ]
+  },
+  {
+   "map": "multiroom-5293871",
+   "family": "multiroom",
+   "peer": "peach",
+   "seed": 1584041,
+   "counts": [
+    [
+     13,
+     13,
+     12,
+     13,
+     12,
+     12
+    ],
+    [
+     14,
+     12,
+     14,
+     13,
+     14,
+     13
+    ]
+   ]
+  },
+  {
+   "map": "multiroom-5293872",
+   "family": "multiroom",
+   "peer": "clay",
+   "seed": 1584082,
+   "counts": [
+    [
+     10,
+     7,
+     11,
+     9,
+     10,
+     11
+    ],
+    [
+     11,
+     11,
+     11,
+     11,
+     11,
+     11
+    ]
+   ]
+  },
+  {
+   "map": "multiroom-5293873",
+   "family": "multiroom",
+   "peer": "steel",
+   "seed": 1584123,
+   "counts": [
+    [
+     6,
+     8,
+     4,
+     8,
+     8,
+     8
+    ],
+    [
+     8,
+     8,
+     7,
+     4,
+     7,
+     8
+    ]
+   ]
+  },
+  {
+   "map": "multiroom-5293874",
+   "family": "multiroom",
+   "peer": "indigo",
+   "seed": 1584164,
+   "counts": [
+    [
+     6,
+     7,
+     6,
+     6,
+     7,
+     2
+    ],
+    [
+     5,
+     5,
+     3,
+     5,
+     6,
+     6
+    ]
+   ]
+  },
+  {
+   "map": "multiroom-5293875",
+   "family": "multiroom",
+   "peer": "pine",
+   "seed": 1584205,
+   "counts": [
+    [
+     8,
+     9,
+     8,
+     7,
+     8,
+     7
+    ],
+    [
+     9,
+     8,
+     8,
+     9,
+     9,
+     8
+    ]
+   ]
+  },
+  {
+   "map": "multiroom-5293876",
+   "family": "multiroom",
+   "peer": "sous",
+   "seed": 1584246,
+   "counts": [
+    [
+     8,
+     7,
+     9,
+     9,
+     10,
+     9
+    ],
+    [
+     9,
+     10,
+     9,
+     9,
+     10,
+     9
+    ]
+   ]
+  },
+  {
+   "map": "multiroom-5293877",
+   "family": "multiroom",
+   "peer": "scout",
+   "seed": 1584287,
+   "counts": [
+    [
+     11,
+     13,
+     11,
+     9,
+     13,
+     12
+    ],
+    [
+     12,
+     11,
+     9,
+     13,
+     11,
+     11
+    ]
+   ]
+  },
+  {
+   "map": "multiroom-5293878",
+   "family": "multiroom",
+   "peer": "olive",
+   "seed": 1584328,
+   "counts": [
+    [
+     6,
+     4,
+     6,
+     2,
+     7,
+     7
+    ],
+    [
+     8,
+     8,
+     8,
+     4,
+     8,
+     8
+    ]
+   ]
+  }
+ ]
+}

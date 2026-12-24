@@ -1,0 +1,63 @@
+{
+ "archive": "8ed72422115a70e4cf4840fcced5e4f3e1a96d015bc001c9f31565c075653ee7",
+ "script": "1b4d51e21954ab803c7ba88715f8756bc63a91764d49055e26a3555bd970cf1b",
+ "limits": {
+  "load": 30.0,
+  "batch": 5.0,
+  "condition": 120.0
+ },
+ "result": {
+  "logical_cpu": 29,
+  "peak_working_set_mib": 201.08203125,
+  "peak_pagefile_mib": 192.28125,
+  "calls": 400,
+  "wall": {
+   "load": 0.6139727999689057,
+   "batch": 0.3352384000318125,
+   "step": 302,
+   "role": 0,
+   "condition": 14.50947509962134
+  },
+  "cpu": {
+   "load": 0.375,
+   "batch": 0.328125,
+   "step": 302,
+   "role": 0,
+   "condition": 14.28125
+  },
+  "suite": "src-fresh",
+  "source_sha256": "bdadbf2b7d5540d3f7bdbf5bd56b60c15b54c2b2f07f718e06b68604461407e2",
+  "keys": [
+   "act_seconds",
+   "max_batch_seconds"
+  ],
+  "map": "known-open",
+  "role": 0,
+  "partner": "tide",
+  "steps": 400,
+  "orders": [
+   9,
+   9,
+   10,
+   9,
+   9,
+   8,
+   10,
+   9,
+   9,
+   9,
+   10,
+   9,
+   8,
+   9,
+   10,
+   9
+  ],
+  "orders_verified": true,
+  "original_seconds": {
+   "act_seconds": 30.289457400795072,
+   "max_batch_seconds": 0.9310026000021026
+  },
+  "alerts": []
+ }
+}

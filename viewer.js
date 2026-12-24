@@ -2,7 +2,7 @@
    deliveries to date, and the two actions about to be taken. */
 'use strict';
 const $ = id => document.getElementById(id);
-const names = ['短环厨房', '双锅环路', '瓶颈厨房', '多房间厨房', '新图 · 长环路'];
+const names = ['多房间 · 进步', '多房间 · 退步', '多房间 · 持平', '短环 · 进步', '短环 · 退步', '短环 · 持平', '长环 · 对照'];
 const hand = {1:'空手', 3:'洋葱', 5:'餐盘', 9:'浓汤'};
 const moves = ['向上','向下','向右','向左','等待','交互'];
 const versions = Array.from(document.querySelectorAll('article'));
@@ -54,7 +54,7 @@ function show(value){
   });
   const [a,b]=sample.streams.map(s=>s[step][6]);
   $('caption').textContent=(sample.split===null?'两版我方动作全程一致。':'第 '+sample.split+' 步首次选择不同动作。')+
-    (a===b?'目前交付数相同。':(a>b?'V13':'V14')+' 领先 '+Math.abs(b-a)+' 单。')+'  🏁 为交付点，锅下显示投料数或剩余步数。';
+    (a===b?'目前交付数相同。':(a>b?'V18':'V19')+' 领先 '+Math.abs(b-a)+' 单。')+'  🏁 为交付点，锅下显示投料数或剩余步数。';
   if(step===400)pause();
 }
 function pause(){
@@ -75,7 +75,7 @@ function select(){
   $('split').disabled=sample.split===null;
   seek(sample.split===null?0:sample.split+3);
 }
-REPLAYS.forEach((r,j)=>$('pair').add(new Option(names[j]+'　'+r.streams.map(s=>s[400][6]).join(' → ')+' 单',j)));
+REPLAYS.forEach((r,j)=>$('pair').add(new Option((r.name||names[j])+'　'+r.streams.map(s=>s[400][6]).join(' → ')+' 单',j)));
 $('pair').onchange=select;
 $('play').onclick=toggle;
 $('speed').onchange=()=>{if(timer){pause();toggle()}};
@@ -94,4 +94,5 @@ document.addEventListener('keydown',e=>{
   e.preventDefault();
 });
 select();
+
 

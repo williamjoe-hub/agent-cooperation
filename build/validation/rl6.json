@@ -3,7 +3,7 @@
  "n": 20,
  "horizon": 400,
  "updates": 14,
- "seed": 24941161,
+ "seed": 15146721,
  "returns": [
   [
    0,
@@ -314,7 +314,7 @@
    0
   ]
  ],
- "init": "ada757e4e11f7938ad79ffb32ba2729d45bd5a9a79d6c7f322f44d0c684a4948",
- "archive": "8a7469c2aea2851c195522f47cf453780c392a581037e1f90e8d5d642f60ac4e",
- "seconds": 11.579630599997472
+ "init": "4d5667347dd30327e4bb4017000fa0070d00e81f05cc2805fc7e6cdc1e2fd536",
+ "archive": "0c22530c3be40da65d15b35a3041454230f1fb5458b4aae5793ed508ce707a46",
+ "seconds": 11.116124799998943
 }

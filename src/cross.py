@@ -272,7 +272,11 @@ class Cross:
         return a
 
     def goals(self, state):
-        k, i = self.k, self.role
+        return self.options17(self.k, self.role, self.stage, state)
+
+    @staticmethod
+    @lru_cache(32768)
+    def options17(k, i, stage, state):
         s, u, v, ts, items = state[i], state[i + 2], state[3 - i], state[4], state[5]
         dist = k.dist
 
@@ -324,7 +328,7 @@ class Cross:
                 choices += closest([c for c in k.counters if c not in dict(items)])
             if transfer(k) and sum(h == 3 for _, h in items) < 3:
                 choices += closest([c for c in transfer(k) if c not in dict(items)], 2)
-            elif self.stage and not k.bridge and len(items) < 2:
+            elif stage and not k.bridge and len(items) < 2:
                 candidates = [
                     c
                     for p, t in zip(k.pots, ts)
@@ -340,6 +344,7 @@ class Cross:
         return choices
 
     @staticmethod
+    @lru_cache(24576)
     def walk(k, i, style, stage, state, g, limit):
         j = 1 - i
         path = []

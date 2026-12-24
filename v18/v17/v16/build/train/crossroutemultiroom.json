@@ -1,0 +1,74 @@
+{
+ "trainee": "multiroom",
+ "config": {
+  "group": 1,
+  "tag": "crossroute",
+  "maps": [
+   "bottleneck",
+   "multiroom",
+   "ring",
+   "open"
+  ],
+  "seed": 458892,
+  "batch": 16,
+  "epochs": 2,
+  "workers": 10,
+  "cycles": 4900,
+  "every": 1225,
+  "init": "atlas#-3900",
+  "compile": false
+ },
+ "pool": [
+  "team",
+  "coop",
+  "clerk",
+  "moss"
+ ],
+ "seed": 642891,
+ "source": [
+  "1c9f3cb0957fad5b7e74a7e4090ec19b432718027409f2628e6e2ac0cecf3e97",
+  "a265dd32d597ee43a570c51966da96865c1c4530c0d3d4595ac02ece642ed3b9",
+  "984a2d2ad2b0efaf966c7de906774cbee4263a51fb4a75ad8f0dec1e1e4b08d6",
+  "da5d373a49bf5b75ce366701acb1b01e7cbf86d6020fd27d7d8168c3ba41e4ff",
+  "4dce1f74587636a2e14f2ac041a09c36d4b95ca23440267ced2d94b980a62e2a",
+  "d656de4516463089b90a9c9dbb16ad51f5bb7e91786627564a682d9533148293"
+ ],
+ "inputs": "8a4abaf70a2d423c3758eb79cd61d0c3f550a38ae364d84eb2b1ccd962f0d8b0",
+ "trace": [
+  [
+   0.0,
+   0.0,
+   0.0,
+   8.39583,
+   0.075655
+  ],
+  [
+   1225.0,
+   7840000.0,
+   7.00153,
+   3.58333,
+   67.1546
+  ],
+  [
+   2450.0,
+   15680000.0,
+   7.3424,
+   8.85417,
+   142.343
+  ],
+  [
+   3675.0,
+   23520000.0,
+   7.64694,
+   7.125,
+   229.291
+  ],
+  [
+   4900.0,
+   31360000.0,
+   7.93352,
+   5.72917,
+   310.74
+  ]
+ ]
+}

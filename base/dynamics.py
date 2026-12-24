@@ -1,6 +1,12 @@
 """Compact deterministic transition model for planning (visible state only)."""
 
 import random
+from functools import lru_cache
+
+@lru_cache(1024)
+def advance17(timers):
+    return tuple(p - 1 if 0 < p <= 20 else p for p in timers)
+
 
 
 def encode(k, obs):
@@ -66,7 +72,7 @@ def step(k, state, a0, a1):
                 u = h
             else:
                 v = h
-    pots = tuple(p - 1 if 0 < p <= 20 else p for p in pots)
+    pots = advance17(pots)
     return (x, y, u, v, pots, items), n
 
 

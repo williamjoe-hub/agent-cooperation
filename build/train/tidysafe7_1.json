@@ -1,0 +1,36 @@
+{
+ "training": {
+  "tag": "tidysafe",
+  "maps": [
+   1,
+   5,
+   7,
+   9,
+   4,
+   6
+  ],
+  "cap": 620000,
+  "target": 0.83,
+  "groups": [
+   2,
+   1
+  ],
+  "workers": 8,
+  "style": -1,
+  "gamma": 0.991,
+  "compile": true
+ },
+ "board": 7,
+ "group": 1,
+ "performance": 10.34375,
+ "duration": 26.621874500007834,
+ "results": [
+  "seeds 10112",
+  "0 400440 122437 1095 9.01688",
+  "1 510567 169957 577 9.64244",
+  "2 620000 432860 922 9.70568",
+  "records 484450"
+ ],
+ "demos": "be3014b5b08a4f320e7dc4cab1319f28f66b462940f075704669f8dfaa8ff87f",
+ "data": "43e714fa810eee982a01a45a4ac99960076e4bc172110b376bb60576a1cfcfac"
+}

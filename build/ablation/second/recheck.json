@@ -1,0 +1,63 @@
+{
+ "archive": "096946ff234f413d42c9d7e0685bfe36ba7650347b3a7d04e311f76e0d1bbdf7",
+ "script": "1b4d51e21954ab803c7ba88715f8756bc63a91764d49055e26a3555bd970cf1b",
+ "limits": {
+  "load": 30.0,
+  "batch": 5.0,
+  "condition": 120.0
+ },
+ "result": {
+  "logical_cpu": 29,
+  "peak_working_set_mib": 262.515625,
+  "peak_pagefile_mib": 253.1875,
+  "calls": 400,
+  "wall": {
+   "load": 0.6926920000114478,
+   "batch": 0.7687942999764346,
+   "step": 356,
+   "role": 1,
+   "condition": 18.679400199616794
+  },
+  "cpu": {
+   "load": 0.484375,
+   "batch": 0.765625,
+   "step": 356,
+   "role": 1,
+   "condition": 18.515625
+  },
+  "suite": "src-fresh",
+  "source_sha256": "415e0700a470b41a810cd50ee768ff49bd065973347c0bab092b6dc18384e652",
+  "keys": [
+   "act_seconds",
+   "max_batch_seconds"
+  ],
+  "map": "known-multiroom",
+  "role": 1,
+  "partner": "tide",
+  "steps": 400,
+  "orders": [
+   7,
+   6,
+   7,
+   6,
+   8,
+   7,
+   7,
+   6,
+   7,
+   7,
+   8,
+   6,
+   6,
+   7,
+   8,
+   7
+  ],
+  "orders_verified": true,
+  "original_seconds": {
+   "act_seconds": 27.80388659966411,
+   "max_batch_seconds": 1.0732714999467134
+  },
+  "alerts": []
+ }
+}

@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="zh-CN">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>双人厨房 · V13 和 V14 同步回放</title>
+<title>双人厨房 · V18和 V19 同步回放</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f4f6f8;color:#152d38;font:15px/1.55 "Segoe UI","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
 main{max-width:1100px;padding:0 22px;margin:0 auto}header,.row,.label,.state,section,nav{display:flex;align-items:center;gap:12px}header,.row,.label,.state{justify-content:space-between}
@@ -20,18 +20,19 @@ section{gap:6px}.label{padding:7px 8px;gap:2px}.label b,.count{font-size:16px}sm
 .map{height:47vw;padding:5px}.map svg{max-height:calc(47vw - 10px)}.panel{padding:10px;margin:10px 0}button,select{font-size:13px;padding:8px}#play{min-width:65px}#time{font-size:13px}nav{gap:6px}#time{order:1}.skip{order:2}article{border-radius:12px}}
 </style>
 <main>
-<header><strong><svg viewBox="0 0 36 36" width="34" height="34" aria-hidden="true"><rect x="0" width="36" height="36" rx="10" fill="#143d43"/><path fill="none" stroke="#88e6cd" stroke-width="2.8" d="M7 13h7l8 10h7m-22 0h7l8-10h7"/><circle cx="9" cy="13" r="3" fill="#fff"/><circle cx="27" cy="23" r="3" fill="#ffa75b"/></svg>AGENT COOPERATION</strong><a href="https://github.com/williamjoe-hub/agent-cooperation">GitHub ↗</a></header>
-<div class="row"><div><h1>双人厨房同步回放</h1><p id="info"></p></div><select id="pair" aria-label="选择对局"></select></div>
+<header><strong><svg viewBox="0 0 36 36" width="34" height="34" aria-hidden="true"><rect x="0" width="36" height="36" rx="10" fill="#143d43"/><path fill="none" stroke="#88e6cd" stroke-width="2.8" d="M7 13h7l8 10h7m-22 0h7l8-10h7"/><circle cx="9" cy="13" r="3" fill="#fff"/><circle cx="27" cy="23" r="3" fill="#ffa75b"/></svg>AGENT COOPERATION</strong><a href="README.md">V19 评测说明 ↗</a></header>
+<div class="row"><div><h1>学习型队友对照回放</h1><p id="info"></p></div><select id="pair" aria-label="选择对局"></select></div>
 <section aria-label="同步对比">
-<article><div class="label"><b>V13</b><span class="count"></span></div><div class="map"></div><div class="state"></div></article>
-<article><div class="label"><b>V14</b><span class="count"></span></div><div class="map"></div><div class="state"></div></article>
+<article><div class="label"><b>V18</b><span class="count"></span></div><div class="map"></div><div class="state"></div></article>
+<article><div class="label"><b>V19</b><span class="count"></span></div><div class="map"></div><div class="state"></div></article>
 </section>
 <div class="panel">
 <nav><button id="play">▶ 播放</button><button id="prev" aria-label="上一步">−1</button><button id="next" aria-label="下一步">+1</button><select id="speed" aria-label="播放速度"><option value="2">0.5×</option><option value="4" selected>1×</option><option value="8">2×</option><option value="16">4×</option></select>
 <button class="skip" id="start">回起点</button><button class="skip" id="split">首次分歧</button><button class="skip" id="order">下一单</button><span id="time"></span></nav>
 <input id="range" type="range" min="0" max="400" step="1" aria-label="当前步数">
 <p id="caption"></p></div>
-<footer>每个样本采用相同的初始状态、搭档和随机流。特意选取了进步、退步和持平的对局，单局结果不代表总体成绩。空格播放或暂停，方向键逐步查看。</footer>
+<footer>每个样本采用相同的初始状态、搭档和随机流。公开图选取进步、退步和持平的对局，新图选取首批 40 张地图中差值最大的正反样本，单局结果不代表总体成绩。空格播放或暂停，方向键逐步查看。</footer>
 </main>
 <script src="data.js"></script><script src="viewer.js"></script>
 </html>
+

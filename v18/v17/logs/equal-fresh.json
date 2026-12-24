@@ -1,0 +1,24 @@
+{
+ "archive": "a3146a3befe5a0b936afe33f948882a2c55d479a0ce033ab2ff68cc882134192",
+ "baseline": "6538404f10c4ea36d00f5ab9e13819b858f5d94ac1efc458e58f5f19de2f8ec2",
+ "n": 1920,
+ "source": "8eb2a3b51d9a153c90794a0612218e7e33815d74e79e5f5f8c26e882558931a2",
+ "tests": [
+  "map",
+  "partner",
+  "role",
+  "orders",
+  "seeds0",
+  "seeds1",
+  "env_seeds",
+  "swap_starts",
+  "random_spawn"
+ ],
+ "before": 2186.4664345941565,
+ "after": 1042.821954199142,
+ "maximum": {
+  "max_batch_seconds": 1.733795399981318,
+  "act_seconds": 42.839468799415044,
+  "init_seconds": 1.1575788999907672
+ }
+}

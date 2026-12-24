@@ -6,7 +6,14 @@ import numpy as np
 from coord import load_library, connect
 from core import kitchen, choose
 from dynamics import step, encode
-from dispatch13 import Team,attempt
+from dispatch13 import attempt
+from line14 import load14
+from compose18 import Team
+import serve15
+import switch16
+import play17
+import play18
+from switch14 import hybrid
 import routes10
 import sync12
 import sprint12
@@ -39,6 +46,7 @@ def yield_ingredient(k, z, i):
 class Episode:
     def __init__(self, agent, obs):
         self.k = kitchen(obs)
+        self.models14 = agent.routes14.get(tuple(map(tuple,obs["objects"])))
         self.role = agent.role
         self.option = choose(self.k.vector, agent.base)
         d2 = np.square(agent.response["features"] - self.k.vector).sum(axis=1)
@@ -62,6 +70,10 @@ class Episode:
         self.plan = None
         entries = agent.library.get(tuple(map(tuple, obs["objects"])))
         self.response.unseen = not entries
+        self.config16 = switch16.select(self,obs,agent.table16)
+        self.config17 = play17.select(self,obs,agent.table17)
+        self.config18 = play18.select(self,obs,agent.table18)
+        self.opt15 = serve15.select(self,obs,agent.table15)
         self.response.service_model = agent.service.get(tuple(map(tuple,obs["objects"])))
         if entries and obs["step"] == 0:
             self.plan = connect(self.k, encode(self.k, obs), entries)
@@ -74,6 +86,32 @@ class Episode:
                 self.plan = sync12.improve(self.k, encode(self.k, obs), self.plan, extra)
 
     def act(self, obs):
+        if not self.active and self.config18 is not None:
+            return play18.choose(self,obs,Episode.v17act)
+        return self.v17act(obs)
+
+    def v17act(self, obs):
+        if not self.active and self.config17 is not None:
+            return play17.choose(self,obs,Episode.v16act)
+        return self.v16act(obs)
+
+    def v16act(self, obs):
+        if not self.active and self.config16 is not None:
+            return switch16.choose(self,obs,Episode.v15act)
+        return self.v15act(obs)
+
+    def v15act(self, obs):
+        if not self.active and self.opt15 is not None:
+            return serve15.follow(self,obs,Episode.v14act)
+        return self.v14act(obs)
+
+    def v14act(self, obs):
+        if not self.active and self.models14 is not None:
+            mode,nets=self.models14
+            return hybrid(self,obs,mode,nets,Episode.v13act)
+        return self.v13act(obs)
+
+    def v13act(self, obs):
         k = self.k
         if not self.active:
             move = attempt(self,encode(k,obs),obs["remaining"])
@@ -143,6 +181,11 @@ class Episode:
 class Agent:
     def __init__(self, artifact_dir):
         root = Path(artifact_dir)
+        self.table18 = play18.load(root / "actors18.npz")
+        self.table17 = play17.load(root / "actors17.npz")
+        self.table16 = switch16.load(root / "actors16.npz")
+        self.table15 = serve15.load(root / "actors15.npz")
+        self.routes14 = load14(root / "actors14.npz")
         self.bonus = load_library(root / "extra10.npz")
         self.cycle = load_library(root / "cycle12.npz")
         with np.load(root / "timing8.npz", allow_pickle=False) as data:

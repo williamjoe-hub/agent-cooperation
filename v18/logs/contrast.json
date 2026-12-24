@@ -1,0 +1,892 @@
+{
+ "archive": "72ba90fa84fc853684f985fa88da44bceb8e91b2131bd4f8aeb2e6d0b2749c50",
+ "baseline": "a3146a3befe5a0b936afe33f948882a2c55d479a0ce033ab2ff68cc882134192",
+ "pg": {
+  "all": {
+   "n": 1776,
+   "orders": [
+    13242,
+    13363
+   ],
+   "zeros": [
+    94,
+    103
+   ],
+   "gain": 121,
+   "delta": 0.06813063063063063,
+   "wins": 250,
+   "ties": 1360,
+   "losses": 166,
+   "roles": [
+    86,
+    35
+   ],
+   "better": 9,
+   "worse": 5
+  },
+  "maps": {
+   "1": {
+    "n": 336,
+    "orders": [
+     2874,
+     2874
+    ],
+    "zeros": [
+     43,
+     43
+    ],
+    "gain": 0,
+    "delta": 0.0,
+    "wins": 0,
+    "ties": 336,
+    "losses": 0,
+    "roles": [
+     0,
+     0
+    ],
+    "better": 0,
+    "worse": 0
+   },
+   "3": {
+    "n": 48,
+    "orders": [
+     914,
+     914
+    ],
+    "zeros": [
+     0,
+     0
+    ],
+    "gain": 0,
+    "delta": 0.0,
+    "wins": 0,
+    "ties": 48,
+    "losses": 0,
+    "roles": [
+     0,
+     0
+    ],
+    "better": 0,
+    "worse": 0
+   },
+   "4": {
+    "n": 336,
+    "orders": [
+     2194,
+     2241
+    ],
+    "zeros": [
+     1,
+     5
+    ],
+    "gain": 47,
+    "delta": 0.13988095238095238,
+    "wins": 138,
+    "ties": 87,
+    "losses": 111,
+    "roles": [
+     45,
+     2
+    ],
+    "better": 4,
+    "worse": 3
+   },
+   "5": {
+    "n": 336,
+    "orders": [
+     2876,
+     2876
+    ],
+    "zeros": [
+     0,
+     0
+    ],
+    "gain": 0,
+    "delta": 0.0,
+    "wins": 0,
+    "ties": 336,
+    "losses": 0,
+    "roles": [
+     0,
+     0
+    ],
+    "better": 0,
+    "worse": 0
+   },
+   "6": {
+    "n": 48,
+    "orders": [
+     300,
+     300
+    ],
+    "zeros": [
+     0,
+     0
+    ],
+    "gain": 0,
+    "delta": 0.0,
+    "wins": 0,
+    "ties": 48,
+    "losses": 0,
+    "roles": [
+     0,
+     0
+    ],
+    "better": 0,
+    "worse": 0
+   },
+   "7": {
+    "n": 336,
+    "orders": [
+     3192,
+     3192
+    ],
+    "zeros": [
+     2,
+     2
+    ],
+    "gain": 0,
+    "delta": 0.0,
+    "wins": 0,
+    "ties": 336,
+    "losses": 0,
+    "roles": [
+     0,
+     0
+    ],
+    "better": 0,
+    "worse": 0
+   },
+   "9": {
+    "n": 336,
+    "orders": [
+     892,
+     966
+    ],
+    "zeros": [
+     48,
+     53
+    ],
+    "gain": 74,
+    "delta": 0.22023809523809523,
+    "wins": 112,
+    "ties": 169,
+    "losses": 55,
+    "roles": [
+     41,
+     33
+    ],
+    "better": 5,
+    "worse": 2
+   }
+  },
+  "partners": {
+   "0": {
+    "n": 336,
+    "orders": [
+     2908,
+     2917
+    ],
+    "zeros": [
+     15,
+     19
+    ],
+    "gain": 9,
+    "delta": 0.026785714285714284,
+    "wins": 33,
+    "ties": 269,
+    "losses": 34,
+    "roles": [
+     0,
+     9
+    ],
+    "better": 1,
+    "worse": 1
+   },
+   "1": {
+    "n": 240,
+    "orders": [
+     1656,
+     1695
+    ],
+    "zeros": [
+     14,
+     11
+    ],
+    "gain": 39,
+    "delta": 0.1625,
+    "wins": 40,
+    "ties": 182,
+    "losses": 18,
+    "roles": [
+     21,
+     18
+    ],
+    "better": 1,
+    "worse": 1
+   },
+   "2": {
+    "n": 240,
+    "orders": [
+     1907,
+     1881
+    ],
+    "zeros": [
+     10,
+     20
+    ],
+    "gain": -26,
+    "delta": -0.10833333333333334,
+    "wins": 24,
+    "ties": 184,
+    "losses": 32,
+    "roles": [
+     -13,
+     -13
+    ],
+    "better": 0,
+    "worse": 2
+   },
+   "3": {
+    "n": 240,
+    "orders": [
+     1683,
+     1710
+    ],
+    "zeros": [
+     8,
+     10
+    ],
+    "gain": 27,
+    "delta": 0.1125,
+    "wins": 47,
+    "ties": 169,
+    "losses": 24,
+    "roles": [
+     18,
+     9
+    ],
+    "better": 2,
+    "worse": 0
+   },
+   "4": {
+    "n": 240,
+    "orders": [
+     1676,
+     1637
+    ],
+    "zeros": [
+     25,
+     21
+    ],
+    "gain": -39,
+    "delta": -0.1625,
+    "wins": 28,
+    "ties": 177,
+    "losses": 35,
+    "roles": [
+     -16,
+     -23
+    ],
+    "better": 1,
+    "worse": 1
+   },
+   "5": {
+    "n": 240,
+    "orders": [
+     1623,
+     1640
+    ],
+    "zeros": [
+     21,
+     21
+    ],
+    "gain": 17,
+    "delta": 0.07083333333333333,
+    "wins": 30,
+    "ties": 194,
+    "losses": 16,
+    "roles": [
+     7,
+     10
+    ],
+    "better": 2,
+    "worse": 0
+   },
+   "6": {
+    "n": 240,
+    "orders": [
+     1789,
+     1883
+    ],
+    "zeros": [
+     1,
+     1
+    ],
+    "gain": 94,
+    "delta": 0.39166666666666666,
+    "wins": 48,
+    "ties": 185,
+    "losses": 7,
+    "roles": [
+     69,
+     25
+    ],
+    "better": 2,
+    "worse": 0
+   }
+  }
+ },
+ "blind": {
+  "all": {
+   "n": 480,
+   "orders": [
+    3412,
+    3523
+   ],
+   "zeros": [
+    22,
+    22
+   ],
+   "gain": 111,
+   "delta": 0.23125,
+   "wins": 78,
+   "ties": 379,
+   "losses": 23,
+   "roles": [
+    76,
+    35
+   ],
+   "better": 4,
+   "worse": 0
+  },
+  "maps": {
+   "1": {
+    "n": 96,
+    "orders": [
+     718,
+     718
+    ],
+    "zeros": [
+     18,
+     18
+    ],
+    "gain": 0,
+    "delta": 0.0,
+    "wins": 0,
+    "ties": 96,
+    "losses": 0,
+    "roles": [
+     0,
+     0
+    ],
+    "better": 0,
+    "worse": 0
+   },
+   "4": {
+    "n": 96,
+    "orders": [
+     598,
+     677
+    ],
+    "zeros": [
+     0,
+     0
+    ],
+    "gain": 79,
+    "delta": 0.8229166666666666,
+    "wins": 52,
+    "ties": 24,
+    "losses": 20,
+    "roles": [
+     63,
+     16
+    ],
+    "better": 2,
+    "worse": 0
+   },
+   "5": {
+    "n": 96,
+    "orders": [
+     850,
+     850
+    ],
+    "zeros": [
+     0,
+     0
+    ],
+    "gain": 0,
+    "delta": 0.0,
+    "wins": 0,
+    "ties": 96,
+    "losses": 0,
+    "roles": [
+     0,
+     0
+    ],
+    "better": 0,
+    "worse": 0
+   },
+   "7": {
+    "n": 96,
+    "orders": [
+     917,
+     917
+    ],
+    "zeros": [
+     1,
+     1
+    ],
+    "gain": 0,
+    "delta": 0.0,
+    "wins": 0,
+    "ties": 96,
+    "losses": 0,
+    "roles": [
+     0,
+     0
+    ],
+    "better": 0,
+    "worse": 0
+   },
+   "9": {
+    "n": 96,
+    "orders": [
+     329,
+     361
+    ],
+    "zeros": [
+     3,
+     3
+    ],
+    "gain": 32,
+    "delta": 0.3333333333333333,
+    "wins": 26,
+    "ties": 67,
+    "losses": 3,
+    "roles": [
+     13,
+     19
+    ],
+    "better": 2,
+    "worse": 0
+   }
+  },
+  "partners": {
+   "5": {
+    "n": 240,
+    "orders": [
+     1623,
+     1640
+    ],
+    "zeros": [
+     21,
+     21
+    ],
+    "gain": 17,
+    "delta": 0.07083333333333333,
+    "wins": 30,
+    "ties": 194,
+    "losses": 16,
+    "roles": [
+     7,
+     10
+    ],
+    "better": 2,
+    "worse": 0
+   },
+   "6": {
+    "n": 240,
+    "orders": [
+     1789,
+     1883
+    ],
+    "zeros": [
+     1,
+     1
+    ],
+    "gain": 94,
+    "delta": 0.39166666666666666,
+    "wins": 48,
+    "ties": 185,
+    "losses": 7,
+    "roles": [
+     69,
+     25
+    ],
+    "better": 2,
+    "worse": 0
+   }
+  }
+ },
+ "transfer": {
+  "all": {
+   "n": 960,
+   "orders": [
+    8447,
+    8451
+   ],
+   "zeros": [
+    2,
+    2
+   ],
+   "gain": 4,
+   "delta": 0.004166666666666667,
+   "wins": 47,
+   "ties": 862,
+   "losses": 51,
+   "roles": [
+    11,
+    -7
+   ],
+   "better": 6,
+   "worse": 4,
+   "map_ci": [
+    -0.035416666666666666,
+    0.04375
+   ]
+  },
+  "maps": {
+   "bottleneck": {
+    "n": 192,
+    "orders": [
+     1791,
+     1791
+    ],
+    "zeros": [
+     0,
+     0
+    ],
+    "gain": 0,
+    "delta": 0.0,
+    "wins": 0,
+    "ties": 192,
+    "losses": 0,
+    "roles": [
+     0,
+     0
+    ],
+    "better": 0,
+    "worse": 0,
+    "map_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "handoff": {
+    "n": 192,
+    "orders": [
+     1568,
+     1568
+    ],
+    "zeros": [
+     2,
+     2
+    ],
+    "gain": 0,
+    "delta": 0.0,
+    "wins": 0,
+    "ties": 192,
+    "losses": 0,
+    "roles": [
+     0,
+     0
+    ],
+    "better": 0,
+    "worse": 0,
+    "map_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "multiroom": {
+    "n": 192,
+    "orders": [
+     1626,
+     1630
+    ],
+    "zeros": [
+     0,
+     0
+    ],
+    "gain": 4,
+    "delta": 0.020833333333333332,
+    "wins": 47,
+    "ties": 94,
+    "losses": 51,
+    "roles": [
+     11,
+     -7
+    ],
+    "better": 6,
+    "worse": 4,
+    "map_ci": [
+     -0.17708333333333334,
+     0.21875
+    ]
+   },
+   "open": {
+    "n": 192,
+    "orders": [
+     1919,
+     1919
+    ],
+    "zeros": [
+     0,
+     0
+    ],
+    "gain": 0,
+    "delta": 0.0,
+    "wins": 0,
+    "ties": 192,
+    "losses": 0,
+    "roles": [
+     0,
+     0
+    ],
+    "better": 0,
+    "worse": 0,
+    "map_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "ring": {
+    "n": 192,
+    "orders": [
+     1543,
+     1543
+    ],
+    "zeros": [
+     0,
+     0
+    ],
+    "gain": 0,
+    "delta": 0.0,
+    "wins": 0,
+    "ties": 192,
+    "losses": 0,
+    "roles": [
+     0,
+     0
+    ],
+    "better": 0,
+    "worse": 0,
+    "map_ci": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "partners": {
+   "clay": {
+    "n": 240,
+    "orders": [
+     2338,
+     2337
+    ],
+    "zeros": [
+     0,
+     0
+    ],
+    "gain": -1,
+    "delta": -0.004166666666666667,
+    "wins": 15,
+    "ties": 209,
+    "losses": 16,
+    "roles": [
+     3,
+     -4
+    ],
+    "better": 2,
+    "worse": 1,
+    "map_ci": [
+     -0.04583333333333333,
+     0.025
+    ]
+   },
+   "flint": {
+    "n": 180,
+    "orders": [
+     1431,
+     1423
+    ],
+    "zeros": [
+     2,
+     2
+    ],
+    "gain": -8,
+    "delta": -0.044444444444444446,
+    "wins": 6,
+    "ties": 162,
+    "losses": 12,
+    "roles": [
+     -5,
+     -3
+    ],
+    "better": 0,
+    "worse": 1,
+    "map_ci": [
+     -0.13333333333333333,
+     0.0
+    ]
+   },
+   "indigo": {
+    "n": 60,
+    "orders": [
+     506,
+     504
+    ],
+    "zeros": [
+     0,
+     0
+    ],
+    "gain": -2,
+    "delta": -0.03333333333333333,
+    "wins": 3,
+    "ties": 52,
+    "losses": 5,
+    "roles": [
+     3,
+     -5
+    ],
+    "better": 0,
+    "worse": 1,
+    "map_ci": [
+     -0.03333333333333333,
+     -0.03333333333333333
+    ]
+   },
+   "oak": {
+    "n": 60,
+    "orders": [
+     427,
+     427
+    ],
+    "zeros": [
+     0,
+     0
+    ],
+    "gain": 0,
+    "delta": 0.0,
+    "wins": 0,
+    "ties": 60,
+    "losses": 0,
+    "roles": [
+     0,
+     0
+    ],
+    "better": 0,
+    "worse": 0,
+    "map_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "olive": {
+    "n": 240,
+    "orders": [
+     2027,
+     2046
+    ],
+    "zeros": [
+     0,
+     0
+    ],
+    "gain": 19,
+    "delta": 0.07916666666666666,
+    "wins": 15,
+    "ties": 213,
+    "losses": 12,
+    "roles": [
+     5,
+     14
+    ],
+    "better": 3,
+    "worse": 0,
+    "map_ci": [
+     0.016666666666666666,
+     0.14583333333333331
+    ]
+   },
+   "porter": {
+    "n": 60,
+    "orders": [
+     612,
+     618
+    ],
+    "zeros": [
+     0,
+     0
+    ],
+    "gain": 6,
+    "delta": 0.1,
+    "wins": 6,
+    "ties": 53,
+    "losses": 1,
+    "roles": [
+     4,
+     2
+    ],
+    "better": 1,
+    "worse": 0,
+    "map_ci": [
+     0.1,
+     0.1
+    ]
+   },
+   "scout": {
+    "n": 60,
+    "orders": [
+     625,
+     625
+    ],
+    "zeros": [
+     0,
+     0
+    ],
+    "gain": 0,
+    "delta": 0.0,
+    "wins": 0,
+    "ties": 60,
+    "losses": 0,
+    "roles": [
+     0,
+     0
+    ],
+    "better": 0,
+    "worse": 0,
+    "map_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "sous": {
+    "n": 60,
+    "orders": [
+     481,
+     471
+    ],
+    "zeros": [
+     0,
+     0
+    ],
+    "gain": -10,
+    "delta": -0.16666666666666666,
+    "wins": 2,
+    "ties": 53,
+    "losses": 5,
+    "roles": [
+     1,
+     -11
+    ],
+    "better": 0,
+    "worse": 1,
+    "map_ci": [
+     -0.16666666666666669,
+     -0.16666666666666669
+    ]
+   }
+  }
+ }
+}

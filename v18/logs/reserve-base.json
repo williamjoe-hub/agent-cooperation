@@ -1,0 +1,1208 @@
+{
+ "archive": "a3146a3befe5a0b936afe33f948882a2c55d479a0ce033ab2ff68cc882134192",
+ "script": "50fdf711359b85432cd5ae4f38b75a73572ec7941964242b7366c795c02715f0",
+ "maps": [
+  {
+   "id": "multiroom-9621541",
+   "family": "multiroom",
+   "grid": [
+    "WXWWWWWWW",
+    "W  W    W",
+    "W  W W  W",
+    "W  W W  O",
+    "P    W  W",
+    "W  W P  W",
+    "W  W W  W",
+    "W  W W  W",
+    "WWWWWWWBW"
+   ],
+   "starts": [
+    [
+     6,
+     7
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "1ada1a6d62a4a66e6d72c33940b5502e879dc91d4c0c9d80f5e632ae4435c185"
+  },
+  {
+   "id": "ring-9621541",
+   "family": "ring",
+   "grid": [
+    "WWWWWWWWW",
+    "W       W",
+    "W WWBWP W",
+    "W OWWWW W",
+    "W WWWWX W",
+    "W WWWWW W",
+    "P WWWWW W",
+    "W       W",
+    "WWWWWWWWW"
+   ],
+   "starts": [
+    [
+     7,
+     7
+    ],
+    [
+     7,
+     2
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "ef27e258649048ad65b4558215132767b2a220b5b625c8049852af9f82e29017"
+  },
+  {
+   "id": "multiroom-9621542",
+   "family": "multiroom",
+   "grid": [
+    "WOWWWWWPW",
+    "W  W W  B",
+    "W  W W  W",
+    "W  W X  W",
+    "W  W W  W",
+    "W       W",
+    "WWPWWWWWW"
+   ],
+   "starts": [
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     5
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "ead4a4130bd5865598d899415bf68d314bd912a95127086f538aa1bf807e18f6"
+  },
+  {
+   "id": "ring-9621542",
+   "family": "ring",
+   "grid": [
+    "WWBWXWWWW",
+    "W       W",
+    "W PWWWW W",
+    "W WWWWW W",
+    "W WWWWW W",
+    "W       W",
+    "WPWOWWWWW"
+   ],
+   "starts": [
+    [
+     1,
+     3
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "f985d85fe82b3c9a3b8f6cbb70868b79470bdc304c5f0233886aabfc5643a2ce"
+  },
+  {
+   "id": "multiroom-9621543",
+   "family": "multiroom",
+   "grid": [
+    "WWWWPWWOW",
+    "W  P W  W",
+    "W  W B  W",
+    "W    W  W",
+    "W  W W  W",
+    "W  W    W",
+    "WXWWWWWWW"
+   ],
+   "starts": [
+    [
+     7,
+     2
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "a8ff737b986a9211016a2bfba1379696ea75b60f585e128f3b22a1fe3a9ce5d8"
+  },
+  {
+   "id": "ring-9621543",
+   "family": "ring",
+   "grid": [
+    "WBWWWWPWW",
+    "W       X",
+    "W WWWPW W",
+    "W WWWWW W",
+    "W WWWWO W",
+    "W       W",
+    "WWWWWWWWW"
+   ],
+   "starts": [
+    [
+     1,
+     1
+    ],
+    [
+     6,
+     1
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "eb5de96d5b514e6cf71f9a04e149cfd7e83edfb087f19c462ef2b59449e4172c"
+  },
+  {
+   "id": "multiroom-9621544",
+   "family": "multiroom",
+   "grid": [
+    "WWWWWWWWW",
+    "O  P W  W",
+    "W  W    W",
+    "W  W W  W",
+    "W    W  W",
+    "X  W W  W",
+    "W  B W  W",
+    "W  W W  W",
+    "WWWWWWWPW"
+   ],
+   "starts": [
+    [
+     6,
+     6
+    ],
+    [
+     4,
+     2
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "bb716322c54cc1fb7459d0ce71b3adebb60a5eb95bc34164f710bb830236f956"
+  },
+  {
+   "id": "ring-9621544",
+   "family": "ring",
+   "grid": [
+    "WWWXPWW",
+    "W     W",
+    "O WWW W",
+    "W WWW P",
+    "W WWW W",
+    "W WWW W",
+    "W WWW W",
+    "W     W",
+    "WBWWWWW"
+   ],
+   "starts": [
+    [
+     5,
+     5
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "d031486ea0566b3c717687d0b62fa5bc333799a8b0626679a3207ce530de4cd9"
+  },
+  {
+   "id": "multiroom-9621545",
+   "family": "multiroom",
+   "grid": [
+    "WWBWWWWWW",
+    "P  P W  W",
+    "W       W",
+    "W  W W  W",
+    "W  W W  W",
+    "X  O W  W",
+    "WWWWWWWWW"
+   ],
+   "starts": [
+    [
+     2,
+     2
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "0b2f2b8436462fce6e6880c687b0717c9bb52f4673e89f99f2f4e76add0a2308"
+  },
+  {
+   "id": "ring-9621545",
+   "family": "ring",
+   "grid": [
+    "WWXWWWWWW",
+    "W       W",
+    "W WWWPB W",
+    "W WWWWW W",
+    "W WPWWW W",
+    "O       W",
+    "WWWWWWWWW"
+   ],
+   "starts": [
+    [
+     7,
+     1
+    ],
+    [
+     6,
+     5
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "4e2d3786693f444c473d5d230c59b3113e601cbe1101fd9633806cec212ccccb"
+  },
+  {
+   "id": "multiroom-9621546",
+   "family": "multiroom",
+   "grid": [
+    "WWWWXWWWW",
+    "W  W W  W",
+    "W  O    W",
+    "W  W P  W",
+    "P    W  W",
+    "W  W W  W",
+    "W  W W  W",
+    "W  W W  W",
+    "WWBWWWWWW"
+   ],
+   "starts": [
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     6
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "ad9ad7ee0e1e3240f84a55cd8412f0e3a739d0ea9e556c7ff68ca4bbfb4ef3c3"
+  },
+  {
+   "id": "ring-9621546",
+   "family": "ring",
+   "grid": [
+    "WWWWOWWWW",
+    "W       W",
+    "W WWWWX W",
+    "B WWWWW W",
+    "W WWWWP W",
+    "W WWWWW W",
+    "W WWWWW W",
+    "W       W",
+    "WWWWPWWWW"
+   ],
+   "starts": [
+    [
+     1,
+     4
+    ],
+    [
+     7,
+     6
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "27e065ba347dcdfe6793d1151774cdad499b00c2a7bfbbebfccdc9867a578d86"
+  },
+  {
+   "id": "multiroom-9621547",
+   "family": "multiroom",
+   "grid": [
+    "WWWWWWWWW",
+    "W  W P  W",
+    "W  W P  W",
+    "W  W W  W",
+    "O       W",
+    "W  W W  W",
+    "WWBWWWXWW"
+   ],
+   "starts": [
+    [
+     4,
+     1
+    ],
+    [
+     6,
+     5
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "98749bb9887894a3e2356ab0adc673cf97411e19983b3f548969d9a96992e6ad"
+  },
+  {
+   "id": "ring-9621547",
+   "family": "ring",
+   "grid": [
+    "WWWWWWW",
+    "W     W",
+    "P WWW W",
+    "W WWO W",
+    "W XPW W",
+    "W     W",
+    "WWBWWWW"
+   ],
+   "starts": [
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     2
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "97812777e1b59a0e1684cb9dbbbe90dfaf1c53fcf087f02763c90fb3a561bf9c"
+  },
+  {
+   "id": "multiroom-9621548",
+   "family": "multiroom",
+   "grid": [
+    "WWWWWWWWW",
+    "W  W W  W",
+    "P    W  W",
+    "P  W    W",
+    "W  O W  W",
+    "W  W W  W",
+    "W  W W  W",
+    "X  W B  W",
+    "WWWWWWWWW"
+   ],
+   "starts": [
+    [
+     1,
+     5
+    ],
+    [
+     4,
+     4
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "db117f9b99f327586c5eabdcb6484036ac4655ef2f026bacd8d8144207eb79b3"
+  },
+  {
+   "id": "ring-9621548",
+   "family": "ring",
+   "grid": [
+    "WWWWWWWWW",
+    "W       W",
+    "W WWWWW W",
+    "W WWWWW W",
+    "W PWWWW W",
+    "W BWWWW W",
+    "W WWWWO W",
+    "W       W",
+    "WWWWXWPWW"
+   ],
+   "starts": [
+    [
+     2,
+     7
+    ],
+    [
+     1,
+     6
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "d0d3bcc04fbbf75ae399802e8fa43b85e177c2ba2310802b3756a6b6e29a52b2"
+  },
+  {
+   "id": "multiroom-9621549",
+   "family": "multiroom",
+   "grid": [
+    "WWWWWWOWW",
+    "W    W  P",
+    "W  W W  W",
+    "W  W W  W",
+    "W  W    X",
+    "W  W W  P",
+    "WWWWBWWWW"
+   ],
+   "starts": [
+    [
+     4,
+     2
+    ],
+    [
+     7,
+     1
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "d488def8d3fb0e19d103269837e2ecd073daf6a5834f7d9598a6c6fe3222e4e2"
+  },
+  {
+   "id": "ring-9621549",
+   "family": "ring",
+   "grid": [
+    "WWWWWPWWW",
+    "W       B",
+    "W WPWWW W",
+    "W WWWWW W",
+    "W OWWWW W",
+    "W       W",
+    "WWWWXWWWW"
+   ],
+   "starts": [
+    [
+     1,
+     4
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "022d52d3cdf1f8928ccc28fd82a8ba807ea8ee9b7321d452cb2067a58ccdf37a"
+  },
+  {
+   "id": "multiroom-9621550",
+   "family": "multiroom",
+   "grid": [
+    "WWWWWWWWW",
+    "W  W W  W",
+    "W  W W  O",
+    "W  P W  W",
+    "W  W W  W",
+    "W       W",
+    "W  W W  W",
+    "B  W W  P",
+    "WWWWWWWXW"
+   ],
+   "starts": [
+    [
+     1,
+     1
+    ],
+    [
+     4,
+     7
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "611231877e21d7038bbade0d92917b17a228324479e43b35052061ad367f7431"
+  },
+  {
+   "id": "ring-9621550",
+   "family": "ring",
+   "grid": [
+    "WWWWWWWWW",
+    "W       W",
+    "P WWWPW W",
+    "W XWWWW W",
+    "W WWWWW W",
+    "W WWWWW W",
+    "W WWWOW W",
+    "W       W",
+    "WBWWWWWWW"
+   ],
+   "starts": [
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "bf199e4af21dd6527cb7514ae6b3e39bb939c9bfaba63c5398e205b6b76df3dd"
+  },
+  {
+   "id": "multiroom-9621551",
+   "family": "multiroom",
+   "grid": [
+    "WWPWWWWBW",
+    "W       W",
+    "O  P W  W",
+    "W  W W  X",
+    "W  W W  W",
+    "W  W W  W",
+    "WWWWWWWWW"
+   ],
+   "starts": [
+    [
+     6,
+     4
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "757807c42d0c64c82f8662037e4018f2e165983b7ec62767acd401f5358dc9e0"
+  },
+  {
+   "id": "ring-9621551",
+   "family": "ring",
+   "grid": [
+    "WWWWWWWWW",
+    "W       O",
+    "W WWWWW P",
+    "X WWWWW W",
+    "W WWWWW B",
+    "W       W",
+    "WWWWWWPWW"
+   ],
+   "starts": [
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "a9d406e1f851f01df40491c26c2b1bdd8dad70782c413bd0c830b58fb23af24f"
+  },
+  {
+   "id": "multiroom-9621552",
+   "family": "multiroom",
+   "grid": [
+    "WWWWWWWWW",
+    "W  W W  W",
+    "W    B  W",
+    "O  X W  W",
+    "W  W W  W",
+    "P  W W  W",
+    "W  W    W",
+    "W  W W  W",
+    "WWWWPWWWW"
+   ],
+   "starts": [
+    [
+     7,
+     5
+    ],
+    [
+     3,
+     2
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "c79a4ba9e6a534a7ca77f79564c2f3c25ddf388dbe6ba2c248a8bd9ca95f872b"
+  },
+  {
+   "id": "ring-9621552",
+   "family": "ring",
+   "grid": [
+    "WWWWWWW",
+    "W     W",
+    "W BWO W",
+    "W WWW W",
+    "W XWW W",
+    "W WWW W",
+    "W WWW W",
+    "W     W",
+    "WWPWWPW"
+   ],
+   "starts": [
+    [
+     1,
+     7
+    ],
+    [
+     5,
+     5
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "2448ca017ede730d104bee2f62e855311578817e5210f288ed2d9458829bda41"
+  }
+ ],
+ "rows": [
+  {
+   "map": "multiroom-9621541",
+   "family": "multiroom",
+   "peer": "indigo",
+   "seed": 1374327,
+   "counts": [
+    [
+     7,
+     7,
+     6,
+     5,
+     6,
+     6
+    ],
+    [
+     6,
+     6,
+     5,
+     7,
+     7,
+     5
+    ]
+   ]
+  },
+  {
+   "map": "ring-9621541",
+   "family": "ring",
+   "peer": "pine",
+   "seed": 1374368,
+   "counts": [
+    [
+     6,
+     7,
+     7,
+     6,
+     8,
+     7
+    ],
+    [
+     8,
+     8,
+     7,
+     7,
+     7,
+     5
+    ]
+   ]
+  },
+  {
+   "map": "multiroom-9621542",
+   "family": "multiroom",
+   "peer": "sous",
+   "seed": 1374409,
+   "counts": [
+    [
+     7,
+     8,
+     6,
+     7,
+     7,
+     8
+    ],
+    [
+     8,
+     7,
+     7,
+     7,
+     7,
+     7
+    ]
+   ]
+  },
+  {
+   "map": "ring-9621542",
+   "family": "ring",
+   "peer": "scout",
+   "seed": 1374450,
+   "counts": [
+    [
+     11,
+     11,
+     10,
+     10,
+     9,
+     10
+    ],
+    [
+     11,
+     10,
+     11,
+     12,
+     11,
+     11
+    ]
+   ]
+  },
+  {
+   "map": "multiroom-9621543",
+   "family": "multiroom",
+   "peer": "olive",
+   "seed": 1374491,
+   "counts": [
+    [
+     2,
+     4,
+     3,
+     2,
+     1,
+     2
+    ],
+    [
+     4,
+     0,
+     5,
+     4,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "map": "ring-9621543",
+   "family": "ring",
+   "peer": "flint",
+   "seed": 1374532,
+   "counts": [
+    [
+     8,
+     7,
+     7,
+     7,
+     9,
+     6
+    ],
+    [
+     8,
+     6,
+     7,
+     7,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "map": "multiroom-9621544",
+   "family": "multiroom",
+   "peer": "oak",
+   "seed": 1374573,
+   "counts": [
+    [
+     7,
+     9,
+     8,
+     8,
+     9,
+     8
+    ],
+    [
+     8,
+     8,
+     8,
+     10,
+     9,
+     9
+    ]
+   ]
+  },
+  {
+   "map": "ring-9621544",
+   "family": "ring",
+   "peer": "drift",
+   "seed": 1374614,
+   "counts": [
+    [
+     5,
+     6,
+     6,
+     6,
+     6,
+     7
+    ],
+    [
+     7,
+     5,
+     8,
+     7,
+     8,
+     7
+    ]
+   ]
+  },
+  {
+   "map": "multiroom-9621545",
+   "family": "multiroom",
+   "peer": "peach",
+   "seed": 1374655,
+   "counts": [
+    [
+     12,
+     11,
+     12,
+     11,
+     12,
+     11
+    ],
+    [
+     12,
+     12,
+     11,
+     11,
+     11,
+     11
+    ]
+   ]
+  },
+  {
+   "map": "ring-9621545",
+   "family": "ring",
+   "peer": "clay",
+   "seed": 1374696,
+   "counts": [
+    [
+     10,
+     9,
+     8,
+     10,
+     9,
+     10
+    ],
+    [
+     9,
+     8,
+     9,
+     10,
+     9,
+     8
+    ]
+   ]
+  },
+  {
+   "map": "multiroom-9621546",
+   "family": "multiroom",
+   "peer": "steel",
+   "seed": 1374737,
+   "counts": [
+    [
+     14,
+     12,
+     10,
+     14,
+     11,
+     15
+    ],
+    [
+     13,
+     13,
+     10,
+     10,
+     10,
+     13
+    ]
+   ]
+  },
+  {
+   "map": "ring-9621546",
+   "family": "ring",
+   "peer": "indigo",
+   "seed": 1374778,
+   "counts": [
+    [
+     4,
+     5,
+     5,
+     4,
+     4,
+     4
+    ],
+    [
+     5,
+     5,
+     4,
+     5,
+     5,
+     3
+    ]
+   ]
+  },
+  {
+   "map": "multiroom-9621547",
+   "family": "multiroom",
+   "peer": "pine",
+   "seed": 1374819,
+   "counts": [
+    [
+     6,
+     2,
+     7,
+     6,
+     4,
+     4
+    ],
+    [
+     7,
+     4,
+     5,
+     6,
+     7,
+     7
+    ]
+   ]
+  },
+  {
+   "map": "ring-9621547",
+   "family": "ring",
+   "peer": "sous",
+   "seed": 1374860,
+   "counts": [
+    [
+     8,
+     7,
+     7,
+     8,
+     7,
+     8
+    ],
+    [
+     7,
+     7,
+     6,
+     7,
+     8,
+     7
+    ]
+   ]
+  },
+  {
+   "map": "multiroom-9621548",
+   "family": "multiroom",
+   "peer": "scout",
+   "seed": 1374901,
+   "counts": [
+    [
+     11,
+     11,
+     12,
+     10,
+     10,
+     11
+    ],
+    [
+     12,
+     12,
+     9,
+     10,
+     11,
+     11
+    ]
+   ]
+  },
+  {
+   "map": "ring-9621548",
+   "family": "ring",
+   "peer": "olive",
+   "seed": 1374942,
+   "counts": [
+    [
+     9,
+     8,
+     6,
+     8,
+     8,
+     7
+    ],
+    [
+     8,
+     9,
+     8,
+     10,
+     8,
+     7
+    ]
+   ]
+  },
+  {
+   "map": "multiroom-9621549",
+   "family": "multiroom",
+   "peer": "flint",
+   "seed": 1374983,
+   "counts": [
+    [
+     13,
+     13,
+     13,
+     13,
+     12,
+     13
+    ],
+    [
+     12,
+     13,
+     13,
+     12,
+     12,
+     13
+    ]
+   ]
+  },
+  {
+   "map": "ring-9621549",
+   "family": "ring",
+   "peer": "oak",
+   "seed": 1375024,
+   "counts": [
+    [
+     6,
+     4,
+     5,
+     7,
+     5,
+     6
+    ],
+    [
+     5,
+     7,
+     4,
+     4,
+     5,
+     5
+    ]
+   ]
+  },
+  {
+   "map": "multiroom-9621550",
+   "family": "multiroom",
+   "peer": "drift",
+   "seed": 1375065,
+   "counts": [
+    [
+     7,
+     6,
+     7,
+     7,
+     7,
+     7
+    ],
+    [
+     8,
+     6,
+     6,
+     6,
+     8,
+     6
+    ]
+   ]
+  },
+  {
+   "map": "ring-9621550",
+   "family": "ring",
+   "peer": "peach",
+   "seed": 1375106,
+   "counts": [
+    [
+     6,
+     5,
+     6,
+     6,
+     5,
+     6
+    ],
+    [
+     6,
+     7,
+     6,
+     6,
+     7,
+     5
+    ]
+   ]
+  },
+  {
+   "map": "multiroom-9621551",
+   "family": "multiroom",
+   "peer": "clay",
+   "seed": 1375147,
+   "counts": [
+    [
+     16,
+     18,
+     15,
+     16,
+     16,
+     15
+    ],
+    [
+     15,
+     14,
+     16,
+     14,
+     13,
+     14
+    ]
+   ]
+  },
+  {
+   "map": "ring-9621551",
+   "family": "ring",
+   "peer": "steel",
+   "seed": 1375188,
+   "counts": [
+    [
+     9,
+     10,
+     9,
+     10,
+     9,
+     10
+    ],
+    [
+     9,
+     9,
+     8,
+     9,
+     10,
+     9
+    ]
+   ]
+  },
+  {
+   "map": "multiroom-9621552",
+   "family": "multiroom",
+   "peer": "indigo",
+   "seed": 1375229,
+   "counts": [
+    [
+     11,
+     9,
+     10,
+     9,
+     9,
+     8
+    ],
+    [
+     9,
+     9,
+     9,
+     10,
+     10,
+     10
+    ]
+   ]
+  },
+  {
+   "map": "ring-9621552",
+   "family": "ring",
+   "peer": "pine",
+   "seed": 1375270,
+   "counts": [
+    [
+     7,
+     5,
+     6,
+     5,
+     7,
+     6
+    ],
+    [
+     7,
+     7,
+     6,
+     6,
+     6,
+     5
+    ]
+   ]
+  }
+ ]
+}

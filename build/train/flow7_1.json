@@ -1,0 +1,41 @@
+{
+ "training": {
+  "tag": "flow",
+  "maps": [
+   9,
+   7,
+   4,
+   1,
+   5,
+   6,
+   0,
+   2,
+   8,
+   3
+  ],
+  "cap": 430000,
+  "target": 1.01,
+  "groups": [
+   0,
+   1,
+   2
+  ],
+  "workers": 8,
+  "style": -1,
+  "gamma": 0.987,
+  "compile": true
+ },
+ "board": 7,
+ "group": 1,
+ "performance": 10.34375,
+ "duration": 20.601809899962973,
+ "results": [
+  "seeds 10112",
+  "0 278841 27722 1600 2.84251",
+  "1 354585 37838 1600 2.63227",
+  "2 430000 93487 3800 2.20351",
+  "records 298002"
+ ],
+ "demos": "be3014b5b08a4f320e7dc4cab1319f28f66b462940f075704669f8dfaa8ff87f",
+ "data": "0fe73effa06292f8ea7975c08c4c19a470f5834f3947dcfad12c3592b1faa2cf"
+}

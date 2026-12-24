@@ -1,0 +1,1988 @@
+{
+ "archive": "b51ec6abe994b1322d484fb6fe4a028628187d88646b59efc7ce0c9fe00cc8d5",
+ "script": "d477307b950c68b468f0bf52247c30b83b3b12435200aacf3b67a28c30f9156b",
+ "maps": [
+  {
+   "id": "open-7903170",
+   "family": "open",
+   "grid": [
+    "WWWWWWBWW",
+    "P       W",
+    "W       W",
+    "X       W",
+    "W       W",
+    "W       W",
+    "WWOPWWWWW"
+   ],
+   "starts": [
+    [
+     1,
+     4
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "e811e8298a9cfc4dc42b06d91f2452823c8f746bafefea178b7e5cf597918b73"
+  },
+  {
+   "id": "ring-7903170",
+   "family": "ring",
+   "grid": [
+    "WWWWWWWOW",
+    "X       W",
+    "W WWWWW W",
+    "W WWWWW W",
+    "W BWWWW W",
+    "W       W",
+    "WWWWPWWPW"
+   ],
+   "starts": [
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "7c6c3e52d41bba722392ded5fc2ccc80abaf4a6c6b3e5143c3635b64d229b108"
+  },
+  {
+   "id": "bottleneck-7903170",
+   "family": "bottleneck",
+   "grid": [
+    "WWWWWWWOW",
+    "B   W   W",
+    "W       W",
+    "W   W   W",
+    "W   W   W",
+    "W   P   W",
+    "WPWWWXWWW"
+   ],
+   "starts": [
+    [
+     3,
+     4
+    ],
+    [
+     5,
+     3
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "4ad1c4a137b815a926261419ed58f628de8f50540a0424d02345dabe37296c32"
+  },
+  {
+   "id": "handoff-7903170",
+   "family": "handoff",
+   "grid": [
+    "WWWWWWWPW",
+    "W   W   W",
+    "W   W   W",
+    "W   W   W",
+    "W   W   W",
+    "W   W   W",
+    "WOBWWXPWW"
+   ],
+   "starts": [
+    [
+     2,
+     4
+    ],
+    [
+     7,
+     3
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "34b04e197924f722fe5666b7d2d02fde0b7bd537fa32e73e5b47eb1b8f964711"
+  },
+  {
+   "id": "multiroom-7903170",
+   "family": "multiroom",
+   "grid": [
+    "WWWWWWWWW",
+    "W  W W  W",
+    "W    P  B",
+    "W  W P  W",
+    "W  W    W",
+    "W  W W  X",
+    "WOWWWWWWW"
+   ],
+   "starts": [
+    [
+     4,
+     1
+    ],
+    [
+     7,
+     4
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "cf3490b28866849087cb9aec9762f1923020a464a4e0a0ebae42d5eb595ab614"
+  },
+  {
+   "id": "open-7903171",
+   "family": "open",
+   "grid": [
+    "WWWWWWWOW",
+    "B       W",
+    "W       W",
+    "W       W",
+    "X       W",
+    "W       W",
+    "W       W",
+    "W       P",
+    "WWWWWPWWW"
+   ],
+   "starts": [
+    [
+     4,
+     5
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "e594b4f8e2a9577bee84b0a916cf310263f0e8aec8462d5971b08a90455ff744"
+  },
+  {
+   "id": "ring-7903171",
+   "family": "ring",
+   "grid": [
+    "WWWWWWPWW",
+    "W       W",
+    "W OWWWX W",
+    "W WWWWW W",
+    "W PWWWW W",
+    "W WWWWW W",
+    "W WWWWW W",
+    "W       W",
+    "WBWWWWWWW"
+   ],
+   "starts": [
+    [
+     1,
+     2
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "2de9b331bd4ad0efa59077ec63a39cca50cae8fe21f4cfa635d3a07501303498"
+  },
+  {
+   "id": "bottleneck-7903171",
+   "family": "bottleneck",
+   "grid": [
+    "WWWOWXWPW",
+    "B   W   W",
+    "W   W   W",
+    "W   W   P",
+    "W   W   W",
+    "W   W   W",
+    "W       W",
+    "W   W   W",
+    "WWWWWWWWW"
+   ],
+   "starts": [
+    [
+     1,
+     1
+    ],
+    [
+     6,
+     3
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "dc697abeff0552466074caa7c75d7e794f41959cc1656d3462c0e490a258efe0"
+  },
+  {
+   "id": "handoff-7903171",
+   "family": "handoff",
+   "grid": [
+    "WWWWWWWWW",
+    "O   W   W",
+    "W   W   W",
+    "W   W   W",
+    "W   W   W",
+    "W   W   P",
+    "W   W   W",
+    "W   W   W",
+    "WBWWWPWXW"
+   ],
+   "starts": [
+    [
+     1,
+     1
+    ],
+    [
+     7,
+     3
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "39d95164e09f7f21597ec4cff9053d4032f9a099f0e26e229ab7bcf82e71e9b1"
+  },
+  {
+   "id": "multiroom-7903171",
+   "family": "multiroom",
+   "grid": [
+    "WWWWWWWWW",
+    "W  P W  W",
+    "W  W W  W",
+    "P  X W  W",
+    "W  W W  W",
+    "W  W W  W",
+    "W    W  W",
+    "O  W    B",
+    "WWWWWWWWW"
+   ],
+   "starts": [
+    [
+     6,
+     6
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "6d158a4adf9af11b021259f543cc792312b10098003bca50e45d0a6f71e3dfc5"
+  },
+  {
+   "id": "open-7903172",
+   "family": "open",
+   "grid": [
+    "WWWWWBXWW",
+    "W       W",
+    "W       W",
+    "W       W",
+    "P       W",
+    "W       P",
+    "WWWOWWWWW"
+   ],
+   "starts": [
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     4
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "9c655dfc8148ceeab3a3cc829b5a9f22a194ea6924c8727cc5ba891c365b1929"
+  },
+  {
+   "id": "ring-7903172",
+   "family": "ring",
+   "grid": [
+    "WWWWWWWWW",
+    "W       W",
+    "W WWPWW W",
+    "B WWWWW W",
+    "W WWWWW P",
+    "X       W",
+    "WWOWWWWWW"
+   ],
+   "starts": [
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "57835e47591169304e70c53b9349c0b9ac06b59b7667760960aec0d05230d81d"
+  },
+  {
+   "id": "bottleneck-7903172",
+   "family": "bottleneck",
+   "grid": [
+    "WWWPWWWWW",
+    "W   W   W",
+    "W   W   W",
+    "W       P",
+    "O   W   X",
+    "W   B   W",
+    "WWWWWWWWW"
+   ],
+   "starts": [
+    [
+     2,
+     2
+    ],
+    [
+     5,
+     2
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "e4dad4f6843ff5ce7bca4dd2052cb89c39ad0b77b39bd32b146062a79aa745eb"
+  },
+  {
+   "id": "handoff-7903172",
+   "family": "handoff",
+   "grid": [
+    "WWWWWWWXW",
+    "W   W   W",
+    "W   W   W",
+    "W   W   W",
+    "W   W   W",
+    "O   W   P",
+    "WWBWWPWWW"
+   ],
+   "starts": [
+    [
+     3,
+     5
+    ],
+    [
+     6,
+     4
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "a0f50f9f0ffb21683913b5fdea087b0127d64ac84e41c4edf5174cc1fd00862a"
+  },
+  {
+   "id": "multiroom-7903172",
+   "family": "multiroom",
+   "grid": [
+    "WWWWXWWWW",
+    "W  W W  W",
+    "W  B W  W",
+    "W       W",
+    "W  W W  P",
+    "W  W W  W",
+    "WOWWPWWWW"
+   ],
+   "starts": [
+    [
+     2,
+     1
+    ],
+    [
+     7,
+     2
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "d68a99465c67711c44a0a27da791283c249ae5f45bfffb9bcb2b69aba246bce8"
+  },
+  {
+   "id": "open-7903173",
+   "family": "open",
+   "grid": [
+    "WWPPWWW",
+    "W     O",
+    "W     W",
+    "W     W",
+    "X     W",
+    "W     W",
+    "WWWWWBW"
+   ],
+   "starts": [
+    [
+     5,
+     2
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "703134e9f33276b45b5b349831c99f74f9ce1d93f9a0643688042ef8c02346f2"
+  },
+  {
+   "id": "ring-7903173",
+   "family": "ring",
+   "grid": [
+    "WXWWWWW",
+    "W     W",
+    "B WWW P",
+    "O WWW W",
+    "W WWW W",
+    "W     W",
+    "WWWWPWW"
+   ],
+   "starts": [
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "4164671c4fd881e8c35f4fe2c13d5b56fdae4ad6b00e3cfb2e6e0db29494ddcb"
+  },
+  {
+   "id": "bottleneck-7903173",
+   "family": "bottleneck",
+   "grid": [
+    "WXWWWWW",
+    "W  W  W",
+    "W  W  W",
+    "P     P",
+    "O  W  W",
+    "W  W  W",
+    "WBWWWWW"
+   ],
+   "starts": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "bc62d65dba9cc57b08045d83d7db8135b19972538da7eb8ea23b1c665083bbce"
+  },
+  {
+   "id": "handoff-7903173",
+   "family": "handoff",
+   "grid": [
+    "WBWWWWW",
+    "W  W  W",
+    "W  W  W",
+    "O  W  P",
+    "W  W  W",
+    "W  W  P",
+    "WWWWXWW"
+   ],
+   "starts": [
+    [
+     1,
+     1
+    ],
+    [
+     4,
+     3
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "d52313b0e266437dc5d7276b4269b4450b97f4b26659fd8b292f5909629baf94"
+  },
+  {
+   "id": "multiroom-7903173",
+   "family": "multiroom",
+   "grid": [
+    "WXWWWWWWW",
+    "W  W B  W",
+    "P  W P  W",
+    "W       O",
+    "W  W W  W",
+    "W  W W  W",
+    "WWWWWWWWW"
+   ],
+   "starts": [
+    [
+     7,
+     2
+    ],
+    [
+     6,
+     3
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "da324c0ea723538698664b84f6a7cdc5b54412a926665fc12ad4703331428b21"
+  },
+  {
+   "id": "open-7903174",
+   "family": "open",
+   "grid": [
+    "WWWWWOW",
+    "W     P",
+    "W     W",
+    "X     W",
+    "W     W",
+    "P     W",
+    "WBWWWWW"
+   ],
+   "starts": [
+    [
+     3,
+     1
+    ],
+    [
+     5,
+     4
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "11305fe6e78dd3c05a952bff8f8acc9fe8f7bf30eb0aaaf152f705f142a6216e"
+  },
+  {
+   "id": "ring-7903174",
+   "family": "ring",
+   "grid": [
+    "WWWWWWW",
+    "W     P",
+    "W OWW W",
+    "W WWW W",
+    "W WWW P",
+    "W     W",
+    "WWWBXWW"
+   ],
+   "starts": [
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     3
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "4c0ca9a762bd83b154ae658abc4b343c8b7494a4257c13d26b3074ac36f78969"
+  },
+  {
+   "id": "bottleneck-7903174",
+   "family": "bottleneck",
+   "grid": [
+    "WWWWXOW",
+    "W  W  P",
+    "W  W  P",
+    "W     W",
+    "W  W  W",
+    "W  W  W",
+    "WBWWWWW"
+   ],
+   "starts": [
+    [
+     1,
+     1
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "9408ffa8034914c031332d661694930157d68aa35355914cdfefa28242c95e5d"
+  },
+  {
+   "id": "handoff-7903174",
+   "family": "handoff",
+   "grid": [
+    "WWWWWPW",
+    "O  W  P",
+    "W  W  X",
+    "W  W  W",
+    "B  W  W",
+    "W  W  W",
+    "WWWWWWW"
+   ],
+   "starts": [
+    [
+     2,
+     1
+    ],
+    [
+     5,
+     5
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "8b2c804620d41a9f86a7960f162447b6c18b2ac5324e4c9cd28764d2e8ba02b0"
+  },
+  {
+   "id": "multiroom-7903174",
+   "family": "multiroom",
+   "grid": [
+    "WWWWWWWPW",
+    "W  W W  O",
+    "W  X W  W",
+    "W       W",
+    "W  W W  W",
+    "W  W P  B",
+    "WWWWWWWWW"
+   ],
+   "starts": [
+    [
+     1,
+     4
+    ],
+    [
+     7,
+     3
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "8aa4bbdeab303ebd7526debda2c2dde2ff20936b9d343b33418798de0ee4591d"
+  },
+  {
+   "id": "open-7903175",
+   "family": "open",
+   "grid": [
+    "WWXWWWPWW",
+    "W       W",
+    "P       W",
+    "W       W",
+    "W       W",
+    "W       W",
+    "WWWWWBWOW"
+   ],
+   "starts": [
+    [
+     1,
+     5
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "708c2de3afec12423211532d26710be0d15fddd06d120326e0ba2285370982be"
+  },
+  {
+   "id": "ring-7903175",
+   "family": "ring",
+   "grid": [
+    "WWWOWWWWW",
+    "W       W",
+    "W WWWWW W",
+    "W WWWWW W",
+    "W WWWBW W",
+    "W       W",
+    "WPWWPXWWW"
+   ],
+   "starts": [
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     2
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "4f6f080829320f086978b83586481e7ffeb8c7aae66210401fcdee147c12827f"
+  },
+  {
+   "id": "bottleneck-7903175",
+   "family": "bottleneck",
+   "grid": [
+    "WWWWWWWOW",
+    "W   W   W",
+    "P       W",
+    "P   W   W",
+    "W   W   W",
+    "W   W   W",
+    "WWWWWXWBW"
+   ],
+   "starts": [
+    [
+     2,
+     5
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "c5cd26bb65431c7357367599fe0478a446395210fdf68e8f386fa91daf19ea93"
+  },
+  {
+   "id": "handoff-7903175",
+   "family": "handoff",
+   "grid": [
+    "WWWWWWWPW",
+    "W   W   P",
+    "W   W   X",
+    "W   W   W",
+    "W   W   W",
+    "W   W   W",
+    "WWOBWWWWW"
+   ],
+   "starts": [
+    [
+     2,
+     5
+    ],
+    [
+     5,
+     5
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "34dd718110fd063b4aca97f6071f7aaa6fe3d9ca0a9684b064b50941b5f71e9a"
+  },
+  {
+   "id": "multiroom-7903175",
+   "family": "multiroom",
+   "grid": [
+    "WWWWPWWWW",
+    "W  W    W",
+    "B    W  O",
+    "W  W W  P",
+    "W  W W  W",
+    "W  W W  W",
+    "WWWWWWWXW"
+   ],
+   "starts": [
+    [
+     1,
+     2
+    ],
+    [
+     6,
+     3
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "d3f980e2a7f3b552274ce9bc330ea50d3b053c34b0d070d5cd9c21e77f610e74"
+  },
+  {
+   "id": "open-7903176",
+   "family": "open",
+   "grid": [
+    "WWWWWWWWW",
+    "O       W",
+    "W       W",
+    "P       W",
+    "W       W",
+    "W       W",
+    "X       W",
+    "W       P",
+    "WWBWWWWWW"
+   ],
+   "starts": [
+    [
+     4,
+     1
+    ],
+    [
+     6,
+     2
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "58483c64e01f033ac6e96e482d0ac4efa5dca2ab5b0849b1a7e9ef855fa0bae3"
+  },
+  {
+   "id": "ring-7903176",
+   "family": "ring",
+   "grid": [
+    "WWWWOWWWW",
+    "W       W",
+    "W PWWWP W",
+    "W WWWWX W",
+    "W WWWWW W",
+    "W WWWWW W",
+    "W WWWWW W",
+    "B       W",
+    "WWWWWWWWW"
+   ],
+   "starts": [
+    [
+     1,
+     2
+    ],
+    [
+     7,
+     6
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "b7eee5dada57f268d2e239188761da2b2098dce25571d8d82250e58f655cbacb"
+  },
+  {
+   "id": "bottleneck-7903176",
+   "family": "bottleneck",
+   "grid": [
+    "WWPWWWWWW",
+    "W   W   W",
+    "X   O   W",
+    "W   W   P",
+    "W   W   W",
+    "W   B   W",
+    "W   W   W",
+    "W       W",
+    "WWWWWWWWW"
+   ],
+   "starts": [
+    [
+     1,
+     2
+    ],
+    [
+     7,
+     2
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "222d8d8d2ee839ce480146f207ec25b38d7a40a56e692e0c65a82c4925856efb"
+  },
+  {
+   "id": "handoff-7903176",
+   "family": "handoff",
+   "grid": [
+    "WWOWWWWWW",
+    "W   W   W",
+    "B   W   X",
+    "W   W   P",
+    "W   W   W",
+    "W   W   P",
+    "W   W   W",
+    "W   W   W",
+    "WWWWWWWWW"
+   ],
+   "starts": [
+    [
+     1,
+     2
+    ],
+    [
+     7,
+     2
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "80a24187829c206f802037f7fd50dde5e8177a5efae460dcc6841eb8e5d79caa"
+  },
+  {
+   "id": "multiroom-7903176",
+   "family": "multiroom",
+   "grid": [
+    "WWWWWWWWW",
+    "P  W W  W",
+    "W  W    W",
+    "W  W W  W",
+    "W  W W  X",
+    "W  W W  W",
+    "W  B W  W",
+    "W    O  P",
+    "WWWWWWWWW"
+   ],
+   "starts": [
+    [
+     4,
+     6
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "9fcb439fd5363c22414ab24648f0d37a211020cd7050335585a578e77fdaacfd"
+  },
+  {
+   "id": "open-7903177",
+   "family": "open",
+   "grid": [
+    "WWWWWWWPW",
+    "W       X",
+    "B       W",
+    "W       O",
+    "W       W",
+    "W       W",
+    "WWWWPWWWW"
+   ],
+   "starts": [
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     2
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "218c1cdf8e65a9f67fecfc654fbe26fc8b246b4d0a93cb595d369f2616953489"
+  },
+  {
+   "id": "ring-7903177",
+   "family": "ring",
+   "grid": [
+    "WWWWWWWWW",
+    "W       X",
+    "W WPWWW W",
+    "W WWWWW W",
+    "W OWWWW W",
+    "B       W",
+    "WWWWWPWWW"
+   ],
+   "starts": [
+    [
+     7,
+     1
+    ],
+    [
+     6,
+     1
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "54499613d51578e20e6bc438493c273dacee3656f639d462d45778caaa0b7d59"
+  },
+  {
+   "id": "bottleneck-7903177",
+   "family": "bottleneck",
+   "grid": [
+    "WWPWWOWWW",
+    "W       B",
+    "W   W   W",
+    "P   W   W",
+    "W   W   X",
+    "W   W   W",
+    "WWWWWWWWW"
+   ],
+   "starts": [
+    [
+     1,
+     3
+    ],
+    [
+     5,
+     5
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "779185c52d4d39c93bcb4fa0f9323d16cb25a067739412316ceb1f56eff04d2c"
+  },
+  {
+   "id": "handoff-7903177",
+   "family": "handoff",
+   "grid": [
+    "WWWWWWPWW",
+    "W   W   X",
+    "W   W   W",
+    "W   W   P",
+    "W   W   W",
+    "B   W   W",
+    "WWWOWWWWW"
+   ],
+   "starts": [
+    [
+     1,
+     4
+    ],
+    [
+     7,
+     1
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "02369191739548e961bfce42119c25dfecf77435635693963e9e7a8968ffc8dc"
+  },
+  {
+   "id": "multiroom-7903177",
+   "family": "multiroom",
+   "grid": [
+    "WWPWWWXWW",
+    "W    W  P",
+    "W  W    W",
+    "W  W W  W",
+    "W  W O  W",
+    "W  B W  W",
+    "WWWWWWWWW"
+   ],
+   "starts": [
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "source": "generated",
+   "map_hash": "0c4f2386c46ccb3f0cb0ed1b497bf9ed0cbba113b618201097e2f79f36fb06ad"
+  }
+ ],
+ "rows": [
+  {
+   "map": "open-7903170",
+   "family": "open",
+   "peer": "oak",
+   "seed": 1160301,
+   "counts": [
+    [
+     9,
+     10,
+     8,
+     8,
+     11,
+     11
+    ],
+    [
+     10,
+     11,
+     11,
+     11,
+     11,
+     10
+    ]
+   ]
+  },
+  {
+   "map": "ring-7903170",
+   "family": "ring",
+   "peer": "steel",
+   "seed": 1160342,
+   "counts": [
+    [
+     8,
+     8,
+     9,
+     7,
+     8,
+     8
+    ],
+    [
+     9,
+     8,
+     9,
+     9,
+     8,
+     7
+    ]
+   ]
+  },
+  {
+   "map": "bottleneck-7903170",
+   "family": "bottleneck",
+   "peer": "sienna",
+   "seed": 1160383,
+   "counts": [
+    [
+     8,
+     7,
+     8,
+     7,
+     7,
+     8
+    ],
+    [
+     9,
+     7,
+     7,
+     9,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "map": "handoff-7903170",
+   "family": "handoff",
+   "peer": "sky",
+   "seed": 1160424,
+   "counts": [
+    [
+     6,
+     9,
+     8,
+     9,
+     7,
+     9
+    ],
+    [
+     9,
+     9,
+     9,
+     8,
+     10,
+     9
+    ]
+   ]
+  },
+  {
+   "map": "multiroom-7903170",
+   "family": "multiroom",
+   "peer": "porter",
+   "seed": 1160465,
+   "counts": [
+    [
+     6,
+     9,
+     9,
+     7,
+     9,
+     2
+    ],
+    [
+     10,
+     8,
+     10,
+     9,
+     3,
+     10
+    ]
+   ]
+  },
+  {
+   "map": "open-7903171",
+   "family": "open",
+   "peer": "scout",
+   "seed": 1160506,
+   "counts": [
+    [
+     8,
+     7,
+     8,
+     8,
+     6,
+     7
+    ],
+    [
+     7,
+     7,
+     7,
+     8,
+     7,
+     7
+    ]
+   ]
+  },
+  {
+   "map": "ring-7903171",
+   "family": "ring",
+   "peer": "sous",
+   "seed": 1160547,
+   "counts": [
+    [
+     6,
+     6,
+     5,
+     7,
+     6,
+     5
+    ],
+    [
+     7,
+     6,
+     5,
+     7,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "map": "bottleneck-7903171",
+   "family": "bottleneck",
+   "peer": "birch",
+   "seed": 1160588,
+   "counts": [
+    [
+     5,
+     5,
+     5,
+     5,
+     5,
+     6
+    ],
+    [
+     5,
+     5,
+     4,
+     4,
+     5,
+     5
+    ]
+   ]
+  },
+  {
+   "map": "handoff-7903171",
+   "family": "handoff",
+   "peer": "oak",
+   "seed": 1160629,
+   "counts": [
+    [
+     5,
+     4,
+     5,
+     0,
+     5,
+     0
+    ],
+    [
+     7,
+     5,
+     7,
+     5,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "map": "multiroom-7903171",
+   "family": "multiroom",
+   "peer": "steel",
+   "seed": 1160670,
+   "counts": [
+    [
+     10,
+     10,
+     10,
+     10,
+     9,
+     10
+    ],
+    [
+     8,
+     9,
+     7,
+     10,
+     10,
+     10
+    ]
+   ]
+  },
+  {
+   "map": "open-7903172",
+   "family": "open",
+   "peer": "sienna",
+   "seed": 1160711,
+   "counts": [
+    [
+     10,
+     11,
+     11,
+     11,
+     12,
+     12
+    ],
+    [
+     12,
+     11,
+     12,
+     12,
+     12,
+     13
+    ]
+   ]
+  },
+  {
+   "map": "ring-7903172",
+   "family": "ring",
+   "peer": "sky",
+   "seed": 1160752,
+   "counts": [
+    [
+     6,
+     6,
+     6,
+     6,
+     6,
+     6
+    ],
+    [
+     6,
+     6,
+     7,
+     6,
+     7,
+     7
+    ]
+   ]
+  },
+  {
+   "map": "bottleneck-7903172",
+   "family": "bottleneck",
+   "peer": "porter",
+   "seed": 1160793,
+   "counts": [
+    [
+     10,
+     10,
+     11,
+     10,
+     9,
+     10
+    ],
+    [
+     10,
+     10,
+     10,
+     11,
+     10,
+     10
+    ]
+   ]
+  },
+  {
+   "map": "handoff-7903172",
+   "family": "handoff",
+   "peer": "scout",
+   "seed": 1160834,
+   "counts": [
+    [
+     9,
+     11,
+     9,
+     10,
+     10,
+     10
+    ],
+    [
+     10,
+     10,
+     10,
+     9,
+     10,
+     9
+    ]
+   ]
+  },
+  {
+   "map": "multiroom-7903172",
+   "family": "multiroom",
+   "peer": "sous",
+   "seed": 1160875,
+   "counts": [
+    [
+     6,
+     3,
+     5,
+     4,
+     5,
+     4
+    ],
+    [
+     7,
+     6,
+     4,
+     5,
+     6,
+     6
+    ]
+   ]
+  },
+  {
+   "map": "open-7903173",
+   "family": "open",
+   "peer": "birch",
+   "seed": 1160916,
+   "counts": [
+    [
+     14,
+     14,
+     13,
+     13,
+     12,
+     13
+    ],
+    [
+     14,
+     13,
+     13,
+     13,
+     13,
+     12
+    ]
+   ]
+  },
+  {
+   "map": "ring-7903173",
+   "family": "ring",
+   "peer": "oak",
+   "seed": 1160957,
+   "counts": [
+    [
+     7,
+     8,
+     7,
+     7,
+     6,
+     7
+    ],
+    [
+     8,
+     8,
+     7,
+     7,
+     7,
+     8
+    ]
+   ]
+  },
+  {
+   "map": "bottleneck-7903173",
+   "family": "bottleneck",
+   "peer": "steel",
+   "seed": 1160998,
+   "counts": [
+    [
+     14,
+     15,
+     14,
+     15,
+     14,
+     15
+    ],
+    [
+     14,
+     13,
+     15,
+     15,
+     14,
+     15
+    ]
+   ]
+  },
+  {
+   "map": "handoff-7903173",
+   "family": "handoff",
+   "peer": "sienna",
+   "seed": 1161039,
+   "counts": [
+    [
+     10,
+     10,
+     10,
+     10,
+     12,
+     11
+    ],
+    [
+     11,
+     10,
+     11,
+     13,
+     11,
+     12
+    ]
+   ]
+  },
+  {
+   "map": "multiroom-7903173",
+   "family": "multiroom",
+   "peer": "sky",
+   "seed": 1161080,
+   "counts": [
+    [
+     9,
+     8,
+     8,
+     6,
+     6,
+     7
+    ],
+    [
+     8,
+     8,
+     8,
+     6,
+     9,
+     8
+    ]
+   ]
+  },
+  {
+   "map": "open-7903174",
+   "family": "open",
+   "peer": "porter",
+   "seed": 1161121,
+   "counts": [
+    [
+     11,
+     11,
+     12,
+     6,
+     13,
+     11
+    ],
+    [
+     11,
+     10,
+     11,
+     13,
+     5,
+     12
+    ]
+   ]
+  },
+  {
+   "map": "ring-7903174",
+   "family": "ring",
+   "peer": "scout",
+   "seed": 1161162,
+   "counts": [
+    [
+     10,
+     10,
+     10,
+     10,
+     10,
+     10
+    ],
+    [
+     10,
+     9,
+     10,
+     10,
+     9,
+     10
+    ]
+   ]
+  },
+  {
+   "map": "bottleneck-7903174",
+   "family": "bottleneck",
+   "peer": "sous",
+   "seed": 1161203,
+   "counts": [
+    [
+     11,
+     13,
+     13,
+     13,
+     15,
+     14
+    ],
+    [
+     11,
+     11,
+     14,
+     14,
+     13,
+     13
+    ]
+   ]
+  },
+  {
+   "map": "handoff-7903174",
+   "family": "handoff",
+   "peer": "birch",
+   "seed": 1161244,
+   "counts": [
+    [
+     14,
+     12,
+     11,
+     12,
+     11,
+     12
+    ],
+    [
+     13,
+     13,
+     11,
+     10,
+     12,
+     11
+    ]
+   ]
+  },
+  {
+   "map": "multiroom-7903174",
+   "family": "multiroom",
+   "peer": "oak",
+   "seed": 1161285,
+   "counts": [
+    [
+     14,
+     12,
+     13,
+     4,
+     13,
+     10
+    ],
+    [
+     8,
+     12,
+     7,
+     12,
+     14,
+     11
+    ]
+   ]
+  },
+  {
+   "map": "open-7903175",
+   "family": "open",
+   "peer": "steel",
+   "seed": 1161326,
+   "counts": [
+    [
+     9,
+     10,
+     9,
+     10,
+     10,
+     10
+    ],
+    [
+     9,
+     9,
+     10,
+     8,
+     10,
+     9
+    ]
+   ]
+  },
+  {
+   "map": "ring-7903175",
+   "family": "ring",
+   "peer": "sienna",
+   "seed": 1161367,
+   "counts": [
+    [
+     8,
+     7,
+     7,
+     7,
+     7,
+     7
+    ],
+    [
+     7,
+     7,
+     8,
+     7,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "map": "bottleneck-7903175",
+   "family": "bottleneck",
+   "peer": "sky",
+   "seed": 1161408,
+   "counts": [
+    [
+     5,
+     6,
+     5,
+     6,
+     7,
+     6
+    ],
+    [
+     6,
+     6,
+     5,
+     5,
+     5,
+     5
+    ]
+   ]
+  },
+  {
+   "map": "handoff-7903175",
+   "family": "handoff",
+   "peer": "porter",
+   "seed": 1161449,
+   "counts": [
+    [
+     9,
+     8,
+     7,
+     8,
+     9,
+     8
+    ],
+    [
+     8,
+     9,
+     7,
+     9,
+     8,
+     9
+    ]
+   ]
+  },
+  {
+   "map": "multiroom-7903175",
+   "family": "multiroom",
+   "peer": "scout",
+   "seed": 1161490,
+   "counts": [
+    [
+     12,
+     14,
+     12,
+     13,
+     14,
+     13
+    ],
+    [
+     13,
+     13,
+     15,
+     13,
+     14,
+     13
+    ]
+   ]
+  },
+  {
+   "map": "open-7903176",
+   "family": "open",
+   "peer": "sous",
+   "seed": 1161531,
+   "counts": [
+    [
+     8,
+     9,
+     9,
+     10,
+     9,
+     10
+    ],
+    [
+     9,
+     9,
+     10,
+     10,
+     10,
+     9
+    ]
+   ]
+  },
+  {
+   "map": "ring-7903176",
+   "family": "ring",
+   "peer": "birch",
+   "seed": 1161572,
+   "counts": [
+    [
+     9,
+     8,
+     8,
+     8,
+     7,
+     8
+    ],
+    [
+     8,
+     8,
+     7,
+     8,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "map": "bottleneck-7903176",
+   "family": "bottleneck",
+   "peer": "oak",
+   "seed": 1161613,
+   "counts": [
+    [
+     10,
+     11,
+     9,
+     8,
+     9,
+     9
+    ],
+    [
+     8,
+     11,
+     7,
+     9,
+     11,
+     9
+    ]
+   ]
+  },
+  {
+   "map": "handoff-7903176",
+   "family": "handoff",
+   "peer": "steel",
+   "seed": 1161654,
+   "counts": [
+    [
+     10,
+     9,
+     9,
+     9,
+     9,
+     9
+    ],
+    [
+     9,
+     10,
+     10,
+     9,
+     10,
+     10
+    ]
+   ]
+  },
+  {
+   "map": "multiroom-7903176",
+   "family": "multiroom",
+   "peer": "sienna",
+   "seed": 1161695,
+   "counts": [
+    [
+     7,
+     7,
+     9,
+     7,
+     8,
+     7
+    ],
+    [
+     8,
+     7,
+     9,
+     8,
+     7,
+     9
+    ]
+   ]
+  },
+  {
+   "map": "open-7903177",
+   "family": "open",
+   "peer": "sky",
+   "seed": 1161736,
+   "counts": [
+    [
+     9,
+     9,
+     10,
+     9,
+     9,
+     9
+    ],
+    [
+     9,
+     8,
+     10,
+     10,
+     8,
+     9
+    ]
+   ]
+  },
+  {
+   "map": "ring-7903177",
+   "family": "ring",
+   "peer": "porter",
+   "seed": 1161777,
+   "counts": [
+    [
+     9,
+     10,
+     8,
+     8,
+     8,
+     9
+    ],
+    [
+     10,
+     8,
+     9,
+     8,
+     10,
+     10
+    ]
+   ]
+  },
+  {
+   "map": "bottleneck-7903177",
+   "family": "bottleneck",
+   "peer": "scout",
+   "seed": 1161818,
+   "counts": [
+    [
+     10,
+     10,
+     9,
+     10,
+     11,
+     10
+    ],
+    [
+     9,
+     10,
+     11,
+     10,
+     10,
+     10
+    ]
+   ]
+  },
+  {
+   "map": "handoff-7903177",
+   "family": "handoff",
+   "peer": "sous",
+   "seed": 1161859,
+   "counts": [
+    [
+     7,
+     5,
+     7,
+     7,
+     8,
+     7
+    ],
+    [
+     8,
+     7,
+     7,
+     7,
+     7,
+     8
+    ]
+   ]
+  },
+  {
+   "map": "multiroom-7903177",
+   "family": "multiroom",
+   "peer": "birch",
+   "seed": 1161900,
+   "counts": [
+    [
+     9,
+     9,
+     10,
+     10,
+     9,
+     11
+    ],
+    [
+     11,
+     11,
+     11,
+     4,
+     10,
+     10
+    ]
+   ]
+  }
+ ]
+}

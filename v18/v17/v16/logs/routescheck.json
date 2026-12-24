@@ -1,0 +1,98 @@
+{
+ "routeopen-1225": {
+  "n": 1600,
+  "features": 7.751865234162381e-07,
+  "logits": 7.679296871287988e-06,
+  "disagree": 0
+ },
+ "routering-1225": {
+  "n": 1600,
+  "features": 1.0129626160093608e-06,
+  "logits": 8.03466797094643e-06,
+  "disagree": 0
+ },
+ "routemultiroom-1225": {
+  "n": 1600,
+  "features": 3.819301757967963e-06,
+  "logits": 8.110839843311624e-06,
+  "disagree": 0
+ },
+ "routebottleneck-1225": {
+  "n": 1600,
+  "features": 1.0136574402075382e-06,
+  "logits": 8.125488278665216e-06,
+  "disagree": 0
+ },
+ "crossrouteopen-1225": {
+  "n": 1600,
+  "features": 7.749660644318368e-07,
+  "logits": 7.679296871287988e-06,
+  "disagree": 0
+ },
+ "crossroutering-1225": {
+  "n": 1600,
+  "features": 8.345842895662869e-07,
+  "logits": 8.101562499973625e-06,
+  "disagree": 0
+ },
+ "crossroutemultiroom-1225": {
+  "n": 1600,
+  "features": 4.296490478949977e-06,
+  "logits": 8.027832038237648e-06,
+  "disagree": 0
+ },
+ "crossroutebottleneck-1225": {
+  "n": 1600,
+  "features": 9.57918701249838e-07,
+  "logits": 8.099609374312422e-06,
+  "disagree": 0
+ },
+ "routeopen-2450": {
+  "n": 1600,
+  "features": 7.753225402806763e-07,
+  "logits": 7.855957036895234e-06,
+  "disagree": 0
+ },
+ "routering-2450": {
+  "n": 1600,
+  "features": 2.2629791258665932e-06,
+  "logits": 8.108398432682407e-06,
+  "disagree": 0
+ },
+ "routemultiroom-2450": {
+  "n": 1600,
+  "features": 2.8648022460942e-06,
+  "logits": 8.079101561975222e-06,
+  "disagree": 0
+ },
+ "routebottleneck-2450": {
+  "n": 1600,
+  "features": 9.541370239452007e-07,
+  "logits": 8.063964841653615e-06,
+  "disagree": 0
+ },
+ "crossrouteopen-2450": {
+  "n": 1600,
+  "features": 7.750853576737882e-07,
+  "logits": 7.678808600530829e-06,
+  "disagree": 0
+ },
+ "crossroutering-2450": {
+  "n": 1600,
+  "features": 2.3891387939123376e-06,
+  "logits": 8.118652345956434e-06,
+  "disagree": 0
+ },
+ "crossroutemultiroom-2450": {
+  "n": 1600,
+  "features": 4.768446045133601e-06,
+  "logits": 8.098144533619234e-06,
+  "disagree": 0
+ },
+ "crossroutebottleneck-2450": {
+  "n": 1600,
+  "features": 1.01377032468708e-06,
+  "logits": 8.0429687443484e-06,
+  "disagree": 0
+ }
+}

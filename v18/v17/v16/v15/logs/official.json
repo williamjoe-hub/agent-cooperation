@@ -1,0 +1,15 @@
+{
+  "assumed_version": "V14",
+  "assumed_sha256": "b51ec6abe994b1322d484fb6fe4a028628187d88646b59efc7ce0c9fe00cc8d5",
+  "confirmed_archive": false,
+  "score": 12.439,
+  "ci": [
+    12.413,
+    12.462
+  ],
+  "self": 14.988,
+  "cross": 11.091,
+  "transfer": 11.912,
+  "prior_best": 12.345,
+  "target": 13.038
+}

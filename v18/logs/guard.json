@@ -1,0 +1,13 @@
+{
+ "archive": "72ba90fa84fc853684f985fa88da44bceb8e91b2131bd4f8aeb2e6d0b2749c50",
+ "previous": "07dd0fa28d905cde0eb9b67fb7a9f252d36af09a23de03808a4c5c11e0f4c1f0",
+ "counts": {
+  "fresh": 1920,
+  "protected": 6656,
+  "changed": 260,
+  "affected": 592,
+  "mix": 1920,
+  "new maps": 1248,
+  "PG": 2160
+ }
+}

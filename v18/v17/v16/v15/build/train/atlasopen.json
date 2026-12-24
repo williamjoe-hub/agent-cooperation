@@ -1,0 +1,65 @@
+{
+ "trainee": "open",
+ "config": {
+  "group": 3,
+  "tag": "atlas",
+  "maps": [
+   "open",
+   "ring",
+   "multiroom",
+   "bottleneck"
+  ],
+  "seed": 413819,
+  "batch": 16,
+  "epochs": 2,
+  "workers": 10,
+  "cycles": 3900,
+  "every": 1300,
+  "init": null,
+  "compile": false
+ },
+ "pool": [
+  "team",
+  "coop",
+  "clerk",
+  "moss"
+ ],
+ "seed": 951936,
+ "source": [
+  "ea0fea362094288de0dd7cdbd012074a0ac93ab8265d5350e31a8d100fc8b537",
+  "a265dd32d597ee43a570c51966da96865c1c4530c0d3d4595ac02ece642ed3b9",
+  "82405b6bcf26fcf79574b49619d6eed4d98328c9d78e68159bd80cd6f8ce5438",
+  "d656de4516463089b90a9c9dbb16ad51f5bb7e91786627564a682d9533148293"
+ ],
+ "inputs": "17d3ec21baeb8e279206e1c986dde644f050a12afe0899ab482a36ccd3f7fb3d",
+ "trace": [
+  [
+   0.0,
+   0.0,
+   0.0,
+   9.97917,
+   0.050714
+  ],
+  [
+   1300.0,
+   8320000.0,
+   8.79889,
+   9.64583,
+   56.2919
+  ],
+  [
+   2600.0,
+   16640000.0,
+   9.09351,
+   10.4583,
+   123.599
+  ],
+  [
+   3900.0,
+   24960000.0,
+   9.41663,
+   10.9167,
+   192.415
+  ]
+ ]
+}

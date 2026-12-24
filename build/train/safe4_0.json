@@ -1,0 +1,40 @@
+{
+ "training": {
+  "tag": "safe",
+  "maps": [
+   9,
+   7,
+   1,
+   4,
+   5,
+   3,
+   8,
+   6,
+   0,
+   2
+  ],
+  "cap": 540000,
+  "target": 0.78,
+  "groups": [
+   0,
+   2
+  ],
+  "workers": 6,
+  "style": -1,
+  "gamma": 0.991,
+  "compile": true
+ },
+ "board": 4,
+ "group": 0,
+ "performance": 12.703703703703704,
+ "duration": 14.571437900012825,
+ "results": [
+  "seeds 5983",
+  "0 347757 86996 1435 8.45556",
+  "1 444217 172968 467 10.6841",
+  "2 540000 439451 620 10.8526",
+  "records 444160"
+ ],
+ "demos": "fd8ed7e30c604b54b5987a7198a37aeae0ab80be61d727c6b7b3ca53e14937ce",
+ "data": "9f835f482737f836650b9a3a8cde2df93148ce74a4cccf0c910a6df3ff7fc3ac"
+}

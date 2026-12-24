@@ -1,0 +1,10 @@
+{
+ "base": "6538404f10c4ea36d00f5ab9e13819b858f5d94ac1efc458e58f5f19de2f8ec2",
+ "archive": "a3146a3befe5a0b936afe33f948882a2c55d479a0ce033ab2ff68cc882134192",
+ "script": "a5a8e333fd8cb29547277c90d1f326b5a02c9e33eb010a81f3317fb51b0019cc",
+ "files": {
+  "cross.py": "0a835ee51e576ed05f4151ebcc0a1f538679125f9a2e24f818f9fdfa4e0cf98b",
+  "robust.py": "e81ba5b4c699559d5aeab4120bc431f9319c7bc7a83f3d9dcb285c486a10cbfb",
+  "dynamics.py": "b541dab3233205eab7e14748de176c467f2a35a45a73c657a37a5d6aae77bae4"
+ }
+}

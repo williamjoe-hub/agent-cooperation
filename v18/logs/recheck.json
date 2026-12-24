@@ -1,0 +1,63 @@
+{
+ "archive": "72ba90fa84fc853684f985fa88da44bceb8e91b2131bd4f8aeb2e6d0b2749c50",
+ "script": "793df9d83fdf74b3621e841ff42e63182caed315131ed583823ecc0d1ebdbafe",
+ "limits": {
+  "load": 30.0,
+  "batch": 5.0,
+  "condition": 120.0
+ },
+ "result": {
+  "logical_cpu": 29,
+  "peak_working_set_mib": 175.76953125,
+  "peak_pagefile_mib": 166.69921875,
+  "calls": 400,
+  "wall": {
+   "load": 0.6217482999782078,
+   "batch": 0.35026659999857657,
+   "step": 282,
+   "role": 0,
+   "condition": 15.08198759998777
+  },
+  "cpu": {
+   "load": 0.375,
+   "batch": 0.34375,
+   "step": 282,
+   "role": 0,
+   "condition": 14.734375
+  },
+  "suite": "src-fresh",
+  "source_sha256": "b9e68203761ed3fb5d2e0b7361c144081dc2409d39d5b94c3f1b887ac5d7a437",
+  "keys": [
+   "act_seconds",
+   "max_batch_seconds"
+  ],
+  "map": "known-open",
+  "role": 0,
+  "partner": "olive",
+  "steps": 400,
+  "orders": [
+   9,
+   9,
+   10,
+   9,
+   9,
+   9,
+   10,
+   9,
+   9,
+   9,
+   10,
+   9,
+   9,
+   9,
+   9,
+   9
+  ],
+  "orders_verified": true,
+  "original_seconds": {
+   "act_seconds": 25.903137399960542,
+   "max_batch_seconds": 0.7909529999888036
+  },
+  "alerts": []
+ }
+}
