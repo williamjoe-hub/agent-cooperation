@@ -1,0 +1,197 @@
+"""Observe blocked exits and leave room for the other agent while entering a workstation."""
+from functools import lru_cache
+from robust import journeys
+from lane24 import walk_to
+from dynamics import encode
+import lane24,sense24
+
+# Facing tile and the two neighbors a cook can exit through.
+SERVICE={9:(10,19,11),61:(52,43,51),17:(16,25,15)}
+WALL=(12,21,30,39)
+BITS={c:1<<i for i,c in enumerate(WALL)}
+
+@lru_cache(2048)
+def jobs(k,s,h,blocked=-1):
+    paths=journeys(k,s,blocked)
+    if h==1:
+        goals=(9,61)+WALL
+    elif h==3:
+        goals=(32,6)+(WALL if s//4%9<=2 else ())
+    elif h==5:goals=(32,6)
+    else:goals=(17,)
+    return tuple((c,end,path)for c in goals for end,path in paths.get(c,())
+             if c not in BITS or end//4==c+(1 if h==1 else -1))
+
+def events(k,s,h,p,q,w,blocked=-1):
+    for c,end,path in jobs(k,s,h,blocked):
+        dt=len(path);inv=1;stock=w
+        if h==1:
+            if c==61:
+                if min(p,q)>20:continue
+                inv=5
+            else:
+                if max(p,q)<=20:continue
+                if c!=9:
+                    bit=BITS[c]
+                    if not w&bit:continue
+                    stock^=bit
+                inv=3
+        elif h==3:
+            if c==32:
+                if q<=20:continue
+            elif c==6:
+                if p<=20:continue
+            else:
+                bit=BITS[c]
+                if w&bit:continue
+                stock|=bit
+        elif h==5:
+            ready=p if c==6 else q
+            if ready>20:continue
+            dt=max(ready+1,dt);inv=9
+        u=p if p>20 else max(p-dt,0)
+        v=q if q>20 else max(q-dt,0)
+        if c==6:u=23 if h==5 else 19 if p==21 else p-1
+        if c==32:v=23 if h==5 else 19 if q==21 else q-1
+        yield dt,(end,inv,u,v,stock),c,path
+
+@lru_cache(64000)
+def finish(k,s,h,p,q,w,n):
+    if n<=0:return 0
+    best=999
+    for dt,z,c,path in events(k,s,h,p,q,w):
+        eta=dt+finish(k,*z,n-(c==17))
+        if eta<best:best=eta
+    return best
+
+def face(s):return s//4+(-9,9,1,-1)[s%4]
+
+class Run:
+    def __init__(self):
+        self.entries={}
+        self.exit={}
+        self.still=0
+        self.clash=0
+        self.failed=0
+        self.hand=0
+        self.progress=0
+        self.observed=0
+        self.old=None
+        self.last=None
+        self.rescued=0
+        self.tried=0
+        self.plan=None
+        self.sample=0
+        self.cool=0
+        self.sold=0
+        self.fed=0
+        self.got=0
+        self.inroom=0.
+        self.n=0
+    def watch(self,k,z,i):
+        s,b,h,g=z[i],z[1-i],z[i+2],z[3-i]
+        pos=s//4;q=b//4
+        old=self.old;self.old=z
+        self.inroom=.93*self.inroom+(q%9==4)
+        if old is None:return
+        self.n+=1
+        j=1-i
+        a=old[i];o=old[j]
+        self.hand=self.hand+1 if old[2+i]==h else 0
+        self.progress=self.progress+1 if old[2:4]==z[2:4] else 0
+        self.still=self.still+1 if o//4==q else 0
+        self.clash=self.clash+1 if k.moves[a][self.last]//4!=pos else 0
+        expected=k.moves[o][b%4]//4
+        if o//4!=q or o!=b and expected!=q:
+            pair=(o//4,expected)
+            self.exit[pair]=self.exit.get(pair,0)+1
+        if old[j+2]!=g:
+            if old[j+2]==3 and face(o)in(6,32):self.fed+=1
+            if g==9:self.got+=1
+            if old[j+2]==9 and face(o)==17:self.sold+=1
+    def service(self,k,z,i,target):
+        s,b=z[i],z[1-i]
+        pos=s//4;q=b//4
+        if target not in SERVICE:return
+        tile,v,w=SERVICE[target]
+        if q!=tile or pos==tile:return
+        self.sample+=1
+        cost=self.exit.get((tile,v),0)-self.exit.get((tile,w),0)
+        if cost==0:cost=1 if target==61 else -1
+        side=w if cost>0 else v
+        if (self.sample%20)>=15:side=v+w-side
+        if pos==side:return (-9,9,1,-1).index(tile-pos)
+        return walk_to(k,s,side,q)
+    def cycle(self,k,z,i,t,mode):
+        s,b,h,g,pots,items=z[i],z[1-i],z[2+i],z[3-i],z[4],z[5]
+        pos=s//4;q=b//4
+        if any((v!=3 and c in WALL)or v==9 for c,v in items):return
+        if h==5 and min(pots)>20 or h==3 and max(pots)<=20:return
+        stock=sum(BITS.get(c,0) for c,v in items if v==3)
+        key=h,g,pots[0] if pots[0]>20 else 0,pots[1] if pots[1]>20 else 0,items
+        if self.plan and self.plan[0]==key:
+            _,dest,end=self.plan
+            if self.clash>=4 or self.hand>=23:self.plan=None
+        else:self.plan=None
+        if self.hand>25 and h!=5:
+            if h==9 and q==16:return self.service(k,z,i,17)
+            if h==1 and q==52 and min(pots)<=20:return self.service(k,z,i,61)
+            if h==1 and q==10 and min(pots)>20 and not stock:return self.service(k,z,i,9)
+            return
+        if self.plan is None:
+            paths=list(events(k,s,h,*pots,stock))
+            if not paths:return
+            n=min(6,max(1,t//58+1))
+            if mode==2:n=min(2,n)
+            if mode==3:n=1
+            def score(job):
+                dt,zn,c,path=job
+                w=dt+finish(k,*zn,n-int(c==17))
+                if self.still>=6 and zn[0]//4==q and c not in SERVICE:w+=10
+                return w,dt,c
+            while True:
+                job=min(paths,key=score)
+                if n==1 or score(job)[0]<=t:break
+                n-=1
+            dt,zn,dest,path=job
+            end=zn[0]
+            self.plan=(key,dest,end)
+        if dest in SERVICE:
+            alt=self.service(k,z,i,dest)
+            if alt is not None:return alt
+        for block in (q,-1) if self.clash or self.still>=2 else (-1,):
+            for c,end1,path in jobs(k,s,h,block):
+                if c==dest and end1==end:
+                    if h==5 and len(path)==1 and pots[int(c==32)]>0:return 4
+                    return path[0]
+    def command(self,k,z,i,s,t,mode):
+        n=s.n
+        if n<9 or min(s.loss)<max(3,.175*n):return
+        # The observed teammate has not yet been able to load a stove.
+        weak=(s.prob[6]>.53 or min(s.loss)>.48*n)
+        if not weak:return
+        if self.sold or self.got or self.fed:return
+        self.tried+=1
+        if mode==4:
+            h=z[i+2]
+            target=17 if h==9 else 61 if h==1 and min(z[4])<=20 else 9 if h==1 else 0
+            if target and self.hand>=5:return self.service(k,z,i,target)
+            return
+        return self.cycle(k,z,i,t,mode)
+
+def choose(e,o,old,book,bank):
+    i=e.role;k=e.k;z=encode(k,o)
+    if not hasattr(e,'sense24'):e.sense24=sense24.Style(bank)
+    s=e.sense24;s.update(k,z,i)
+    if not hasattr(e,'run24'):e.run24=Run()
+    r=e.run24;r.watch(k,z,i)
+    u=r.command(k,z,i,s,o['remaining'],type(e).mode)
+    e.tag=None
+    if u is None:
+        u=lane24.choose(e,o,old,book,s.prob)
+        r.plan=None
+    else:
+        e.response.reset_motion();e.exchange.clear()
+        e.tag=[r.tried,r.plan[1]if r.plan else -1,r.still,r.clash,r.sample]
+    r.last=u
+    return s.sent(u)

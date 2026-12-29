@@ -1,0 +1,10 @@
+{
+ "steps": 4800,
+ "decisions": 3224,
+ "max_error": 2.4437904357910156e-06,
+ "net": "silica",
+ "epoch": 7,
+ "m": 1,
+ "logic": "orbit27",
+ "python": "lens27"
+}

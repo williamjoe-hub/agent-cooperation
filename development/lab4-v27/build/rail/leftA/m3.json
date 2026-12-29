@@ -1,0 +1,121 @@
+{
+ "setup": {
+  "cmd": [
+   "build/rail/distill27.exe",
+   "build\\rail\\leftA\\m3",
+   1980000,
+   3,
+   2,
+   11,
+   0.996,
+   0.34,
+   18.2,
+   1,
+   510,
+   400,
+   164,
+   5,
+   0,
+   114000,
+   1,
+   0
+  ],
+  "core": {
+   "distill27.py": "897662939346ddf5d56f7566c61792be33c7c4d737a3fdcab0f7788cbc603f87",
+   "distill27.cpp": "bf3791bd1b0e8f8990a113ce14784cb6fed064b6a0f6414dd864e48a37a6ab50",
+   "distill27.exe": "d42ba84c0357fd06b9919a3c233dcc126c14bc217904414e1864f517d9ad703d",
+   "counter24.cpp": "c26e1c4ba02dadfb2759e3f749d95f84700c69440d224e951ff43802dfe36260",
+   "search.cpp": "1d34d2dafef47f87be2eff5eb890f8ffe18f963d44612ba66f930141b861714a"
+  },
+  "inputs": [
+   [
+    "studies/chalk/base/3-balanced.npz",
+    "3a7d8f421ba649b518c16105ae3f284614e0fc413d81dc762b1ca28622cac9b5"
+   ],
+   [
+    "studies/chalk/base/3-delivery.npz",
+    "88fb4d0ace4696e3e4fada7dc82a3af82c308df8802e1fd2dc79b21c066819a2"
+   ],
+   [
+    "studies/chalk/base/3-patient.npz",
+    "9795dc340b2b7c28faccb7a820220a3cebdf8b4b70dce442a44c2076188dd226"
+   ],
+   [
+    "build\\rail\\opening\\m3.npz",
+    "dca05e2614e7f539edf128c3678326de4a1308453fde29a8e09eb0146f5658c2"
+   ],
+   [
+    "build/rail/routes/3-0-0-65-0-1-14100-2-3-400.demo",
+    "17c4ed485e522051cb3151e6faf3161fd951251e5f0c5657b7e2589b1dd528c7"
+   ],
+   [
+    "build/rail/routes/3-0-7-65-0-1-14100-2-3-400.demo",
+    "f6c5147ebed9d5e8d389b751e1d39b007630f77f701b11716b322018a74375ac"
+   ],
+   [
+    "build/rail/routes/3-0-262-65-0-1-14100-2-3-400.demo",
+    "ddc08e1001b32a238b18e1161e58f078e3238621d2f36a06afbeae5d3da11a48"
+   ],
+   [
+    "build/rail/routes/3-0-270-65-0-1-14100-2-3-400.demo",
+    "4363460fdd86f1dc6e325d9dc562f78bd62a8062a601d39dd6009cfb06e6e41f"
+   ],
+   [
+    "build/rail/routes/3-1-0-65-0-1-14100-2-3-400.demo",
+    "8ced34bfacf4b1e55975eddcfd453651c94a26651c0d4f14cfd0042a21873923"
+   ],
+   [
+    "build/rail/routes/3-1-7-65-0-1-14100-2-3-400.demo",
+    "c836ba20c1f4d8060b05bf0bec3aa706c139c1de8f5102d706de2f4dea9a1ecc"
+   ],
+   [
+    "build/rail/routes/3-1-262-65-0-1-14100-2-3-400.demo",
+    "425841eec748bb3570fe73a029416fef67744b302795bede547b748b3909b71a"
+   ],
+   [
+    "build/rail/routes/3-1-270-65-0-1-14100-2-3-400.demo",
+    "ff05a3bca6b0f348bfd0c014985b06369fd2435e833cbcff864e7acb87548324"
+   ],
+   [
+    "build/rail/routes/3-2-0-65-0-1-14100-2-3-400.demo",
+    "340be26640beed176819df8afeae629f4d5f25205ccad053d14dbb64715ee8a7"
+   ],
+   [
+    "build/rail/routes/3-2-7-65-0-1-14100-2-3-400.demo",
+    "0f91550354598158f9c71f8414f778cb3e1fe49ab0765945e565318dbd9dc446"
+   ],
+   [
+    "build/rail/routes/3-2-262-65-0-1-14100-2-3-400.demo",
+    "7ef3668b2e09009c922299cc9d2ecca22b3c34d0af8567760b1873700d05ff56"
+   ],
+   [
+    "build/rail/routes/3-2-270-65-0-1-14100-2-3-400.demo",
+    "4e7452912c91172f4e3fda12ecf238b6f1e24b687c05f52d4f3ee9c8a4c658ba"
+   ]
+  ],
+  "board": "3476a77059d57cfd13d5a09b1ce581a5b0670103bc23d38e2c1c7ad0c1950b81",
+  "baseline": "0c7b24fe146fa8f5b05a45e80ce4d81e6724484be0872dc43a0ba9214b75732d"
+ },
+ "digest": "fb1f3365d7b5883a1c2878ee91d71d30f6e5e19e987132ea6b677cff1f4716f3",
+ "rows": 181126,
+ "log": [
+  " init 230 rows 3582 states 2644",
+  " scaffold 0 20 in 2828 time 0.119574",
+  " trained 399704 completed 1527 misses 4473 est 19.2081 seconds 3.64612",
+  " trained 794187 completed 4735 misses 1265 est 19.9097 seconds 10.4546",
+  " trained 1189436 completed 5075 misses 925 est 19.9266 seconds 22.6077",
+  " trained 1584816 completed 5283 misses 717 est 19.9478 seconds 39.0641",
+  " trained 1980001 completed 11030 misses 1470 est 19.9473 seconds 68.8903",
+  " timed states 1980001 total 1980001 duration 400",
+  " h 80 start 3.12795 seconds 88.9861",
+  " h 160 start 7.77339 seconds 104.386",
+  " h 240 start 11.9165 seconds 117.938",
+  " h 320 start 15.97 seconds 138.235",
+  " h 400 start 20.1302 seconds 151.305",
+  " coverage 90297 late 90829 rollouts 40461066",
+  " model 0 finished 1772/2000 rate 19.9361 lower 19.816",
+  " model 1 finished 1712/2000 rate 20.1315 lower 20.0175",
+  " model 2 finished 1677/2000 rate 20.3417 lower 20.1845",
+  " export 181126 seconds 155.278"
+ ]
+}

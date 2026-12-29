@@ -1,0 +1,210 @@
+{
+ "setup": {
+  "cmd": [
+   "build/rail/distill27.exe",
+   "build\\rail\\broth\\m7",
+   2780000,
+   3,
+   2,
+   11,
+   0.996,
+   0.34,
+   10.92,
+   1,
+   510,
+   400,
+   164,
+   6,
+   1,
+   114000,
+   0,
+   0
+  ],
+  "core": {
+   "distill27.py": "897662939346ddf5d56f7566c61792be33c7c4d737a3fdcab0f7788cbc603f87",
+   "distill27.cpp": "bf3791bd1b0e8f8990a113ce14784cb6fed064b6a0f6414dd864e48a37a6ab50",
+   "distill27.exe": "d42ba84c0357fd06b9919a3c233dcc126c14bc217904414e1864f517d9ad703d",
+   "counter24.cpp": "c26e1c4ba02dadfb2759e3f749d95f84700c69440d224e951ff43802dfe36260",
+   "search.cpp": "1d34d2dafef47f87be2eff5eb890f8ffe18f963d44612ba66f930141b861714a"
+  },
+  "inputs": [
+   [
+    "studies/chalk/base/7-balanced.npz",
+    "7f6210b977efc57efb7f148a1da4caf52fb7c5ed911ae8d60c7c4052546dbc46"
+   ],
+   [
+    "studies/chalk/base/7-delivery.npz",
+    "cf8123a00e257acc844e11d8be99b9783d94ffae35aa03222397b73162ab9379"
+   ],
+   [
+    "studies/chalk/base/7-patient.npz",
+    "b8ac26ffac9d6f1f3cb97031ed314df7996658d44ca4565bca7447a38bbafd68"
+   ],
+   [
+    "build\\rail\\opening\\m7.npz",
+    "d7aaa4ff1e10817df1a5fa1b0247eccc70f5956053e581d6e182f732563745d5"
+   ],
+   [
+    "build/rail/routes/7-0-262-65-1-0-31200-2-11-400.demo",
+    "1a1d6dc33e1d31ce6f5d8816b778397ce3c72b356c40596710ce221142ec2d3d"
+   ],
+   [
+    "build/rail/routes/7-0-270-65-1-0-31200-2-11-400.demo",
+    "1f6a2c100ca863e0b6d59e9a9cf7be32d553b8899ace2994902861343cc5d133"
+   ],
+   [
+    "build/rail/routes/7-0-262-17-0-0-16200-2-3-400.demo",
+    "af21e64337e72603c9f336aea6376eda26236cb61ebdbdc1daf0f5e00470162a"
+   ],
+   [
+    "build/rail/routes/7-0-0-322-0-0-16200-2-3-400.demo",
+    "10a5c9e55e4c3f1fc18be45f96408fe2cf57803f2d49e2ec3a223a9311705dac"
+   ],
+   [
+    "build/rail/routes/7-0-261-198-0-0-16200-2-3-400.demo",
+    "5d8c8a8abf61811b0225e21b7bc5e2bba427378acc9a028805c0aeaffa9adea1"
+   ],
+   [
+    "build/rail/routes/7-0-418-65-0-0-6200-2-3-417.demo",
+    "aac92fd7e0cc63963aac85526a6cd12fee957068e69baf70a02ed9b01b0f152f"
+   ],
+   [
+    "build/rail/routes/7-0-0-65-0-0-6200-2-3-417.demo",
+    "0de064960efaa123f909fd0d182e4462a6242b79cbcb3ab08fe82f37e2620046"
+   ],
+   [
+    "build/rail/routes/7-0-270-65-0-0-6200-2-3-417.demo",
+    "fd74dd64df33939aa3f298f73819ef92146a6beca080617af52215e7d4d7980b"
+   ],
+   [
+    "build/rail/routes/7-0-262-419-0-0-16200-2-3-400.demo",
+    "55b5879cbb3796cc7bbce1b3f3b2e4331ab576cf6caac6cd1594c20383f937d4"
+   ],
+   [
+    "build/rail/routes/7-0-270-112-0-0-16200-2-3-400.demo",
+    "ce7f3929b9d54331a2dfe12190f24d963dedfc2134fa63b1c8aa4ec3bee63e6a"
+   ],
+   [
+    "build/rail/routes/7-0-7-253-0-0-16200-2-3-400.demo",
+    "ded6770107c0d3a39c580c68fabd86624564612a8907807e2040509b1de66dd4"
+   ],
+   [
+    "build/rail/routes/7-0-7-65-0-0-6200-2-3-417.demo",
+    "40c2520f6a1b590062c6519050b4ce91e168d5a582232545446fb3aa235328bf"
+   ],
+   [
+    "build/rail/routes/7-1-262-65-1-0-31200-2-11-400.demo",
+    "275115c35b72bfa9881467ef71cf896b48c22420bfff28275363bfb3e99e85a3"
+   ],
+   [
+    "build/rail/routes/7-1-270-65-1-0-31200-2-11-400.demo",
+    "e9d7b6b190a0a2d0ba55fe65a0543a910dad1dad42b0c1d638d9583b38cde695"
+   ],
+   [
+    "build/rail/routes/7-1-262-17-0-0-16200-2-3-400.demo",
+    "9c9352a4bcb7b5d86249524f32b547bc40d446978a39d1325af2873b99a98efa"
+   ],
+   [
+    "build/rail/routes/7-1-0-322-0-0-16200-2-3-400.demo",
+    "c30580d9e92969f14d865ed65beb6997e51e19801923d89a9dc34bedbd5e75ee"
+   ],
+   [
+    "build/rail/routes/7-1-0-65-0-0-6200-2-3-417.demo",
+    "d417f01be9d2e8353ed66441d3ac29d41294dbe3444f28b20666bdcf0b5db424"
+   ],
+   [
+    "build/rail/routes/7-1-418-65-0-0-6200-2-3-417.demo",
+    "d59b0ced9f5745c5ef822266e7d028524203169a008d17e6ea9e6c26a17a4cd5"
+   ],
+   [
+    "build/rail/routes/7-1-261-198-0-0-16200-2-3-400.demo",
+    "475517ac255db58b560136de9f5b4a681945c5a6a55e1b1f2182d665bf26ce02"
+   ],
+   [
+    "build/rail/routes/7-1-270-112-0-0-16200-2-3-400.demo",
+    "a7fd043758a47ef62f5bb0287071b5d2e266f077cb4c7f0df06429b16e4f9e64"
+   ],
+   [
+    "build/rail/routes/7-1-270-65-0-0-6200-2-3-417.demo",
+    "faaa0932361335d16dd67741dffa2a1d3003a34a639e0f84153ab4270566dba5"
+   ],
+   [
+    "build/rail/routes/7-1-262-419-0-0-16200-2-3-400.demo",
+    "0466eb41c9640f498daf9ce3f3201ac02332d05a5f064c18c244b5bc7f2a70d7"
+   ],
+   [
+    "build/rail/routes/7-1-7-253-0-0-16200-2-3-400.demo",
+    "f0860dbc6368b17b3ebdde4ef2329e33400bd1df5263e467c7d073a63e60ef06"
+   ],
+   [
+    "build/rail/routes/7-2-262-65-1-0-31200-2-11-400.demo",
+    "e06216cada609d08a8e5d75aaa4b2af99f3d24fe88b151f0815b9e33229bcb00"
+   ],
+   [
+    "build/rail/routes/7-2-270-65-1-0-31200-2-11-400.demo",
+    "6ed5c4dc94ce744ca57bca998dd6e0bfaae7decbe88888719dd21a4945b0ac08"
+   ],
+   [
+    "build/rail/routes/7-2-0-322-0-0-16200-2-3-400.demo",
+    "e360cef0b17e0c50923b863e7d0bd69b7626290555039f5f02987714f18dc44e"
+   ],
+   [
+    "build/rail/routes/7-2-262-17-0-0-16200-2-3-400.demo",
+    "9e6b683bf926a7df26ed6586351c7bebe613d45b6d61b7a1cbb88a4d11c6fa33"
+   ],
+   [
+    "build/rail/routes/7-2-261-198-0-0-16200-2-3-400.demo",
+    "f104f0353197c2a4f3826afd14f6cb43d63deee19ae45c4849a1d2a4cd89aad3"
+   ],
+   [
+    "build/rail/routes/7-2-418-65-0-0-6200-2-3-417.demo",
+    "19d86040b4026dcc80933ee2850c853a93c33d999619c04591b7714bcfc7e2dc"
+   ],
+   [
+    "build/rail/routes/7-2-270-65-0-0-6200-2-3-417.demo",
+    "6f2ed69d90ac5cc9ce8839c2016148d1f8cf4691892066007bb9f2ae9714a32a"
+   ],
+   [
+    "build/rail/routes/7-2-0-65-0-0-6200-2-3-417.demo",
+    "c30f6983e90b14117009d0b1b8406290f5e1e32696c6ecb792a9c4bbbbd8a4a8"
+   ],
+   [
+    "build/rail/routes/7-2-270-112-0-0-16200-2-3-400.demo",
+    "c14c7b02a8e4ec4cd36f42f5a094eb913878ff132362b355435b587621ad1926"
+   ],
+   [
+    "build/rail/routes/7-2-262-419-0-0-16200-2-3-400.demo",
+    "c021cd7426d9a5ca148fdc92cac7f1137a87c45e409152d7c8a810130071b075"
+   ],
+   [
+    "build/rail/routes/7-2-7-65-0-0-6200-2-3-417.demo",
+    "f1cfce701c2a9ee98c9d8db47a517ae7df4b06ab5010b9c9dce859c3232809ed"
+   ]
+  ],
+  "board": "8252d4efc8cea32608d48ca64e5db1683f88fc1a5e8755ff8700ba9f081898bb",
+  "baseline": "0c7b24fe146fa8f5b05a45e80ce4d81e6724484be0872dc43a0ba9214b75732d"
+ },
+ "digest": "562f6b6a3bde22cfc6692ced02c8a4a34abd6d924f11922447c0f6f17a41b256",
+ "rows": 242002,
+ "log": [
+  " init 460 rows 7690 states 8771",
+  " scaffold 0 11 in 9108 time 0.096769",
+  " trained 472693 completed 1802 misses 4198 est 11.0377 seconds 4.18663",
+  " trained 933502 completed 4461 misses 1539 est 11.8786 seconds 12.6102",
+  " trained 1394961 completed 5293 misses 707 est 12.0084 seconds 26.8983",
+  " trained 1856693 completed 5510 misses 490 est 12.0254 seconds 47.3014",
+  " trained 2318373 completed 5710 misses 290 est 12.0452 seconds 74.9134",
+  " trained 2780001 completed 12043 misses 457 est 12.0418 seconds 122.508",
+  " timed states 2780001 total 2780001 duration 400",
+  " h 80 start 1.98823 seconds 157.7",
+  " h 160 start 4.76611 seconds 185.41",
+  " h 240 start 6.99345 seconds 206.475",
+  " h 320 start 9.94031 seconds 227.516",
+  " h 400 start 12.1988 seconds 246.034",
+  " coverage 121039 late 120963 rollouts 40222389",
+  " model 0 finished 1788/2000 rate 12.0584 lower 11.8065",
+  " model 1 finished 1726/2000 rate 12.2559 lower 12.0245",
+  " model 2 finished 1742/2000 rate 12.4833 lower 12.2525",
+  " export 242002 seconds 248.934"
+ ]
+}

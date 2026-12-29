@@ -38,3 +38,6 @@ figures/
 report[0-9]*.py
 readme[0-9]*.py
 
+
+/dist/
+/development/**/oj.zip

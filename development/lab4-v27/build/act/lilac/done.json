@@ -1,0 +1,88 @@
+{
+ "parents": [
+  [
+   "carrot",
+   1200,
+   "ec6b2616c4b31429d1fe8b489decb07a091040812f77cf21be7841796e9a037c"
+  ],
+  [
+   "carrot",
+   2700,
+   "fe96fb5573630b8f4b91942ac9c5c884fa4741acdd8d69f3d72d84c704e38c2f"
+  ],
+  [
+   "carrotnext",
+   1200,
+   "9b2db9f17f7eceb2a1ebfa22d4ad3d11551ae2ad570ec90533ca4c9bb0a3512e"
+  ],
+  [
+   "shuttle",
+   2100,
+   "ef641692387cb611ea7edbfe612253e972bca83868da169fed8b9ffe881bbc1a"
+  ],
+  [
+   "shuttle",
+   875,
+   "45c6fb9d560eba126f48ca79aaf6f0a6857d361daabfa01b2376370362486a84"
+  ]
+ ],
+ "config": {
+  "m": 7,
+  "method": "orbit27"
+ },
+ "mix": [
+  [
+   0,
+   1,
+   2,
+   3
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   0,
+   1,
+   3
+  ],
+  [
+   0,
+   0,
+   2,
+   4
+  ],
+  [
+   0,
+   0,
+   1,
+   1,
+   2,
+   3
+  ],
+  [
+   1,
+   2,
+   3
+  ],
+  [
+   0,
+   3
+  ],
+  [
+   0,
+   4
+  ]
+ ],
+ "checkpoints": {
+  "1": "68f0e203a29699031df8cb6459ceaee27ca93ad1c2d66d5abcaa8ce28f074b42",
+  "2": "4ff613c44de8a66c64558381b86977290dd115c9c57de1d4e952b2ce5eaefaac",
+  "3": "7e8b086463362ff4c69edeeb36c7605f067123ad066fb598b896721ffcda1925",
+  "4": "4cd6bf92e2cc0e532b08d241412c9b17788cda6c9d0559da657f3e7c36b72647",
+  "5": "18e6488bc433eba978e04ab9717d3ea9bc3cb7d67e3640fa46e175a0ccf5c556",
+  "6": "5a6ba81cefdb43b8c65206bb2cafde431f5d0e7eb11206075dfd8df8a2cc390a",
+  "7": "fc53fe362fad07460c7f71eee0f7391596acc18ac20235395d70b6d793e2e42f",
+  "8": "b5dedf3d76d54ce65022737a553b5a06b0bbbadafbaf28ddf81c53a98a1fe555"
+ },
+ "script": "c5579cb6e4fd77a200b973d13a41ffe528ff677d6729e2158feb68531c8b4c7f"
+}

@@ -1,0 +1,92 @@
+{
+ "setup": {
+  "cmd": [
+   "build/rail/learn28.exe",
+   "build\\rail\\crest\\m7",
+   1830000,
+   3,
+   2,
+   3,
+   0.996,
+   0.34,
+   10.094000000000001,
+   0,
+   300,
+   275,
+   154,
+   4,
+   0,
+   78000,
+   0,
+   0
+  ],
+  "core": {
+   "peernet28.hpp": "b2333691fb9b129f2fc4de0cf48d30b49f56d75fc2fcec72088c6fad89cd2d5a",
+   "learn28.cpp": "b6e98a8cfdf0881cbeaf2e2100158aa3a840f4feccf6857c8d301b083584aa67",
+   "learn28.exe": "186ca270e6371e1492b13524dd835005ca4ec40d826d3b8761d29c7bb1dc7eef",
+   "counter24.cpp": "c26e1c4ba02dadfb2759e3f749d95f84700c69440d224e951ff43802dfe36260",
+   "search.cpp": "1d34d2dafef47f87be2eff5eb890f8ffe18f963d44612ba66f930141b861714a"
+  },
+  "inputs": [
+   [
+    "studies/chalk/base/7-live0-128.npz",
+    "2512be34785fd414e169dd26ecfdce02881af07bcdd71cb405ff60555ee328d0"
+   ],
+   [
+    "studies/chalk/base/7-live1-160.npz",
+    "39e862345f39b533a7e56d4b62e7ea282438d5c46ba51bb4650c1f62d1bc96cf"
+   ],
+   [
+    "studies/chalk/base/7-live2-128.npz",
+    "163c719236abf05ffb8129a1a89e6b6a8d905b2161c40682035b9eb68c226ba3"
+   ],
+   [
+    "studies/chalk/base/7-live3-96.npz",
+    "ad92f215d9277c37cfcb5d52d5402b7ca80da24392966dc283ab3b9a52574049"
+   ],
+   [
+    "studies/chalk/base/7-live4-128.npz",
+    "8a24b38ae294414d861a4c42ccccf6c74e089c3ac5eb80895f42b8c309d73fbc"
+   ],
+   [
+    "studies/chalk/base/7-live5-160.npz",
+    "884238181789f3f5001fd21383641b9571fa81d50014aad11d62590bac25bc1d"
+   ],
+   [
+    "studies/chalk/base/7-live6-192.npz",
+    "6cfa9b4d9bfc0fb1ad73e79e2e444f5056beee0d74983859c3de51943b69fdc3"
+   ]
+  ],
+  "board": "8252d4efc8cea32608d48ca64e5db1683f88fc1a5e8755ff8700ba9f081898bb",
+  "baseline": "0c7b24fe146fa8f5b05a45e80ce4d81e6724484be0872dc43a0ba9214b75732d",
+  "peers": [
+   "live0-128",
+   "live1-160",
+   "live2-128",
+   "live3-96",
+   "live4-128",
+   "live5-160",
+   "live6-192"
+  ],
+  "weights": "2c73f8301bb240699bff455e9f2c27bb5c4e308d264b5e027841de7c1ed4d750"
+ },
+ "digest": "5a24bac96003d47e19cc63b9ee011b9cc97914c69556085737a4b0008c015af5",
+ "rows": 273132,
+ "log": [
+  " init 460 rows 5936 states 10116",
+  " trained 466748 completed 522 misses 5478 est 9.80762 seconds 21.1203",
+  " trained 920973 completed 4622 misses 1378 est 11.1053 seconds 43.6807",
+  " trained 1375792 completed 5085 misses 915 est 11.2756 seconds 67.0825",
+  " trained 1830001 completed 11106 misses 1394 est 11.2388 seconds 97.0765",
+  " timed states 1830001 total 1830001 duration 275",
+  " h 80 start 1.54105 seconds 106.853",
+  " h 160 start 3.98861 seconds 112.653",
+  " h 240 start 6.76227 seconds 118.453",
+  " h 275 start 7.86394 seconds 120.737",
+  " coverage 108530 late 164602 rollouts 26818840",
+  " model 0 finished 1589/2000 rate 11.2909 lower 10.7495",
+  " model 1 finished 1584/2000 rate 11.2752 lower 10.7215",
+  " model 2 finished 1633/2000 rate 11.2965 lower 10.886",
+  " export 273132 seconds 122.141"
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "setup": {
+  "cmd": [
+   "build/rail/distill27.exe",
+   "build\\rail\\stew2\\m5",
+   1980000,
+   2,
+   2,
+   11,
+   0.998,
+   0.18,
+   10.400400000000001,
+   2,
+   630,
+   400,
+   164,
+   6,
+   0,
+   114000,
+   0,
+   0
+  ],
+  "core": {
+   "distill27.py": "897662939346ddf5d56f7566c61792be33c7c4d737a3fdcab0f7788cbc603f87",
+   "distill27.cpp": "bf3791bd1b0e8f8990a113ce14784cb6fed064b6a0f6414dd864e48a37a6ab50",
+   "distill27.exe": "d42ba84c0357fd06b9919a3c233dcc126c14bc217904414e1864f517d9ad703d",
+   "counter24.cpp": "c26e1c4ba02dadfb2759e3f749d95f84700c69440d224e951ff43802dfe36260",
+   "search.cpp": "1d34d2dafef47f87be2eff5eb890f8ffe18f963d44612ba66f930141b861714a"
+  },
+  "inputs": [
+   [
+    "studies/chalk/base/5-balanced.npz",
+    "da27b9957bb12a65a0dc866379d83699b4d714325189bd62e8038b5715a33b45"
+   ],
+   [
+    "studies/chalk/base/5-delivery.npz",
+    "b5403760be9ebf571df9d51ec19b605e457486e3b103f1681c0c918cbcebfd21"
+   ],
+   [
+    "studies/chalk/base/5-patient.npz",
+    "baa61d57b020e1421ceb9f5df6a1358bdfb9b9e493bc51c66dfe75122a792bba"
+   ],
+   [
+    "build\\rail\\opening\\m5.npz",
+    "7c4a3f0140ad781c6b76631dd1f1369b490bf4b794396ea566a26d61ec2f7d39"
+   ],
+   [
+    "build/rail/routes/5-2-0-65-0-0-6600-2-3-400.demo",
+    "ae5611c71a3d5cfcdbc5f3fb4c4137965607d78a18abefaf0a8ddbc281015d02"
+   ],
+   [
+    "build/rail/routes/5-2-262-65-0-0-6600-2-3-400.demo",
+    "06347dc01b776fd108a402fc688cfbb8ba2d6108749d590cd97dc02be8d5cb07"
+   ],
+   [
+    "build/rail/routes/5-2-270-65-0-0-6600-2-3-400.demo",
+    "4b9bb24feeb1d52efab5a3142ce248327315eb47e26fc42346720223486145c9"
+   ]
+  ],
+  "board": "e8320358a2a437f1061fc15d0c88625eba7b4e8e3ff837d21a9d872c78dd6227",
+  "baseline": "0c7b24fe146fa8f5b05a45e80ce4d81e6724484be0872dc43a0ba9214b75732d"
+ },
+ "digest": "9ff16db1994a2306c839d33066f6c35e9551507591cbaf6912e0957286caf139",
+ "rows": 317337,
+ "log": [
+  " init 460 rows 6054 states 9369",
+  " scaffold 2 11 in 9692 time 0.120193",
+  " scaffold 2 10 in 10102 time 0.23774",
+  " trained 340342 completed 2262 misses 3738 est 10.4747 seconds 3.00792",
+  " trained 667210 completed 5028 misses 972 est 11.0027 seconds 8.84421",
+  " trained 995286 completed 5655 misses 345 est 11.0772 seconds 20.3177",
+  " trained 1323547 completed 5767 misses 233 est 11.089 seconds 37.4989",
+  " trained 1651800 completed 5859 misses 141 est 11.1045 seconds 61.2462",
+  " trained 1980001 completed 12043 misses 457 est 11.1234 seconds 104.375",
+  " timed states 1980001 total 1980001 duration 400",
+  " h 80 start 1.86459 seconds 130.093",
+  " h 160 start 4.00177 seconds 147.997",
+  " h 240 start 6.31984 seconds 165.595",
+  " h 320 start 8.96839 seconds 183.514",
+  " h 400 start 11.2717 seconds 201.661",
+  " coverage 121562 late 195775 rollouts 36405926",
+  " model 0 finished 1171/2000 rate 10.9608 lower 10.3555",
+  " model 1 finished 608/2000 rate 9.52764 lower 7.3465",
+  " model 2 finished 747/2000 rate 11.3773 lower 10.7155",
+  " export 317337 seconds 209.348"
+ ]
+}

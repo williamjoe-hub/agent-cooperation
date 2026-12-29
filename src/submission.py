@@ -8,7 +8,10 @@ from core import kitchen, choose
 from dynamics import step, encode
 from dispatch13 import attempt
 from line14 import load14
-from compose19 import Team
+import slope25
+from selfanchor26 import Team
+import service22, terrain22, conveyor22
+import router24, lazy25
 import serve15
 import switch16
 import play17
@@ -44,9 +47,18 @@ def yield_ingredient(k, z, i):
     return None
 
 
+def own_prior26(e, obs):
+    import paths27
+    return paths27.play(e, obs, Episode.prior25)
+
+
 class Episode:
     def __init__(self, agent, obs):
         self.k = kitchen(obs)
+        self.root24 = agent.root24
+        self.surface24 = agent.maps24.get(tuple(map(tuple,obs["objects"])))
+        self.config22 = agent.table22.get(tuple(map(tuple,obs["objects"])))
+        self.pass22 = agent.pass22
         self.models14 = agent.routes14.get(tuple(map(tuple,obs["objects"])))
         self.role = agent.role
         self.option = choose(self.k.vector, agent.base)
@@ -86,8 +98,108 @@ class Episode:
             extra = agent.cycle.get(board)
             if extra:
                 self.plan = sync12.improve(self.k, encode(self.k, obs), self.plan, extra)
+            extra = agent.shortcuts24.get(board)
+            if extra:
+                self.plan = routes10.improve(self.k, encode(self.k, obs), self.plan, extra)
+
+        import lifetime25
+        lifetime25.prepare(self)
 
     def act(self, obs):
+        if self.surface24 in (1, 2, 8):
+            import courier28
+            return courier28.choice(self, obs, Episode.before28_0, *courier28.PAN[self.surface24])
+        return self.before28_0(obs)
+
+    def before28_0(self, obs):
+        if self.surface24 in (6, 7):
+            import rescue27
+            return rescue27.play(self, obs, Episode.next27_3, {6: 0, 7: 2}[self.surface24])
+        return self.next27_3(obs)
+
+    def next27_3(self, obs):
+        if self.surface24 in (3, 4, 7, 5):
+            import lunch27
+            return lunch27.play(self, obs, Episode.next27_2)
+        return self.next27_2(obs)
+
+    def next27_2(self, obs):
+        if self.surface24 is None and self.response.unseen and self.k.bridge and self.k.onions and self.k.plates:
+            import chain27
+            return chain27.choose(self, obs, Episode.next27_1, 22)
+        return self.next27_1(obs)
+
+    def next27_1(self, obs):
+        if self.surface24 is None and self.response.unseen and not self.k.bridge:
+            import coral27
+            import tides27
+            return tides27.play(self, obs, Episode.next27_0, coral27.CONFIG)
+        return self.next27_0(obs)
+
+    def next27_0(self, obs):
+        if self.surface24 is None and not self.k.bridge:
+            import clear27
+            return clear27.play(self, obs, Episode.before27, 1)
+        if self.surface24 in (2,):
+            import bridgegate27
+            return bridgegate27.play(self, obs, Episode.before27, bridgegate27.CONFIG[self.surface24], 4)
+        return self.before27(obs)
+
+    def before27(self, obs):
+        if self.surface24 in (1, 3, 4, 5, 6, 7, 9):
+            import router27
+            def params(name):
+                if name == "moves":
+                    return self.root24 / "coast26_moves.npz"
+                return self.root24 / ("fit25_" + name + ".npz")
+            return router27.play(self, obs, Episode.core26, params, 2)
+        return self.core26(obs)
+
+    def core26(self, obs):
+        root = self.root24
+        if self.surface24 is None:
+            if self.response.unseen and self.k.bridge:
+                import dockplus26
+                return dockplus26.choose(self, obs, Episode.prior25,
+                    lambda key: root / ("inlet26_" + key + ".npz"), 2)
+            if self.response.unseen and not self.k.bridge:
+                import connected26
+                import breakwater26
+                from work13 import area
+                where = area(self.k)
+                if where == 2 or where == 3 and connected26.critical(self.k):
+                    if not self.active:
+                        return connected26.choose(self, obs, own_prior26)
+                elif where in (0, 1, 3):
+                    return breakwater26.act(self, obs, Episode.prior25 if self.active else own_prior26,
+                        lambda name: root / ("coast26_" + name + ".npz"))
+                elif not self.active:
+                    return own_prior26(self, obs)
+            return self.prior25(obs)
+        if self.surface24 == 9:
+            import clockwork26
+            return clockwork26.control(self, obs, Episode.prior25,
+                lambda name: root / ("clock26_" + name + ".npz"), 1)
+        import march26
+        return march26.control(self, obs, Episode.prior25,
+            lambda name: root / ({"moves": "coast26_moves.npz", "coast": "coast26_class.npz"}.get(name, "fit25_" + name + ".npz")),
+            lambda m: root / ("rail25_" + str(m) + ".npz"),
+            lambda tag: root / ("rail26_" + tag + ".npz"), 1)
+
+    def prior25(self, obs):
+        return router24.control(self, obs, Episode.v22act)
+
+    def v22act(self, obs):
+        if not self.active:
+            if self.config22 is not None:
+                return service22.choose(self,obs,Episode.v19act,self.config22)
+            if self.response.unseen and not self.k.bridge:
+                return terrain22.choose(self,obs,Episode.v19act)
+            if not self.response.unseen and conveyor22.eligible(self.k):
+                return conveyor22.choose(self,obs,Episode.v19act,self.pass22)
+        return self.v19act(obs)
+
+    def v19act(self, obs):
         if not self.active and self.config19 is not None:
             return play19.choose(self,obs,Episode.v18act)
         return self.v18act(obs)
@@ -188,13 +300,18 @@ class Episode:
 class Agent:
     def __init__(self, artifact_dir):
         root = Path(artifact_dir)
-        self.table19 = play19.load(root / "actors19.npz")
+        self.root24 = root
+        self.maps24 = router24.layout(root / "response24.npz")
+        self.table22 = lazy25.service(root / "service22.npz")
+        self.pass22 = conveyor22.load(root / "conveyor22.npz")
+        self.table19 = lazy25.policy(root / "actors19.npz")
         self.table18 = play18.load(root / "actors18.npz")
         self.table17 = play17.load(root / "actors17.npz")
         self.table16 = switch16.load(root / "actors16.npz")
         self.table15 = serve15.load(root / "actors15.npz")
         self.routes14 = load14(root / "actors14.npz")
         self.bonus = load_library(root / "extra10.npz")
+        self.shortcuts24 = load_library(root / "shortcuts24.npz")
         self.cycle = load_library(root / "cycle12.npz")
         with np.load(root / "timing8.npz", allow_pickle=False) as data:
             self.service = {tuple(map(tuple,data[key].tolist())): int(data['model'+key[5:]]) for key in data.files if key.startswith('board')}
@@ -219,6 +336,11 @@ class Agent:
         self.sessions = [None for _ in episode_seeds]
 
     def act_batch(self, observations):
+        import lifetime25
+        import cadence24
+        return lifetime25.call(Agent._each24,self,observations,extra=(cadence24.layout,cadence24.second_layout,slope25.workshop))
+
+    def _each24(self, observations):
         actions = []
         for i, obs in enumerate(observations):
             if self.sessions[i] is None:

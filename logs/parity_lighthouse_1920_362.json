@@ -1,0 +1,10 @@
+{
+ "steps": 2800,
+ "decisions": 1458,
+ "max_error": 2.5033950805664062e-06,
+ "net": "lighthouse",
+ "epoch": 1920,
+ "m": 362,
+ "logic": "lantern28",
+ "python": "pilot28"
+}

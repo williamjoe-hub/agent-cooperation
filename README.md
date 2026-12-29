@@ -1,120 +1,46 @@
-# V19 双人厨房协作实验
+# 双人厨房协作 · V28 Gale
 
-提交文件为 oj.zip。以下数字来自本地对照，正式 OJ 仍需另行提交。训练和测试不使用隐藏地图、隐藏队友或跨回合记忆。
+[下载 Gale 原包](https://github.com/williamjoe-hub/agent-cooperation/raw/refs/heads/main/oj.zip) · [推理入口](src/submission.py) · [开发和复现](CONTRIBUTING.md) · [逐局记录](logs)
 
-最终提交包 SHA-256 为 8ed72422115a70e4cf4840fcced5e4f3e1a96d015bc001c9f31565c075653ee7。
+当前版本是 **V28 Gale**。提交时使用根目录的 [oj.zip](oj.zip)，共 117,394,672 字节。包内有 200 个 Python 文件和 131 个权重或策略数据文件，[src/](src) 与它逐文件一致。校验依据见 [SHA256SUMS](SHA256SUMS) 和 [构建清单](package.json)。
 
-## 本地综合指标
+```text
+09165d3d766d96fce8fcf40ce76eebb603c73eee5dc4e78d77388d78d95180e4
+```
 
-每组 120 个条件，每个条件 16 局，每局 400 步。同地图、同角色和同一随机流配对。按课程规定先在地图内平均，再按五类地图平均。自协作、陌生队友和新图分别占 2/7、3/7、2/7。
+## 获取和核对
 
-|搭档组合|V18|V19|差值|95% 配对区间|已知图自协作变化|已知图交叉变化|新图变化|
-|---|---:|---:|---:|---:|---:|---:|---:|
-|三名模仿学习队友|12.3105|12.3800|+0.0695|+0.0490 至 +0.0909|+0.0000|+0.1632|-0.0016|
-|规则和模仿学习混合|13.1403|13.1533|+0.0131|+0.0039 至 +0.0226|+0.0000|+0.0264|+0.0063|
+`oj.zip` 使用 Git LFS。只想拿提交包时，用上面的原包下载链接。若下载的文件只有百余字节，说明拿到的是 LFS 指针。克隆仓库后可执行以下命令，或从 [源码重建](CONTRIBUTING.md)。
 
-第一组已知图搭档是 tide、mint、glow，新图使用后两者。第二组已知图使用 balanced、patient、sienna，新图使用 balanced、delivery。区间按地图内配对局重采样 4,000 次。版本选择用到了这两组数据，区间未覆盖隐藏搭档、地图选择与反复选型的影响。
+```sh
+git lfs install
+git clone https://github.com/williamjoe-hub/agent-cooperation.git
+cd agent-cooperation
+git lfs pull
+python -E -B tools/release.py
+```
 
-### 已知图与模仿学习队友的配合
+## 本地配对成绩
 
-|地图|V18 每局|V19 每局|每局变化|
-|---|---:|---:|---:|
-|短环|12.1458|12.9375|+0.7917|
-|长环|9.0417|9.0417|+0.0000|
-|已知环形|10.4792|10.8854|+0.4062|
-|瓶颈|9.8229|10.0625|+0.2396|
-|多房间|6.4583|6.6354|+0.1771|
+每套包含 20 张地图、120 个条件，每个条件 16 局。比较使用相同的地图、队友、角色和随机种子。两套结果均来自本地，**Gale 的正式 OJ 成绩待回传**。
 
-其余五张公开图在本组结果中交付数不变。策略梯度搭档的结果波动较大，不能把模仿学习队友上的提升直接外推到所有隐藏队友。
+| 测试集 | 版本 | 综合 | 已知图自协作 | 已知图陌生队友 | 新图迁移 |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Harbor | [Gale](logs/gale-harbor.json) | **12.9751** | 15.1167 | 12.3135 | 11.8258 |
+| Harbor | [Iris](logs/iris-harbor.json) | 12.9298 | 15.1167 | 12.2267 | 11.7977 |
+| Opal | [Gale](logs/gale-opal.json) | **12.9623** | 15.1042 | 12.2472 | 11.8930 |
+| Opal | [Iris](logs/iris-opal.json) | 12.9370 | 15.1042 | 12.2278 | 11.8336 |
 
-## 扩展检查
+相比 Iris，Gale 在 [Harbor](logs/gale-harbor-vs-iris.json) 和 [Opal](logs/gale-opal-vs-iris.json) 的综合分分别提高 0.0452 和 0.0253。分项中，Opal 已知图的学习型队友协作下降 0.0563，新图的学习型队友协作提高 0.2375。用 `python -E -B tools/check_scores.py` 可直接从已有记录复算表中各项，无需运行对局。
 
-|测试集|配对局数|V18 总单数|V19 总单数|净变化|每局变化|零单局 V18 → V19|
-|---|---:|---:|---:|---:|---:|---:|
-|参与选型的策略梯度搭档|3120|21834|21851|+17|+0.0054|142 → 149|
-|其中的公开多房间图|720|2249|2251|+2|+0.0028|74 → 80|
-|收紧已知图策略后追加的四组策略梯度搭档|960|6891|6892|+1|+0.0010|27 → 27|
-|80 张扩展新图|960|8069|8083|+14|+0.0146|1 → 1|
-|其中的 16 张多房间图|192|1425|1427|+2|+0.0104|0 → 0|
-|另 16 张参与选型的多房间图|192|1514|1511|-3|-0.0156|2 → 3|
-|另 24 张参与复核的多房间图|288|2188|2189|+1|+0.0035|1 → 1|
-|最终冻结后另 16 张多房间图|192|1706|1703|-3|-0.0156|1 → 1|
+## 从哪里开始改
 
-表中“其中”两项来自上一行。扩展检查使用本地状态转移模拟器，不加入综合分。最后四组搭档分别与双方策略配对，按短环、开阔、已知环形、瓶颈、多房间排序，净变化依次为 +35、+0、+14、-54、+6 单。这四组是在已知图策略调整后产生的，后续只修改未见地图上的位置编码和接管。各地图和训练种子的差异见 [统计文件](build/validation/locked.json)。
+| 目标 | 相关文件 |
+| --- | --- |
+| 看一次决策如何产生 | [主入口](src/submission.py) · [队友路由](src/router27.py) · [响应选择](src/adapter28.py) |
+| 调整地图适配与路径分工 | [路线代价](src/paths27.py) · [策略切换](src/tides27.py) · [导航策略](src/pilot28.py) |
+| 检查发布过程 | [Gale 组装脚本](development/lab4-v27/build/publish28.py) · [模型与配置](development/lab4-v27/build/act) · [文件清单](package.json) |
+| 找到旧版本 | [V20-R 至 V27](development/versions.json) · [V19 和更早的版本](v19) · [早期历史](history) |
+| 查看旧版网页回放 | 下载 [V19 回放](v19/replay.html) 后离线打开，或查看 [JavaScript](v19/viewer.js)。回放内容为历史对局。 |
 
-## 控制器与取舍
-
-1. 从 V18 真实访问的状态出发，按本地队友动作分布展开稀疏状态图。用折扣动态规划评估动作，给过早离开状态图和不必要的台面放置增加代价。只保留运行时所需的有序状态键和动作。
-2. 通过当局可见的停顿、掉头、重复动作和物品变化计算行为特征。在长时间没有进展时才放宽短环和公开多房间的干预条件。分数来自回合内特征，不能直接确定队友身份。
-3. 以 V18 权重初始化时长可变的 PPO 工作台策略。400 维输入保留前 208 维并加入两名玩家的位置、四向移动代价和队友接近目标的方向。公开多房间使用 guard9，陌生开阔和多房间使用 hall 系列。每个 guard 模型训练 2,432 万环境步，每个 hall 模型训练 2,048 万步。
-4. 当新多房间图中取料与取盘的路线指向不同的锅，或两条路线都很短，保留 V18 的分工。其他新多房间图也须在当局连续 135 步没有观测到交付并达到动作偏差阈值后才允许切换。陌生环形和瓶颈图自协作会合并多个搜索器产生的可行转移。候选路线经完整模拟能多送单时才替换。
-5. 初版在一组已知环形图上出现明显下降，撤回长环改动并补充了已知环形图的队友判别。第二版在四组追加搭档的 960 局中比 V18 少 93 单，所以末版收紧短环和多房间的切换条件，撤回已知开阔图改动。两轮记录分别保存在 build/ablation 和其下的 second 目录。随后修复位置编码问题。追加的 24 张多房间图曾出现正常出餐被打断的现象，最终限制了接管时机。24 张图的结果属于回归测试。最终冻结后另测的 16 张新图没有用于选型。
-
-## 运行与校验
-
-修正了大图中格子编号超出位置编码范围的处理。C++ 训练端与 Python 推理端对照 4,800 个单步状态，三个网络的贪心动作均一致。见 [核验数据](logs/taskscheck.json)。修正前的重负载并行检查中单批最长 6.462 秒，超出 5 秒上限，详见 [当时的计时记录](logs/stress-timing.json)。该次测试和最终复测的负载不同，无法把耗时差异归因于编码修改。
-
-源码和解压包通过一致性测试。Windows 单逻辑核隔离回放 176 局，最长一批 1.432 秒，最长条件 22.29 秒，峰值工作集 479.8 MiB，告警 0 条。20 张新图冷启动最长一批 1.682 秒。不同硬件与正式运行环境的耗时可能不同。
-
-可打开 [双版本回放](replay.html) 查看有提升、持平和下降的个例，这些例子按结果挑选。完整分项见 [评测数据](logs/summary.json) 和 [扩展统计](logs/contrast.json)。
-
-## 复现方法
-
-在复现包根目录使用 Python 3.11。依赖见 requirements-local.txt、requirements-simulator.txt 与 environment.yml。实测机器为 Windows CPU 环境，OMP_NUM_THREADS、OPENBLAS_NUM_THREADS、MKL_NUM_THREADS 均为 1。建议训练、课程引擎评测和冷启动测试分开运行。
-
-### 从冻结文件重建
-
-解压目录中执行下列命令。第一条会恢复历代依赖并校验 V18 的摘要，随后用相同的冻结权重重建 V19。第二条检查源码和提交包。若单独分发提交文件，只需要根目录的 oj.zip。
-
-~~~powershell
-python -E -B build/rebuild19.py
-python -E -B src/verify.py
-~~~
-
-### 重新评测
-
-~~~powershell
-python -E -B build/run19.py base fresh --workers 5
-python -E -B build/run19.py src fresh --workers 5
-python -E -B build/run19.py base mix --workers 5
-python -E -B build/run19.py src mix --workers 5
-python -E -B build/scores19.py
-python -E -B build/checkpg19.py 18 19
-python -E -B build/repeat19.py
-python -E -B build/other19.py
-python -E -B build/blind19.py
-python -E -B build/reserve19.py
-python -E -B build/final19.py
-python -E -B build/locked19.py
-python -E -B build/hold19.py base src
-python -E -B build/outside19.py base src
-python -E -B build/rooms19.py base src
-python -E -B build/lastrooms19.py base src
-python -E -B build/newrooms19.py base src
-python -E -B build/contrast19.py
-python -E -B build/replays19.py
-~~~
-
-主测试由课程引擎完成。新图种子分别为 8191351 至 8191352 和 8191451 至 8191452。扩展测试使用 5896141 至 5896148 和 5881371 至 5881378。多房间专项检查使用 3829543 至 3829558，追加的 24 张图用 4512991 至 4513014，最终冻结后检查的 16 张图用 9376201 至 9376216。扩展检查的起点、搭档、种子和每局结果均在日志内。Windows 单核复测可运行 build/isolate19.py、build/recheck19.py、build/cost19.py。复测中的运行时间取决于本机负载。
-
-### 从 V18 检查点继续训练
-
-建议在复现包的副本中执行。需要 g++、C++17、支持 AVX2 的 CPU。下面的命令会替换模型和训练记录。编译器与硬件差异可能导致重新训练后权重发生变化。归档保留推理用的冻结状态表和网络，重建原始提交无需重训。
-
-~~~powershell
-python -E -B build/corpus19.py 6
-python -E -B build/class19.py
-python -E -B build/learn19.py tidysafe 1 5 7 9 4 6 --cap 620000 --groups 2 1 --target .83 --gamma .991 --compile --workers 5
-python -E -B build/more6.py
-python -E -B build/fit19.py guard 9 7 1 4 5 --group 2 --cycles 3800 --every 475 --seed 489356 --init 'league#-4000' --compile
-python -E -B build/fit19.py hall multiroom bottleneck ring open --group 3 --cycles 3200 --every 400 --seed 854236 --init 'layout#-4500'
-python -E -B build/check19.py
-python -E -B build/integrate19.py
-~~~
-
-先求解稀疏状态表，再用 more6.py 生成已知环形图的额外识别样本。PPO 的通用地图使用种子 7110580 至 7110899。训练搭档来自历史版本，选型和复测使用不同种子的冻结搭档。V19 的模仿学习搭档由 build/lab19.py 生成。需要重新生成策略梯度搭档时，给对应的测试脚本加 train 和 prepare 两个参数。重新训练、重新评测后需更新评测记录，再运行 build/notes19.py 与 build/deliver19.py。运行 build/audit19.py 会将复现包解压到临时目录，检查提交摘要和各汇总表。
-
-本次开发使用了 AI 辅助编程、实验设计、调试和结果整理，课程报告可据实说明。正式 OJ 成绩和提交编号待实际提交后填写。
-
-
-
+起始代码与第三方说明见 [starter](starter)、[NOTICE](NOTICE.txt) 和 [JaxMARL 许可](THIRD_PARTY_LICENSE_JAXMARL.txt)。

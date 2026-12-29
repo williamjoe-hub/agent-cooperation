@@ -50,8 +50,7 @@ def edges(k,z,mode):
                     yield state,d,tuple((l[j][0],r[j][0]) for j in range(n))
 
 
-@lru_cache(1)
-def graph(k,mode,cap):
+def _builder(k,mode,cap):
     C=canon(k,-1)
     src=next(iter(k.dist[k.onions[0]]))
     # Free rotations at non-interaction poses can share the same node.
@@ -64,6 +63,8 @@ def graph(k,mode,cap):
     frontier=[(-100,0,0,u) for u in sorted(nodes)]
     waitlist=[]
     while frontier and len(ids)<cap:
+        if len(ids) in (2350, 4450, 6250, 8300):
+            yield
         _,t,o,z=heappop(frontier)
         i=ids[z]=len(ids)
         ptr.append(len(waitlist));used=set()
@@ -112,6 +113,35 @@ def graph(k,mode,cap):
         times.append(T)
         choice.append(np.minimum.reduceat(np.where(u==T[src],index,999999),first))
     return ids,links,times,choice,end
+
+class ExitSearch:
+    """Finish the same stationary search, regardless of the number of warmup calls."""
+
+    def __init__(self, k, mode, cap):
+        self.steps = _builder(k, mode, cap)
+        self.stage = 0
+        self.result = None
+
+    def advance(self, until):
+        while self.result is None and self.stage < until:
+            self.stage += 1
+            try:
+                next(self.steps)
+            except StopIteration as stop:
+                self.result = stop.value
+                self.steps = None
+        return self.result
+
+
+@lru_cache(1)
+def exit_search(k, mode, cap):
+    return ExitSearch(k, mode, cap)
+
+
+@lru_cache(1)
+def graph(k, mode, cap):
+    return exit_search(k, mode, cap).advance(5)
+
 
 def propose(k,z,h,mode=0,cap=24700):
 

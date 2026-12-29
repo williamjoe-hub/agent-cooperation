@@ -1,0 +1,88 @@
+{
+ "parents": [
+  [
+   "plaid",
+   2400,
+   "7b1e750a3fc0055e93d68b7f7ad908be8ac3c6855bd74864104d599bc716514a"
+  ],
+  [
+   "plaidnext",
+   900,
+   "1df22785158a7cdfc452c4fcd336ec0ace2184e939c0378c6283170a428d0ac5"
+  ],
+  [
+   "plaidnext",
+   1500,
+   "09c3e01042e3ffe6e7785168eb918bea63a0554fa924335cb9efffda2e8de58d"
+  ],
+  [
+   "plaidnext",
+   1800,
+   "16f583f870f7a572fc8465999e82958e57f09c5b58272f0e708fa2e9aa5eeb06"
+  ],
+  [
+   "lunar",
+   420,
+   "64f7e994280ff3b743c9c94b6f235c8bb458b43ef772ffe5c7b5cfa6623ce4f1"
+  ]
+ ],
+ "config": {
+  "m": 1,
+  "method": "orbit27"
+ },
+ "mix": [
+  [
+   0,
+   1,
+   2,
+   3
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   0,
+   1,
+   3
+  ],
+  [
+   0,
+   0,
+   2,
+   4
+  ],
+  [
+   0,
+   0,
+   1,
+   1,
+   2,
+   3
+  ],
+  [
+   1,
+   2,
+   3
+  ],
+  [
+   0,
+   3
+  ],
+  [
+   0,
+   4
+  ]
+ ],
+ "checkpoints": {
+  "1": "c48bc3c724bec49100bab72b5f9169b4d1e2d3fd2cd068b60ce410a1f7b7576e",
+  "2": "43139aef1da430b62d221a73c2f0be465b808e74d6ea605482a2218117724d36",
+  "3": "0efa89ccee0485805ea154e024e1795f5d51b0842976b447b80d37abb1ec10d3",
+  "4": "dd606d4108a1c5aff79e91ca335d28dd6507818839bf24b5822f6dafa270183f",
+  "5": "047b67a40ae96575a1e405a5b526e36e4b5b896d6af85888b13af273d28b39cf",
+  "6": "3fe21a041bb756f5611a5e0e1228f52f7ae24f36fb1b4b04eab44d290782ce17",
+  "7": "886bc8b9b848b8eb1bffc9e6358675d29b370207bb6e5f74c55be5973124bf62",
+  "8": "549f887a725f200b8099278de073c5bcade2f8a9e338da18fc78800a0c84d979"
+ },
+ "script": "c5579cb6e4fd77a200b973d13a41ffe528ff677d6729e2158feb68531c8b4c7f"
+}

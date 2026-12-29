@@ -1,0 +1,223 @@
+// Role adaptation for shared rooms and rings. Train high level actions with real partner histories.
+#include "partner.h"
+#include "exact26.h"
+constexpr int NIN=336,NA=18;
+int tops[4],ntop;
+static int edgecount(int cell){
+    int count=0;for(int a:offset)if(cell+a>=0&&cell+a<length&&board[cell+a]==1)count++;return count;
+}
+PUBLIC void setup25(){
+    chart24();ntop=0;
+    for(int c=0;c<length;c++)if(board[c]==2&&c%width==3&&edgecount(c)>=2&&ntop<4)tops[ntop++]=c;
+}
+int near25(int s,int*arr,int n){
+    auto path=paths(s);int v=-1,price=90;
+    for(int q=0;q<n;q++){int c=arr[q],d=path[c].d;if(d<price)v=c,price=d;}
+    return v;
+}
+struct Action{
+    int c=-1,item=0,priority=0;
+};
+static int step25(int s,int q,int target,int pressure,int jam,int obst){
+    Route r=paths(s)[target];
+    if(r.d==90)return -1;
+    if(r.first==5)return 5;
+    int f=adj[s][r.first]/4;
+    int other=q/4;
+    bool hop=f==other;
+    bool cross=f==adj[q][q%4]/4;
+    if(!hop&&!cross&&jam==0)return r.first;
+    Route b=paths(s,other)[target];
+    if(b.d<90 && b.first!=r.first && (b.d<=r.d+(hop?2:0)+2*pressure+2*jam||hop&&obst>=3))return b.first;
+    if(hop&&jam&&b.d==90){
+        int best=90,a=-1;
+        for(int u=0;u<4;u++){
+            int p=adj[s][u],y=p/4;
+            if(y==other||y==s/4)continue;
+            int score=paths(p)[target].d-2*edgecount(y);
+            if(score<best)best=score,a=u;
+        }
+        if(a>=0)return a;
+    }
+    if(hop&&pressure>=1&&obst<4&&b.d>r.d+2)return 4;
+    if(!hop&&cross&&jam>0&&b.first==r.first)return 4;
+    return r.first;
+}
+struct Canto{
+    Memo memo{};
+    int last=-1,contacts[2]={},got[2][2]={},sent[2][2]={},onpot[2][2][2]={};
+    float trend[2][7]={};
+    int before[2]={-1,-1};
+    int tail=0,empty=0,failure=0;
+    int target[12],intent[12];
+    void initialize(const World&z,int i){}
+    void note(const World&x,const World&z,int i,int a,int t){
+        memo.watch(x,z,i,a);last=a;
+        tail=x.pose[i]==z.pose[i]&&x.hand[i]==z.hand[i]?tail+1:0;
+        int idle=1;
+        for(int b=0;b<2;b++){
+            int j=i^b,s=x.pose[j],r=z.pose[j],h=x.hand[j],g=z.hand[j],c=s/4+offset[s%4];
+            bool moved=s/4!=r/4;
+            int cur=-1;
+            if(moved){
+                if(before[b]==r/4)contacts[b]++;
+                before[b]=s/4;
+                cur=6;
+            }
+            if(h!=g){
+                bool pot=board[c]==8,goal=board[c]==7;
+                cur=g==3?0:g==5?1:h==3&&pot?2:g==9&&pot?3:h==9&&goal?4:5;
+                if(pot||goal)idle=0;
+                if(pot)onpot[b][::pot[c]][h==5]++;
+                if(board[c]==2){
+                    if(h==1)got[b][g==5]++;else sent[b][h==5]++;
+                }
+            }
+            for(int k=0;k<7;k++)trend[b][k]=trend[b][k]*.963f+float(k==cur);
+        }
+        empty=idle?empty+1:0;
+        int j=1-i;
+        failure=x.pose[j]==z.pose[j]&&x.hand[j]==z.hand[j]?failure+1:0;
+    }
+    void menu(const World&z,int i){
+        int s=z.pose[i],h=z.hand[i],g=z.hand[1-i];
+        auto p=paths(s);
+        int need=0,l=23;
+        for(int j=0;j<n_pots;j++){need+=max(0,z.stage[j]-20);l=min(l,z.stage[j]);}
+        fill(target,target+12,-1);fill(intent,intent+12,0);
+        for(int j=0;j<min(nfood,2);j++)if(p[food[j]].d<90)target[j]=food[j],intent[j]=3;
+        target[1]=14;intent[1]=z.stock[14];
+        target[2]=near25(s,dish,ndish);intent[2]=5;
+        for(int j=0;j<n_pots;j++)target[3+j]=design[j],intent[3+j]=z.stage[j]>20?3:5;
+        target[5]=near25(s,pass,npass);intent[5]=9;
+        for(int j=0;j<ntop;j++)if(p[tops[j]].d<90)target[6+j]=tops[j],intent[6+j]=z.stock[tops[j]];
+        int d=90,v=90;
+        for(int c=0;c<length;c++)if(board[c]==2&&p[c].d<90){
+            int r=z.stock[c];
+            if(!r){
+                int cost=3*p[c].d+min(15,closest[p[c].end][h==3?1:0]);
+                if(cost<d)d=cost,target[10]=c;
+            }else{
+                int cost=p[c].d+(r==9?-20:r==3?!need*8:l<=20?(l<=8?-5:1):8);
+                if(cost<v)v=cost,target[11]=c,intent[11]=r;
+            }
+        }
+    }
+    int features(const World&z,int i,int t,float*f,float*h){
+        menu(z,i);
+        int used=0;
+        auto add=[&](float x){f[used++]=x;};
+        int j=1-i,hand=z.hand[i],mate=z.hand[j],q=z.pose[j],s=z.pose[i];
+        int l=23,need=0,busy=0,load=0,plates=0;
+        for(int k=0;k<n_pots;k++){l=min(l,z.stage[k]);need+=max(0,z.stage[k]-20);busy+=z.stage[k]<=20;}
+        for(int c=0;c<length;c++)if(z.stock[c]){load+=z.stock[c]==3;plates+=z.stock[c]==5;}
+        add(t/400.f);add(t>340);add(t>367);add(t>385);add(min(1.f,(400-t)*.022f));add(need/6.f);add(busy*.5f);
+        add(need==0);add(need==1);add(load/3.f);add(plates*.5f);add(l<=20);add(l<=10);add(l<=3);
+        auto p=paths(s);auto r=paths(q);
+        for(int b=0;b<2;b++){
+            int u=z.pose[i^b],v=u/4;
+            for(int c=1;c<=7;c++)add(v%width==c);
+            for(int y=1;y<=7;y++)add(v/width==y);
+            for(int a=0;a<4;a++)add(u%4==a);
+            for(int a:{1,3,5,9})add(z.hand[i^b]==a);
+            for(int a=0;a<5;a++)add(min(16,closest[u][a])*.07f);
+            add(edgecount(v)/4.f);
+            add(min(1.f,memo.hold[b]/23.f));add(memo.hold[b]>=10);add(memo.hold[b]>=22);
+            add(min(1.f,memo.still[b]/13.f));add(memo.still[b]>=3);add(memo.still[b]>=8);
+            for(int a=0;a<7;a++){
+                add(min(1.6f,memo.total[b][a]*(a==6?1.4f:14.f)/(t+16.f)));
+                add(min(1.8f,trend[b][a]*(a==6?.057f:.6f)));
+                add(memo.total[b][a]!=0);
+            }
+            for(int a=0;a<2;a++){
+                add(got[b][a]>0);add(sent[b][a]>0);
+                add(min(1.f,got[b][a]*27.f/(t+11.f)));add(min(1.f,sent[b][a]*27.f/(t+11.f)));
+            }
+            add(min(1.f,contacts[b]*8.f/(t+10.f)));
+        }
+        for(int v=0;v<2;v++){
+            if(v>=n_pots){for(int n=0;n<18;n++)add(0);continue;}
+            int a=z.stage[v],c=design[v];
+            for(int u:{0,21,22,23})add(a==u);
+            add(a<=20);add(min(20,a)/20.f);add(a<=6);add(a<=13);add(a<=2);add(max(a-20,0)/3.f);
+            add(a<=20&&p[c].d+2>=a);add(a<=20&&r[c].d+2>=a);
+            add(p[c].d<=r[c].d);add(r[c].d<=2);
+            for(int role=0;role<2;role++)for(int g=0;g<2;g++)add(min(1.4f,onpot[role][v][g]*32.f/(t+18.f)));
+        }
+        add(memo.jam/6.f);add(min(1.f,memo.blocked*.33f));add(memo.blocked>=1);
+        add(min(1.f,tail/9.f));add(min(1.f,failure/14.f));add(min(1.f,empty/30.f));add(empty>24);add(empty>46);
+        add((s/4%width-q/4%width)/7.f);add((s/4/width-q/4/width)/7.f);
+        for(int a=0;a<6;a++)add(last==a);
+        for(int n=0;n<NA;n++)h[n]=-80.f;
+        int good=0,near=0;
+        for(int u=0;u<4;u++)near|=adj[s][u]/4==q/4;
+        for(int a=0;a<12;a++){
+            int c=target[a],u=intent[a];
+            if(c<0||p[c].d>=90){
+                for(int k=0;k<10;k++)add(0);
+                continue;
+            }
+            int d=p[c].d;
+            int act=p[c].first;
+            bool hit=adj[s][act]/4==q/4;
+            float x=-80.f;
+            int col=s/4%9, qcol=q/4%9;
+            bool left=col<=2;
+            if(a==0&&hand==1)x=3.0f-.22f*d;
+            if(a==1&&!u&&hand==3&&col<=4)x=3.9f-.19f*d-(z.stage[0]<=20?2.1f:0.f);
+            if(a==2&&hand==1&&l<=20&&mate!=5)x=(t>342?3.3f:.05f)-.23f*d;
+            if((a==3||a==4)&&hand==u){
+                int v=z.stage[a-3];
+                x=u==3?4.2f-(v-21)*.53f-.23f*d:5.5f-max(v,d)*.27f;
+            }
+            if(a==5&&hand==9)x=6.f;
+            if(a>=6&&a<=9){
+                if(hand==3&&left&&!u)x=4.45f-.36f*d-.34f*load;
+                if(hand==1&&u==3&&!left&&need)x=4.1f-.34f*d;
+            }
+            if(a==10&&(hand==3||hand==5))x=(hand==3?(need?-3.f:-1.f):(busy?-3.f:2.f))-.4f*d;
+            if(a==11&&hand==1&&u&&(!left||u!=3||c%9!=3))x=(u==9?6.7f:u==5?(busy&&mate!=5?2.5f:-2.f):need?1.4f:-1.f)-.35f*d;
+            if(x>-20.f&&hit)x-=.72f;
+            h[a]=x;
+            good+=x>-1.f;
+            add(1);add(u==3);add(u==5);add(u==9);add(min(16,d)*.067f);add(min(16,(int)r[c].d)*.067f);
+            add(hit);add(act==5);add(adj[s][act]/4==adj[q][q%4]/4);add(x>-20.f);
+        }
+        bool fight=near||memo.blocked||memo.jam||empty>20;
+        h[12]=fight?(memo.blocked?-1.f:-3.3f):-80.f;
+        h[13]=good?-3.f:-.86f;
+        for(int a=0;a<4;a++){
+            int v=adj[s][a],c=v/4;
+            add(c==q/4);add(c==s/4);add(c==adj[q][q%4]/4);add(edgecount(c)/4.f);
+            if(c!=s/4&&c!=q/4)h[14+a]=fight?(memo.blocked?-1.2f:-3.1f):(good?-5.8f:-2.7f);
+        }
+        return used;
+    }
+    int action(const World&z,int i,int t,int option,int span){
+        int s=z.pose[i],q=z.pose[i^1];
+        if(option==12){
+            int opt=4,price=-1;
+            for(int a=0;a<4;a++){
+                int c=adj[s][a]/4;if(c==s/4||c==q/4)continue;
+                int v=5*edgecount(c)+(a+t/6)%4+(c!=adj[q][q%4]/4)*4;
+                if(v>price)opt=a,price=v;
+            }
+            return opt;
+        }
+        if(option>=13)return option==13?4:option-14;
+        int c=target[option];
+        if(c<0)return -1;
+        if((option>=6||option==1)&&intent[option]!=z.stock[c])return -1;
+        if(option>=3&&option<=4&&((z.stage[option-3]>20)!=(z.hand[i]==3)))return -1;
+        int a=step25(s,q,c,memo.blocked,memo.jam,memo.still[1]);
+        if(a==5&&option>=3&&option<5&&z.hand[i]==5&&z.stage[option-3]>0)return 4;
+        return a;
+    }
+    bool interrupt(const World&x,const World&z,int i,int a,int span,int option){
+        if(option>=12||a>=4||memo.blocked||x.hand[i]!=z.hand[i]||x.hand[i^1]!=z.hand[i^1]||span>=6)return true;
+        for(int j=0;j<n_pots;j++)if((x.stage[j]<=20)!=(z.stage[j]<=20))return true;
+        return false;
+    }
+    int partner(const World&z,int j,int t,int k){return partner26(z,j,k);}
+};
+EXEC25(NIN,80,48,NA,16,Canto)

@@ -116,6 +116,7 @@ VALUES = [0.54 + (20 - n) * 0.007 for n in range(21)] + [0.36, 0.18, 0]
 HAND = {1: 0.0, 3: 0.08, 5: 0.052, 9: 0.84}
 
 
+@lru_cache(65536)
 def potential(state):
     return (
         sum(VALUES[t] for t in state[4])
@@ -344,11 +345,22 @@ class Cross:
         return choices
 
     @staticmethod
-    @lru_cache(24576)
     def walk(k, i, style, stage, state, g, limit):
+        # Horizon affects the stopping point only. Reuse a long path and
+        # count deliveries strictly before the truncated endpoint.
+        end, score, seq, hits = Cross.expansion(k, i, style, stage, state, g, max(22,limit))
+        if len(seq) <= limit:
+            return end, score, seq
+        earned = sum(x < limit for x in hits) if hits else 0
+        return seq[limit][0], earned, seq[:limit]
+
+    @staticmethod
+    @lru_cache(24576)
+    def expansion(k, i, style, stage, state, g, limit):
         j = 1 - i
         path = []
         total = 0
+        hits = []
         delay = 0
         blocked = None
         prev = None
@@ -378,7 +390,9 @@ class Cross:
                         a = 4
             path.append((state, a))
             new, r = step(k, state, *((a, b) if not i else (b, a)))
-            total += r
+            if r:
+                total += r
+                hits += [t] * r
             if new[2 + i] != state[2 + i]:
                 state = new
                 break
@@ -391,7 +405,7 @@ class Cross:
                     break
             prev = s
             state = new
-        return state, total, path
+        return state, total, path, hits
 
     def search(self, state, remaining):
         horizon = min(self.horizon, remaining)
@@ -409,13 +423,13 @@ class Cross:
                 bucket.items(), key=lambda item: -item[1][0]
             )[: self.beam]:
                 base = potential(old)
-                for g in self.goals(old) or [None]:
-                    limit = horizon - len(history)
-                    new, served, more = self.walk(
-                        k, i, self.style, self.stage, old, g, min(limit, 22)
-                    )
-                    length = len(history) + len(more)
+                depth = len(history)
+                limit = min(22, horizon-depth)
+                for new, served, more in expand(self.walk, k, i, self.style, self.stage, old, limit):
+                    length = depth + len(more)
                     count = orders + served
+                    if length < horizon and history_best.get((new, count), 999) <= length:
+                        continue
                     pot = potential(new)
                     extra = bonus + (horizon - length) * self.preference * (
                         served + pot - base
@@ -429,8 +443,6 @@ class Cross:
                         if score > value:
                             value = score
                             result = history + more
-                        continue
-                    if history_best.get((new, count), 999) <= length:
                         continue
                     history_best[new, count] = length
                     target = buckets[max(d + 1, length // slot)]
@@ -451,3 +463,7 @@ def cached_search(
     planner.horizon, planner.beam, planner.cost = horizon, beam, cost
     planner.preference, planner.terminal, planner.stage = preference, terminal, stage
     return planner.search(state, remaining)
+
+@lru_cache(12288)
+def expand(walk,k,i,style,stage,old,limit):
+    return tuple(walk(k,i,style,stage,old,g,limit) for g in (Cross.options17(k,i,stage,old) or (None,)))

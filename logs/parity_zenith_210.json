@@ -1,0 +1,10 @@
+{
+ "steps": 5600,
+ "decisions": 2646,
+ "max_error": 2.2649765014648438e-06,
+ "net": "zenith",
+ "epoch": 210,
+ "m": 9,
+ "logic": "tower27",
+ "python": "lens27"
+}
