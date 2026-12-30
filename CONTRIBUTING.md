@@ -13,7 +13,7 @@ python -E -B tools/release.py --rebuild dist/oj.zip
 
 不同的 zlib 版本可能导致压缩字节有差异。如果脚本提示文件一致但编码不同，直接使用 [原包](https://github.com/williamjoe-hub/agent-cooperation/raw/refs/heads/main/oj.zip)。提交前核对 [SHA256SUMS](SHA256SUMS)。
 
-根目录默认校验 V30 Cove。重建历史版本时可加 --baseline islet 或 --baseline gale。下文的成绩复算和组装检查针对 V28。
+根目录默认校验 V30 Palma。重建历史版本时可加 --baseline islet 或 --baseline gale。下文的成绩复算和组装检查针对 V28。
 
 ## 复核 Gale 的生成过程
 

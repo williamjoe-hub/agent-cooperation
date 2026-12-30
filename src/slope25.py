@@ -63,7 +63,8 @@ class Team(Prior):
                 plan = second_layout(self.k)
                 if plan is not None:
                     plan.advance(total)
-            return result
+            from sail30 import prepare
+            return prepare(self,obs,result,workshop,2)
         due=start(self.k)
         if t==FIRST:layout.cache_clear()
         if t==due+1:second_layout.cache_clear()

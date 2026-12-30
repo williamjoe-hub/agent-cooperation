@@ -1,10 +1,12 @@
 {
- "archive": "a02b2b9ab6a577def3806062236effde9e47fe3b093defdda1128acb1f27e9af",
+ "archive": "d10eb8bf811e1a09f1e233466d69beefbb63bae7d7d73b4b85868f6ab31b1b58",
  "sources": {
-  "lab4-v30\\build\\make30.py": "64486d8902103fd37f870aa2ec8480c7fb44db432fb1ab9c547df3630784d827",
-  "lab4-v30\\build\\recipes30.py": "fbb9ef6039e349653ba3ab97d6d234ee5a9ab8ff6756c1322cc1abb756bbcb1c",
+  "lab4-v30\\build\\make30.py": "1248f424efd5a72ae1f0112a6c817011fd02c4a3fdfca74fd93f7daad51e731d",
+  "lab4-v30\\build\\recipes30.py": "3515fb5e08c7ad5d77d09f1c388ac71be7471e384bd84d0a96e63f6008041273",
   "lab4-v30\\build\\lean30.py": "e01603a1bc6e47435451ae6c50f8b6bb1c4bc1b1685b6c4e13da767eace88019",
-  "lab4-v30\\build\\setup30.py": "d0546565bfe8df1c844f219b79d5fac84d8767ba558737ff3538172078eb6130",
+  "lab4-v30\\build\\setup30.py": "6ab208b5313ec5d59e40c79053542f15253aa939c764cc640453d6e9f212a6e2",
+  "lab4-v30\\build\\extend30.py": "18e1f360247da29fe4edfb0a3d23f058f84681ffd3a60dcb80e4a547ff238fe9",
+  "lab4-v30\\build\\makesail30.py": "504476a7dc9cf34b7dd6dd5fe87c154bfeb81628e75e709f3ee2acd88124c96d",
   "lab4-v30\\build\\quay30.py": "50c49b549ab71178d4e076b8cd3e6253ea57845d5279ab4047a8761841d2f9fd"
  },
  "base": "09165d3d766d96fce8fcf40ce76eebb603c73eee5dc4e78d77388d78d95180e4",

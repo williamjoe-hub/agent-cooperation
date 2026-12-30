@@ -9,6 +9,7 @@ sys.path[:0]=[str(P),str(D)]
 from common29 import *
 os.environ['TEMP']=os.environ['TMP']=str(HOME/'temp')
 def folder(tag):
+    if tag=="reef30":return HOME/"variants"/"reef"
     if tag=='gale':return BASE
     if tag in ('islet','marina','reef'):return V/'variants'/tag
     return HOME/'variants'/tag

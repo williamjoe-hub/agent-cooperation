@@ -24,7 +24,7 @@ def check(ok, message):
 
 
 def snapshot(name):
-    if name != "cove":
+    if name != "palma":
         cfg = read(DEV / "versions.json")[name]
         return DEV / name, cfg, read(DEV / name / "files.json")
     meta = read(ROOT / "package.json")
@@ -67,7 +67,7 @@ def verify(data, hashes):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("--baseline", choices=["cove", *read(DEV / "versions.json")], default="cove")
+    ap.add_argument("--baseline", choices=["palma", *read(DEV / "versions.json")], default="palma")
     mode = ap.add_mutually_exclusive_group()
     mode.add_argument("--rebuild", type=Path, metavar="ZIP", help="Rebuild the frozen ZIP")
     mode.add_argument("--custom", type=Path, metavar="ZIP", help="Package edited src/ as a new candidate")

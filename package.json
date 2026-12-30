@@ -1,10 +1,10 @@
 {
- "tag": "cove",
+ "tag": "palma",
  "anchor": "09165d3d766d96fce8fcf40ce76eebb603c73eee5dc4e78d77388d78d95180e4",
- "archive": "a02b2b9ab6a577def3806062236effde9e47fe3b093defdda1128acb1f27e9af",
- "size": 120992512,
- "unpacked": 203947970,
- "count": 358,
+ "archive": "d10eb8bf811e1a09f1e233466d69beefbb63bae7d7d73b4b85868f6ab31b1b58",
+ "size": 126509633,
+ "unpacked": 209510974,
+ "count": 379,
  "config": {
   "anchors": true,
   "profile": true,
@@ -83,7 +83,57 @@
    "6": 2,
    "7": 3,
    "9": 3
-  }
+  },
+  "sail": 2,
+  "twin": [
+   "pistachio",
+   8,
+   24,
+   5
+  ],
+  "festival": {
+   "3": 0
+  },
+  "extra": [
+   "helm30.py",
+   "junction30.py",
+   "odyssey30.py",
+   "pierroute30.py",
+   "strait30.py",
+   "wake30.py",
+   "wheel30.py",
+   "wheelgeo30.py",
+   "wheel30_atoll4.npz",
+   "helm30_goldleaf2.npz",
+   "helm30_mangrove4400.npz",
+   "helm30_orca5400.npz",
+   "pastry30.py",
+   "duet30_puff.npz",
+   "orchardplan30.py",
+   "grocer30.py",
+   "grocer30_nashi.npz"
+  ],
+  "changes": [
+   [
+    "profile29.py",
+    "    if m in choices and e.response.unseen:",
+    "    available={0: ('orca5400', 1, 14), 2: ('mangrove4400', 1, 14), 3: ('goldleaf2', 1, 14), 1: ('atoll4', 1, 14)}\n    if e.response.unseen and m in available and len(e.k.pots)==2 and len(e.k.onions)==len(e.k.plates)==len(e.k.goals)==1:\n        import odyssey30, strait30, wake30, wheel30\n        method={0:wake30, 1:wheel30, 2:strait30, 3:odyssey30}[m]\n        return method.apply_trip(e,o,old,m,available[m])\n    if m in choices and e.response.unseen:"
+   ],
+   [
+    "submission.py",
+    "        lifetime25.prepare(self)",
+    "        lifetime25.prepare(self)\n        if self.surface24==3:\n            import pastry30\n            pastry30.select(self,obs,'puff')"
+   ],
+   [
+    "submission.py",
+    "from selfanchor26 import Team",
+    "from selfanchor26 import Team as PriorPlanner30\nclass Team(PriorPlanner30):\n    def pair(self,obs):\n        import grocer30\n        return grocer30.enhance(self,obs,super().pair(obs),'nashi',0)"
+   ]
+  ],
+  "anchors30": [
+   "still30",
+   "b53504444752d8df1da250fca4bc205d69ee7e28acb5efbd7f13a01111d2bfa7"
+  ]
  },
  "training": {
   "inlet26_stock.npz": {
@@ -563,7 +613,7 @@
   "sign19.py": "6d348cc7fc5ed78a58d034d794502ae1cb51e3fb7e3d9f49e5e770cc0222b1f3",
   "signal26.py": "b858278f71c5f297364e67fca3627115bcf78fb948e184793b1f00ab58b2acd1",
   "skills.npz": "08959c62048a23b9d2cf7f216e2eb13c2b71ad1aca23a9326346641f05716b16",
-  "slope25.py": "8aa08d7d019b42996b9762298a056820dadd1706002b8f39cac510a4239319e3",
+  "slope25.py": "4d3fc25a4c1304d9e95273a9f24d7b8d7c0577513f6de5469ab3c0d1d4ab2907",
   "spare24.py": "ae0f5c5be717f6118c0059653ca2848eb8226c2b615007f74342cbdffed940d1",
   "sparse26.py": "95f8d766aea7d35a38feaa351734edde2538d033d2f29cf78527b26c99546e15",
   "special6.npz": "cb6f8d982baef6f4bc1c6cc44b1f5eac58c260938a64815ede942e1a73a9ee2a",
@@ -578,7 +628,7 @@
   "stock25.py": "3c83d287ab583bc429a5af55f229cf4f885525232136fcaa0bc3b59d33beed28",
   "stove24.npz": "90948ff37b6c69923f67b14285a3527d47cd95f7cc7c4c94f806a29c2e669761",
   "stove24.py": "bf3247ee2e8612283be51a16e63c8b2ee0406c5f84e0d9d0ee22718513721b8b",
-  "submission.py": "b4f59bed82e47eb6758e5b4fbf0f43ebc3591a8a6386adbd3fc059fb7b4dc308",
+  "submission.py": "fd25ee931965e51948976d54004c90fbf3dcc6fdb0b34545b65746fb8871fec5",
   "supply25.py": "66643b566efed741a16f31de049f4a5ffc7e4252adf4a81a86b2ab1a8618f54b",
   "swarmteam.py": "4a9748b56a0e47a5c3cbf83fd423190d13542c0a5d0cef5e0bbbde3d7fffe303",
   "swift26.py": "4ffc80a1ad1498574c7ef285df6e70acd6cb8545e897d6948f724f47fae410b4",
@@ -635,7 +685,7 @@
   "work_rescue.py": "52e4633d413691113fe1683d25b9d0ee9df6e414211650f1db3e768689928957",
   "work_self.py": "7b1139ab1b9970583002d5772c032e68cd8de0fcaab19e6a351d254a19da2a73",
   "work_tunnel.py": "a4df339be895ac10ffea39c72acbf2950315ffb67a977e9c44e88063f74a20aa",
-  "anchors29.npz": "62113f2e0e0705214e005efb3423d9f8f477804f93d3bb942f862f620f01aa40",
+  "anchors29.npz": "b53504444752d8df1da250fca4bc205d69ee7e28acb5efbd7f13a01111d2bfa7",
   "shelf29.py": "159da96ad5d9f065e7e818ab086e4b51ed616e541551932d47974b4931f2fcce",
   "history29.py": "8250f2ad9aa42a67cf1fc5aeafdee4edfcd735e6f40823f47c7de89e8d51705f",
   "route29.py": "f5d2453e6bb0b9830e4d97860f3b49771130fec3c8fd3394ffd25ed517c9221c",
@@ -645,7 +695,7 @@
   "coral27_summitpass1200.npz": "de311f34ead1f6567168dc6aba7cb2a87157c502cf46fb8f297b682518096194",
   "joint29.py": "3e9f785ee604abf246f9c33b0822ff8ff014b55c5aec7c622914c6e8cb817359",
   "tempo29.py": "171ec8cba72527ec15ddf31ada9637f143dd7464317fe059ed0bf010ebbd001b",
-  "profile29.py": "04f0c9ef316e306e89a6430cd8a4439fa1f35ec0b35ceb5a470a8bcbd6fdf43d",
+  "profile29.py": "eb7a4f65124050661e6d5406e618b1046a0e91478d5632253c946d1bf712f52d",
   "tempo29_floor0.npz": "5b453e7f7be1d1730951b2f2a289c041f19bb25b9aca1a3a29b211d3737b8275",
   "tempo29_floor1.npz": "21b99411e778c83e392f2c64a4d34e999b586e98a4915dc61253078ab0728442",
   "tempo29_floor2.npz": "568dfca692975e6a598b025c21fa33bb25a3fe28386dee320487287f9597b459",
@@ -661,12 +711,33 @@
   "turn29_frost_0.npz": "d9ba3280ce40b542a7b8a42e17baf822e767f59da4241bc97b821186a066fba8",
   "standin29.py": "e16eac80d4851a1f4f286be7a685b49a73cd30e634a84071662f3dc1da18b85c",
   "lastmeal29.py": "ecdf17c7d7a3cacf85203a50a8498f4c8a25a6ed05edbff09f800685fdbdcbef",
-  "quay30.py": "50c49b549ab71178d4e076b8cd3e6253ea57845d5279ab4047a8761841d2f9fd"
+  "quay30.py": "50c49b549ab71178d4e076b8cd3e6253ea57845d5279ab4047a8761841d2f9fd",
+  "sail30.py": "8dd66d32a852002c2dd35861f502d574c0a61ac50ca2f9634cf79c5c49f57691",
+  "duo30_pistachio_1.npz": "c73f54112be564a52cb817ecf5a69f18956d6c0311c908f5b1bd643c99348778",
+  "twin30.py": "5ed3463504d0dda113cfab86bcc8eb7a55efb5a3d404b98098f80163393e5c6d",
+  "festival30.py": "14824ae0f912d58fe6aff33e8f2b08585669a336beb9746df86749625b51356c",
+  "helm30.py": "873abbcc07fe01c1f17818c99d9a8ed51afb4f23d6d0725ba511c1941e4dce4e",
+  "junction30.py": "4063076b7d3b384bdc2c092fd7da4581ca10c04c60c5b1d1b35699e5d3677131",
+  "odyssey30.py": "99705dcecaae8c938cedaecf2ef3c1e06fb7724059bcd44e5b70c73402513886",
+  "pierroute30.py": "b4786dab87c9fe04caffa16d2e843bac276243842d72316084f26a357c666c3c",
+  "strait30.py": "a1392c27bcff6457e6447d2725307091781e4f59d269bdf0ab98326bb34e9a57",
+  "wake30.py": "5324fa0ce0e51ef6afc32c5d045a2464fe1c00914af18ba16f20e22326882195",
+  "wheel30.py": "0733e5eace5ff8841e5c8b119ebc2827519efd7a01322a7a519bc8b009936f74",
+  "wheelgeo30.py": "11ced94e19cdad156e78f444de7051dd43792c97f1c9e7fc36bd65aae35fb869",
+  "wheel30_atoll4.npz": "58a9729c92c4be801718af3d50873626063813a38847f4228048fe5a04075f7e",
+  "helm30_goldleaf2.npz": "24c39530fce1a02c30b9d6bfb04e959bd21a4dc5967d64c38325ad4fd862d54a",
+  "helm30_mangrove4400.npz": "7503be818c2ee5bee454c53df037dfc9553624deb5a649c212431d14b203dd1d",
+  "helm30_orca5400.npz": "fad5bd9b016f1b42da9d77999265ef88ecfbcac23a4f43e3d63005e03100085d",
+  "pastry30.py": "279161543ad3c4dec4f0c1e9f150246b626347dbc64c374dc0860bcdcd964b33",
+  "duet30_puff.npz": "c9c8a1ab43961006999b2e52449d4cdd48e0b30bffe0f24b37acf10312dad4e3",
+  "orchardplan30.py": "4462172d1f02cbedb5840e68a19a1fba15c96d4f9f65198b8dc608a3a6fd9d89",
+  "grocer30.py": "b8094e6681a4252d872899566db8305ab2a1fa362c5120e2cbe0fa6aaaf13a3c",
+  "grocer30_nashi.npz": "2fa103714fda76ebfef5f474d42c1d167063efc38d0e87424d71df80888fa68e"
  },
  "sources": {
   "anchors29.npz": [
-   "lab4-v29/build/openings/anchors29.npz",
-   "62113f2e0e0705214e005efb3423d9f8f477804f93d3bb942f862f620f01aa40"
+   "lab4-v30/build/opens30/still30.npz",
+   "b53504444752d8df1da250fca4bc205d69ee7e28acb5efbd7f13a01111d2bfa7"
   ],
   "shelf29.py": [
    "lab4-v29/build/shelf29.py",
@@ -779,6 +850,90 @@
   "quay30.py": [
    "lab4-v30/build/quay30.py",
    "50c49b549ab71178d4e076b8cd3e6253ea57845d5279ab4047a8761841d2f9fd"
+  ],
+  "sail30.py": [
+   "lab4-v30/build/sail30.py",
+   "8dd66d32a852002c2dd35861f502d574c0a61ac50ca2f9634cf79c5c49f57691"
+  ],
+  "duo30_pistachio_1.npz": [
+   "lab4-v30/build/duo30_pistachio_1.npz",
+   "c73f54112be564a52cb817ecf5a69f18956d6c0311c908f5b1bd643c99348778"
+  ],
+  "twin30.py": [
+   "lab4-v30/build/twin30.py",
+   "5ed3463504d0dda113cfab86bcc8eb7a55efb5a3d404b98098f80163393e5c6d"
+  ],
+  "festival30.py": [
+   "lab4-v30/build/festival30.py",
+   "14824ae0f912d58fe6aff33e8f2b08585669a336beb9746df86749625b51356c"
+  ],
+  "helm30.py": [
+   "lab4-v30/build/helm30.py",
+   "873abbcc07fe01c1f17818c99d9a8ed51afb4f23d6d0725ba511c1941e4dce4e"
+  ],
+  "junction30.py": [
+   "lab4-v30/build/junction30.py",
+   "4063076b7d3b384bdc2c092fd7da4581ca10c04c60c5b1d1b35699e5d3677131"
+  ],
+  "odyssey30.py": [
+   "lab4-v30/build/odyssey30.py",
+   "99705dcecaae8c938cedaecf2ef3c1e06fb7724059bcd44e5b70c73402513886"
+  ],
+  "pierroute30.py": [
+   "lab4-v30/build/pierroute30.py",
+   "b4786dab87c9fe04caffa16d2e843bac276243842d72316084f26a357c666c3c"
+  ],
+  "strait30.py": [
+   "lab4-v30/build/strait30.py",
+   "a1392c27bcff6457e6447d2725307091781e4f59d269bdf0ab98326bb34e9a57"
+  ],
+  "wake30.py": [
+   "lab4-v30/build/wake30.py",
+   "5324fa0ce0e51ef6afc32c5d045a2464fe1c00914af18ba16f20e22326882195"
+  ],
+  "wheel30.py": [
+   "lab4-v30/build/wheel30.py",
+   "0733e5eace5ff8841e5c8b119ebc2827519efd7a01322a7a519bc8b009936f74"
+  ],
+  "wheelgeo30.py": [
+   "lab4-v30/build/wheelgeo30.py",
+   "11ced94e19cdad156e78f444de7051dd43792c97f1c9e7fc36bd65aae35fb869"
+  ],
+  "wheel30_atoll4.npz": [
+   "lab4-v30/build/wheel30_atoll4.npz",
+   "58a9729c92c4be801718af3d50873626063813a38847f4228048fe5a04075f7e"
+  ],
+  "helm30_goldleaf2.npz": [
+   "lab4-v30/build/helm30_goldleaf2.npz",
+   "24c39530fce1a02c30b9d6bfb04e959bd21a4dc5967d64c38325ad4fd862d54a"
+  ],
+  "helm30_mangrove4400.npz": [
+   "lab4-v30/build/helm30_mangrove4400.npz",
+   "7503be818c2ee5bee454c53df037dfc9553624deb5a649c212431d14b203dd1d"
+  ],
+  "helm30_orca5400.npz": [
+   "lab4-v30/build/helm30_orca5400.npz",
+   "fad5bd9b016f1b42da9d77999265ef88ecfbcac23a4f43e3d63005e03100085d"
+  ],
+  "pastry30.py": [
+   "lab4-v30/build/pastry30.py",
+   "279161543ad3c4dec4f0c1e9f150246b626347dbc64c374dc0860bcdcd964b33"
+  ],
+  "duet30_puff.npz": [
+   "lab4-v30/build/duet30_puff.npz",
+   "c9c8a1ab43961006999b2e52449d4cdd48e0b30bffe0f24b37acf10312dad4e3"
+  ],
+  "orchardplan30.py": [
+   "lab4-v30/build/orchardplan30.py",
+   "4462172d1f02cbedb5840e68a19a1fba15c96d4f9f65198b8dc608a3a6fd9d89"
+  ],
+  "grocer30.py": [
+   "lab4-v30/build/grocer30.py",
+   "b8094e6681a4252d872899566db8305ab2a1fa362c5120e2cbe0fa6aaaf13a3c"
+  ],
+  "grocer30_nashi.npz": [
+   "lab4-v30/build/grocer30_nashi.npz",
+   "2fa103714fda76ebfef5f474d42c1d167063efc38d0e87424d71df80888fa68e"
   ]
  },
  "build": {

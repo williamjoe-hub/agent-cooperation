@@ -9,7 +9,11 @@ from dynamics import step, encode
 from dispatch13 import attempt
 from line14 import load14
 import slope25
-from selfanchor26 import Team
+from selfanchor26 import Team as PriorPlanner30
+class Team(PriorPlanner30):
+    def pair(self,obs):
+        import grocer30
+        return grocer30.enhance(self,obs,super().pair(obs),'nashi',0)
 import service22, terrain22, conveyor22
 import router24, lazy25
 import serve15
@@ -108,8 +112,23 @@ class Episode:
 
         import lifetime25
         lifetime25.prepare(self)
+        if self.surface24==3:
+            import pastry30
+            pastry30.select(self,obs,'puff')
 
     def act(self, obs):
+        if self.surface24 is None and not self.k.bridge:
+            import festival30
+            return festival30.act(self,obs,Episode.standard30,{3: 0})
+        return self.standard30(obs)
+
+    def standard30(self, obs):
+        if self.surface24==3 and obs["players"][self.role]["position"][0]>self.k.w//2:
+            import twin30
+            return twin30.play(self,obs,Episode.regular30,('pistachio',),8,24,3,5)
+        return self.regular30(obs)
+
+    def regular30(self, obs):
         mode = {None: 3, 5: 2, 6: 2, 7: 3, 9: 3}.get(self.surface24)
         if mode is not None and obs["step"] >= 315 and not self.k.bridge:
             import lastmeal29

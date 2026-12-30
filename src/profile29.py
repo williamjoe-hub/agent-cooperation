@@ -54,6 +54,11 @@ class Switch(Trip):
         return False
 def play(e,o,old,config,choices):
     m=family(e.k)
+    available={0: ('orca5400', 1, 14), 2: ('mangrove4400', 1, 14), 3: ('goldleaf2', 1, 14), 1: ('atoll4', 1, 14)}
+    if e.response.unseen and m in available and len(e.k.pots)==2 and len(e.k.onions)==len(e.k.plates)==len(e.k.goals)==1:
+        import odyssey30, strait30, wake30, wheel30
+        method={0:wake30, 1:wheel30, 2:strait30, 3:odyssey30}[m]
+        return method.apply_trip(e,o,old,m,available[m])
     if m in choices and e.response.unseen:
         spec=choices[m]
         if m!=2 or not exempt(e.k) or spec[2] in (3,4,8,9,11,12,14) or spec[2]>=15:
