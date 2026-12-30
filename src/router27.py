@@ -94,5 +94,9 @@ class Course(Read):
 
 def play(e,o,old,params,version=1):
     if e.surface24 not in POLICIES:return old(e,o)
-    if not hasattr(e,'forecast26'):e.forecast26=Course(e,encode(e.k,o))
+    if not hasattr(e,'forecast26'):
+        from launch29 import Pioneer,SETTINGS
+        z=encode(e.k,o)
+        cfg=SETTINGS.get(e.surface24)
+        e.forecast26=Pioneer(e,z,cfg) if cfg else Course(e,z)
     return e.forecast26.act27(e,o,old,params,version)

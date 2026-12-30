@@ -102,10 +102,34 @@ class Episode:
             if extra:
                 self.plan = routes10.improve(self.k, encode(self.k, obs), self.plan, extra)
 
+            extra = agent.anchors29.get(board)
+            if extra:
+                self.plan = routes10.improve(self.k, encode(self.k, obs), self.plan, extra)
+
         import lifetime25
         lifetime25.prepare(self)
 
     def act(self, obs):
+        mode = {None: 3, 5: 2, 6: 2, 7: 3, 9: 3}.get(self.surface24)
+        if mode is not None and obs["step"] >= 315 and not self.k.bridge:
+            import lastmeal29
+            return lastmeal29.respond(self, obs, Episode.normal29, mode)
+        return self.normal29(obs)
+
+    def normal29(self, obs):
+        import standin29
+        return standin29.apply(self, obs, Episode.default29, {10: 5, 12: 5, 13: 5})
+
+    def default29(self, obs):
+        if self.surface24 == 7:
+            import conductor29
+            return conductor29.action(self, obs, Episode.route29, ('silver', 8, 0))
+        if self.surface24 == 0:
+            import remote29
+            return remote29.go(self, obs, Episode.route29, ('frost', 17, 10, 0))
+        return self.route29(obs)
+
+    def route29(self, obs):
         if self.surface24 in (1, 2, 8):
             import courier28
             return courier28.choice(self, obs, Episode.before28_0, *courier28.PAN[self.surface24])
@@ -132,8 +156,8 @@ class Episode:
     def next27_1(self, obs):
         if self.surface24 is None and self.response.unseen and not self.k.bridge:
             import coral27
-            import tides27
-            return tides27.play(self, obs, Episode.next27_0, coral27.CONFIG)
+            import profile29
+            return profile29.play(self, obs, Episode.next27_0, coral27.CONFIG, {0: ('meadow2000', 1, 6), 1: ('shoal4800', 1, 9), 2: ('summitpass1200', 1, 16)})
         return self.next27_0(obs)
 
     def next27_0(self, obs):
@@ -312,6 +336,7 @@ class Agent:
         self.routes14 = load14(root / "actors14.npz")
         self.bonus = load_library(root / "extra10.npz")
         self.shortcuts24 = load_library(root / "shortcuts24.npz")
+        self.anchors29 = load_library(root / "anchors29.npz")
         self.cycle = load_library(root / "cycle12.npz")
         with np.load(root / "timing8.npz", allow_pickle=False) as data:
             self.service = {tuple(map(tuple,data[key].tolist())): int(data['model'+key[5:]]) for key in data.files if key.startswith('board')}

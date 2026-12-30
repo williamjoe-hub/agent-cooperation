@@ -882,37 +882,16 @@ def second_layout(k):
     return Layout(k, (arms, extras)) if extras else None
 
 
-# Consume suffix updates in the incumbent's original chronological order.
-# During a match these predictions use only this cook pair's joint state.
-FORECAST = {2: 3, 3: 5, 4: 7, 5: 9, 6: 11, 7: 13, 8: 15, 9: 17, 10: 19, 11: 21, 12: 24}
-EARLY = {
-    2: 2500,
-    3: 9500,
-    4: 18500,
-    5: 27500,
-    6: 34000,
-    7: 43000,
-    8: 53000,
-    9: 67000,
-    10: 79000,
-    11: -1,
-}
-LATE = {
-    13: 7000,
-    14: 22000,
-    15: 39000,
-    16: 56000,
-    17: 74000,
-    18: 90000,
-    19: -1,
-}
+# Search budgets depend only on the number of moves played and the board.
+SCOUT=(3, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5)
+TIMES=(3, 5)
+EFFORT=(3400, 16000, 34000, 53000, 72000, -1)
+ACCEPT=8
 
 
 def warm(plan, upto):
-    if upto == -1:
-        plan.connect()
-    else:
-        plan.advance(upto)
+    if upto == -1:plan.connect()
+    else:plan.advance(upto)
 
 
 class Team(Prior):
@@ -931,45 +910,22 @@ class Team(Prior):
             self.future = (3, step(self.k, encode(self.k, obs), *actual)[0])
         if t > 24 or t < 2 or not getattr(self, "future", None):
             return super().pair(obs)
-        if t in FORECAST:
-            u, state = self.future
-            while u <= FORECAST[t] and u < len(self.actions):
-                if u % 2 or u == 24:
-                    super().pair(decode(self.k, state, u))
-                if u >= len(self.actions):
-                    break
-                state = step(self.k, state, *self.actions[u])[0]
-                u += 1
-            self.future = u, state
-            if t in (3, 4, 5, 7):
-                from work13 import area
-                if area(self.k) in (1, 3):
-                    from replan14 import exit_search
-                    exit_search(self.k, 4, 14400).advance(min(t - 2, 4))
-            plan = layout(self.k)
-            if t in EARLY:
-                warm(plan, EARLY[t])
-            elif u > 24:
+        if t<=12:
+            u,state=self.future
+            while u<=SCOUT[t-2] and u<len(self.actions):
+                if u in TIMES:
+                    super().pair(decode(self.k,state,u))
+                if u>=len(self.actions):break
+                state=step(self.k,state,*self.actions[u])[0]
+                u+=1
+            self.future = u,state
+            if t<ACCEPT:
+                warm(layout(self.k),EFFORT[t-2])
+            elif t==ACCEPT:
+                plan=layout(self.k)
                 plan.finish()
-                new = improve(
-                    plan, encode(self.k, obs), self.actions[t:], 400 - t, self.option
-                )
-                self.actions = self.actions[:t] + new
-        elif t <= 20 and t < len(self.actions):
-            plan = second_layout(self.k)
-            if plan is not None:
-                if t in LATE:
-                    warm(plan, LATE[t])
-                elif t == 20:
-                    plan.finish()
-                    new = improve(
-                        plan,
-                        encode(self.k, obs),
-                        self.actions[t:],
-                        400 - t,
-                        self.option,
-                    )
-                    self.actions = self.actions[:t] + new
+                new=improve(plan,encode(self.k,obs),self.actions[t:],400-t,self.option)
+                self.actions=self.actions[:t]+new
         if t < len(self.actions):
             return list(self.actions[t])
         return self.backup.pair(obs)

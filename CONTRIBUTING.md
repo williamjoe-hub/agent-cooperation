@@ -13,6 +13,8 @@ python -E -B tools/release.py --rebuild dist/oj.zip
 
 不同的 zlib 版本可能导致压缩字节有差异。如果脚本提示文件一致但编码不同，直接使用 [原包](https://github.com/williamjoe-hub/agent-cooperation/raw/refs/heads/main/oj.zip)。提交前核对 [SHA256SUMS](SHA256SUMS)。
 
+根目录默认校验 V30 Cove。重建历史版本时可加 --baseline islet 或 --baseline gale。下文的成绩复算和组装检查针对 V28。
+
 ## 复核 Gale 的生成过程
 
 [版本清单](development/versions.json) 保存 V20-R、V21-R、V22、V23-R、V24、V25、V26、V27 的原包哈希和 ZIP 元数据。每个版本目录下有冻结的 `src` 和 `files.json`。本次基线为 V26 Summit，对照为 V27 Iris。Gale 的新代码和权重保留在 [lab4-v27/build](development/lab4-v27/build)，从 [publish28.py](development/lab4-v27/build/publish28.py) 的 `GALE` 配置开始查看。

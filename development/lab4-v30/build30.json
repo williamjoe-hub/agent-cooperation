@@ -1,0 +1,12 @@
+{
+ "archive": "a02b2b9ab6a577def3806062236effde9e47fe3b093defdda1128acb1f27e9af",
+ "sources": {
+  "lab4-v30\\build\\make30.py": "64486d8902103fd37f870aa2ec8480c7fb44db432fb1ab9c547df3630784d827",
+  "lab4-v30\\build\\recipes30.py": "fbb9ef6039e349653ba3ab97d6d234ee5a9ab8ff6756c1322cc1abb756bbcb1c",
+  "lab4-v30\\build\\lean30.py": "e01603a1bc6e47435451ae6c50f8b6bb1c4bc1b1685b6c4e13da767eace88019",
+  "lab4-v30\\build\\setup30.py": "d0546565bfe8df1c844f219b79d5fac84d8767ba558737ff3538172078eb6130",
+  "lab4-v30\\build\\quay30.py": "50c49b549ab71178d4e076b8cd3e6253ea57845d5279ab4047a8761841d2f9fd"
+ },
+ "base": "09165d3d766d96fce8fcf40ce76eebb603c73eee5dc4e78d77388d78d95180e4",
+ "ref": "2098d58c5ec73684b12ca4dd8c5d71bc2e43ea005b8e131acac65855d3bd9812"
+}

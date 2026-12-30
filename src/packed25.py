@@ -288,9 +288,11 @@ class Factory(Network):
             cost=(graph&63).astype(np.int16)
             dst=((graph>>8)-n*((graph>>7)&1))*2
             pos=(graph>>6)&1
-            indices=np.column_stack((dst+pos,dst+1-pos))+2*n
-            weight=np.column_stack((cost,cost+(cost==0).astype(np.int16)*900))
-            self.levels.append((rows,indices,weight,low))
+            # Process the two possible role orders as separate, contiguous reductions.
+            indices = np.concatenate((dst+pos,dst+1-pos)) + 2*n
+            weight = np.concatenate((cost,cost+(cost==0).astype(np.int16)*900))
+            points = np.concatenate((low,low+len(cost)))
+            self.levels.append((rows,indices,weight,points))
 
     def solve(self,layers):
         if self.failed or self.ready:return
@@ -304,9 +306,9 @@ class Factory(Network):
             # events lead to later progress in the current layer.
             both=self.table[prev:self.solved+1].reshape(-1)
             for rows,idx,weight,low in self.levels:
-                values=np.minimum.reduceat(both[idx]+weight,low,axis=0)
+                values=np.minimum.reduceat(both[idx]+weight,low)
                 np.minimum(values,9999,out=values)
-                cur[rows]=values
+                cur[rows]=values.reshape(2,-1).T
             if self.solved==31 or int(cur.min())>400:
                 self.ready=True
                 self.levels=None

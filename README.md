@@ -1,11 +1,13 @@
-# 双人厨房协作 · V28 Gale
+# 双人厨房协作 · V30 Cove
 
-[下载 Gale 原包](https://github.com/williamjoe-hub/agent-cooperation/raw/refs/heads/main/oj.zip) · [推理入口](src/submission.py) · [开发和复现](CONTRIBUTING.md) · [逐局记录](logs)
+[下载 Cove 原包](https://github.com/williamjoe-hub/agent-cooperation/raw/refs/heads/main/oj.zip) · [推理入口](src/submission.py) · [开发和复现](CONTRIBUTING.md) · [逐局记录](logs)
 
-当前版本是 **V28 Gale**。提交时使用根目录的 [oj.zip](oj.zip)，共 117,394,672 字节。包内有 200 个 Python 文件和 131 个权重或策略数据文件，[src/](src) 与它逐文件一致。校验依据见 [SHA256SUMS](SHA256SUMS) 和 [构建清单](package.json)。
+当前候选版 **V30 Cove** 的 [oj.zip](oj.zip) 共 120,992,512 字节，[src/](src) 与包内 358 个文件逐一对应。见 [校验值](SHA256SUMS) 和 [构建清单](package.json)。尚未确认正式 OJ 成绩。
+
+[构建脚本](development/lab4-v30/build/make30.py) · [Cove 本地对照记录](development/lab4-v30/logs) · [V29 Islet](development/islet) · [V28 Gale](development/gale)
 
 ```text
-09165d3d766d96fce8fcf40ce76eebb603c73eee5dc4e78d77388d78d95180e4
+a02b2b9ab6a577def3806062236effde9e47fe3b093defdda1128acb1f27e9af
 ```
 
 ## 获取和核对
@@ -20,7 +22,7 @@ git lfs pull
 python -E -B tools/release.py
 ```
 
-## 本地配对成绩
+## V28 历史配对成绩
 
 每套包含 20 张地图、120 个条件，每个条件 16 局。比较使用相同的地图、队友、角色和随机种子。两套结果均来自本地，**Gale 的正式 OJ 成绩待回传**。
 

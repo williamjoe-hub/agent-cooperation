@@ -1,0 +1,2646 @@
+{
+ "tag": "islet",
+ "suite": "saffron",
+ "source": "2a1d358ab0da7a90af45ecbd82bb45f9cedd56fa5f665d1cb363dfc3a1682bf6",
+ "anchor": "09165d3d766d96fce8fcf40ce76eebb603c73eee5dc4e78d77388d78d95180e4",
+ "archive": "2098d58c5ec73684b12ca4dd8c5d71bc2e43ea005b8e131acac65855d3bd9812",
+ "conditions": 120,
+ "blocks": {
+  "overall": {
+   "base": 12.085491071428573,
+   "new": 12.117187499999998,
+   "delta": 0.03169642857142563,
+   "weighted": 0.03169642857142563,
+   "limits": [
+    0.006690848214285706,
+    0.056919642857142856
+   ],
+   "n": 1920,
+   "wins": 214,
+   "losses": 149,
+   "ties": 1557,
+   "zeros": [
+    18,
+    15
+   ]
+  },
+  "self": {
+   "base": 15.166666666666666,
+   "new": 15.166666666666666,
+   "delta": 0.0,
+   "weighted": 0.0,
+   "limits": [
+    0.0,
+    0.0
+   ],
+   "n": 160,
+   "wins": 0,
+   "losses": 0,
+   "ties": 160,
+   "zeros": [
+    0,
+    0
+   ]
+  },
+  "cross": {
+   "base": 11.09826388888889,
+   "new": 11.069097222222226,
+   "delta": -0.02916666666666501,
+   "weighted": -0.012499999999999291,
+   "limits": [
+    -0.06458333333333334,
+    0.012500000000000002
+   ],
+   "n": 960,
+   "wins": 16,
+   "losses": 24,
+   "ties": 920,
+   "zeros": [
+    2,
+    2
+   ]
+  },
+  "transfer": {
+   "base": 10.48515625,
+   "new": 10.63984375,
+   "delta": 0.15468750000000142,
+   "weighted": 0.044196428571428976,
+   "limits": [
+    0.08515625000000002,
+    0.22187500000000002
+   ],
+   "n": 800,
+   "wins": 198,
+   "losses": 125,
+   "ties": 477,
+   "zeros": [
+    16,
+    13
+   ]
+  },
+  "public_self": {
+   "base": 15.166666666666666,
+   "new": 15.166666666666666,
+   "delta": 0.0,
+   "weighted": 0.0,
+   "limits": [
+    0.0,
+    0.0
+   ],
+   "n": 160,
+   "wins": 0,
+   "losses": 0,
+   "ties": 160,
+   "zeros": [
+    0,
+    0
+   ]
+  },
+  "public_cross": {
+   "base": 11.09826388888889,
+   "new": 11.069097222222226,
+   "delta": -0.02916666666666501,
+   "weighted": -0.012499999999999291,
+   "limits": [
+    -0.06458333333333334,
+    0.012500000000000002
+   ],
+   "n": 960,
+   "wins": 16,
+   "losses": 24,
+   "ties": 920,
+   "zeros": [
+    2,
+    2
+   ]
+  },
+  "public_rule": {
+   "base": 12.836458333333335,
+   "new": 12.855208333333335,
+   "delta": 0.01875000000000071,
+   "weighted": 0.00267857142857153,
+   "limits": [
+    0.0,
+    0.037500000000000006
+   ],
+   "n": 320,
+   "wins": 3,
+   "losses": 0,
+   "ties": 317,
+   "zeros": [
+    0,
+    0
+   ]
+  },
+  "public_learned": {
+   "base": 10.229166666666666,
+   "new": 10.176041666666665,
+   "delta": -0.05312500000000142,
+   "weighted": -0.015178571428571834,
+   "limits": [
+    -0.10625,
+    0.009375000000000001
+   ],
+   "n": 640,
+   "wins": 13,
+   "losses": 24,
+   "ties": 603,
+   "zeros": [
+    2,
+    2
+   ]
+  },
+  "public_ppo": {
+   "base": 10.229166666666666,
+   "new": 10.176041666666665,
+   "delta": -0.05312500000000142,
+   "weighted": -0.015178571428571834,
+   "limits": [
+    -0.10625,
+    0.009375000000000001
+   ],
+   "n": 640,
+   "wins": 13,
+   "losses": 24,
+   "ties": 603,
+   "zeros": [
+    2,
+    2
+   ]
+  },
+  "public_role0": {
+   "base": 11.154166666666663,
+   "new": 11.137499999999996,
+   "delta": -0.016666666666667496,
+   "weighted": -0.00357142857142875,
+   "limits": [
+    -0.07083333333333332,
+    0.04166666666666666
+   ],
+   "n": 480,
+   "wins": 8,
+   "losses": 13,
+   "ties": 459,
+   "zeros": [
+    1,
+    1
+   ]
+  },
+  "public_role1": {
+   "base": 11.042361111111106,
+   "new": 11.00069444444444,
+   "delta": -0.041666666666666075,
+   "weighted": -0.008928571428571303,
+   "limits": [
+    -0.11249999999999998,
+    0.02083333333333333
+   ],
+   "n": 480,
+   "wins": 8,
+   "losses": 11,
+   "ties": 461,
+   "zeros": [
+    1,
+    1
+   ]
+  },
+  "public_bottleneck": {
+   "base": 10.708333333333334,
+   "new": 10.729166666666666,
+   "delta": 0.02083333333333215,
+   "weighted": 0.0017857142857141842,
+   "limits": [
+    -0.020833333333333332,
+    0.0625
+   ],
+   "n": 96,
+   "wins": 3,
+   "losses": 1,
+   "ties": 92,
+   "zeros": [
+    0,
+    0
+   ]
+  },
+  "public_handoff": {
+   "base": 14.395833333333334,
+   "new": 14.395833333333334,
+   "delta": 0.0,
+   "weighted": 0.0,
+   "limits": [
+    0.0,
+    0.0
+   ],
+   "n": 288,
+   "wins": 0,
+   "losses": 0,
+   "ties": 288,
+   "zeros": [
+    1,
+    1
+   ]
+  },
+  "public_multiroom": {
+   "base": 7.53125,
+   "new": 7.364583333333333,
+   "delta": -0.16666666666666696,
+   "weighted": -0.014285714285714311,
+   "limits": [
+    -0.34374999999999994,
+    0.03125000000000003
+   ],
+   "n": 96,
+   "wins": 13,
+   "losses": 23,
+   "ties": 60,
+   "zeros": [
+    0,
+    0
+   ]
+  },
+  "public_open": {
+   "base": 10.838541666666666,
+   "new": 10.838541666666666,
+   "delta": 0.0,
+   "weighted": 0.0,
+   "limits": [
+    0.0,
+    0.0
+   ],
+   "n": 192,
+   "wins": 0,
+   "losses": 0,
+   "ties": 192,
+   "zeros": [
+    1,
+    1
+   ]
+  },
+  "public_ring": {
+   "base": 12.01736111111111,
+   "new": 12.01736111111111,
+   "delta": 0.0,
+   "weighted": 0.0,
+   "limits": [
+    0.0,
+    0.0
+   ],
+   "n": 288,
+   "wins": 0,
+   "losses": 0,
+   "ties": 288,
+   "zeros": [
+    0,
+    0
+   ]
+  },
+  "new_self": {
+   "base": 13.28125,
+   "new": 13.28125,
+   "delta": 0.0,
+   "weighted": 0.0,
+   "limits": [
+    0.0,
+    0.0
+   ],
+   "n": 160,
+   "wins": 0,
+   "losses": 0,
+   "ties": 160,
+   "zeros": [
+    0,
+    0
+   ]
+  },
+  "new_cross": {
+   "base": 7.6890624999999995,
+   "new": 7.9984375,
+   "delta": 0.3093750000000002,
+   "weighted": 0.044196428571428595,
+   "limits": [
+    0.17031250000000003,
+    0.44375000000000003
+   ],
+   "n": 640,
+   "wins": 198,
+   "losses": 125,
+   "ties": 317,
+   "zeros": [
+    16,
+    13
+   ]
+  },
+  "new_learned": {
+   "base": 7.6890624999999995,
+   "new": 7.9984375,
+   "delta": 0.3093750000000002,
+   "weighted": 0.044196428571428595,
+   "limits": [
+    0.17031250000000003,
+    0.44375000000000003
+   ],
+   "n": 640,
+   "wins": 198,
+   "losses": 125,
+   "ties": 317,
+   "zeros": [
+    16,
+    13
+   ]
+  },
+  "new_ppo": {
+   "base": 7.6890624999999995,
+   "new": 7.9984375,
+   "delta": 0.3093750000000002,
+   "weighted": 0.044196428571428595,
+   "limits": [
+    0.17031250000000003,
+    0.44375000000000003
+   ],
+   "n": 640,
+   "wins": 198,
+   "losses": 125,
+   "ties": 317,
+   "zeros": [
+    16,
+    13
+   ]
+  },
+  "new_role0": {
+   "base": 7.6875,
+   "new": 7.9281250000000005,
+   "delta": 0.24062500000000053,
+   "weighted": 0.017187500000000036,
+   "limits": [
+    0.06249999999999999,
+    0.4125
+   ],
+   "n": 320,
+   "wins": 98,
+   "losses": 70,
+   "ties": 152,
+   "zeros": [
+    5,
+    6
+   ]
+  },
+  "new_role1": {
+   "base": 7.690625,
+   "new": 8.068750000000001,
+   "delta": 0.3781250000000016,
+   "weighted": 0.027008928571428684,
+   "limits": [
+    0.16875,
+    0.590625
+   ],
+   "n": 320,
+   "wins": 100,
+   "losses": 55,
+   "ties": 165,
+   "zeros": [
+    11,
+    7
+   ]
+  },
+  "new_bottleneck": {
+   "base": 8.46875,
+   "new": 8.46875,
+   "delta": 0.0,
+   "weighted": 0.0,
+   "limits": [
+    0.0,
+    0.0
+   ],
+   "n": 128,
+   "wins": 0,
+   "losses": 0,
+   "ties": 128,
+   "zeros": [
+    4,
+    4
+   ]
+  },
+  "new_handoff": {
+   "base": 6.0078125,
+   "new": 7.359375,
+   "delta": 1.3515625,
+   "weighted": 0.03861607142857143,
+   "limits": [
+    0.984375,
+    1.7109375
+   ],
+   "n": 128,
+   "wins": 77,
+   "losses": 15,
+   "ties": 36,
+   "zeros": [
+    7,
+    5
+   ]
+  },
+  "new_multiroom": {
+   "base": 7.6171875,
+   "new": 7.5390625,
+   "delta": -0.078125,
+   "weighted": -0.002232142857142857,
+   "limits": [
+    -0.3671875,
+    0.2109375
+   ],
+   "n": 128,
+   "wins": 37,
+   "losses": 39,
+   "ties": 52,
+   "zeros": [
+    4,
+    1
+   ]
+  },
+  "new_open": {
+   "base": 9.2890625,
+   "new": 9.625,
+   "delta": 0.3359375,
+   "weighted": 0.009598214285714285,
+   "limits": [
+    -0.1328125,
+    0.78125
+   ],
+   "n": 128,
+   "wins": 54,
+   "losses": 36,
+   "ties": 38,
+   "zeros": [
+    1,
+    1
+   ]
+  },
+  "new_ring": {
+   "base": 7.0625,
+   "new": 7.0,
+   "delta": -0.0625,
+   "weighted": -0.0017857142857142857,
+   "limits": [
+    -0.265625,
+    0.12519531249999716
+   ],
+   "n": 128,
+   "wins": 30,
+   "losses": 35,
+   "ties": 63,
+   "zeros": [
+    0,
+    2
+   ]
+  }
+ },
+ "maps": [
+  {
+   "name": "cramped_room",
+   "family": "open",
+   "split": "public",
+   "self": {
+    "base": 14.0,
+    "new": 14.0,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 16,
+    "wins": 0,
+    "losses": 0,
+    "ties": 16,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "cross": {
+    "base": 11.749999999999998,
+    "new": 11.749999999999998,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 96,
+    "wins": 0,
+    "losses": 0,
+    "ties": 96,
+    "zeros": [
+     1,
+     1
+    ]
+   },
+   "rule": {
+    "base": 12.0,
+    "new": 12.0,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 32,
+    "wins": 0,
+    "losses": 0,
+    "ties": 32,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "learned": {
+    "base": 11.625,
+    "new": 11.625,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 64,
+    "wins": 0,
+    "losses": 0,
+    "ties": 64,
+    "zeros": [
+     1,
+     1
+    ]
+   },
+   "details": [
+    {
+     "peer": "self",
+     "role": -1,
+     "base": 14.0,
+     "new": 14.0
+    },
+    {
+     "peer": "patient",
+     "role": 0,
+     "base": 12.0,
+     "new": 12.0
+    },
+    {
+     "peer": "patient",
+     "role": 1,
+     "base": 12.0,
+     "new": 12.0
+    },
+    {
+     "peer": "live66-0",
+     "role": 0,
+     "base": 11.9375,
+     "new": 11.9375
+    },
+    {
+     "peer": "live66-0",
+     "role": 1,
+     "base": 10.8125,
+     "new": 10.8125
+    },
+    {
+     "peer": "live65-160",
+     "role": 0,
+     "base": 11.875,
+     "new": 11.875
+    },
+    {
+     "peer": "live65-160",
+     "role": 1,
+     "base": 11.875,
+     "new": 11.875
+    }
+   ]
+  },
+  {
+   "name": "coord_ring",
+   "family": "ring",
+   "split": "public",
+   "self": {
+    "base": 18.0,
+    "new": 18.0,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 16,
+    "wins": 0,
+    "losses": 0,
+    "ties": 16,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "cross": {
+    "base": 13.90625,
+    "new": 13.90625,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 96,
+    "wins": 0,
+    "losses": 0,
+    "ties": 96,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "rule": {
+    "base": 15.03125,
+    "new": 15.03125,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 32,
+    "wins": 0,
+    "losses": 0,
+    "ties": 32,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "learned": {
+    "base": 13.34375,
+    "new": 13.34375,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 64,
+    "wins": 0,
+    "losses": 0,
+    "ties": 64,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "details": [
+    {
+     "peer": "self",
+     "role": -1,
+     "base": 18.0,
+     "new": 18.0
+    },
+    {
+     "peer": "balanced",
+     "role": 0,
+     "base": 15.0625,
+     "new": 15.0625
+    },
+    {
+     "peer": "balanced",
+     "role": 1,
+     "base": 15.0,
+     "new": 15.0
+    },
+    {
+     "peer": "live66-0",
+     "role": 0,
+     "base": 13.9375,
+     "new": 13.9375
+    },
+    {
+     "peer": "live66-0",
+     "role": 1,
+     "base": 13.75,
+     "new": 13.75
+    },
+    {
+     "peer": "live65-160",
+     "role": 0,
+     "base": 12.875,
+     "new": 12.875
+    },
+    {
+     "peer": "live65-160",
+     "role": 1,
+     "base": 12.8125,
+     "new": 12.8125
+    }
+   ]
+  },
+  {
+   "name": "forced_coord",
+   "family": "handoff",
+   "split": "public",
+   "self": {
+    "base": 18.0,
+    "new": 18.0,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 16,
+    "wins": 0,
+    "losses": 0,
+    "ties": 16,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "cross": {
+    "base": 13.958333333333334,
+    "new": 13.958333333333334,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 96,
+    "wins": 0,
+    "losses": 0,
+    "ties": 96,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "rule": {
+    "base": 15.65625,
+    "new": 15.65625,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 32,
+    "wins": 0,
+    "losses": 0,
+    "ties": 32,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "learned": {
+    "base": 13.109375,
+    "new": 13.109375,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 64,
+    "wins": 0,
+    "losses": 0,
+    "ties": 64,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "details": [
+    {
+     "peer": "self",
+     "role": -1,
+     "base": 18.0,
+     "new": 18.0
+    },
+    {
+     "peer": "delivery",
+     "role": 0,
+     "base": 15.5,
+     "new": 15.5
+    },
+    {
+     "peer": "delivery",
+     "role": 1,
+     "base": 15.8125,
+     "new": 15.8125
+    },
+    {
+     "peer": "live66-0",
+     "role": 0,
+     "base": 14.6875,
+     "new": 14.6875
+    },
+    {
+     "peer": "live66-0",
+     "role": 1,
+     "base": 13.375,
+     "new": 13.375
+    },
+    {
+     "peer": "live65-160",
+     "role": 0,
+     "base": 12.3125,
+     "new": 12.3125
+    },
+    {
+     "peer": "live65-160",
+     "role": 1,
+     "base": 12.0625,
+     "new": 12.0625
+    }
+   ]
+  },
+  {
+   "name": "asymm_advantages",
+   "family": "handoff",
+   "split": "public",
+   "self": {
+    "base": 27.0,
+    "new": 27.0,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 16,
+    "wins": 0,
+    "losses": 0,
+    "ties": 16,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "cross": {
+    "base": 21.708333333333332,
+    "new": 21.708333333333332,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 96,
+    "wins": 0,
+    "losses": 0,
+    "ties": 96,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "rule": {
+    "base": 22.34375,
+    "new": 22.34375,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 32,
+    "wins": 0,
+    "losses": 0,
+    "ties": 32,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "learned": {
+    "base": 21.390625,
+    "new": 21.390625,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 64,
+    "wins": 0,
+    "losses": 0,
+    "ties": 64,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "details": [
+    {
+     "peer": "self",
+     "role": -1,
+     "base": 27.0,
+     "new": 27.0
+    },
+    {
+     "peer": "patient",
+     "role": 0,
+     "base": 22.125,
+     "new": 22.125
+    },
+    {
+     "peer": "patient",
+     "role": 1,
+     "base": 22.5625,
+     "new": 22.5625
+    },
+    {
+     "peer": "live66-0",
+     "role": 0,
+     "base": 20.8125,
+     "new": 20.8125
+    },
+    {
+     "peer": "live66-0",
+     "role": 1,
+     "base": 20.8125,
+     "new": 20.8125
+    },
+    {
+     "peer": "live65-160",
+     "role": 0,
+     "base": 22.0,
+     "new": 22.0
+    },
+    {
+     "peer": "live65-160",
+     "role": 1,
+     "base": 21.9375,
+     "new": 21.9375
+    }
+   ]
+  },
+  {
+   "name": "counter_circuit",
+   "family": "ring",
+   "split": "public",
+   "self": {
+    "base": 16.0,
+    "new": 16.0,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 16,
+    "wins": 0,
+    "losses": 0,
+    "ties": 16,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "cross": {
+    "base": 10.197916666666666,
+    "new": 10.197916666666666,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 96,
+    "wins": 0,
+    "losses": 0,
+    "ties": 96,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "rule": {
+    "base": 13.0625,
+    "new": 13.0625,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 32,
+    "wins": 0,
+    "losses": 0,
+    "ties": 32,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "learned": {
+    "base": 8.765625,
+    "new": 8.765625,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 64,
+    "wins": 0,
+    "losses": 0,
+    "ties": 64,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "details": [
+    {
+     "peer": "self",
+     "role": -1,
+     "base": 16.0,
+     "new": 16.0
+    },
+    {
+     "peer": "balanced",
+     "role": 0,
+     "base": 13.25,
+     "new": 13.25
+    },
+    {
+     "peer": "balanced",
+     "role": 1,
+     "base": 12.875,
+     "new": 12.875
+    },
+    {
+     "peer": "live66-0",
+     "role": 0,
+     "base": 9.25,
+     "new": 9.25
+    },
+    {
+     "peer": "live66-0",
+     "role": 1,
+     "base": 8.625,
+     "new": 8.625
+    },
+    {
+     "peer": "live65-160",
+     "role": 0,
+     "base": 8.625,
+     "new": 8.625
+    },
+    {
+     "peer": "live65-160",
+     "role": 1,
+     "base": 8.5625,
+     "new": 8.5625
+    }
+   ]
+  },
+  {
+   "name": "known-open",
+   "family": "open",
+   "split": "public",
+   "self": {
+    "base": 12.0,
+    "new": 12.0,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 16,
+    "wins": 0,
+    "losses": 0,
+    "ties": 16,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "cross": {
+    "base": 9.927083333333332,
+    "new": 9.927083333333332,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 96,
+    "wins": 0,
+    "losses": 0,
+    "ties": 96,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "rule": {
+    "base": 10.90625,
+    "new": 10.90625,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 32,
+    "wins": 0,
+    "losses": 0,
+    "ties": 32,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "learned": {
+    "base": 9.4375,
+    "new": 9.4375,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 64,
+    "wins": 0,
+    "losses": 0,
+    "ties": 64,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "details": [
+    {
+     "peer": "self",
+     "role": -1,
+     "base": 12.0,
+     "new": 12.0
+    },
+    {
+     "peer": "delivery",
+     "role": 0,
+     "base": 10.875,
+     "new": 10.875
+    },
+    {
+     "peer": "delivery",
+     "role": 1,
+     "base": 10.9375,
+     "new": 10.9375
+    },
+    {
+     "peer": "live66-0",
+     "role": 0,
+     "base": 9.625,
+     "new": 9.625
+    },
+    {
+     "peer": "live66-0",
+     "role": 1,
+     "base": 9.5625,
+     "new": 9.5625
+    },
+    {
+     "peer": "live65-160",
+     "role": 0,
+     "base": 9.1875,
+     "new": 9.1875
+    },
+    {
+     "peer": "live65-160",
+     "role": 1,
+     "base": 9.375,
+     "new": 9.375
+    }
+   ]
+  },
+  {
+   "name": "known-ring",
+   "family": "ring",
+   "split": "public",
+   "self": {
+    "base": 16.0,
+    "new": 16.0,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 16,
+    "wins": 0,
+    "losses": 0,
+    "ties": 16,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "cross": {
+    "base": 11.947916666666668,
+    "new": 11.947916666666668,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 96,
+    "wins": 0,
+    "losses": 0,
+    "ties": 96,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "rule": {
+    "base": 14.0,
+    "new": 14.0,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 32,
+    "wins": 0,
+    "losses": 0,
+    "ties": 32,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "learned": {
+    "base": 10.921875,
+    "new": 10.921875,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 64,
+    "wins": 0,
+    "losses": 0,
+    "ties": 64,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "details": [
+    {
+     "peer": "self",
+     "role": -1,
+     "base": 16.0,
+     "new": 16.0
+    },
+    {
+     "peer": "patient",
+     "role": 0,
+     "base": 14.0625,
+     "new": 14.0625
+    },
+    {
+     "peer": "patient",
+     "role": 1,
+     "base": 13.9375,
+     "new": 13.9375
+    },
+    {
+     "peer": "live66-0",
+     "role": 0,
+     "base": 11.125,
+     "new": 11.125
+    },
+    {
+     "peer": "live66-0",
+     "role": 1,
+     "base": 11.375,
+     "new": 11.375
+    },
+    {
+     "peer": "live65-160",
+     "role": 0,
+     "base": 10.75,
+     "new": 10.75
+    },
+    {
+     "peer": "live65-160",
+     "role": 1,
+     "base": 10.4375,
+     "new": 10.4375
+    }
+   ]
+  },
+  {
+   "name": "known-bottleneck",
+   "family": "bottleneck",
+   "split": "public",
+   "self": {
+    "base": 14.5,
+    "new": 14.5,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 16,
+    "wins": 0,
+    "losses": 0,
+    "ties": 16,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "cross": {
+    "base": 10.708333333333334,
+    "new": 10.729166666666666,
+    "delta": 0.02083333333333215,
+    "weighted": 0.0017857142857141842,
+    "limits": [
+     -0.020833333333333332,
+     0.0625
+    ],
+    "n": 96,
+    "wins": 3,
+    "losses": 1,
+    "ties": 92,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "rule": {
+    "base": 12.0,
+    "new": 12.09375,
+    "delta": 0.09375,
+    "weighted": 0.0026785714285714286,
+    "limits": [
+     0.0,
+     0.1875
+    ],
+    "n": 32,
+    "wins": 3,
+    "losses": 0,
+    "ties": 29,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "learned": {
+    "base": 10.0625,
+    "new": 10.046875,
+    "delta": -0.015625,
+    "weighted": -0.0008928571428571428,
+    "limits": [
+     -0.046875,
+     0.0
+    ],
+    "n": 64,
+    "wins": 0,
+    "losses": 1,
+    "ties": 63,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "details": [
+    {
+     "peer": "self",
+     "role": -1,
+     "base": 14.5,
+     "new": 14.5
+    },
+    {
+     "peer": "balanced",
+     "role": 0,
+     "base": 12.0,
+     "new": 12.0625
+    },
+    {
+     "peer": "balanced",
+     "role": 1,
+     "base": 12.0,
+     "new": 12.125
+    },
+    {
+     "peer": "live66-0",
+     "role": 0,
+     "base": 10.6875,
+     "new": 10.625
+    },
+    {
+     "peer": "live66-0",
+     "role": 1,
+     "base": 10.0,
+     "new": 10.0
+    },
+    {
+     "peer": "live65-160",
+     "role": 0,
+     "base": 9.8125,
+     "new": 9.8125
+    },
+    {
+     "peer": "live65-160",
+     "role": 1,
+     "base": 9.75,
+     "new": 9.75
+    }
+   ]
+  },
+  {
+   "name": "known-handoff",
+   "family": "handoff",
+   "split": "public",
+   "self": {
+    "base": 11.0,
+    "new": 11.0,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 16,
+    "wins": 0,
+    "losses": 0,
+    "ties": 16,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "cross": {
+    "base": 7.520833333333332,
+    "new": 7.520833333333332,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 96,
+    "wins": 0,
+    "losses": 0,
+    "ties": 96,
+    "zeros": [
+     1,
+     1
+    ]
+   },
+   "rule": {
+    "base": 9.28125,
+    "new": 9.28125,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 32,
+    "wins": 0,
+    "losses": 0,
+    "ties": 32,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "learned": {
+    "base": 6.640625,
+    "new": 6.640625,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 64,
+    "wins": 0,
+    "losses": 0,
+    "ties": 64,
+    "zeros": [
+     1,
+     1
+    ]
+   },
+   "details": [
+    {
+     "peer": "self",
+     "role": -1,
+     "base": 11.0,
+     "new": 11.0
+    },
+    {
+     "peer": "delivery",
+     "role": 0,
+     "base": 9.3125,
+     "new": 9.3125
+    },
+    {
+     "peer": "delivery",
+     "role": 1,
+     "base": 9.25,
+     "new": 9.25
+    },
+    {
+     "peer": "live66-0",
+     "role": 0,
+     "base": 7.25,
+     "new": 7.25
+    },
+    {
+     "peer": "live66-0",
+     "role": 1,
+     "base": 6.6875,
+     "new": 6.6875
+    },
+    {
+     "peer": "live65-160",
+     "role": 0,
+     "base": 6.125,
+     "new": 6.125
+    },
+    {
+     "peer": "live65-160",
+     "role": 1,
+     "base": 6.5,
+     "new": 6.5
+    }
+   ]
+  },
+  {
+   "name": "known-multiroom",
+   "family": "multiroom",
+   "split": "public",
+   "self": {
+    "base": 13.0,
+    "new": 13.0,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 16,
+    "wins": 0,
+    "losses": 0,
+    "ties": 16,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "cross": {
+    "base": 7.53125,
+    "new": 7.364583333333333,
+    "delta": -0.16666666666666696,
+    "weighted": -0.014285714285714311,
+    "limits": [
+     -0.34374999999999994,
+     0.03125000000000003
+    ],
+    "n": 96,
+    "wins": 13,
+    "losses": 23,
+    "ties": 60,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "rule": {
+    "base": 10.9375,
+    "new": 10.9375,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 32,
+    "wins": 0,
+    "losses": 0,
+    "ties": 32,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "learned": {
+    "base": 5.828125,
+    "new": 5.578125,
+    "delta": -0.25,
+    "weighted": -0.014285714285714285,
+    "limits": [
+     -0.515625,
+     0.046875
+    ],
+    "n": 64,
+    "wins": 13,
+    "losses": 23,
+    "ties": 28,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "details": [
+    {
+     "peer": "self",
+     "role": -1,
+     "base": 13.0,
+     "new": 13.0
+    },
+    {
+     "peer": "patient",
+     "role": 0,
+     "base": 10.9375,
+     "new": 10.9375
+    },
+    {
+     "peer": "patient",
+     "role": 1,
+     "base": 10.9375,
+     "new": 10.9375
+    },
+    {
+     "peer": "live66-0",
+     "role": 0,
+     "base": 6.0625,
+     "new": 5.875
+    },
+    {
+     "peer": "live66-0",
+     "role": 1,
+     "base": 5.875,
+     "new": 5.375
+    },
+    {
+     "peer": "live65-160",
+     "role": 0,
+     "base": 5.375,
+     "new": 5.3125
+    },
+    {
+     "peer": "live65-160",
+     "role": 1,
+     "base": 6.0,
+     "new": 5.75
+    }
+   ]
+  },
+  {
+   "name": "open-25755274",
+   "family": "open",
+   "split": "new",
+   "self": {
+    "base": 17.0,
+    "new": 17.0,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 16,
+    "wins": 0,
+    "losses": 0,
+    "ties": 16,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "cross": {
+    "base": 11.234375,
+    "new": 11.375,
+    "delta": 0.140625,
+    "weighted": 0.0020089285714285712,
+    "limits": [
+     -0.53125,
+     0.75
+    ],
+    "n": 64,
+    "wins": 26,
+    "losses": 19,
+    "ties": 19,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "rule": null,
+   "learned": {
+    "base": 11.234375,
+    "new": 11.375,
+    "delta": 0.140625,
+    "weighted": 0.0020089285714285712,
+    "limits": [
+     -0.53125,
+     0.75
+    ],
+    "n": 64,
+    "wins": 26,
+    "losses": 19,
+    "ties": 19,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "details": [
+    {
+     "peer": "self",
+     "role": -1,
+     "base": 17.0,
+     "new": 17.0
+    },
+    {
+     "peer": "live66-0",
+     "role": 0,
+     "base": 10.375,
+     "new": 10.9375
+    },
+    {
+     "peer": "live66-0",
+     "role": 1,
+     "base": 11.5625,
+     "new": 11.1875
+    },
+    {
+     "peer": "live65-160",
+     "role": 0,
+     "base": 11.5,
+     "new": 11.625
+    },
+    {
+     "peer": "live65-160",
+     "role": 1,
+     "base": 11.5,
+     "new": 11.75
+    }
+   ]
+  },
+  {
+   "name": "open-25762201",
+   "family": "open",
+   "split": "new",
+   "self": {
+    "base": 12.6875,
+    "new": 12.6875,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 16,
+    "wins": 0,
+    "losses": 0,
+    "ties": 16,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "cross": {
+    "base": 7.34375,
+    "new": 7.875,
+    "delta": 0.53125,
+    "weighted": 0.007589285714285714,
+    "limits": [
+     -0.125,
+     1.140625
+    ],
+    "n": 64,
+    "wins": 28,
+    "losses": 17,
+    "ties": 19,
+    "zeros": [
+     1,
+     1
+    ]
+   },
+   "rule": null,
+   "learned": {
+    "base": 7.34375,
+    "new": 7.875,
+    "delta": 0.53125,
+    "weighted": 0.007589285714285714,
+    "limits": [
+     -0.125,
+     1.140625
+    ],
+    "n": 64,
+    "wins": 28,
+    "losses": 17,
+    "ties": 19,
+    "zeros": [
+     1,
+     1
+    ]
+   },
+   "details": [
+    {
+     "peer": "self",
+     "role": -1,
+     "base": 12.6875,
+     "new": 12.6875
+    },
+    {
+     "peer": "live66-0",
+     "role": 0,
+     "base": 6.5625,
+     "new": 7.5
+    },
+    {
+     "peer": "live66-0",
+     "role": 1,
+     "base": 6.625,
+     "new": 7.5625
+    },
+    {
+     "peer": "live65-160",
+     "role": 0,
+     "base": 8.25,
+     "new": 8.3125
+    },
+    {
+     "peer": "live65-160",
+     "role": 1,
+     "base": 7.9375,
+     "new": 8.125
+    }
+   ]
+  },
+  {
+   "name": "ring-25755383",
+   "family": "ring",
+   "split": "new",
+   "self": {
+    "base": 11.0,
+    "new": 11.0,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 16,
+    "wins": 0,
+    "losses": 0,
+    "ties": 16,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "cross": {
+    "base": 6.546875,
+    "new": 6.171875,
+    "delta": -0.375,
+    "weighted": -0.005357142857142857,
+    "limits": [
+     -0.671875,
+     -0.078125
+    ],
+    "n": 64,
+    "wins": 9,
+    "losses": 23,
+    "ties": 32,
+    "zeros": [
+     0,
+     2
+    ]
+   },
+   "rule": null,
+   "learned": {
+    "base": 6.546875,
+    "new": 6.171875,
+    "delta": -0.375,
+    "weighted": -0.005357142857142857,
+    "limits": [
+     -0.671875,
+     -0.078125
+    ],
+    "n": 64,
+    "wins": 9,
+    "losses": 23,
+    "ties": 32,
+    "zeros": [
+     0,
+     2
+    ]
+   },
+   "details": [
+    {
+     "peer": "self",
+     "role": -1,
+     "base": 11.0,
+     "new": 11.0
+    },
+    {
+     "peer": "live66-0",
+     "role": 0,
+     "base": 6.1875,
+     "new": 5.5625
+    },
+    {
+     "peer": "live66-0",
+     "role": 1,
+     "base": 6.8125,
+     "new": 6.4375
+    },
+    {
+     "peer": "live65-160",
+     "role": 0,
+     "base": 6.5,
+     "new": 6.125
+    },
+    {
+     "peer": "live65-160",
+     "role": 1,
+     "base": 6.6875,
+     "new": 6.5625
+    }
+   ]
+  },
+  {
+   "name": "ring-25762310",
+   "family": "ring",
+   "split": "new",
+   "self": {
+    "base": 15.0,
+    "new": 15.0,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 16,
+    "wins": 0,
+    "losses": 0,
+    "ties": 16,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "cross": {
+    "base": 7.578125,
+    "new": 7.828125,
+    "delta": 0.25,
+    "weighted": 0.0035714285714285713,
+    "limits": [
+     -0.015625,
+     0.484375
+    ],
+    "n": 64,
+    "wins": 21,
+    "losses": 12,
+    "ties": 31,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "rule": null,
+   "learned": {
+    "base": 7.578125,
+    "new": 7.828125,
+    "delta": 0.25,
+    "weighted": 0.0035714285714285713,
+    "limits": [
+     -0.015625,
+     0.484375
+    ],
+    "n": 64,
+    "wins": 21,
+    "losses": 12,
+    "ties": 31,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "details": [
+    {
+     "peer": "self",
+     "role": -1,
+     "base": 15.0,
+     "new": 15.0
+    },
+    {
+     "peer": "live66-0",
+     "role": 0,
+     "base": 8.25,
+     "new": 9.0
+    },
+    {
+     "peer": "live66-0",
+     "role": 1,
+     "base": 8.0,
+     "new": 8.1875
+    },
+    {
+     "peer": "live65-160",
+     "role": 0,
+     "base": 6.875,
+     "new": 7.0625
+    },
+    {
+     "peer": "live65-160",
+     "role": 1,
+     "base": 7.1875,
+     "new": 7.0625
+    }
+   ]
+  },
+  {
+   "name": "bottleneck-25755492",
+   "family": "bottleneck",
+   "split": "new",
+   "self": {
+    "base": 16.0625,
+    "new": 16.0625,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 16,
+    "wins": 0,
+    "losses": 0,
+    "ties": 16,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "cross": {
+    "base": 10.859375,
+    "new": 10.859375,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 64,
+    "wins": 0,
+    "losses": 0,
+    "ties": 64,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "rule": null,
+   "learned": {
+    "base": 10.859375,
+    "new": 10.859375,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 64,
+    "wins": 0,
+    "losses": 0,
+    "ties": 64,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "details": [
+    {
+     "peer": "self",
+     "role": -1,
+     "base": 16.0625,
+     "new": 16.0625
+    },
+    {
+     "peer": "live66-0",
+     "role": 0,
+     "base": 11.0625,
+     "new": 11.0625
+    },
+    {
+     "peer": "live66-0",
+     "role": 1,
+     "base": 10.9375,
+     "new": 10.9375
+    },
+    {
+     "peer": "live65-160",
+     "role": 0,
+     "base": 10.625,
+     "new": 10.625
+    },
+    {
+     "peer": "live65-160",
+     "role": 1,
+     "base": 10.8125,
+     "new": 10.8125
+    }
+   ]
+  },
+  {
+   "name": "bottleneck-25762419",
+   "family": "bottleneck",
+   "split": "new",
+   "self": {
+    "base": 11.0,
+    "new": 11.0,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 16,
+    "wins": 0,
+    "losses": 0,
+    "ties": 16,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "cross": {
+    "base": 6.078125,
+    "new": 6.078125,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 64,
+    "wins": 0,
+    "losses": 0,
+    "ties": 64,
+    "zeros": [
+     4,
+     4
+    ]
+   },
+   "rule": null,
+   "learned": {
+    "base": 6.078125,
+    "new": 6.078125,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 64,
+    "wins": 0,
+    "losses": 0,
+    "ties": 64,
+    "zeros": [
+     4,
+     4
+    ]
+   },
+   "details": [
+    {
+     "peer": "self",
+     "role": -1,
+     "base": 11.0,
+     "new": 11.0
+    },
+    {
+     "peer": "live66-0",
+     "role": 0,
+     "base": 6.75,
+     "new": 6.75
+    },
+    {
+     "peer": "live66-0",
+     "role": 1,
+     "base": 7.625,
+     "new": 7.625
+    },
+    {
+     "peer": "live65-160",
+     "role": 0,
+     "base": 5.375,
+     "new": 5.375
+    },
+    {
+     "peer": "live65-160",
+     "role": 1,
+     "base": 4.5625,
+     "new": 4.5625
+    }
+   ]
+  },
+  {
+   "name": "handoff-25755601",
+   "family": "handoff",
+   "split": "new",
+   "self": {
+    "base": 11.0,
+    "new": 11.0,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 16,
+    "wins": 0,
+    "losses": 0,
+    "ties": 16,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "cross": {
+    "base": 6.171875,
+    "new": 7.203125,
+    "delta": 1.03125,
+    "weighted": 0.014732142857142857,
+    "limits": [
+     0.640625,
+     1.4222656249999943
+    ],
+    "n": 64,
+    "wins": 30,
+    "losses": 7,
+    "ties": 27,
+    "zeros": [
+     3,
+     2
+    ]
+   },
+   "rule": null,
+   "learned": {
+    "base": 6.171875,
+    "new": 7.203125,
+    "delta": 1.03125,
+    "weighted": 0.014732142857142857,
+    "limits": [
+     0.640625,
+     1.4222656249999943
+    ],
+    "n": 64,
+    "wins": 30,
+    "losses": 7,
+    "ties": 27,
+    "zeros": [
+     3,
+     2
+    ]
+   },
+   "details": [
+    {
+     "peer": "self",
+     "role": -1,
+     "base": 11.0,
+     "new": 11.0
+    },
+    {
+     "peer": "live66-0",
+     "role": 0,
+     "base": 6.625,
+     "new": 7.5
+    },
+    {
+     "peer": "live66-0",
+     "role": 1,
+     "base": 5.75,
+     "new": 6.8125
+    },
+    {
+     "peer": "live65-160",
+     "role": 0,
+     "base": 6.25,
+     "new": 7.75
+    },
+    {
+     "peer": "live65-160",
+     "role": 1,
+     "base": 6.0625,
+     "new": 6.75
+    }
+   ]
+  },
+  {
+   "name": "handoff-25762528",
+   "family": "handoff",
+   "split": "new",
+   "self": {
+    "base": 14.0625,
+    "new": 14.0625,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 16,
+    "wins": 0,
+    "losses": 0,
+    "ties": 16,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "cross": {
+    "base": 5.84375,
+    "new": 7.515625,
+    "delta": 1.671875,
+    "weighted": 0.02388392857142857,
+    "limits": [
+     1.0625,
+     2.28125
+    ],
+    "n": 64,
+    "wins": 47,
+    "losses": 8,
+    "ties": 9,
+    "zeros": [
+     4,
+     3
+    ]
+   },
+   "rule": null,
+   "learned": {
+    "base": 5.84375,
+    "new": 7.515625,
+    "delta": 1.671875,
+    "weighted": 0.02388392857142857,
+    "limits": [
+     1.0625,
+     2.28125
+    ],
+    "n": 64,
+    "wins": 47,
+    "losses": 8,
+    "ties": 9,
+    "zeros": [
+     4,
+     3
+    ]
+   },
+   "details": [
+    {
+     "peer": "self",
+     "role": -1,
+     "base": 14.0625,
+     "new": 14.0625
+    },
+    {
+     "peer": "live66-0",
+     "role": 0,
+     "base": 5.75,
+     "new": 6.0
+    },
+    {
+     "peer": "live66-0",
+     "role": 1,
+     "base": 4.9375,
+     "new": 7.375
+    },
+    {
+     "peer": "live65-160",
+     "role": 0,
+     "base": 6.1875,
+     "new": 7.9375
+    },
+    {
+     "peer": "live65-160",
+     "role": 1,
+     "base": 6.5,
+     "new": 8.75
+    }
+   ]
+  },
+  {
+   "name": "multiroom-25755710",
+   "family": "multiroom",
+   "split": "new",
+   "self": {
+    "base": 11.0,
+    "new": 11.0,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 16,
+    "wins": 0,
+    "losses": 0,
+    "ties": 16,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "cross": {
+    "base": 5.953125,
+    "new": 6.0625,
+    "delta": 0.109375,
+    "weighted": 0.0015624999999999999,
+    "limits": [
+     -0.3125,
+     0.53125
+    ],
+    "n": 64,
+    "wins": 19,
+    "losses": 13,
+    "ties": 32,
+    "zeros": [
+     3,
+     1
+    ]
+   },
+   "rule": null,
+   "learned": {
+    "base": 5.953125,
+    "new": 6.0625,
+    "delta": 0.109375,
+    "weighted": 0.0015624999999999999,
+    "limits": [
+     -0.3125,
+     0.53125
+    ],
+    "n": 64,
+    "wins": 19,
+    "losses": 13,
+    "ties": 32,
+    "zeros": [
+     3,
+     1
+    ]
+   },
+   "details": [
+    {
+     "peer": "self",
+     "role": -1,
+     "base": 11.0,
+     "new": 11.0
+    },
+    {
+     "peer": "live66-0",
+     "role": 0,
+     "base": 5.3125,
+     "new": 5.25
+    },
+    {
+     "peer": "live66-0",
+     "role": 1,
+     "base": 5.9375,
+     "new": 6.125
+    },
+    {
+     "peer": "live65-160",
+     "role": 0,
+     "base": 6.1875,
+     "new": 6.3125
+    },
+    {
+     "peer": "live65-160",
+     "role": 1,
+     "base": 6.375,
+     "new": 6.5625
+    }
+   ]
+  },
+  {
+   "name": "multiroom-25762637",
+   "family": "multiroom",
+   "split": "new",
+   "self": {
+    "base": 14.0,
+    "new": 14.0,
+    "delta": 0.0,
+    "weighted": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "n": 16,
+    "wins": 0,
+    "losses": 0,
+    "ties": 16,
+    "zeros": [
+     0,
+     0
+    ]
+   },
+   "cross": {
+    "base": 9.28125,
+    "new": 9.015625,
+    "delta": -0.265625,
+    "weighted": -0.003794642857142857,
+    "limits": [
+     -0.65625,
+     0.125
+    ],
+    "n": 64,
+    "wins": 18,
+    "losses": 26,
+    "ties": 20,
+    "zeros": [
+     1,
+     0
+    ]
+   },
+   "rule": null,
+   "learned": {
+    "base": 9.28125,
+    "new": 9.015625,
+    "delta": -0.265625,
+    "weighted": -0.003794642857142857,
+    "limits": [
+     -0.65625,
+     0.125
+    ],
+    "n": 64,
+    "wins": 18,
+    "losses": 26,
+    "ties": 20,
+    "zeros": [
+     1,
+     0
+    ]
+   },
+   "details": [
+    {
+     "peer": "self",
+     "role": -1,
+     "base": 14.0,
+     "new": 14.0
+    },
+    {
+     "peer": "live66-0",
+     "role": 0,
+     "base": 9.5,
+     "new": 8.6875
+    },
+    {
+     "peer": "live66-0",
+     "role": 1,
+     "base": 8.875,
+     "new": 8.625
+    },
+    {
+     "peer": "live65-160",
+     "role": 0,
+     "base": 9.625,
+     "new": 9.1875
+    },
+    {
+     "peer": "live65-160",
+     "role": 1,
+     "base": 9.125,
+     "new": 9.5625
+    }
+   ]
+  }
+ ],
+ "old_cost": {
+  "batch": 1.6835940000601113,
+  "cpupeak": 1.671875,
+  "peak": 25.119301501079462,
+  "total": 491.6574863163987,
+  "cpu": 486.078125,
+  "init": 0.22752640000544488,
+  "elapsed": 676.1894074000884
+ },
+ "new_cost": {
+  "batch": 2.550463799969293,
+  "cpupeak": 2.546875,
+  "peak": 37.43745340197347,
+  "total": 631.6766899100039,
+  "cpu": 621.328125,
+  "init": 0.36963039997499436,
+  "elapsed": 892.1701036997838
+ }
+}

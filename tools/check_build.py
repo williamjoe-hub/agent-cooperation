@@ -10,7 +10,7 @@ def main():
     base = v26 / "oj.zip"
     check(base.is_file(), "First run python tools/release.py --baseline lab4-v26 "
           "--rebuild development/lab4-v26/oj.zip")
-    expected = read(ROOT / "package.json")
+    expected = read(DEV / "gale" / "package.json")
     check(digest(base.read_bytes()) == config["sha256"] == expected["anchor"], "Wrong V26 base")
     build = DEV / "lab4-v27" / "build"
     for stem in ("stage28", "publish28"):
